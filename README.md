@@ -1,6 +1,6 @@
-# Docs
+# Buffy
 
-Living docs for The Free Pedigree Project that are not load bearing and are not staging.
+Shared docs for the Buffy team (Bo, Bea, Casey) on The Free Pedigree Project: living docs, ideas, agent working docs and audit reports that are not load bearing and are not staging. Renamed from `AskKim/Docs` on 2026-12-16.
 
 This repo holds the things we want to keep, read and edit as they grow: design thoughts, vision notes, explanations of where a module is going, ideas that are not yet work orders. None of it blocks a landing and none of it belongs in the app repo's load-bearing tree.
 
