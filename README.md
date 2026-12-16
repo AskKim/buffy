@@ -9,6 +9,7 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 - Explanations of upcoming or partial modules, in Kim's own words where we have them.
 - Vision and direction notes: where a system is headed, what it is for, what it may become.
 - Ideas and half-formed thoughts worth keeping.
+- Agent working docs and audit reports that are read and edited as they grow (for example the shared recap template).
 
 ## What does not go here
 
@@ -19,6 +20,10 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 ## Pages
 
 - `ideas/where-we-are-going-2026-12-16.md` — first ideas page: the QR plan, hotspot sync, tier-one device slices.
+- `ideas/the-big-picture-2026-12-16.md` — what sits around the Pedigree app: the domain root page, market page, blog, NZR sharing tool, demo sites.
+- `agent/RECAP_TEMPLATE.md` — the shared recap template, with the timer check and where-I-was-cold sections.
+- `audits/evans-naming-audit-2026-12-15.md` — read-only survey of every Evans mention in A3-5.
+- `audits/windows-wrapper-fresh-eyes-2026-12-15-audit.md` and `-notes.md` — fresh-eyes read of the Windows installer Phase 1 handoff.
 
 ## Sanitize before you write
 
