@@ -11,6 +11,7 @@ On and around it:
 - **The Pedigree app.** The main product, at its own route (or subdomain).
 - **A leaner version of the app.** Possible one day; Kim says this is up for debate, not decided.
 - **A market platform.** A place where rabbits for sale are listed, but it does not hold the entries itself: it links out to each seller's own sale page. This is part of why an HTML for the seller and an HTML for saleable rabbits exist (or will).
+- **A pedigree sharing tool for New Zealand Red breeders.** Likely on some angle of the domain. Kim calls it a slightly different kind of tool from anything else the project builds.
 - **A personal blog for Kim.** A separate personal and rabbitry publication on the domain (see the Google Doc "Potential Blog Use Case And Tech Stack Reference").
 - **The NZR Shared Pedigree Registry.** A static, client-side registry for New Zealand Red breeders (mentioned in the Google Doc "Domain And Site Hosting Strategy Reference").
 
