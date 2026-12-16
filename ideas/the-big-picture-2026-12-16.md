@@ -1,0 +1,26 @@
+# The big picture — what sits around the Pedigree app
+
+Kim's brainstorming, 2026-12-16. This is thinking about things outside and beside the current work. It is theory. Nothing here is a task to build, and no chat should be sent to build it. It rests on the Pedigree app launching first.
+
+## The domain, as a whole
+
+One domain with a root landing page (`/`) that introduces The Free Pedigree Project to everybody and points to the parts.
+
+On and around it:
+
+- **The Pedigree app.** The main product, at its own route (or subdomain).
+- **A leaner version of the app.** Possible one day; Kim says this is up for debate, not decided.
+- **A market platform.** A place where rabbits for sale are listed, but it does not hold the entries itself: it links out to each seller's own sale page. This is part of why an HTML for the seller and an HTML for saleable rabbits exist (or will).
+- **A personal blog for Kim.** A separate personal and rabbitry publication on the domain (see the Google Doc "Potential Blog Use Case And Tech Stack Reference").
+- **The NZR Shared Pedigree Registry.** A static, client-side registry for New Zealand Red breeders (mentioned in the Google Doc "Domain And Site Hosting Strategy Reference").
+
+## The two Google Docs behind this
+
+Both dated 2026-11-29, in Kim's Google Drive. They are siblings, not replacements:
+
+- **Potential Blog Use Case And Tech Stack Reference** sets the needs for the blog: static delivery, no live backend, client-side search (Pagefind), photos resized at build, video on YouTube, a visual editor writing Markdown, and an exploratory stack (Hugo leading, Eleventy or Astro as alternatives).
+- **Domain And Site Hosting Strategy Reference** picks the where for three initiatives (the Pedigree app, the NZR Shared Pedigree Registry, the blog): $0 with no card, no live database, what each host allows on non-commercial and hobby-sale content, Cloudflare edge in front, GitHub Pages scoped to the open-source Pedigree project only.
+
+## Order of things
+
+None of this launches without the Pedigree app. The app comes first; this is the horizon behind it.
