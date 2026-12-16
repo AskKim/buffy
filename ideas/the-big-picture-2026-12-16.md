@@ -15,6 +15,10 @@ On and around it:
 - **A personal blog for Kim.** A separate personal and rabbitry publication on the domain (see the Google Doc "Potential Blog Use Case And Tech Stack Reference").
 - **The NZR Shared Pedigree Registry.** A static, client-side registry for New Zealand Red breeders (mentioned in the Google Doc "Domain And Site Hosting Strategy Reference").
 
+## Where each part likely lives
+
+Kim's read (2026-12-16): the market side and her blog side will probably have to be on Cloudflare Pages, because GitHub Pages is not meant for commercial content (hobby sales sit badly in its terms). The hosting Google Doc below already puts the blog on Cloudflare; the market page has the same reason.
+
 ## The two Google Docs behind this
 
 Both dated 2026-11-29, in Kim's Google Drive. They are siblings, not replacements:
