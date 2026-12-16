@@ -1,0 +1,27 @@
+# Docs
+
+Living docs for The Free Pedigree Project that are not load bearing and are not staging.
+
+This repo holds the things we want to keep, read and edit as they grow: design thoughts, vision notes, explanations of where a module is going, ideas that are not yet work orders. None of it blocks a landing and none of it belongs in the app repo's load-bearing tree.
+
+## What goes here
+
+- Explanations of upcoming or partial modules, in Kim's own words where we have them.
+- Vision and direction notes: where a system is headed, what it is for, what it may become.
+- Ideas and half-formed thoughts worth keeping.
+
+## What does not go here
+
+- Staging (files waiting to land) goes in `AskKim/Misc` `staging/<job>/`.
+- Recovery logs and scratch to-dos go in `AskKim/Misc` `logs/` and `todo/`.
+- Rules, findings, decisions and the record of truth stay in `AskKim/A3-5`.
+
+## Pages
+
+- `ideas/where-we-are-going-2026-12-16.md` — first ideas page: the QR plan, hotspot sync, tier-one device slices.
+
+## Sanitize before you write
+
+This repo is public. No keys, no tokens, no passwords, no email addresses (the GitHub noreply address is the only one allowed), no private keeper data. Strip or paraphrase before you commit. When unsure, leave it out.
+
+Every assistant (bo, bea, casey) may add and edit pages here with its own GitHub tools, signed with its own name.
