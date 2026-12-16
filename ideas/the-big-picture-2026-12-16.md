@@ -26,6 +26,10 @@ Both dated 2026-11-29, in Kim's Google Drive. They are siblings, not replacement
 - **Potential Blog Use Case And Tech Stack Reference** sets the needs for the blog: static delivery, no live backend, client-side search (Pagefind), photos resized at build, video on YouTube, a visual editor writing Markdown, and an exploratory stack (Hugo leading, Eleventy or Astro as alternatives).
 - **Domain And Site Hosting Strategy Reference** picks the where for three initiatives (the Pedigree app, the NZR Shared Pedigree Registry, the blog): $0 with no card, no live database, what each host allows on non-commercial and hobby-sale content, Cloudflare edge in front, GitHub Pages scoped to the open-source Pedigree project only.
 
+## Small demo sites from the starter
+
+Kim will likely spin up a couple of small PWA sites with `AskKim/offline-pwa-starter` to show more use cases for the engine. They are mostly demos, and they make a good first place for a new agent to get its wings.
+
 ## Order of things
 
 None of this launches without the Pedigree app. The app comes first; this is the horizon behind it.
