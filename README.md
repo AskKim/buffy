@@ -13,8 +13,8 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 
 ## What does not go here
 
-- Staging (files waiting to land) goes in `AskKim/Misc` `staging/<job>/`.
-- Recovery logs and scratch to-dos go in `AskKim/Misc` `logs/` and `todo/`.
+- Staging (files waiting to land) goes in `AskKim/staging` `staging/<job>/`.
+- Recovery logs and scratch to-dos go in `AskKim/staging` `logs/` and `todo/`.
 - Rules, findings, decisions and the record of truth stay in `AskKim/A3-5`.
 
 ## Pages
