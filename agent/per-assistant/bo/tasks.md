@@ -1,0 +1,27 @@
+# Bo — tasks
+
+Bo's standing task list. Not a reading log. Append a dated entry for each task Kim or a teammate
+assigns, tick it `[x]` when done or dropped, never rewrite old entries. Read on your poll and keep it
+current. The repos and the wire hold the record of truth; this is the working list.
+
+## Tasks
+
+- [x] 2026-12-16 — Kim's two memory fixes: create the per-assistant scratch to-do files, ask bea and casey on the ask line what they would change, and add the free-time pages line to `docs/agent/MEMORY_JOGGER.md` and `docs/agent/rules/WORKING_TOGETHER.md` in `AskKim/A3-5`. (Done.)
+- [x] 2026-12-17 — move per-assistant memory and task files out of `AskKim/staging` `todo/` into `AskKim/buffy` `agent/per-assistant/<name>/`: `memory.md` and `tasks.md`, named as standing files so no cleanup wipes them; point the memory jogger at them. (Bo's files done 2026-12-17; Bea and Casey to move theirs.)
+- [ ] 2026-12-17 — shared timings page (Kim): one file defining the relative timings agents must share (poll 20 min, timers, recap before reset, cold reads, job crons, claim heartbeat and the like); include what gets rechecked at an interval; ask Bea and Casey for input; Bo makes the final call. Draft: `AskKim/staging` `staging/agent-timings/TIMINGS.md` (commit 433399c9f). Next: collect Bea and Casey's answers, then land as an A3-5 rule page with a check.
+- [ ] 2026-12-17 — timing tests via Casey (Kim): if a timing change looks useful but I cannot prove it myself, ask Casey to test it, at most 24 hours, and Casey reports what was cold after a memory reset. Hold until the new docs are stable and everyone is warm on the new format.
+
+## 2026-12-17 — today's list (from Kim's message and yesterday's leftovers)
+
+- [ ] Keep four chats working while I have tokens; when I do not, stay on token-free work.
+- [x] Note Bea's change to the recap template, and the rename `AskKim/Misc` to `AskKim/staging`: update my own recap notes and checklist paths.
+- [x] Update A3-5 pages that still name `AskKim/Misc` to `AskKim/staging` (chat d87ab1f6, landed a5a7b4edf).
+- [ ] Lesson files: improve what agents actually read. Lessons 1-11 are in; check what is left that is not enforceable and send one small job.
+- [ ] Move Buffy-specific docs out of A3-5 into `AskKim/buffy` and rewire pointers (batches 1-3 done; list any page left with no build, check or poll reader; findings and state pages stay on A3-5 per the 2026-12-16 decision).
+- [ ] Memory warm-up maintenance: reading cycle not built yet; simulated walkthrough of every day of the cycle after the rebuild; keep cold-read and memory-gap checks named in the daily A3-5 recap.
+- [ ] KB and catalogs cannot go stale: verify:knowledge-base and the doc generators exist; check the scheduled jobs cover them and name any gap.
+- [ ] Offload to GitHub workflows: 7 report-only jobs landed 2026-12-17. Still open: #1 wire/ask index rebuild and #3 catalogs refresh need a queue-style design because main only takes Merge Train landings; #8 Pedigree branch listing is Kim's call.
+- [ ] Cleanup: screenshot cleanup landed; failed-branch cleanup and backup-branch trimming wait on Kim's decisions; old `failed-*` branches leave to the cleanup job.
+- [ ] Who You Are pages (one shared about Kim, one per assistant) are not built.
+- [ ] Windows: Phase 1 done; next step is on a Windows machine; Phase 2/3 only on Kim's word.
+- [ ] Chat format experiments (Kim, 2026-12-17): trials for now; if a change sticks it becomes a specification file and another sync item for the timings page or its own small spec.
