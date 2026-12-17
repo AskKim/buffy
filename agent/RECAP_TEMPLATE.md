@@ -104,7 +104,8 @@ forgot. If the reading schedule is not running yet, say so.
 ### 10. Platform Quick Actions
 
 One line per combination that matters right now. Name the device or operating system, the browser,
-and whether the app is installed or only open in the browser. Each combination is its own line:
+and whether the app is installed or only open in the browser. Do not list the whole matrix: include
+only the combinations in play now; the longer list is for later. Each combination is its own line:
 Android Chrome not installed is a different line from iOS Safari not installed, from iOS Safari
 installed, from iOS Chrome installed, from Windows PC Chrome, from Windows PC Firefox, and from
 Android Firefox installed. For each line, give the one quick item or action needed most right now,
