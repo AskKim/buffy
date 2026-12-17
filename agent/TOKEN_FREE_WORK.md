@@ -22,8 +22,8 @@ A chat costs hours. An artifact does not. A shared chat-box artifact is a channe
 
 ## What still needs an agent, so plan for it
 
-- Writing to a protected repo: a branch, its checks and the merge train.
-- Anything that runs the project's gate scripts or needs a browser to click.
+- Writing to a protected repo: a branch and the merge train.
+- Anything that needs a browser to click.
 - Anything that decides what a release contains.
 
 ## The habit that makes this cheap
