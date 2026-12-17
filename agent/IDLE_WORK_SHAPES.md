@@ -89,6 +89,7 @@ A defect slips through when the test checks one thing at a time: offline, or upd
 74. The slow and captive network: a request that times out, and Wi-Fi with no internet behind a portal. Done when each stall is named with the message the keeper saw.
 75. The offline defects from the last week re-run as fixed cases on the current build. Done when the case table has a fresh pass or fail line with the build stamp.
 76. One cheap check that fails on the old code for each offline defect landed this week. Done when the check is in the suite and red on the old commit.
+77. The "what else could go wrong" game with a fresh mind: ask a teammate or a fresh chat agent, given only the last defect and the app's surfaces, for every way the network or an update could catch a keeper out. Do it intermittently; a fresh mind with no history names the case the team stopped seeing. Done when each idea is tested and either becomes a case on the network case table or is written down as ruled out.
 
 ## Shapes — reusability and the engine promise
 
