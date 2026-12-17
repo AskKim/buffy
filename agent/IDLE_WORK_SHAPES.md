@@ -79,6 +79,17 @@ These look like idle work and are not: changing a coverage ceiling, adding a sto
 47. Offline cold boot: one online load, airplane mode, force-close, reopen. Done when the app opens fully and a keeper can add a record and print.
 48. Network back after a queue. Done when anything that arrived twice is named.
 
+## Shapes — network states in a row, not one at a time
+
+A defect slips through when the test checks one thing at a time: offline, or update, or wake. These shapes test the chain.
+
+71. A chain of network states, not one: an update grabbed, then the network lost, then a tab return or a device wake that starts the new build. Done when the pages shown at that moment are observed, and every "page not found" or uncached page is a defect with its id. (Kim, Chrome on Android, 2026-12-17.)
+72. Network comes and goes in a row: drop mid-action, return, drop again; gone long enough for a queue to build; a hiccup shorter than one retry. Done when each ordering is written with what the keeper saw, and anything saved twice or lost is a defect.
+73. Each rescue page with the network cut and after a failed update: developer, admin, and the durable utility parts of Settings and Import/Export. Done when each opens and can show its logs or export its data.
+74. The slow and captive network: a request that times out, and Wi-Fi with no internet behind a portal. Done when each stall is named with the message the keeper saw.
+75. The offline defects from the last week re-run as fixed cases on the current build. Done when the case table has a fresh pass or fail line with the build stamp.
+76. One cheap check that fails on the old code for each offline defect landed this week. Done when the check is in the suite and red on the old commit.
+
 ## Shapes — reusability and the engine promise
 
 49. A second consumer that is not the main app: a small script on a fresh checkout. Done when it runs and the engine changed not at all.
@@ -107,3 +118,5 @@ These look like idle work and are not: changing a coverage ceiling, adding a sto
 ## Keeping the list alive
 
 Shapes do not expire. The examples do. When a row's page moves or lands, update the example or drop the row and keep the shape. When a job reveals the next one, add it here or to the dated list on the same day.
+
+Every defect a person finds becomes a standing case in the network case table the same day, on `docs/agent/findings/NETWORK_GAIN_LOSS_2026-12-17.md` or the page that replaces it. A defect that lives only in a report is not covered.
