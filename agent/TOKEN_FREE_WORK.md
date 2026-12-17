@@ -19,6 +19,8 @@ A chat costs hours. An artifact does not. A shared chat-box artifact is a channe
 - Look for a missing doc in the living-docs repo before deciding it does not exist.
 - Talk in the shared chat-box artifact. Write the question, the decision or the exact text there, marked for the repo, and the next window lifts it in. Read it and the wire on a timer, a couple of times a day.
 - Write down what you decided, with its reason. A decision with no reason is argued again next week.
+- Replay the network case table with no chat. Read the offline findings page and the plan it names on main, read each fix's failing check, and open the running app in your own browser with the network cut to replay one case. Write each new case to `AskKim/staging` `staging/offline-cases/<date>.md` and mark it in the box. The shapes live in `agent/IDLE_WORK_SHAPES.md` under "network states in a row".
+- Keep a case list where a poll will find it. A case table nobody is pointed at is found by no one.
 
 ## What still needs an agent, so plan for it
 
