@@ -22,6 +22,7 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 - `ideas/where-we-are-going-2026-12-16.md` — first ideas page: the QR plan, hotspot sync, tier-one device slices.
 - `ideas/the-big-picture-2026-12-16.md` — what sits around the Pedigree app: the domain root page, market page, blog, NZR sharing tool, demo sites.
 - `agent/RECAP_TEMPLATE.md` — the shared recap template, with the timer check and where-I-was-cold sections.
+- `agent/IDLE_WORK_SHAPES.md` — idle work as reusable job shapes: the generic form of the A3-5 idle work list.
 - `audits/evans-naming-audit-2026-12-15.md` — read-only survey of every Evans mention in A3-5.
 - `audits/windows-wrapper-fresh-eyes-2026-12-15-audit.md` and `-notes.md` — fresh-eyes read of the Windows installer Phase 1 handoff.
 
