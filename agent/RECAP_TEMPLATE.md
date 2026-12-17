@@ -3,21 +3,21 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Dev — Recap template
 
-Shared recap template. Moved here from `AskKim/A3-5` `docs/agent/team/RECAP_TEMPLATE.md` on 2026-12-17 and merged with the earlier copy in this repo: the nine-section shape below is the newest A3-5 copy, including the alignment fix `c7fa81ed4` (it already had the timer and cold-file sections from `8d66ba4af3`). Sanitize before appending: this repo is public.
+Shared recap template. Moved here from `AskKim/A3-5` `docs/agent/team/RECAP_TEMPLATE.md` on 2026-12-17 and merged with the earlier copy in this repo. The ten-section shape below is the newest A3-5 copy, including the alignment fix `c7fa81ed4` (it already had the timer and cold-file sections from `8d66ba4af3`), plus the Platform Quick Actions section added on 2026-12-17. Sanitize before appending: this repo is public.
 
 ## PART 1 — FOR HUMANS
 
-What shape is a Recap. A Recap is the short dated page that says what a stretch of work landed, what was learned about the site, what tests a keeper can ask for, and where the next run starts.
+What shape is a Recap. A Recap is the short dated page that says what a stretch of work landed, what was learned about the site, what tests a keeper can ask for, what each platform needs next, and where the next run starts.
 
 A Recap is titled `Dev — Recap (YYYY-MM-DD)`, the dates it covers. The word Queue never goes in that title: the queue is a different thing, and a Recap is not about it.
 
 Keep this template, the newest Recap and the one before it. When a third is written, the oldest goes. First in, first out.
 
-The nine sections below are the whole shape. Do not add a tenth.
+The ten sections below are the whole shape. Do not add an eleventh.
 
 ## PART 2 — FOR AI / DEVELOPERS
 
-Copy the block below into a new page, fill it in, and keep the nine sections in this order.
+Copy the block below into a new page, fill it in, and keep the ten sections in this order.
 
 ### The title line
 
@@ -97,3 +97,15 @@ One line each:
 Files from the reading schedule that I found I was not warm on: got wrong in the recall test, had
 drifted in memory, or had not opened in a long time. One line each: the file, and what I had wrong or
 forgot. If the reading schedule is not running yet, say so.
+
+### 10. Platform Quick Actions
+
+One line per platform the app runs on: iOS Safari, Android Chrome, Android APK, Windows EXE. For
+each platform, give the one quick item or action needed most right now. Use the state in the
+keeper's words, such as "not installed" or "installed". If a platform needs nothing, say installed or
+working. Keep each platform to one line.
+
+- iOS Safari: app not installed.
+- Android Chrome: installed.
+- Android APK: install the newest APK on the test phone.
+- Windows EXE: run the installer and sign in.
