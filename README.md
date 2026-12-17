@@ -21,12 +21,14 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 
 - `ideas/where-we-are-going-2026-12-16.md` — first ideas page: the QR plan, hotspot sync, tier-one device slices.
 - `ideas/the-big-picture-2026-12-16.md` — what sits around the Pedigree app: the domain root page, market page, blog, NZR sharing tool, demo sites.
+- `ideas/keeper-outbox-design-2026-12-17.md` — Kim's 2026-12-17 calls on the keeper offline outbox: settings, the three notices, what they must say, the stale data danger and the testing rule.
 - `agent/RECAP_TEMPLATE.md` — the shared recap template, with the timer check and where-I-was-cold sections.
 - `agent/CROSS_TALK_FINDINGS.md` — the shared team system's defect list, moved from `AskKim/A3-5` `docs/agent/team/CROSS_TALK_FINDINGS.md` on 2026-12-17.
 - `agent/HELP_DOC_MEANINGS.md` — Kim's 2026-12-15 meanings for help and copy words, moved from `AskKim/A3-5` `docs/agent/HELP_DOC_MEANINGS.md` on 2026-12-17.
 - `agent/MOVED_FROM_A3_5.md` — map of docs moved from `AskKim/A3-5` to this repo (old path to new path).
 - `agent/IDLE_WORK_SHAPES.md` — idle work as reusable job shapes: the generic form of the A3-5 idle work list.
 - `agent/TOKEN_FREE_WORK.md` — token-free work: what an assistant can still do when the hours are gone, in reusable words.
+- `agent/email-wake-shortcut.md` — Kim's 2026-12-17 words on using email to wake a teammate: a shortcut past the poll wait, also a last ditch rescue, not only emergencies, not set up yet.
 - `audits/evans-naming-audit-2026-12-15.md` — read-only survey of every Evans mention in A3-5.
 - `audits/windows-wrapper-fresh-eyes-2026-12-15-audit.md` and `-notes.md` — fresh-eyes read of the Windows installer Phase 1 handoff.
 - `audits/` — old walk and audit reports moved from `AskKim/A3-5` `docs/agent/` on 2026-12-17 (batch 2), and `audits/legacy/code-spaghetti-audit.md` — see `agent/MOVED_FROM_A3_5.md`.
