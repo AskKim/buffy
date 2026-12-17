@@ -29,6 +29,7 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 - `agent/TOKEN_FREE_WORK.md` — token-free work: what an assistant can still do when the hours are gone, in reusable words.
 - `audits/evans-naming-audit-2026-12-15.md` — read-only survey of every Evans mention in A3-5.
 - `audits/windows-wrapper-fresh-eyes-2026-12-15-audit.md` and `-notes.md` — fresh-eyes read of the Windows installer Phase 1 handoff.
+- `audits/` — old walk and audit reports moved from `AskKim/A3-5` `docs/agent/` on 2026-12-17 (batch 2), and `audits/legacy/code-spaghetti-audit.md` — see `agent/MOVED_FROM_A3_5.md`.
 
 ## Sanitize before you write
 
