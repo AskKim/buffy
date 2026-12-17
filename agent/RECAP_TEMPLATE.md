@@ -103,12 +103,18 @@ forgot. If the reading schedule is not running yet, say so.
 
 ### 10. Platform Quick Actions
 
-One line per platform the app runs on: iOS Safari, Android Chrome, Android APK, Windows EXE. For
-each platform, give the one quick item or action needed most right now. Use the state in the
-keeper's words, such as "not installed" or "installed". If a platform needs nothing, say installed or
-working. Keep each platform to one line.
+One line per combination that matters right now. Name the device or operating system, the browser,
+and whether the app is installed or only open in the browser. Each combination is its own line:
+Android Chrome not installed is a different line from iOS Safari not installed, from iOS Safari
+installed, from iOS Chrome installed, from Windows PC Chrome, from Windows PC Firefox, and from
+Android Firefox installed. For each line, give the one quick item or action needed most right now,
+in the keeper's words. If a combination needs nothing, say installed or working. Keep each line to
+one item.
 
-- iOS Safari: app not installed.
-- Android Chrome: installed.
-- Android APK: install the newest APK on the test phone.
-- Windows EXE: run the installer and sign in.
+- Android Chrome, not installed: open the app in Chrome and add it to the home screen.
+- iOS Safari, not installed: open the app in Safari and add it to the home screen.
+- iOS Safari, installed: check the data survives closing the tab.
+- Android APK, installed: install the newest APK on the test phone.
+- Windows PC Chrome: run the installer and sign in.
+- Windows PC Firefox: sign in in Firefox and check the window stays.
+- Android Firefox, installed: check the update notice shows once.
