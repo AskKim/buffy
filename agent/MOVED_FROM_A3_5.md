@@ -29,4 +29,29 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/reports/AUDIT_BUILD_SCREENS.md` | `audits/AUDIT_BUILD_SCREENS.md` | Batch 2, 2026-12-17 | Moved as-is. |
 | `docs/code-spaghetti-audit.md` | `audits/legacy/code-spaghetti-audit.md` | Batch 2, 2026-12-17 | Moved as-is. |
 
+| `docs/archive/README.md` | `archive/README.md` | Batch 3, 2026-12-17 | Moved with a note on the four pages that stay in A3-5 and the batch 3 date. |
+| `docs/archive/agent/ARCHITECTURE_PASS_1.md` | `archive/agent/ARCHITECTURE_PASS_1.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/ARCHITECTURE_PASS_TEMPLATE.md` | `archive/agent/ARCHITECTURE_PASS_TEMPLATE.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/BROWSER_GATES_ROOTLESS.md` | `archive/agent/BROWSER_GATES_ROOTLESS.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/BROWSER_SCREEN_CHECKS.md` | `archive/agent/BROWSER_SCREEN_CHECKS.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/CLICK_THROUGH_EVIDENCE.md` | `archive/agent/CLICK_THROUGH_EVIDENCE.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/COVERAGE_DARK_LINES.md` | `archive/agent/COVERAGE_DARK_LINES.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/COVERAGE_POST_SPLIT_BASELINE.md` | `archive/agent/COVERAGE_POST_SPLIT_BASELINE.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/EDGE_CASE_SWEEP.md` | `archive/agent/EDGE_CASE_SWEEP.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/FIRST_RUN_WALK.md` | `archive/agent/FIRST_RUN_WALK.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/FIRST_TEN_MINUTES_WALK.md` | `archive/agent/FIRST_TEN_MINUTES_WALK.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/FULL_SWEEP_PHASES.md` | `archive/agent/FULL_SWEEP_PHASES.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/HEAVY_USE_EDGES.md` | `archive/agent/HEAVY_USE_EDGES.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/KEEPER_WALK_2026-12-13.md` | `archive/agent/KEEPER_WALK_2026-12-13.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/LANDING_WINDOW.md` | `archive/agent/LANDING_WINDOW.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/MERGE_INTEGRITY.md` | `archive/agent/MERGE_INTEGRITY.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/MERGE_TRAIN_FACTS.md` | `archive/agent/MERGE_TRAIN_FACTS.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/NIGHT_RUN_2026-12-13.md` | `archive/agent/NIGHT_RUN_2026-12-13.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/QUEUE_SURVEY.md` | `archive/agent/QUEUE_SURVEY.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/SWEEP_ALREADY_RULED_OUT.md` | `archive/agent/SWEEP_ALREADY_RULED_OUT.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/TEAMMATE_DAY_REPORT.md` | `archive/agent/TEAMMATE_DAY_REPORT.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/agent/WALK_FIRST_TIME_KEEPER.md` | `archive/agent/WALK_FIRST_TIME_KEEPER.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/sweep-ledger-2026-12-04.md` | `archive/sweep-ledger-2026-12-04.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/archive/aistudio-exports/README.md` | `archive/aistudio-exports/README.md` | Batch 3, 2026-12-17 | Moved as-is. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.
