@@ -3,11 +3,11 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Dev — Recap template
 
-Shared recap template. Moved here from `AskKim/A3-5` `docs/agent/team/RECAP_TEMPLATE.md` on 2026-12-17 and merged with the earlier copy in this repo. The ten-section shape below is the newest A3-5 copy, including the alignment fix `c7fa81ed4` (it already had the timer and cold-file sections from `8d66ba4af3`), plus the Platform Quick Actions section added on 2026-12-17. Sanitize before appending: this repo is public.
+Shared recap template. Moved here from `AskKim/A3-5` `docs/agent/team/RECAP_TEMPLATE.md` on 2026-12-17 and merged with the earlier copy in this repo. The ten-section shape below is the newest A3-5 copy, including the alignment fix `c7fa81ed4` (it already had the timer and cold-file sections from `8d66ba4af3`), plus the Platform Quick Actions section added on 2026-12-17. On 2026-12-17 the scope was narrowed: a Recap covers only the work the writer landed and the work from the chat the writer oversees. Sanitize before appending: this repo is public.
 
 ## PART 1 — FOR HUMANS
 
-What shape is a Recap. A Recap is the short dated page that says what a stretch of work landed, what was learned about the site, what tests a keeper can ask for, what each platform needs next, and where the next run starts.
+What shape is a Recap. A Recap is the short dated page that says what your work and your supervised chat's work landed, what was learned about the site, what tests a keeper can ask for, what each platform needs next, and where the next run starts.
 
 A Recap is titled `Dev — Recap (YYYY-MM-DD)`, the dates it covers. The word Queue never goes in that title: the queue is a different thing, and a Recap is not about it.
 
@@ -19,13 +19,16 @@ The ten sections below are the whole shape. Do not add an eleventh.
 
 Copy the block below into a new page, fill it in, and keep the ten sections in this order.
 
+Scope: report only the work you landed and the work from the chat you oversee. Other assistants report their own landings, so the same work is not written three times.
+
 ### The title line
 
     Dev — Recap (YYYY-MM-DD)
 
 ### 1. What Landed
 
-One bullet per landing. Say what changed in the keeper's terms first, then the numbers if there are
+One bullet per landing you landed or the chat you oversee landed. Leave other assistants' landings for
+their own Recaps. Say what changed in the keeper's terms first, then the numbers if there are
 numbers. Name the commit only if it matters. Keep every bullet worth reading on its own.
 
 ### 2. Architecture and Reusable Systems
