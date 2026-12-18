@@ -7,6 +7,7 @@ The repos and the wire hold the record of truth.
 ## Open
 
 - [ ] U5 leftovers: `docs/README.md` row and plan row U5 still quote old test and build counts. Small docs job.
+- [ ] Wiring WO for the next free chat: A3-5 live pages name only `memory.md` and `tasks.md` as per-assistant files. Update to all four (`memory.md`, `tasks.md`, `scratch.md`, `self.md`, described in `AskKim/buffy` `agent/per-assistant/README.md`; read on the poll after the jogger) and add the `AskKim/buffy` `agent/chat-with-buffy-guidance.md` pointer beside the work-chat-guidance line. Pages: `docs/agent/MEMORY_JOGGER.md` lines 30 and 37 and 45, `docs/agent/rules/START_AS_A_NEW_ASSISTANT.md` lines 67-71 and 102, `docs/agent/rules/START_FAST.md` line 69, `docs/agent/rules/WORKING_TOGETHER.md` line 77, `docs/agent/team/MISC_BRIDGE.md` lines 35-37 and 107, `docs/agent/team/README.md` lines 48-49.
 
 ## Done or dropped, newest first
 
