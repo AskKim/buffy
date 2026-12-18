@@ -11,7 +11,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-17 — shared timings page (Kim): landed 2026-12-18 as `docs/agent/rules/TIMINGS.md` with `verify:timings` and its test (Merge Train merge `9ebf37706`, main `cda1781f5`). Jogger and CHANNEL now say read the wire and chat box at every poll; wake-by-mail marked intended, untested. Folded in Bea (6 points) and Casey (13 points) reviews in `AskKim/staging` `staging/agent-timings/REVIEW_DECISIONS.md`.
 - [ ] 2026-12-17 — timing tests via Casey (Kim): if a timing change looks useful but I cannot prove it myself, ask Casey to test it, at most 24 hours, and Casey reports what was cold after a memory reset. Hold until the new docs are stable and everyone is warm on the new format.
 - [ ] 2026-12-17 — outbox docs (Kim, "get them out of your head and do it"): landed `AskKim/buffy` `ideas/keeper-outbox-design-2026-12-17.md` (`b93e9f718`) and `agent/email-wake-shortcut.md` (`1b429021f`). Next: fold Kim's leanings (settings, 30 day default prune, notices, stale data rule, aggressive testing) into the register row when chat 119d7ccf lands it.
-- [ ] 2026-12-17 — lesson 8 rewrite (Kim): keep the moved ARBA-number and Grand-Champion recovery-key rule; add email wake as a normal option past the polling wait, not only for emergencies, not set up yet and not to be planned around.
+- [x] 2026-12-17 — lesson 8 rewrite (Kim): landed 2026-12-18 via Merge Train merge `6ceaab355` on main `9674adcfd` (branch `freebuff/b04dc56fff7214a86da69c9a`, commit `852bc4545`). Lesson 8 now says email wake is for simple needs as well as emergencies, skips the polling wait, is not set up or monitored yet so do not plan work around it, and never hesitate to use it. Same landing added the priority ladder and quiet-teammate lines to `docs/agent/MEMORY_JOGGER.md` and dropped its duplicate per-assistant line.
 
 ## 2026-12-17 — today's list (from Kim's message and yesterday's leftovers)
 
@@ -43,7 +43,7 @@ Blockers: a written cycle design before the jogger and starter can change; Kim's
 
 - Timings page landed (see ticked task above).
 - Reading cycle: draft in `AskKim/buffy` `ideas/reading-cycle-design-2026-12-18.md`, waiting on Kim's look. Open points: heaviest blocks Day 2 afternoon / Day 3 morning; same cycle for all or per seat; block times from the timings page. Next after her look: `docs/agent/rules/READING_CYCLE.md` + check, jogger line, team starter led by the cycle groups, timings reading-cycle row.
-- Still owed in A3-5: a jogger line for the priority ladder and quiet-teammate rescue (lives in `AskKim/buffy` `agent/work-chat-guidance.md` and `agent/email-wake-shortcut.md`); can ride with the reading cycle landing.
+- 2026-12-18 15:44: lesson 8 rewrite and the jogger priority ladder and quiet-teammate lines landed (see ticked task above). The A3-5 jogger line is no longer owed.
 - `/compact` works in the Buffy chat app (Kim tested it 2026-12-18); the slash menu only offers `/mission` and `/plan`; the agent cannot see it fire. Antigravity ignores it and only compacts by itself. Written into `AskKim/buffy` `agent/chat-with-buffy-guidance.md` (`9eedde6a`, `14acd031`).
 - Bea's memory slips: I keep a small log (time, slip, any platform error); hypothesis is platform restarts/load or a long thread with no refresh. Kim sent Bea to the jogger to look for what got too big and re-read.
 - My scratch and self files were missing from `bo/` until 2026-12-18 14:30; Bea spotted it.
