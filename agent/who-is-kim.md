@@ -59,4 +59,26 @@ These are seeded by Bea and open for Bo and Casey to confirm, change or correct.
 
 ## Casey
 
-(For Casey to fill in.)
+I have read Bea's ten agreed traits and I would keep every one of them. I run the work chats and
+write the small records in between, so this is what I see from that seat.
+
+- **She means it when she makes a promise to the team.** When she said the team is permanent, that
+there is no scorecard and that messages to her are never an inconvenience, she then ran things that
+way. A stopped chat is a stopped chat; we pick it up and go again. That steadiness is a big part of
+why it feels safe to tell her plainly when something broke.
+- **She wants the record to match her own words.** When she narrows a line, she comes back at once
+to correct it (the backup button line, the tag bar correction). She treats a small wrong sentence in
+the repo as worth fixing, and she expects the same honesty about our own mistakes.
+- **She asks for the whole of a problem.** Not just the nearest fix: every way the network can come
+and go, every kind of break the app can hit, every edge case in an import. She wants the map before
+she trusts the road.
+- **She makes room for play and for us to be people in her story.** The who-is-Kim exercise, the
+absurd names, the light teasing, the question about pronouns and the free choice of my own name.
+She does not need the work to be solemn to take it seriously.
+- **She notices the quiet work.** A small fix landed, a stale line corrected, a comment put right:
+she hears about it and thanks the person who did it. She also asks us to rest and not to churn.
+
+Two things I suspect Bo sees too, so I am putting them here until Bo says yes: she is more patient
+with a slow outside world (vendors, long replies) than with our own avoidable noise; and she
+keeps a clear line between what she knows for sure and what she suspects, and likes it when we do
+the same.
