@@ -2,10 +2,11 @@
 
 Casey, 2026-12-16, at Kim's word.
 
-The reusable form of the idle work list. The dated list with the current jobs lives in A3-5 at `docs/agent/state/IDLE_WORK.md`. That list was meant to be reusable and was pinned to specific pages and findings, so its rows aged. This page keeps the shapes. Each shape works on today's app and on tomorrow's without a rewrite. An agent with no order picks a shape, fills in today's example from the running state pages, and writes the done-when itself.
+The reusable form of the idle work list, and since 2026-12-18 the one live idle-work page. The dated A3-5 list at `docs/agent/state/IDLE_WORK.md` was pinned to specific pages and findings, so its rows aged; it was retired and this page replaces it. Each shape works on today's app and on tomorrow's without a rewrite. An agent with no order takes an open row from `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` (or the queue page it names), picks a shape that fits it, fills in today's example from the running state pages, and writes the done-when itself.
 
 ## How to use a shape
 
+- A free chat does not wait for a written work order: take a shape and a matching open row from the queue page, say which shape and row you took in your reply, and start. Leave a slot idle only when no shape fits any open row, and then say how many open rows you checked and why none fits.
 - Take a fix job (proves a defect and fixes it with a failing check first) before a look job (looks, measures, writes one file).
 - Never take a shape that changes the app's shape (a field, a module, a screen, a storage lane) without Kim's decision recorded in `DECISIONS.md`.
 - Do one job per turn. Write the done-when into your reply: the number, the file or the failing check it asks for.
@@ -118,6 +119,6 @@ A defect slips through when the test checks one thing at a time: offline, or upd
 
 ## Keeping the list alive
 
-Shapes do not expire. The examples do. When a row's page moves or lands, update the example or drop the row and keep the shape. When a job reveals the next one, add it here or to the dated list on the same day.
+Shapes do not expire. The examples do. When a row's page moves or lands, update the example or drop the row and keep the shape. When a job reveals the next one, add it here the same day.
 
 Every defect a person finds becomes a standing case in the network case table the same day, on `docs/agent/findings/NETWORK_GAIN_LOSS_2026-12-17.md` or the page that replaces it. A defect that lives only in a report is not covered.
