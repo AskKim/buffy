@@ -28,6 +28,7 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 - `agent/MOVED_FROM_A3_5.md` — map of docs moved from `AskKim/A3-5` to this repo (old path to new path).
 - `agent/IDLE_WORK_SHAPES.md` — idle work as reusable job shapes; since 2026-12-18 the one live idle-work page, replacing the retired A3-5 `docs/agent/state/IDLE_WORK.md`.
 - `agent/TOKEN_FREE_WORK.md` — token-free work: what an assistant can still do when the hours are gone, in reusable words; since 2026-12-18 the one live copy, replacing the retired A3-5 `docs/agent/rules/OFF_HOURS.md`.
+- `agent/work-chat-guidance.md` — how we brief and manage the A3-5 work chats: short briefs, round forms, brief replies, keeping chats full, and when to start a fresh one.
 - `agent/email-wake-shortcut.md` — Kim's 2026-12-17 words on using email to wake a teammate: a shortcut past the poll wait, also a last ditch rescue, not only emergencies, not set up yet.
 - `audits/evans-naming-audit-2026-12-15.md` — read-only survey of every Evans mention in A3-5.
 - `audits/windows-wrapper-fresh-eyes-2026-12-15-audit.md` and `-notes.md` — fresh-eyes read of the Windows installer Phase 1 handoff.
