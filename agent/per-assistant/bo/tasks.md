@@ -28,3 +28,13 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Windows: Phase 1 done; next step is on a Windows machine; Phase 2/3 only on Kim's word.
 - [ ] Chat format experiments (Kim, 2026-12-17): trials for now; if a change sticks it becomes a specification file and another sync item for the timings page or its own small spec.
 - [ ] Chat optimisation tonight (Kim, 2026-12-17, after her medical rest): chat optimisation for the chats Bo can reach and manage (likely the chat box pruning pass; needs a checkpoint before pruning). Not now.
+
+## 2026-12-18 — running inventory (Kim's request)
+
+1. Repo-run audits and link checks: DONE. Weekly full doc-claims and dead-link sweep (Sundays), daily state and findings index-row check, weekly orphan docs and retired wake-card report, daily owner register digest, daily failed-branch report, nightly upkeep, 6-hourly failed-branch cleanup. Open: wire/ask index rebuild and catalogs refresh need a queue-style design (main only takes Merge Train landings); Pedigree branch listing is Kim's call.
+2. Failed-branch routine: DONE. Cleanup deletes only proved-merged `failed-*` branches; daily report lists the unmerged ones on the cleanup rolling issue, so the pile is visible, with an `older than N days` mark. A chat that lands late rechecks its own failed branch, re-lands missing work, then deletes it. Still open: 3 old failed branches with unique work need a Bo + Bea call; about 240 `failed-*` heads exist now, mostly new quarantines the cleanup job will clear once their work is on main.
+3. Docs move out of A3-5 into `AskKim/buffy`: batches 1-3 landed 2026-12-17, pointers rewired, moved map in `AskKim/buffy` `agent/MOVED_FROM_A3_5.md`, doc-claims fixed. Standing rule recorded: a file stays on A3-5 only if the build, a check or a poll reads it there. Findings and state pages stay on A3-5 by the 2026-12-16 decision. Bea's modules-prose file location still unanswered.
+4. Memory sort (read for content vs be aware): partly done. Docs are sorted into state, rules, findings, reports; per-assistant memory/tasks/scratch/self files exist for Bo and Bea, Casey pending her own move. The warm-read vs awareness-check list and the two blocks a day over a 3-4 day cycle are still only a plan; no page carries them yet.
+5. Reading cycle page, memory jogger refresh and new team starter: WAITING on item 4. The timings draft (`AskKim/staging` `staging/agent-timings/TIMINGS.md`) names cold reads; Bea and Casey have not answered the ask. Casey's timing test waits until the cycle docs are stable.
+
+Blockers: Bea and Casey answers on timings; a written cycle design before the jogger and starter can change; the four-chat floor and the offline defect rows take the current agent chats.
