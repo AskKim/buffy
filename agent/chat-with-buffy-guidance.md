@@ -21,7 +21,8 @@ How Bea, Bo and Casey behave in the chat here with Kim. Defaults, not tricks. Th
 ## Artifacts (Kim, 2026-12-18)
 
 - Do not make an artifact for everything. By default, check back with her only where a firm decision is needed; handle the rest with best judgment.
-- An artifact is for something she must look at or keep, or a choice only she can make. She often reads on Android and finds artifacts hard to use there.
+- An artifact is for something she must look at or keep, such as a picture or a document she will return to. She often reads on Android and finds artifacts hard to use there.
+- If it needs her decision, most of the time it belongs in the chat thread. There it surfaces again in the recaps and the human attention queue, and you can ask her again. In an artifact it tends to die unseen.
 - Writing the answer straight in the chat is the default.
 
 ## Keep promises visible
