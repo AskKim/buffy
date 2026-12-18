@@ -16,3 +16,14 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] 2026-12-17 — keep the human queue accurate: 64 open owner-register rows (10 hard, 54 soft); report only rows and landings that need Kim.
 - [ ] 2026-12-17 — chat logger and Recap tool still wanted, not built.
 - [ ] 2026-12-17 — after the tag: growth-chart decision, iPhone rechecks, WebKit ruling, storage-stress wording, V3 tag, Phase 2/3 wait.
+- [x] 2026-12-18 — docs-only pushes skip heavy CI; landed, state page `docs/agent/state/docs-only-ci-skip-2026-12-18.md`.
+- [x] 2026-12-18 — dedupe repeated CI tests in `deploy-pages.yml`; landed `e25bb38e7`, `fcf3e2c4f`, state page `docs/agent/state/ci-deploy-dedup-2026-12-18.md`.
+- [x] 2026-12-18 — unify Windows and Android build workflows; landed `b51016212`/`e16e93333`, state page `docs/agent/state/windows-installer-rebuild-2026-12-18.md`.
+- [x] 2026-12-18 — scope coverage to changed source files; landed `ccddf0598`/`ade94f24d`.
+- [x] 2026-12-18 — dev Pages behind main after deploy failed on a checkout flake; dispatched `deploy-pages.yml` run 1156 on green main `ec14bb317`; Pages now serves it.
+- [ ] 2026-12-18 — Windows shell defects from audit (chat `49b98553-4312-47b3-8323-8b627ddcdb26`): audit items 5–9, service-worker registration, update-offer honesty; land through Merge Train.
+- [ ] 2026-12-18 — WIN-SHELL-UPDATER-1 queued (Phase 3, Kim's word): signed update metadata, launch check, visible waiting line, keeper applies only while idle with no save in flight, one proven update from an older build on real Windows; start in next free slot.
+- [ ] 2026-12-18 — installed app display names to "Free Pedigree Project" (chat `a5c5ab92-26a8-46ac-ae8e-3c6888fb8505`) for Windows, Android and PWA; in-app top bar and page title stay.
+- [ ] 2026-12-18 — remaining pre-tag structural work: batch queue (one train run several branches), group small verify scripts.
+- [ ] 2026-12-18 — post-tag/V4 deferred: two-shard unit suite (2 workers max), move non-durable notes out of main repo, per-chat claims.
+- [ ] 2026-12-18 — Kim's own steps: Google Cloud OAuth redirects and `VITE_GOOGLE_CALENDAR_OAUTH_CLIENT_ID`, build Android APK, phone checks list, retest Windows builds on laptop.

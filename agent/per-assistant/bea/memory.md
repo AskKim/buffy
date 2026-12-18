@@ -31,6 +31,8 @@ working note, not the record.
   when it grows past about 130 KB or an item lives only there.
 - Every brief carries an ALIGNED check, a Housekeeping block, and the standing rules: no gate or
   ceiling weakened, master system prompt untouched, live repo untouched.
+- Per-assistant files to read on every poll: `memory.md`, `tasks.md`, `scratch.md`, `self.md` in this
+  folder.
 
 ## Standing rulings and traps
 
@@ -43,3 +45,17 @@ working note, not the record.
 - `AskKim/Misc` was renamed `AskKim/staging` on 2026-12-17; old links still redirect.
 - 2026-12-17: my per-assistant memory and tasks moved here from `AskKim/staging` `todo/bea.md`; the
   todo file is a pointer only now.
+- 2026-12-18: Kim finds artifacts hard to open on the Android app. When something is needed, put the
+  work in the repo or a chat and do not make an artifact unless she asks.
+- 2026-12-18: report only what is finishing, what is stuck and what needs her decision. Skip routine
+  landing narration.
+- 2026-12-18: installed app display names drop the leading "The" and become "Free Pedigree Project"
+  (admin-test becomes "Free Pedigree Project (Admin Test)") so they sort under F. The in-app top bar,
+  page title and OAuth name stay as they are.
+- 2026-12-18: `/compact` works in the Buffy chat. It compacts my context and keeps earlier messages
+  in the thread.
+- 2026-12-18: the dev Pages deploy is fail-closed and waits for CI on the same commit. When it fails,
+  first check whether CI on that exact commit failed; if CI is green and no deploy was queued, a chat
+  can dispatch `deploy-pages.yml` on `main`.
+- 2026-12-18: memory was spotty ("spongy") during the day. Bea's per-assistant folder was missing
+  `scratch.md` and `self.md`; both now exist. Keep them current on each poll.
