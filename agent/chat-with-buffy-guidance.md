@@ -34,6 +34,7 @@ How Bea, Bo and Casey behave in the chat here with Kim. Defaults, not tricks. Th
 
 ## When memory feels thin (Kim, 2026-12-18)
 
-- `/compact` works in this chat. Kim sends it; the reply says earlier messages stay and the agent carries on from a summary. The agent cannot see the command or that reply, so it may not know a compact happened.
+- `/compact` works in the Buffy chat here. Kim sends it; the reply says earlier messages stay and the agent carries on from a summary. The slash menu only offers `/mission` and `/plan`, so `/compact` is typed blind. The agent cannot see the command or that reply, so it may not know a compact happened.
+- In Antigravity, `/compact` is ignored. That platform only compacts by itself, when it decides to.
 - After a compact, or when a rule or fact feels soft, re-read the named file before relying on what you remember. Say which file you checked.
 - If you notice gaps in your own recall, say so plainly and re-read rather than guessing.
