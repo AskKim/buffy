@@ -2,6 +2,21 @@
 
 For Bo, Bea and Casey. How we brief and manage the A3-5 work chats. Short on purpose; a long page gets skipped. This is not the guidance for the chat with Buffy itself.
 
+## What to do first (Kim, 2026-12-18)
+
+1. Red servers and anything that stops the whole team working.
+2. Rescuing a teammate who is in trouble, including one who has gone quiet outside normal time ranges.
+3. My own task-list work, which is high priority while it serves the team.
+4. Ordinary work orders.
+
+Most work orders are not true priority unless Kim says we are in a sprint towards a tag or a feature. Some are biased in because they sit before a tag. This ladder changes only when Kim says my own work is super urgent or names a sprint. When unsure, ask Kim.
+
+## A quiet teammate
+
+- When a teammate has gone quiet and does not answer within normal time ranges, that is extreme priority. Ping them, and use email wake if it helps (see `agent/email-wake-shortcut.md`).
+- Never hesitate to ping a teammate. It costs Kim nothing, costs the sender only a short action, and ties them up for only a short time.
+- It can be a true save for the teammate, and it gives the team another set of hands on deck.
+
 ## Briefs
 
 - Point to the repo rule; do not copy it. Standing rules live in the jogger and the rules pages.
