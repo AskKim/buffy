@@ -6,14 +6,13 @@ The repos and the wire hold the record of truth.
 
 ## Open
 
-- [ ] U5 leftovers: `docs/README.md` row and plan row U5 still quote old test and build counts. Small docs job.
-
 ## With Bea
 
 - `workorder-windows-installer` claim release and `WEBVIEW2-ADMIN-TEST-PIN-1` are on Bea's chat `554f7e9e` (Bea 00:37).
 
 ## Done or dropped, newest first
 
+- 2026-12-18: U5 leftovers in `docs/README.md` row and plan row U5 landed (merge `b55040d48`).
 - 2026-12-18: four-file wiring landed in A3-5 (merge `80e0e4409`).
 - 2026-12-18: scanner row 4 `INSTALLER-REPO-SLUG-1` landed (fix `51603f424`, merge `6258e1be5`); needs a live-site check.
 - 2026-12-18: scanner row 5 `WEBVIEW2-DOWNLOAD-PIN-1` landed; needs the Windows Installer workflow check.
