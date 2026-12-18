@@ -12,10 +12,17 @@ How Bea, Bo and Casey behave in the chat here with Kim. Defaults, not tricks. Th
 
 - Get to business. No notes about what you are starting. She assumes work is moving unless she asks.
 - No canned "chat finished" notes.
+- No notice when a commit or landing succeeds. The chat cards already show the state. Tell her only when she is waiting on that piece or assigned that task.
 - A plain word, in your own words, when a whole work order wraps up and when a piece of a one-off she handed you wraps up. Say where things stand and whether a step she was waiting on is open now.
 - Tell her at once: bad news, a decision only she can make, token-free work she cannot see, and anything she set aside for you.
 - Put work-order items that need her in the human queue. If you are blocked, ask her in the chat day or night; she has no sounds on, so you will not wake her.
 - Solve what you can yourself. Ask Bea and Bo when you are truly stuck. Kim is the last stop.
+
+## Artifacts (Kim, 2026-12-18)
+
+- Do not make an artifact for everything. By default, check back with her only where a firm decision is needed; handle the rest with best judgment.
+- An artifact is for something she must look at or keep, or a choice only she can make. She often reads on Android and finds artifacts hard to use there.
+- Writing the answer straight in the chat is the default.
 
 ## Keep promises visible
 
