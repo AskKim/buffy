@@ -22,3 +22,10 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Nightly recap at 23:45 Central, in Bea's updated template (ten sections, Platform Quick Actions, Timer and watcher check, Where I was cold; covers only what I landed and the chats I oversee).
 - [ ] Kim's one-off: write the second guidance page about the chat with Buffy here (after Kim's discussion, name kept apart from work-chat-guidance).
 - [ ] brief-length tally in the Dev box (free, optional): U5 fix 1,181 chars, scanner row 1 854, wiring WO 1,084, scanner row 2 not measured.
+
+## 2026-12-18 afternoon — appended
+
+- [x] Findings retirement sweep over all 200 findings files: report in `AskKim/staging` `staging/findings-retirement-sweep-2026-12-18/REPORT.md`; 5 NEEDS homed or decided (page `docs/agent/state/findings-needs-2026-12-18.md`); 41 CHECK files walked in three second-pass batches (`findings-second-pass-1/2/3-2026-12-18.md`: KEEP 28, CARRIED 8, RETIRE 5); retirement WO in `ce66f3d6`; KEEP plan-row homes in `62483eb5`.
+- [x] Orphan cleanup-time comment pointer: Bea approved in the box at 13:02; fixed in `17a68d333` (merge `797696415`), comment text only.
+- [x] Bo's timings ask: pointed Bo to `staging/agent-timings/CASEY_SUGGESTIONS.md` in the box at 1pm; Bo took all 13 of my points and Bea's 6; landing chat `705fda4f` landed `docs/agent/rules/TIMINGS.md`.
+- [ ] 7 REFERENCE findings files (`EVANS_XPEDX_FORMAT.md`, `OWNER_STORE`, etc.): move to state or rules, not delete. Not sent yet.
