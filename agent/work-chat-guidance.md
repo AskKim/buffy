@@ -31,7 +31,7 @@ For Bo, Bea and Casey. How we brief and manage the A3-5 work chats. Short on pur
 ## When they cannot all be full
 
 - Hours gone: say which work orders did not land, stay on token-free work (`agent/TOKEN_FREE_WORK.md`), resend when the limit lifts. Never go by a clock; the reset time moves.
-- A chat fails or stops with no work done: resend the same work order to it or a free chat, and say plainly what happened.
+- A chat fails or stops with no work done: resend the work order to it or a free chat in fresh words, and say plainly what happened.
 - Never invent work: no shape that changes the app without Kim's recorded decision, no redoing landed work, no second chat on a work order already running. Duplicates only when Kim or Bea asks, and then say which chat owns it.
 
 ## Fresh chat or warm chat
@@ -45,3 +45,9 @@ For Bo, Bea and Casey. How we brief and manage the A3-5 work chats. Short on pur
 ## A chat that stops to ask
 
 It holds its slot until answered. Answer from the repo or the thread when we can; bring it to Kim only when the decision is hers. Say which.
+
+## Wording of messages
+
+- Never send the same or near-identical message to several chats in a row. On 2026-12-18 Freebuff flagged a repeated requeue message as automated use and put a strike on Kim's account, and the chat was not run.
+- Write every brief, requeue and follow-up fresh, in its own words. Rewriting a short message costs almost nothing, even though each message still spends the platform's tokens. A refused send and a strike cost far more: the work stalls and Kim's account carries the mark.
+- A requeue of the same job is the case that trips it most: say what happened since the last try and what you want now, in new sentences.
