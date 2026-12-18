@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Moved from AskKim/A3-5
 
-**Last-Edited Timestamp:** 2026-12-17
+**Last-Edited Timestamp:** 2026-12-18
 
 Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER.md` rule 8. The old paths are in `AskKim/A3-5`; the new paths are in this repo.
 
@@ -53,5 +53,7 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/archive/agent/WALK_FIRST_TIME_KEEPER.md` | `archive/agent/WALK_FIRST_TIME_KEEPER.md` | Batch 3, 2026-12-17 | Moved as-is. |
 | `docs/archive/sweep-ledger-2026-12-04.md` | `archive/sweep-ledger-2026-12-04.md` | Batch 3, 2026-12-17 | Moved as-is. |
 | `docs/archive/aistudio-exports/README.md` | `archive/aistudio-exports/README.md` | Batch 3, 2026-12-17 | Moved as-is. |
+| `docs/agent/state/IDLE_WORK.md` | `agent/IDLE_WORK_SHAPES.md` | Replaced, 2026-12-18 | Not moved as-is: the reusable shapes page replaces it, and the old dated page is retired (deleted from A3-5). |
+| `docs/agent/rules/OFF_HOURS.md` | `agent/TOKEN_FREE_WORK.md` | Replaced, 2026-12-18 | Not moved as-is: the reusable token-free page replaces it, and the old A3-5 rules page is retired (deleted from A3-5). |
 
 Every pointer in `AskKim/A3-5` now names the buffy path.
