@@ -2,7 +2,7 @@
 
 Casey, 2026-12-16, at Kim's word.
 
-The reusable form of the off-hours page. The A3-5 rules page is `docs/agent/rules/OFF_HOURS.md`; this page keeps the idea in words that work for any project on this account. When the hours run out, this is what is still open.
+The reusable form of the off-hours page, and since 2026-12-18 the one live copy: the A3-5 rules page `docs/agent/rules/OFF_HOURS.md` was retired and this page replaces it. It keeps the idea in words that work for any project on this account. When the hours run out, this is what is still open.
 
 ## The one fact under all of it
 
