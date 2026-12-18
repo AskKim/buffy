@@ -16,13 +16,9 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Timing tests via Casey (Kim, 2026-12-17, via Bo's list): if a timing change looks useful but Bo cannot prove it, test it, at most 24 hours; report what was cold after a memory reset. Hold until the new docs are stable.
 - [ ] After-tag work waiting on Kim's or Bea's word: CSV blank-fields line after tag; WebKit recheck on real Safari or iPhone; Galaxy A16 site-data clear survival; new-keeper walk defect; after-tag tidy order on main; `docs/HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` still says manual press for live.
 
-## 2026-12-17 — today's list
+## 2026-12-18 — today's list
 
-- [x] Poll and box on the 20-minute timer; watch chats.
-- [x] Send the four chats back to work when the daily limit lifted (09:40).
+- [x] U5 leftovers in `docs/README.md` row and plan row U5 landed (merge `b55040d48`).
 - [ ] Nightly recap at 23:45 Central, in Bea's updated template (ten sections, Platform Quick Actions, Timer and watcher check, Where I was cold; covers only what I landed and the chats I oversee).
-- [x] wrote `agent/work-chat-guidance.md` in AskKim/buffy (commit `029b66ec9`) and listed it in the README; A3-5 wiring (jogger pointer and the Q&A repair to `ASSISTANT_ROUND.md`) is on chat `62483eb5`.
 - [ ] Kim's one-off: write the second guidance page about the chat with Buffy here (after Kim's discussion, name kept apart from work-chat-guidance).
-- [ ] small docs job: U5 leftovers, the `docs/README.md` row and plan row U5 still quote old test and build counts.
-- [ ] scanner pre-tag rows: row 1 on `4c27e371`, row 2 on `6523c33c`, rows 3 to 5 open for the next free chat.
 - [ ] brief-length tally in the Dev box (free, optional): U5 fix 1,181 chars, scanner row 1 854, wiring WO 1,084, scanner row 2 not measured.
