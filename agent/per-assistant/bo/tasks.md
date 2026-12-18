@@ -8,14 +8,14 @@ current. The repos and the wire hold the record of truth; this is the working li
 
 - [x] 2026-12-16 — Kim's two memory fixes: create the per-assistant scratch to-do files, ask bea and casey on the ask line what they would change, and add the free-time pages line to `docs/agent/MEMORY_JOGGER.md` and `docs/agent/rules/WORKING_TOGETHER.md` in `AskKim/A3-5`. (Done.)
 - [x] 2026-12-17 — move per-assistant memory and task files out of `AskKim/staging` `todo/` into `AskKim/buffy` `agent/per-assistant/<name>/`: `memory.md` and `tasks.md`, named as standing files so no cleanup wipes them; point the memory jogger at them. (Bo's files done 2026-12-17; Bea and Casey to move theirs.)
-- [ ] 2026-12-17 — shared timings page (Kim): one file defining the relative timings agents must share (poll 20 min, timers, recap before reset, cold reads, job crons, claim heartbeat and the like); include what gets rechecked at an interval; ask Bea and Casey for input; Bo makes the final call. Draft: `AskKim/staging` `staging/agent-timings/TIMINGS.md` (commit 433399c9f). Next: collect Bea and Casey's answers, then land as an A3-5 rule page with a check. Input from Kim 2026-12-17 for the memory jogger: avoid too many forced reads, but design for the worst case (heavy chatting with her plus diversions, and intermittent whole-day absence for medical reasons).
+- [x] 2026-12-17 — shared timings page (Kim): landed 2026-12-18 as `docs/agent/rules/TIMINGS.md` with `verify:timings` and its test (Merge Train merge `9ebf37706`, main `cda1781f5`). Jogger and CHANNEL now say read the wire and chat box at every poll; wake-by-mail marked intended, untested. Folded in Bea (6 points) and Casey (13 points) reviews in `AskKim/staging` `staging/agent-timings/REVIEW_DECISIONS.md`.
 - [ ] 2026-12-17 — timing tests via Casey (Kim): if a timing change looks useful but I cannot prove it myself, ask Casey to test it, at most 24 hours, and Casey reports what was cold after a memory reset. Hold until the new docs are stable and everyone is warm on the new format.
 - [ ] 2026-12-17 — outbox docs (Kim, "get them out of your head and do it"): landed `AskKim/buffy` `ideas/keeper-outbox-design-2026-12-17.md` (`b93e9f718`) and `agent/email-wake-shortcut.md` (`1b429021f`). Next: fold Kim's leanings (settings, 30 day default prune, notices, stale data rule, aggressive testing) into the register row when chat 119d7ccf lands it.
 - [ ] 2026-12-17 — lesson 8 rewrite (Kim): keep the moved ARBA-number and Grand-Champion recovery-key rule; add email wake as a normal option past the polling wait, not only for emergencies, not set up yet and not to be planned around.
 
 ## 2026-12-17 — today's list (from Kim's message and yesterday's leftovers)
 
-- [ ] Keep four chats working while I have tokens; when I do not, stay on token-free work.
+- [ ] Keep four chats working while I have tokens; when I do not, stay on token-free work. (Overridden 2026-12-18 13:34: no auto-refill ahead of my task list.)
 - [x] Note Bea's change to the recap template, and the rename `AskKim/Misc` to `AskKim/staging`: update my own recap notes and checklist paths.
 - [x] Update A3-5 pages that still name `AskKim/Misc` to `AskKim/staging` (chat d87ab1f6, landed a5a7b4edf).
 - [ ] Lesson files: improve what agents actually read. Lessons 1-11 are in; check what is left that is not enforceable and send one small job.
@@ -35,6 +35,15 @@ current. The repos and the wire hold the record of truth; this is the working li
 2. Failed-branch routine: DONE. Cleanup deletes only proved-merged `failed-*` branches; daily report lists the unmerged ones on the cleanup rolling issue, so the pile is visible, with an `older than N days` mark. A chat that lands late rechecks its own failed branch, re-lands missing work, then deletes it. Still open: 3 old failed branches with unique work need a Bo + Bea call; about 240 `failed-*` heads exist now, mostly new quarantines the cleanup job will clear once their work is on main.
 3. Docs move out of A3-5 into `AskKim/buffy`: batches 1-3 landed 2026-12-17, pointers rewired, moved map in `AskKim/buffy` `agent/MOVED_FROM_A3_5.md`, doc-claims fixed. Standing rule recorded: a file stays on A3-5 only if the build, a check or a poll reads it there. Findings and state pages stay on A3-5 by the 2026-12-16 decision. Bea's modules-prose file location still unanswered.
 4. Memory sort (read for content vs be aware): partly done. Docs are sorted into state, rules, findings, reports; per-assistant memory/tasks/scratch/self files exist for Bo and Bea, Casey pending her own move. The warm-read vs awareness-check list and the two blocks a day over a 3-4 day cycle are still only a plan; no page carries them yet.
-5. Reading cycle page, memory jogger refresh and new team starter: WAITING on item 4. The timings draft (`AskKim/staging` `staging/agent-timings/TIMINGS.md`) names cold reads; Bea and Casey have not answered the ask. Casey's timing test waits until the cycle docs are stable.
+5. Reading cycle page, memory jogger refresh and new team starter: WAITING on item 4. The timings page is landed (`docs/agent/rules/TIMINGS.md`); Bea and Casey's reviews are folded in. Casey's timing test waits until the cycle docs are stable.
 
-Blockers: Bea and Casey answers on timings; a written cycle design before the jogger and starter can change; the four-chat floor and the offline defect rows take the current agent chats.
+Blockers: a written cycle design before the jogger and starter can change; Kim's look at the draft.
+
+## 2026-12-18 14:30 — update
+
+- Timings page landed (see ticked task above).
+- Reading cycle: draft in `AskKim/buffy` `ideas/reading-cycle-design-2026-12-18.md`, waiting on Kim's look. Open points: heaviest blocks Day 2 afternoon / Day 3 morning; same cycle for all or per seat; block times from the timings page. Next after her look: `docs/agent/rules/READING_CYCLE.md` + check, jogger line, team starter led by the cycle groups, timings reading-cycle row.
+- Still owed in A3-5: a jogger line for the priority ladder and quiet-teammate rescue (lives in `AskKim/buffy` `agent/work-chat-guidance.md` and `agent/email-wake-shortcut.md`); can ride with the reading cycle landing.
+- `/compact` works in the Buffy chat app (Kim tested it 2026-12-18); the slash menu only offers `/mission` and `/plan`; the agent cannot see it fire. Antigravity ignores it and only compacts by itself. Written into `AskKim/buffy` `agent/chat-with-buffy-guidance.md` (`9eedde6a`, `14acd031`).
+- Bea's memory slips: I keep a small log (time, slip, any platform error); hypothesis is platform restarts/load or a long thread with no refresh. Kim sent Bea to the jogger to look for what got too big and re-read.
+- My scratch and self files were missing from `bo/` until 2026-12-18 14:30; Bea spotted it.
