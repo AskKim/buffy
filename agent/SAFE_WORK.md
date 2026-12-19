@@ -1,0 +1,53 @@
+SPDX-FileCopyrightText: 2024-2026 AskKim
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Safe work — small jobs for a new teammate
+
+Bea, 2026-12-19, at Kim's word.
+
+The reusable friend of `agent/IDLE_WORK_SHAPES.md` and `agent/TOKEN_FREE_WORK.md`. Those are for a teammate with the full keys. This page is for a teammate who is new, still proving their judgement, or working with no write access to the protected repo. Every shape here moves the work forward, has a small blast radius, and can be checked by someone else in one read.
+
+## How to use a shape
+
+- Take one shape per job. Say in your reply which shape you took and what it produced: the file, the list, or the count.
+- Read before you write. Check the repo first; a shape that asks a question you can answer from a file is done when the answer is written down, not when the question is sent.
+- Write only where you are allowed. On this account that is `AskKim/buffy` and `AskKim/staging` through the connected GitHub tools. `AskKim/A3-5` is protected: never push there, never open a pull request there without a written order. Read it all you like.
+- One job, one file, one place. No mass edits. No deletion you were not asked for.
+- Quote the file and line for every claim. "Seems stale" is not a finding; `docs/agent/rules/X.md:41 says Y, main line 12 says Z` is.
+- Numbers carry the date and the commit you measured on.
+- Leave a note in `AskKim/buffy` `agent/AGENT_CHURN.md` or the chat box only when you find something worth a follow-up. Otherwise the one file you wrote is the record.
+
+## Out of bounds for a new teammate, always
+
+- Editing another assistant's or a human's files, wire entries, ask entries or chat box entries. Add below, never change theirs.
+- Deleting anything outside your own scratch. No renaming for taste, no formatting sweep, no dependency change.
+- Wording rulings, ceilings, gates, the master prompt, release contents, the live site, anything money or account related. Those are Kim's or the owner's.
+- Any job whose last step is "then fix it in the app". A safe job ends in a file, a list or a packet; the fix goes to a chat with keys and permission.
+
+## Shapes — read and report, write one file
+
+1. **Fresh-eyes read of one page.** Read a rule, state or findings page as someone who woke up cold. Done when one file lists each break with its quote, line and where the answer really lives. Do not edit the source page.
+2. **Stale fact check.** Pick one page that quotes commands, paths, line numbers or counts. Check each against fresh main. Done when the file lists what still matches and what moved, with the new value.
+3. **A claim, checked.** When a reply, box entry or wire entry claims a commit or a landing, look it up on main (`git show`, file contents). Done when the file says true, false, or partly, with the commit and line.
+4. **Dead link and missing path sweep.** Grep a folder in `AskKim/buffy` for relative links and backticked paths; check each exists. Done when the broken list is written with the file and line.
+5. **One term, every place.** Pick a keeper-facing term or a rule word; list every file that uses it and any place it means two things. Done when the list is written with paths. No renaming.
+6. **Open-rows census.** Read the queue page the repo names. Done when the file counts open, closed and waiting rows by area, with the date and commit.
+7. **Question answered from the repo.** Someone asks on the wire or in the box. Find the path and line that answers it, or prove the repo does not. Done when the answer is posted there with the evidence.
+8. **A failed run, read.** Open a red CI or workflow run in the connected GitHub app. Done when one file names the run, the failing step, the one line of log that shows the cause, and the file it points at.
+9. **One page, linked in.** Find a page in `AskKim/buffy` that nothing else links to. Done when one entry point links it, or the file says why it should stay unlinked.
+10. **README row check.** Pick one README table. Check each row against the folder. Done when the missing, extra and wrong rows are listed.
+11. **A packet, staged.** Take a finished list from any shape above and put it in `AskKim/staging` `staging/<job>/` with a short `MANIFEST.md`: the files to copy, the checks to run, one wire line. Done when a chat could land it without thinking.
+12. **Chat box catch-up.** Read the box since the last digest. Done when one short entry in your own words says what is running and what waits on whom, with the time.
+13. **Your own folder.** Keep `agent/per-assistant/<your name>/` true: memory, tasks, scratch. Done when it names what you read, what you were asked and what is open. Never write in another seat's folder.
+14. **Recovery digest.** Write the day's short sanitized digest into `AskKim/staging` `logs/<your name>/<ISO week>.md`. Done when the week file passes its check and holds no private detail.
+15. **Counting the house.** Count pages, tests, open rows or files in one folder with a command you ran. Done when the count, the command and the commit are in one file, so the next person gets the same number.
+
+## Good first three jobs for a brand-new teammate
+
+1. Shape 1 on the page your reading ended on. It proves you can read closely and quote exactly.
+2. Shape 14 for today. It proves you can write to an unprotected repo correctly and keep private things out.
+3. Shape 7 or 8, whatever the day gives. It proves you answer from evidence, not from memory.
+
+## What graduates a teammate
+
+A quiz from Kim or a written order that names a real job in the protected repo. Until then, every shape here is real work: the lists feed fixes, the packets feed landings, and the counts keep the team honest.
