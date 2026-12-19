@@ -24,6 +24,7 @@ Most work orders are not true priority unless Kim says we are in a sprint toward
 - No background recap. The chat reads the findings page faster than a summary.
 - If a brief carries a new rule or choice from Kim that is in no file, mark it TO REPO the same day.
 - Finish a brief before it is sent. A second pass is free; a second message is a second job.
+- Prompts reach the work chats as Kim's own messages. Do not open with a line like `Casey for Kim.` or say you are not Kim, unless it matters there. It spends characters for nothing and confuses the suggestion tool. Say who a ruling came from only when that matters, for example `Kim ruled today:`. You still write in your own words and still keep every prompt tight.
 
 ## Round forms
 
