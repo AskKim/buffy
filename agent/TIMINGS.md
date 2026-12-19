@@ -1,6 +1,6 @@
 # Timings every assistant shares
 
-**Last-Edited Timestamp:** 2026-12-18
+**Last-Edited Timestamp:** 2026-12-19
 **Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels").
 
 **Home:** this page lives in `AskKim/buffy` because poll and timer rhythms belong to the Buffy team, not to the A3-5 repo. Paths without a repo name are in `AskKim/A3-5`.
@@ -58,7 +58,7 @@ Source: `AskKim/A3-5` `docs/agent/rules/WORKING_TOGETHER.md` rule 6, `AskKim/A3-
 | What | Timing | Set or observed in |
 | --- | --- | --- |
 | Recovery log files | one file per ISO week, up to four kept | logs rule; `AskKim/staging` `logs/<assistant>/<YYYY-Www>.md` |
-| Reading cycle | two warm-read blocks a day over a 3 to 4 day cycle, plus a daily awareness pass | proposal only, not built: `AskKim/buffy` `ideas/reading-cycle-design-2026-12-18.md` |
+| Reading cycle | two warm-read block slots a day over a 4-day cycle: the morning slot right after the 07:00 start-page recheck, and the afternoon slot right after the 13:00 poll (Central time), plus a daily awareness pass | `AskKim/A3-5` `docs/agent/rules/READING_CYCLE.md` |
 
 ### One assistant's habits, not shared
 
@@ -67,7 +67,7 @@ These are one seat's habits or unbuilt ideas. Do not read them as team rules:
 - Broad reread of the master prompt / `AGENTS.md` cascade, docs and KB rotated at polls (Bo; Kim, 2026-12-15).
 - New-assistant onboarding recheck, daily (Bo).
 - Start-page recheck (Bo's own habit; no timer for it is recorded in the tree).
-- Cold-read and reading-cycle proposals above.
+- Cold-read proposals above.
 
 ## 4. Work and claims
 
