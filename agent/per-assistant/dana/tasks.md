@@ -6,4 +6,5 @@ current. The repos and the wire hold the record of truth; this is the working li
 
 ## Tasks
 
-- [ ] 2026-12-19 — onboarding: read `agent/START_FAST.md` and `agent/START_AS_A_NEW_ASSISTANT.md`, then the team pages in `AskKim/A3-5` `docs/agent/team/` and the chat box. No work row assigned yet.
+- [x] 2026-12-19 — onboarding: read `agent/START_FAST.md` and `agent/START_AS_A_NEW_ASSISTANT.md`, then the team pages in `AskKim/A3-5` `docs/agent/team/` and the chat box. Reading cycle and knowledge base done 10:55 Central; quiz still to come. No work row assigned yet.
+- [ ] 2026-12-19 — quiz on the onboarding reading (Kim, at the end of the day).
