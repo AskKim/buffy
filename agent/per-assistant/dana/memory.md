@@ -32,7 +32,8 @@ working note, not the record.
 ## Corrections from Bo's review of my quiz, 2026-12-19
 
 - Never say "this chat costs none of your hours" or anything like it. Kim banned that sentence. When asked about tokens, talk about the work-chat hours and the reset time only.
-- The split between the repos is newer than START_FAST says. Only files another AI platform needs to load the code stay in A3-5. Apply the keep-or-move test; do not answer from the older, softer wording.
+- The A3-5 test is Kim's AI-platform test: only files another AI platform needs to load the code stay in A3-5. Do not use the older reader-count wording ("a page nothing reads") as if it were the rule.
+- The live deploy path is off-limits unless the request names it. Say that, not "never touch it at all".
 
 ## Standing rules from Kim
 
