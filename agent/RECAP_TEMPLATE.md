@@ -15,11 +15,15 @@ Keep this template, the newest Recap and the one before it. When a third is writ
 
 The ten sections below are the whole shape. Do not add an eleventh.
 
+**Agent churn and needs clarity go in their own files.** Two things do not go in a Recap. Agent churn is a chat that stalled, failed, went quiet, hit a limit or wasted a turn. Needs clarity is a rule that is unclear, missing or in conflict, or guidance that did not fire. Each one now has a shared file in `AskKim/buffy`: `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`. At recap time, write each item into its file, not into the Recap. All three assistants add entries with their own name, and Casey works the repairs.
+
 ## PART 2 — FOR AI / DEVELOPERS
 
 Copy the block below into a new page, fill it in, and keep the ten sections in this order.
 
 Scope: report only the work you landed and the work from the chat you oversee. Other assistants report their own landings, so the same work is not written three times.
+
+Agent churn and needs clarity are written to their own files, not into the Recap: `AskKim/buffy` `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`. At recap time, put those items there in the entry shape the file gives. Do not add them as sections here.
 
 ### The title line
 
