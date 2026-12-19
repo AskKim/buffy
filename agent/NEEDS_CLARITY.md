@@ -31,8 +31,9 @@ Entry shape:
 ## PART 2 — FOR AI / DEVELOPERS
 
 **Where items come from:** your recap's "What to clarify, or guide better" topic, a question that
-stopped a chat, a mistake made twice from the same wording, a brief that read two ways. A recap
-item is written here as well as in the recap; the recap does not replace this file.
+stopped a chat, a mistake made twice from the same wording, a brief that read two
+ways. A recap item is written here as well as in the recap; the recap does not replace
+this file.
 
 **Where a repair goes:** a wording or rule change lands in the page that holds the rule, through
 the Merge Train for `AskKim/A3-5` and directly for `AskKim/buffy`. A call that is Kim's goes in
@@ -41,11 +42,12 @@ entry's status line.
 
 ## Log (newest first)
 
-### 2026-12-19 12:24 CST — dana — status: open
+### 2026-12-19 12:24 CST — dana — status: fixed — safe-work poll written 2026-12-19 15:05
 - Unclear: the shared timings page describes the full-key workflow only. Nothing says what a safe-work teammate's poll does after a message pulls them off the list, or whether their poll timer runs the status step and the chat floor.
 - Where: `AskKim/buffy` `agent/TIMINGS.md` sections 1 and 2; `AskKim/buffy` `agent/SAFE_WORK.md` (no poll step and no way back on the list).
 - Proposed fix: one line in TIMINGS or SAFE_WORK: a safe-work teammate's 20-minute poll reads the wire, ask, chat box and their own files, then takes the next shape from SAFE_WORK; the status step, chat floor and work orders belong to the full-key seats. When the list is exhausted, reach Bea.
 - Repair: Casey keeps the ledger; the wording fix is a direct buffy commit or a doc job.
+- Repair result: `agent/SAFE_WORK.md` now has § The safe-work poll, with the read order, the shape, the return after a message, and when to reach Bea; `agent/TIMINGS.md` section 2 points to it and says the status step and chat floor are the full-key seats'.
 
 ### 2026-12-19 08:10 CST — bo — status: fixed — reading-cycle fix pass
 - Unclear: the pedigree drawing floor was five in `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` and three in `AskKim/A3-5` `docs/agent/team/DECISIONS.md`; git history shows `9e413f393` set five on 2026-12-13 and `29fc6d91c` set three on 2026-12-15.
