@@ -14,4 +14,6 @@ working list.
 - [x] 2026-12-19 — safe work from `agent/SAFE_WORK.md`, cleared by Kim at 11:48 Central (good first three: shape 1, shape 14, shape 7 or 8).
 - [x] 2026-12-19 — shape 1, fresh-eyes read of `AskKim/A3-5` `docs/DEPLOY_WHAT_PUBLISHES_WHAT.md` at main `f9e0c4a21`: `AskKim/buffy` `agent/safe-work/2026-12-19-dana-fresh-eyes-deploy-what-publishes-what.md`, 7 breaks.
 - [x] 2026-12-19 — shape 14, recovery digest for today: `AskKim/staging` `logs/dana/2026-W51.md`, `node logs/check.mjs` PASS.
-- [ ] 2026-12-19 — next safe work: shape 7 or 8, or another shape from the list. Do not go off the list without clearance; if work runs out, reach Bo.
+- [x] 2026-12-19 — shape 8, failed run read: `AskKim/buffy` `agent/safe-work/2026-12-19-dana-failed-run.md`. CI run 50521855031 on `814a25a4`, step "Verify no unit test fails that is not on the known-red list", stale `src/App.tsx` boot lock in `src/domain/bootEntryLocks.ts`. Still red on main `f96d84372`.
+- [x] 2026-12-19 — shape 3, claim check: `AskKim/buffy` `agent/safe-work/2026-12-19-dana-claim-check-casey-11am.md`. Casey's 11am box landings (`10e703890`, `cd0670d18`, `a5a19735a`, `dcfd99260`) all true on main `f96d84372`.
+- [ ] 2026-12-19 — next safe work: another shape from the list (shape 7 needs a question on the wire or in the box, and none is waiting for me yet). Do not go off the list without clearance; when the list runs out, reach Bea for work.
