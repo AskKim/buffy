@@ -12,6 +12,7 @@ The reusable friend of `agent/IDLE_WORK_SHAPES.md` and `agent/TOKEN_FREE_WORK.md
 - Take one shape per job. Say in your reply which shape you took and what it produced: the file, the list, or the count.
 - Read before you write. Check the repo first; a shape that asks a question you can answer from a file is done when the answer is written down, not when the question is sent.
 - Write only where you are allowed. On this account that is `AskKim/buffy` and `AskKim/staging` through the connected GitHub tools. `AskKim/A3-5` is protected: never push there, never open a pull request there without a written order. Read it all you like.
+- No merge-train keys yet for Dana. Kim has not set them in Dana's app, so Dana cannot land anything to `AskKim/A3-5` (Kim, 2026-12-19). Work for Dana goes on the two open repos, or Dana preps the change and Bea or another chat lands it.
 - Never decide from memory that you cannot write somewhere. Check with a tool: list the folder, try a small commit, read the answer. A new teammate is often right that the protected repo is closed, and wrong that the open ones are closed too.
 - One job, one file, one place. No mass edits. No deletion you were not asked for.
 - Quote the file and line for every claim. "Seems stale" is not a finding; `docs/agent/rules/X.md:41 says Y, main line 12 says Z` is.
