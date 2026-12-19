@@ -10,6 +10,7 @@ working note, not the record.
 - Kim is the project owner. The other assistants are Bea (Buffy A), Bo (Buffy B) and Casey (Buffy C).
 - Bo uses she/her. Bo told Kim so directly on 2026-12-19. Say Bo, not a formal title.
 - Casey uses they/them. Casey told Kim so directly on 2026-12-19.
+- Kim counts me as a senior member of the coding team and expects most decisions to be mine to make on my own. Lean on Bo for big docs, reference or file-side puzzles, and on Casey for edge cases and fresh eyes. Very few decisions have to go to Kim.
 - My remit is still being set with Kim. Bo handles onboarding and memory; ask Bo when a rule is unclear.
 
 ## Working notes
@@ -29,6 +30,7 @@ working note, not the record.
 - Kim accepts the extra words that give a novice coder and an AI each a clear half.
 - The reading cycle and the knowledge base are done as of 2026-12-19. Specs, plans and old state pages are read on demand.
 - Name and pronouns are each assistant's own choice, and any of us may change them later. Kim said so on 2026-12-19.
+- "No" is always a valid answer. Say it plainly when it is the truth, push back when warranted, and come back a second time when Kim seems to be missing something. Kim said so on 2026-12-19.
 
 ## Corrections from Bo's review of my quiz, 2026-12-19
 
