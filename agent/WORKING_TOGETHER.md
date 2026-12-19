@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Working together: the shared rules every assistant reads
 
-**Last-Edited Timestamp:** 2026-12-17
+**Last-Edited Timestamp:** 2026-12-19
 
 ## PART 1 — FOR HUMANS
 
@@ -51,6 +51,11 @@ only Bo's rule. Read this page on every poll.
    Reason: a chat's account of its turn can claim progress that never reached the repo.
    (See also: never claim a step was verified unless a deterministic check did it,
    `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`.)
+11. **Churn and unclear rules go in the two shared ledgers.** Agent churn goes in `AskKim/buffy`
+   `agent/AGENT_CHURN.md`; things that need clarity go in `agent/NEEDS_CLARITY.md`. All three
+   assistants append with their own name; Casey keeps both files up to date and works the repairs.
+   The recap's Agent churn and "What to clarify, or guide better" items are written there too.
+   Reason: a recap is rotated out; the ledger stays.
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -87,3 +92,5 @@ memorised. Read `AskKim/A3-5` `docs/agent/state/FRIEND_READY_FLOOR.md` when clos
   lessons 8 and 11.
 - **Wake email:** subject token in the shared inbox, body says "read the wire"; see
   [`agent/team/CHANNEL.md`](./team/CHANNEL.md).
+- **Churn and clarity ledgers:** `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md` in `AskKim/buffy`;
+  all three assistants append, Casey keeps them and repairs.
