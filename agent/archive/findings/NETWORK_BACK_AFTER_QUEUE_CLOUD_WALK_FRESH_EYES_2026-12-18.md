@@ -123,7 +123,7 @@ script, test or workflow changed.
 | `git fetch origin main` | `f250d58f80294e62aeb8d9872b63de0cfe68df17` |
 | `git merge-base --is-ancestor <sha> origin/main` for `cff50d4ea`, `984b0a85a`, `0a837d2d3`, `ab61a3b99`, `b4e6a2ec2`, `af7e2a624` | all exit 0 |
 | `git log -1 --format='%h %cI %s' -- docs/agent/state/network-back-after-queue-cloud-walk-2026-12-17.md` | `ab61a3b99 2026-12-18T04:17:39+00:00 docs(agent): retire old A3-5 free-time pages to AskKim/buffy` |
-| `wc -l -c docs/agent/state/network-back-after-queue-cloud-walk-2026-12-17.md`; `grep -cve '^[[:space:]]*; `git hash-object` | 86 lines, 67 non-blank, 14,895 bytes, blob `ba74e3b405fdaf39c6c46d70b7560c6d344b201a` |`;  CODE2  | 86 lines, 67 non-blank, 14,895 bytes, blob  CODE3  |
+| `wc -l -c docs/agent/state/network-back-after-queue-cloud-walk-2026-12-17.md`; `grep -cve '^[[:space:]]*$'`; `git hash-object` | 86 lines, 67 non-blank, 14,895 bytes, blob `ba74e3b405fdaf39c6c46d70b7560c6d344b201a` |
 | `git show af7e2a624 -- src/storage/storageProtection.ts src/storage/__tests__/storageProtection.test.ts` | fix commit after `0a837d2d3`: `setManualOfflineMode(false)` clears `probeDetailState` unconditionally; test added at `storageProtection.test.ts:207` |
 | `sed -n '688,707p' src/storage/storageProtection.ts` | current `else` branch clears `probeDetailState = ''` and resets `unreachable` to `idle` |
 | `grep -n 'NETWORK-GAIN-LOSS-1' src/storage/__tests__/storageProtection.test.ts` | line 207 test name and clear assertion |

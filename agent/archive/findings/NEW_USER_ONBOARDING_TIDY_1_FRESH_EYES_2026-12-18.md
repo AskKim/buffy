@@ -93,7 +93,7 @@ added in `c31ed7cba` (2026-12-18T04:14:46Z). Read-only on the target page; docs 
 
 | Check | Result |
 | --- | --- |
-| `git fetch origin main`; `git rev-parse origin/main`; `wc -l`, `grep -cv '^, `wc -c`; `git log -- <target>` | tip `6bf64d43b`; target 119 lines, 103 non-blank, 8,515 bytes; `c31ed7cba` then `ea885b4aa` |`,  CODE4 ;  CODE5  | tip  CODE6 ; target 119 lines, 103 non-blank, 8,515 bytes;  CODE7  then  CODE8  |
+| `git fetch origin main`; `git rev-parse origin/main`; `wc -l`, `grep -cv '^$'`, `wc -c`; `git log -- <target>` | tip `6bf64d43b`; target 119 lines, 103 non-blank, 8,515 bytes; `c31ed7cba` then `ea885b4aa` |
 | `git show -s --format='%H %P' 1f921f318`; `git show -s --format='%H %P %s' 24f5a30fa`; ancestry checks | code parent `4a2ef90e7`; merge `24f5a30fa` parents `034d40c04` + `c31ed7cba`; `c31ed7cba` and merge are ancestors of `origin/main` |
 | `git show c31ed7cba:scripts/chunk-budget.json`; `git show -s --format='%s' f4b4ea5e6 567455ab2`; `scripts/chunk-budget.json:47` | landing ceiling `devPreview.precacheKiB` = 4949 (raised by `f4b4ea5e6`); current 4955 (raised by `567455ab2`); 5,067,776 B vs 5,057,509 B leaves 10,267 B |
 | `git show --name-status 1f921f318`; `git show --name-status c31ed7cba`; `git diff 4a2ef90e7 c31ed7cba -- src/App.tsx src/main.tsx index.html` | source commit 7 files; docs commit 22 files; boot-locked files unchanged |
