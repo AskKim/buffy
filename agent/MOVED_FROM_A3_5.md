@@ -118,6 +118,54 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/specs/V4_CONCEPT_07_AGENT_ENTRY_POINT.md` | `specs/V4_CONCEPT_07_AGENT_ENTRY_POINT.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
 | `docs/specs/V4_CONCEPT_08_ISOLATED_PAGES_SITES.md` | `specs/V4_CONCEPT_08_ISOLATED_PAGES_SITES.md` | Batch 5, 2026-12-19 | Moved as-is. |
 | `docs/agent/findings/KEEPER_WALK_CALENDAR_AND_IMPORT_2026-12-14.md` | `agent/archive/findings/KEEPER_WALK_CALENDAR_AND_IMPORT_2026-12-14.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
-| `docs/agent/findings/KEEPER_WALK_IMPORT_EXPORT_FLOWS_2026-12-14.md` | `furry` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/KEEPER_WALK_IMPORT_EXPORT_FLOWS_2026-12-14.md` | `agent/archive/findings/KEEPER_WALK_IMPORT_EXPORT_FLOWS_2026-12-14.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/TWO_TABS.md` | `agent/archive/findings/TWO_TABS.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/EMPTY_STATES_2026-12-15.md` | `agent/archive/findings/EMPTY_STATES_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/ERROR_MESSAGES_2026-12-15.md` | `agent/archive/findings/ERROR_MESSAGES_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/KEEPER_WALK_ANIMAL_RECORD_2026-12-15.md` | `agent/archive/findings/KEEPER_WALK_ANIMAL_RECORD_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/KEEPER_WALK_BACKUP_RESTORE_COLD_STORE_2026-12-15.md` | `agent/archive/findings/KEEPER_WALK_BACKUP_RESTORE_COLD_STORE_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/KEEPER_WALK_BREEDING_AND_KINDLING_2026-12-15.md` | `agent/archive/findings/KEEPER_WALK_BREEDING_AND_KINDLING_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/KEEPER_WALK_SETTINGS_AND_DEVICE_SETUP_2026-12-15.md` | `agent/archive/findings/KEEPER_WALK_SETTINGS_AND_DEVICE_SETUP_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/KEYBOARD_AND_CONTROL_NAMES_2026-12-15.md` | `agent/archive/findings/KEYBOARD_AND_CONTROL_NAMES_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/LOW_END_ONBOARDING_2026-12-15.md` | `agent/archive/findings/LOW_END_ONBOARDING_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/NEW_KEEPER_FIRST_TEN_MINUTES_2026-12-15.md` | `agent/archive/findings/NEW_KEEPER_FIRST_TEN_MINUTES_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/ONE_THING_TWO_NAMES_2026-12-15.md` | `agent/archive/findings/ONE_THING_TWO_NAMES_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/PHONE_WIDTH_PEDIGREE_CERTIFICATE_PRINT_2026-12-15.md` | `agent/archive/findings/PHONE_WIDTH_PEDIGREE_CERTIFICATE_PRINT_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/TAP_TARGETS_AND_CONTRAST_2026-12-15.md` | `agent/archive/findings/TAP_TARGETS_AND_CONTRAST_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/ZOOM_REFLOW_2026-12-15.md` | `agent/archive/findings/ZOOM_REFLOW_2026-12-15.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/CSV_IMPORT_CLICKS_2026-12-16.md` | `agent/archive/findings/CSV_IMPORT_CLICKS_2026-12-16.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/NEW_KEEPER_FIRST_TEN_MINUTES_2026-12-16.md` | `agent/archive/findings/NEW_KEEPER_FIRST_TEN_MINUTES_2026-12-16.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/OFFLINE_INVENTORY_2026-12-16.md` | `agent/archive/findings/OFFLINE_INVENTORY_2026-12-16.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/ONE_THING_TWO_NAMES_2026-12-16.md` | `agent/archive/findings/ONE_THING_TWO_NAMES_2026-12-16.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/SCREEN_READER_FLOW_2026-12-16.md` | `agent/archive/findings/SCREEN_READER_FLOW_2026-12-16.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/SLOW_SAVE_LOADED_STORE_2026-12-16.md` | `agent/archive/findings/SLOW_SAVE_LOADED_STORE_2026-12-16.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/STANDING_CHECK_COSTS_2026-12-16.md` | `agent/archive/findings/STANDING_CHECK_COSTS_2026-12-16.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/WEBKIT_SELECT_AND_VIEWPORT_2026-12-16.md` | `agent/archive/findings/WEBKIT_SELECT_AND_VIEWPORT_2026-12-16.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/APP_UPDATE_DURING_SAVE_2026-12-17.md` | `agent/archive/findings/APP_UPDATE_DURING_SAVE_2026-12-17.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/EVERY_SCREEN_390_1280_2026-12-17.md` | `agent/archive/findings/EVERY_SCREEN_390_1280_2026-12-17.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/ICS_AUTO_ADD_CSV_ROUNDTRIP_2026-12-17.md` | `agent/archive/findings/ICS_AUTO_ADD_CSV_ROUNDTRIP_2026-12-17.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/NEW_KEEPER_FIRST_TEN_MINUTES_2026-12-17.md` | `agent/archive/findings/NEW_KEEPER_FIRST_TEN_MINUTES_2026-12-17.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS_FRESH_EYES_2026-12-17.md` | `agent/archive/findings/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS_FRESH_EYES_2026-12-17.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/PHOTO_NON_IMAGE_AND_HUGE_2026-12-17.md` | `agent/archive/findings/PHOTO_NON_IMAGE_AND_HUGE_2026-12-17.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/ZOOM_REFLOW_200_400_2026-12-17.md` | `agent/archive/findings/ZOOM_REFLOW_200_400_2026-12-17.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/ADMIN_QUICK_ADD_1_WALK_2026-12-18.md` | `agent/archive/findings/ADMIN_QUICK_ADD_1_WALK_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/BUFFY_TEAM_PAGES_MOVE_BATCH_4_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/BUFFY_TEAM_PAGES_MOVE_BATCH_4_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/CALENDAR_EMPTY_STATE_1_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/CALENDAR_EMPTY_STATE_1_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/CI_DEPLOY_DEDUP_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/CI_DEPLOY_DEDUP_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/COVERAGE_BACKLOG_ANIMALPHOTOGALLERY_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/COVERAGE_BACKLOG_ANIMALPHOTOGALLERY_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/COVERAGE_WEAK_SPOTS_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/COVERAGE_WEAK_SPOTS_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/DURABLE_BACKUP_NOW_1_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/DURABLE_BACKUP_NOW_1_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/EMPTY_STATES_AND_ERRORS_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/EMPTY_STATES_AND_ERRORS_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/FINDINGS_KEEP_HOMES_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/FINDINGS_KEEP_HOMES_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/FINDINGS_NEEDS_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/FINDINGS_NEEDS_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/FINDINGS_REFERENCE_MOVES_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/FINDINGS_REFERENCE_MOVES_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/FINDINGS_RETIREMENT_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/FINDINGS_RETIREMENT_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/FINDINGS_SECOND_PASS_1_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/FINDINGS_SECOND_PASS_1_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/FINDINGS_SECOND_PASS_2_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/FINDINGS_SECOND_PASS_2_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/FINDINGS_SECOND_PASS_3_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/FINDINGS_SECOND_PASS_3_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/HELP_DOC_1_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/HELP_DOC_1_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/HERD_BREED_MENU_NAV_OVERLAP_1_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/HERD_BREED_MENU_NAV_OVERLAP_1_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/HOME_BANNER_CALM_1_FRESH_EYES_2026-12-18.md` | `agent/archive/findings/HOME_BANNER_CALM_1_FRESH_EYES_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/HOME_CONTENT_ORDER_1_2026-12-18.md` | `agent/archive/findings/HOME_CONTENT_ORDER_1_2026-12-18.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 
 Every pointer in `AskKim/A3-5` now names the buffy path.
