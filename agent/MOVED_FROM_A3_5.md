@@ -56,4 +56,19 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/state/IDLE_WORK.md` | `agent/IDLE_WORK_SHAPES.md` | Replaced, 2026-12-18 | Not moved as-is: the reusable shapes page replaces it, and the old dated page is retired (deleted from A3-5). |
 | `docs/agent/rules/OFF_HOURS.md` | `agent/TOKEN_FREE_WORK.md` | Replaced, 2026-12-18 | Not moved as-is: the reusable token-free page replaces it, and the old A3-5 rules page is retired (deleted from A3-5). |
 
+| `docs/agent/rules/START_AS_A_NEW_ASSISTANT.md` | `agent/START_AS_A_NEW_ASSISTANT.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/rules/START_FAST.md` | `agent/START_FAST.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/rules/WORKING_TOGETHER.md` | `agent/WORKING_TOGETHER.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/rules/RECAP.md` | `agent/RECAP.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/rules/MEMORY_AND_JUDGEMENT.md` | `agent/MEMORY_AND_JUDGEMENT.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/rules/WHAT_AN_ASSISTANT_CAN_DO.md` | `agent/WHAT_AN_ASSISTANT_CAN_DO.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/rules/HOUSEKEEPING.md` | `agent/HOUSEKEEPING.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/team/CHANNEL.md` | `agent/team/CHANNEL.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/team/STATE_OF_PLAY.md` | `agent/team/STATE_OF_PLAY.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/team/RULINGS_2026-12-13.md` | `agent/team/RULINGS_2026-12-13.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/team/OWNERSHIP.md` | `agent/team/OWNERSHIP.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/team/LANDED.md` | `agent/team/LANDED.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/team/MISC_BRIDGE.md` | `agent/team/MISC_BRIDGE.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+| `docs/agent/team/WIRE_HOWTO.md` | `agent/team/WIRE_HOWTO.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.
