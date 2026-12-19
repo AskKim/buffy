@@ -419,4 +419,55 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/state/one-thing-two-names-2026-12-16.md` | `agent/archive/state/one-thing-two-names-2026-12-16.md` | Batch 11, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/TAG_READINESS_2026-12-14.md` | `agent/archive/state/TAG_READINESS_2026-12-14.md` | Batch 12, 2026-12-19 | Moved under Kim's 2026-12-19 ruling: no reader; the 2026-12-16 Keep is overridden and the audit Keep line stays as written. |
 
+| `docs/agent/state/DATA_DICTIONARY_2026-12-16.md` | `agent/archive/state/DATA_DICTIONARY_2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/lessons-enforced-2026-12-16.md` | `agent/archive/state/lessons-enforced-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/open-filter-and-calendar-picker-2026-12-16.md` | `agent/archive/state/open-filter-and-calendar-picker-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/proof-screenshots-audit-2026-12-16.md` | `agent/archive/state/proof-screenshots-audit-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/quarantine-branch-pile-2026-12-16.md` | `agent/archive/state/quarantine-branch-pile-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/readiness-consistency-2026-12-16.md` | `agent/archive/state/readiness-consistency-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/reflow-red-2026-12-16.md` | `agent/archive/state/reflow-red-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/scratch-todo-and-idle-pages-2026-12-16.md` | `agent/archive/state/scratch-todo-and-idle-pages-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/share-card-qr-words-2026-12-16.md` | `agent/archive/state/share-card-qr-words-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/shared-page-gaps-2026-12-16.md` | `agent/archive/state/shared-page-gaps-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/shared-working-rules-2026-12-16.md` | `agent/archive/state/shared-working-rules-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/stale-proof-flags-2026-12-16.md` | `agent/archive/state/stale-proof-flags-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/standing-check-costs-2026-12-16.md` | `agent/archive/state/standing-check-costs-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/tag-gates-at-tip-2026-12-16.md` | `agent/archive/state/tag-gates-at-tip-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/tag-readiness-size-reading-2026-12-16.md` | `agent/archive/state/tag-readiness-size-reading-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/tag-readiness-tip-refresh-2026-12-16.md` | `agent/archive/state/tag-readiness-tip-refresh-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/update-check-offline-words-2026-12-16.md` | `agent/archive/state/update-check-offline-words-2026-12-16.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/add-animal-focus-2026-12-17.md` | `agent/archive/state/add-animal-focus-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/admin-installer-builds-2026-12-17.md` | `agent/archive/state/admin-installer-builds-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/backup-branch-pruning-2026-12-17.md` | `agent/archive/state/backup-branch-pruning-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/birth-date-select-all-2026-12-17.md` | `agent/archive/state/birth-date-select-all-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/breed-list-tab-order-2026-12-17.md` | `agent/archive/state/breed-list-tab-order-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/coverage-floors-2026-12-17.md` | `agent/archive/state/coverage-floors-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/coverage-weak-spots-2026-12-17.md` | `agent/archive/state/coverage-weak-spots-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/csv-date-window-2026-12-17.md` | `agent/archive/state/csv-date-window-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/deploy-chunks-budget-1-2026-12-17.md` | `agent/archive/state/deploy-chunks-budget-1-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/doc-claims-after-docs-move-2026-12-17.md` | `agent/archive/state/doc-claims-after-docs-move-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/doc-index-rows-2026-12-17.md` | `agent/archive/state/doc-index-rows-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/docs-move-batch-1-2026-12-17.md` | `agent/archive/state/docs-move-batch-1-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/docs-move-batch-2-2026-12-17.md` | `agent/archive/state/docs-move-batch-2-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/docs-move-batch-3-2026-12-17.md` | `agent/archive/state/docs-move-batch-3-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f10-development-screen-write-port-signal-2026-12-17.md` | `agent/archive/state/f10-development-screen-write-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f11-diagnostics-support-panel-port-signal-2026-12-17.md` | `agent/archive/state/f11-diagnostics-support-panel-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f12-economics-ledger-save-port-signal-2026-12-17.md` | `agent/archive/state/f12-economics-ledger-save-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f13-external-importer-parse-signal-2026-12-17.md` | `agent/archive/state/f13-external-importer-parse-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f14-external-importer-parse-signal-2026-12-17.md` | `agent/archive/state/f14-external-importer-parse-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f15-feed-ledger-write-port-signal-2026-12-17.md` | `agent/archive/state/f15-feed-ledger-write-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f16-health-reference-port-signal-2026-12-17.md` | `agent/archive/state/f16-health-reference-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f17-herd-registry-store-write-signal-2026-12-17.md` | `agent/archive/state/f17-herd-registry-store-write-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f19-prompts-manifest-port-signal-2026-12-17.md` | `agent/archive/state/f19-prompts-manifest-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f2-cloud-folder-sync-port-result-2026-12-17.md` | `agent/archive/state/f2-cloud-folder-sync-port-result-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f20-scheduler-gantt-save-port-signal-2026-12-17.md` | `agent/archive/state/f20-scheduler-gantt-save-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f3-animal-editor-save-port-signal-2026-12-17.md` | `agent/archive/state/f3-animal-editor-save-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f4-animal-photo-gallery-save-port-signal-2026-12-17.md` | `agent/archive/state/f4-animal-photo-gallery-save-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f5-breeding-screen-save-port-signal-2026-12-17.md` | `agent/archive/state/f5-breeding-screen-save-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f6-components-screen-panels-port-signal-2026-12-17.md` | `agent/archive/state/f6-components-screen-panels-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f7-components-screen-residuals-port-signal-2026-12-17.md` | `agent/archive/state/f7-components-screen-residuals-port-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f8-crash-boundary-state-signal-2026-12-17.md` | `agent/archive/state/f8-crash-boundary-state-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/f9-development-panels-quota-probe-signal-2026-12-17.md` | `agent/archive/state/f9-development-panels-quota-probe-signal-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/failed-branch-unmerged-report-2026-12-17.md` | `agent/archive/state/failed-branch-unmerged-report-2026-12-17.md` | Batch 13, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.
