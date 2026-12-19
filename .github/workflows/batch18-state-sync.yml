@@ -1,0 +1,24 @@
+name: Batch 18 buffy state sync (temporary)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Extract 20 state pages and map
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/AskKim/A3-5/buffy-sync-b18-1797716875063/buffy-sync-b18.tgz -o /tmp/b18.tgz
+          tar -xzf /tmp/b18.tgz -C .
+          git config user.name "Codebuff"
+          git config user.email "noreply@codebuff.com"
+          git rm -q .github/workflows/batch18-state-sync.yml
+          git add agent/archive/state agent/MOVED_FROM_A3_5.md
+          if git diff --cached --quiet; then echo nothing to commit; exit 0; fi
+          git commit -m "docs: archive 20 state pages from A3-5 in AskKim/buffy (Batch 18)"
+          git pull --rebase origin main
+          git push origin HEAD:main
