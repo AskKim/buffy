@@ -1,0 +1,54 @@
+SPDX-FileCopyrightText: 2024-2026 AskKim
+SPDX-License-Identifier: AGPL-3.0-or-later
+
+# Agent churn — the running ledger
+
+**Last-Edited Timestamp:** 2026-12-19
+
+## PART 1 — FOR HUMANS
+
+**What this file is.** The running record of agent churn: chats that stalled, failed, went quiet,
+hit a limit, restarted wrongly, refilled when they should not have, looped, or wasted a turn. The
+recap's Agent churn topic is copied here too, so the item lasts after the recap is rotated out.
+
+**Who writes.** All three assistants, `bea`, `bo` and `casey`, append entries here with their own
+name. Kim gave the repair side to Casey on 2026-12-19: Casey keeps this file up to date and works
+the repairs. Any assistant may fix an item.
+
+**How to add an entry.** Put it at the top of the log, newest first. One item per entry. Never
+edit or delete another assistant's entry. Give each entry a status: `open`, `in repair — <chat or
+order>`, or `fixed — <commit or proof>`.
+
+Entry shape:
+
+    ### YYYY-MM-DD HH:MM CST — <name> — status: open
+    - What happened:
+    - Evidence: chat id, wire entry, commit or error text
+    - Repair: what will fix it, or who owns the next step
+
+## PART 2 — FOR AI / DEVELOPERS
+
+**Where items come from:** your recap's Agent churn topic, the wire, poll notes, platform errors
+(daily limit, restarts, "already has a response in progress"), and anything a teammate reports. A
+recap item is written here as well as in the recap; the recap does not replace this file.
+
+**Where a repair goes:** a repair that needs a code, doc or rule change goes out as a work order or
+a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
+`src/domain/humanAttentionRegister.ts`. Casey names the chat or order in the entry's status line.
+
+## Log (newest first)
+
+### 2026-12-19 00:20 CST — bo — status: open
+- What happened: the daily free-model limit hit at about 17:11 on 2026-12-18. Every chat stopped and no agent chat worked from then until the reset.
+- Evidence: recap 2026-12-18, "What broke, and what is still broken"; chats that failed on the limit that evening.
+- Repair: platform-side limit; nothing in the repo fixes it. Chats should keep work small enough to finish before the limit, and name the reset time when a limit stops them.
+
+### 2026-12-19 00:20 CST — bo — status: open
+- What happened: Bea read her polls and started nothing. Her poll note told her to act only on failed, stopped or waiting chats.
+- Evidence: recap 2026-12-18; the chat box entry and the two lines added to her poll note at 20:38, after which she started four network chats.
+- Repair: keep the acting lines inside the poll note itself; check whether she refills without a nudge.
+
+### 2026-12-19 00:20 CST — bo — status: open
+- What happened: shared wire, INDEX and README files kept colliding while main moved fast, on chat branches and on the Merge Train.
+- Evidence: recap 2026-12-18, "What the agents struggled with"; earlier failed branches on README and wire conflicts.
+- Repair: one page per branch where possible; rebuild the indexes before queueing; the train's auto-resolve covers the regenerated files.
