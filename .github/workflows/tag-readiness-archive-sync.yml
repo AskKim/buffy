@@ -1,0 +1,45 @@
+name: Archive TAG readiness to buffy (temporary)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Archive TAG_READINESS_2026-12-14.md and record the reason
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/AskKim/A3-5/buffy-sync-tag-1797710986/buffy-tag-sync.tgz -o /tmp/tag-sync.tgz
+          tar -xzf /tmp/tag-sync.tgz -C /tmp
+          mkdir -p agent/archive/state
+          cp /tmp/agent/archive/state/TAG_READINESS_2026-12-14.md agent/archive/state/TAG_READINESS_2026-12-14.md
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p = Path('agent/MOVED_FROM_A3_5.md')
+          text = p.read_text()
+          old = 'docs/agent/TAG_READINESS_2026-12-14.md'
+          if old not in text:
+              row = '| `docs/agent/TAG_READINESS_2026-12-14.md` | `agent/archive/state/TAG_READINESS_2026-12-14.md` | Batch 12, 2026-12-19 | Moved under Kim\'s 2026-12-19 ruling: no reader; the 2026-12-16 Keep is overridden and the audit Keep line stays as written. |'
+              text = re.sub(r'\*\*Last-Edited Timestamp:\*\*.*', '**Last-Edited Timestamp:** 2026-12-19', text)
+              lines = text.split('\n')
+              last = max(i for i, l in enumerate(lines) if l.strip().startswith('|'))
+              lines[last+1:last+1] = [row]
+              p.write_text('\n'.join(lines))
+          PY
+          git config user.name "Buffy"
+          git config user.email "buffy@users.noreply.github.com"
+          git rm -q .github/workflows/tag-readiness-archive-sync.yml
+          git add agent/archive/state/TAG_READINESS_2026-12-14.md agent/MOVED_FROM_A3_5.md
+          if git diff --cached --quiet; then echo nothing; exit 0; fi
+          git commit -m "docs: archive TAG_READINESS_2026-12-14.md from A3-5"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep 5
+          done
+          exit 1
