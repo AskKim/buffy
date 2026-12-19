@@ -18,9 +18,9 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Keep four chats working while I have tokens; when I do not, stay on token-free work. (Overridden 2026-12-18 13:34: no auto-refill ahead of my task list.)
 - [x] Note Bea's change to the recap template, and the rename `AskKim/Misc` to `AskKim/staging`: update my own recap notes and checklist paths.
 - [x] Update A3-5 pages that still name `AskKim/Misc` to `AskKim/staging` (chat d87ab1f6, landed a5a7b4edf).
-- [ ] Lesson files: improve what agents actually read. Lessons 1-11 are in; check what is left that is not enforceable and send one small job.
+- [ ] Lesson files: improve what agents actually read. Charted 2026-12-19: a chat is auditing every lesson against the checks and adding one new `verify:*` check for the best unenforced lesson (in flight).
 - [ ] Move Buffy-specific docs out of A3-5 into `AskKim/buffy` and rewire pointers (batches 1-3 done; list any page left with no build, check or poll reader; findings and state pages stay on A3-5 per the 2026-12-16 decision).
-- [ ] Memory warm-up maintenance: reading cycle not built yet; simulated walkthrough of every day of the cycle after the rebuild; keep cold-read and memory-gap checks named in the daily A3-5 recap.
+- [x] 2026-12-19 — Memory warm-up maintenance: the reading cycle is built (`docs/agent/rules/READING_CYCLE.md`, `verify:reading-cycle`) and a fresh-assistant walkthrough of it ran, with ten stale spots found and fixed (`49b0a9d17`). Cold-read and memory-gap checks still go in the daily A3-5 recap.
 - [ ] KB and catalogs cannot go stale: verify:knowledge-base and the doc generators exist; check the scheduled jobs cover them and name any gap.
 - [ ] Offload to GitHub workflows: 7 report-only jobs landed 2026-12-17. Still open: #1 wire/ask index rebuild and #3 catalogs refresh need a queue-style design because main only takes Merge Train landings; #8 Pedigree branch listing is Kim's call.
 - [ ] Cleanup: screenshot cleanup landed; failed-branch cleanup and backup-branch trimming wait on Kim's decisions; old `failed-*` branches leave to the cleanup job.
@@ -47,3 +47,10 @@ Blockers: a written cycle design before the jogger and starter can change; Kim's
 - `/compact` works in the Buffy chat app (Kim tested it 2026-12-18); the slash menu only offers `/mission` and `/plan`; the agent cannot see it fire. Antigravity ignores it and only compacts by itself. Written into `AskKim/buffy` `agent/chat-with-buffy-guidance.md` (`9eedde6a`, `14acd031`).
 - Bea's memory slips: I keep a small log (time, slip, any platform error); hypothesis is platform restarts/load or a long thread with no refresh. Kim sent Bea to the jogger to look for what got too big and re-read.
 - My scratch and self files were missing from `bo/` until 2026-12-18 14:30; Bea spotted it.
+
+## 2026-12-19 09:40 — update
+
+- Comment sweep landed (`f0dfb38eb`): ten code comments that stated a wrong rule now match the code, pedigree floor included.
+- Red main: cleared twice, both times CI green after the fix. The second round was a unit test red and not on the known-red list; the same chat is on it now.
+- Docs no-reader audit: 698 docs pages, 116 read by a build, check or poll, 582 not; 45 move candidates with proposed `AskKim/buffy` paths; 434 state pages stay. Committed `70f0485ec` on a branch, waiting for a green main.
+- Who You Are pages: still not built. Needs a place and a shape first; the pages are team-written, so Bea and Casey need a look before I set one.
