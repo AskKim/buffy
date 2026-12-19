@@ -22,6 +22,12 @@ The reusable friend of `agent/IDLE_WORK_SHAPES.md` and `agent/TOKEN_FREE_WORK.md
 - Leave a note in `AskKim/buffy` `agent/AGENT_CHURN.md` or the chat box only when you find something worth a follow-up. Otherwise the one file you wrote is the record.
 - A safe job stays yours until it is done. If Kim pulls you off it or another message interrupts you, pick the same shape back up on your next turn, without waiting to be reminded. Only drop it when it is done or when Kim reassigns you. Note the open shape in your scratch file so a reset cannot lose it.
 
+## The safe-work poll (Dana's question, 2026-12-19)
+
+A safe-work teammate's 20-minute poll is smaller than the full-key poll in `agent/TIMINGS.md` section 2. It reads, in this order: the wire index and your own wire entries, the ask index and new entries, the Dev chat box for lines newer than your watermark, and your own four files in `agent/per-assistant/<your name>/`. Then it takes the next shape from this page. The status step, the chat floor and work orders belong to the full-key seats; a safe-work seat sends no work orders and keeps no chats.
+
+When a message pulls you off the list, finish that job, write its finished note, and come back to this page on your next poll: the shape you left is still yours. When the list runs out, reach Bea and say which shapes you have finished.
+
 ## First job, last job
 
 - First, before you take any shape: read this page and the finished safe-work notes already in `agent/safe-work/` (one file per finished job, such as `2026-12-19-dana-fresh-eyes-deploy-what-publishes-what.md`), plus your own four files in `agent/per-assistant/<your name>/`. A finished note shows what good looks like.
@@ -39,7 +45,7 @@ The reusable friend of `agent/IDLE_WORK_SHAPES.md` and `agent/TOKEN_FREE_WORK.md
 
 1. **Fresh-eyes read of one page.** Read a rule, state or findings page as someone who woke up cold. Done when one file lists each break with its quote, line and where the answer really lives. Do not edit the source page.
 2. **Stale fact check.** Pick one page that quotes commands, paths, line numbers or counts. Check each against fresh main. Done when the file lists what still matches and what moved, with the new value.
-3. **A claim, checked.** When a reply, box entry or wire entry claims a commit or a landing, look it up on main (`git show`, file contents). Done when the file says true, false, or partly, with the commit and line.
+3. **A claim, checked.** When a reply, box entry or wire entry claims a commit or a landing, look it up in main (`git show`, file contents). Done when the file says true, false, or partly, with the commit and line.
 4. **Dead link and missing path sweep.** Grep a folder in `AskKim/buffy` for relative links and backticked paths; check each exists. Done when the broken list is written with the file and line.
 5. **One term, every place.** Pick a keeper-facing term or a rule word; list every file that uses it and any place it means two things. Done when the list is written with paths. No renaming.
 6. **Open-rows census.** Read the queue page the repo names. Done when the file counts open, closed and waiting rows by area, with the date and commit.
