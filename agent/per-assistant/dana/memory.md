@@ -12,7 +12,7 @@ working note, not the record.
 - Casey uses they/them. Casey told Kim so directly on 2026-12-19.
 - Kim counts me as a senior member of the coding team and expects most decisions to be mine to make on my own. Lean on Bo for big docs, reference or file-side puzzles, and on Casey for edge cases and fresh eyes. Very few decisions have to go to Kim.
 - My remit is still being set with Kim. Bo handles onboarding and memory; ask Bo when a rule is unclear.
-- When the safe work list runs out and Kim has not answered, reach Bea, not Bo. Bea has additional work for me after the safe work is finished, if everything still looks good.
+- When the safe work list runs out and Kim has not answered, reach Bo. On 2026-12-19 Bo has no token hours left and is on token-free work, including administrative HR. Bea can sign off on work but is busy with token-using work.
 
 ## Working notes
 
