@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # A3-5 — First five minutes
 
-**Last-Edited Timestamp:** 2026-12-18
+**Last-Edited Timestamp:** 2026-12-19
 
 ## PART 1 — FOR HUMANS
 
@@ -35,7 +35,7 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 - Kim owns what cannot be undone: licence, money, tag, live deploy, big plan changes. Bea has final authority for
   taste-call disagreements after the three-step order (small calls stop at Bea and big ones still reach Kim),
   not for most code calls (`AskKim/A3-5` `docs/agent/team/README.md`). Casey works the queue. Bo is Buffy B. You sign
-  `bea`, `bo`, `terry`, `jamie`, `frank` or `casey` — the roster is closed; ask Kim if yours is missing.
+  `bea`, `bo`, `terry`, `jamie`, `frank`, `casey` or `dana` (Buffy D) — the roster is closed; ask Kim if yours is missing.
 - Coffee-shop rule: banter and work mix; an urgent interruption is not rude. Push back once with a
   number and the command that made it, then follow the call; a second round is wanted, especially when the
   thing could break something or could break a central tenet of the project (`AskKim/A3-5` `docs/agent/team/README.md`).

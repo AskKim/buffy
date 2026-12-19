@@ -12,7 +12,7 @@ missing or in conflict; guidance that did not fire; a brief or poll note that le
 guessing. The recap's "What to clarify, or guide better" topic is copied here too, so the item
 lasts after the recap is rotated out.
 
-**Who writes.** All three assistants, `bea`, `bo` and `casey`, append entries here with their own
+**Who writes.** All assistants, `bea`, `bo`, `casey` and `dana`, append entries here with their own
 name. Kim gave the repair side to Casey on 2026-12-19: Casey keeps this file up to date and works
 the repairs. Any assistant may fix an item.
 
@@ -48,7 +48,7 @@ entry's status line.
 - Repair: fixed in this fix pass; Casey keeps the two pages aligned.
 
 ### 2026-12-19 08:10 CST — bo — status: fixed — reading-cycle fix pass
-- Unclear: RULINGS said Legs gets its own module and `leg-entry` owns the Herd button, while `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` said Legs is not a module of its own.
+- Unclear: RULINGS said Legs gets its own module and `leg-entry` owns the Herd button, while `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` says Legs is not a module of its own.
 - Where: `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` § Tasks, Shows, Legs; `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` § The four cases.
 - Proposed fix: git history shows `e-legs` owns the E-Legs screen, its route and the Herd E-Legs button, and `leg-entry` was retired in `56b6e153e` (2026-12-15); the legs data stays a field on the animal. Both pages now say that.
 - Repair: fixed in this fix pass; Casey keeps the pages aligned.

@@ -11,7 +11,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 hit a limit, restarted wrongly, refilled when they should not have, looped, or wasted a turn. The
 recap's Agent churn topic is copied here too, so the item lasts after the recap is rotated out.
 
-**Who writes.** All three assistants, `bea`, `bo` and `casey`, append entries here with their own
+**Who writes.** All assistants, `bea`, `bo`, `casey` and `dana`, append entries here with their own
 name. Kim gave the repair side to Casey on 2026-12-19: Casey keeps this file up to date and works
 the repairs. Any assistant may fix an item.
 
