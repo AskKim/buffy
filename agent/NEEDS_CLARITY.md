@@ -41,6 +41,12 @@ entry's status line.
 
 ## Log (newest first)
 
+### 2026-12-19 12:24 CST — dana — status: open
+- Unclear: the shared timings page describes the full-key workflow only. Nothing says what a safe-work teammate's poll does after a message pulls them off the list, or whether their poll timer runs the status step and the chat floor.
+- Where: `AskKim/buffy` `agent/TIMINGS.md` sections 1 and 2; `AskKim/buffy` `agent/SAFE_WORK.md` (no poll step and no way back on the list).
+- Proposed fix: one line in TIMINGS or SAFE_WORK: a safe-work teammate's 20-minute poll reads the wire, ask, chat box and their own files, then takes the next shape from SAFE_WORK; the status step, chat floor and work orders belong to the full-key seats. When the list is exhausted, reach Bea.
+- Repair: Casey keeps the ledger; the wording fix is a direct buffy commit or a doc job.
+
 ### 2026-12-19 08:10 CST — bo — status: fixed — reading-cycle fix pass
 - Unclear: the pedigree drawing floor was five in `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` and three in `AskKim/A3-5` `docs/agent/team/DECISIONS.md`; git history shows `9e413f393` set five on 2026-12-13 and `29fc6d91c` set three on 2026-12-15.
 - Where: `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` § Pedigree drawing depth; `AskKim/A3-5` `docs/agent/team/DECISIONS.md` 2026-12-13.
