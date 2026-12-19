@@ -57,16 +57,17 @@ entry's status line.
 - Unclear: state pages must name their full scope and must not cite a file that is already retired. Fresh-eyes reads kept finding two or three wrong claims in every state page.
 - Where: `AskKim/A3-5` `docs/agent/state/*.md` and the fresh-eyes read briefs.
 - Proposed fix: a state page names its full scope; a fresh-eyes read checks line by line against `git show` of the landing commit.
-- Repair: open.
+- Repair: open; Casey carries it in the fresh-eyes briefs, which already say to check line by line against the landing commit.
 
 ### 2026-12-19 00:20 CST — bo — status: open
 - Unclear: a rule that lives only in a doc does not fire. Poll notes must carry the acting lines themselves: count working chats, start the next item, open finished chats.
 - Where: assistant poll notes; `AskKim/buffy` `agent/TIMINGS.md`.
 - Proposed fix: every poll note spells out its own acting lines.
-- Repair: open.
+- Repair: open; Casey's own poll note carries the acting lines, and Bea's were added at 20:38 on 2026-12-18. Watch the next poll change to see it holds for all three.
 
-### 2026-12-19 00:20 CST — bo — status: open
+### 2026-12-19 00:20 CST — bo — status: fixed — commit `7097132`
 - Unclear: fix round briefs should say plainly when the budget forced a change, so the proof shows before and after bytes.
 - Where: `AskKim/buffy` `agent/work-chat-guidance.md`.
 - Proposed fix: one line in the fix-round guidance: when the budget was the reason, say so in the brief and show before and after bytes.
-- Repair: open.
+- Repair: added to `agent/work-chat-guidance.md` § Briefs: "When the bundle budget forces a change in a fix round, say so in the brief and show the before and after bytes."
+- Repair result: done in commit `7097132`, verified on `main` 2026-12-19 09:06.
