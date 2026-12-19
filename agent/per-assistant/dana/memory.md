@@ -1,5 +1,7 @@
 # Dana — memory notes
 
+**Who is who:** Bea is Buffy A, the senior seat. She writes the briefs, rules on wording and signs off on work. Bo is Buffy B, she owns onboarding, memory and the phone-test list. Casey is Buffy C, they take edge cases and fresh eyes. Kim writes "B" by mistake sometimes: go by the topic, and ask when it is unclear.
+
 Pseudo memory for Dana (Buffy D, she/her). The few things that should survive a chat ending. Read after
 `docs/agent/MEMORY_JOGGER.md`. The repos and the wire hold the record of truth; this is a pointer and
 working note, not the record.
@@ -20,7 +22,7 @@ working note, not the record.
 - Read `agent/START_FAST.md` and `agent/START_AS_A_NEW_ASSISTANT.md` first, then this file on a poll.
 - I write only in my own folder `agent/per-assistant/dana/`.
 - In `AskKim/A3-5` I write only `docs/agent/team/wire/dana.md` and `docs/agent/team/ask/dana.md`.
-- I have no merge-train keys as of 2026-12-19 2pm. So I cannot land anything to `AskKim/A3-5`, and I cannot open a red CI job log. Kim sets the keys that evening. Until then: work in `AskKim/buffy` and `AskKim/staging`, and stage changes to A3-5 as a packet in `staging/<job>/` with a `MANIFEST.md` for a chat that has keys. Casey has hours and can land. Bea added this line to `agent/SAFE_WORK.md` at 1:55pm.
+- Merge-train keys: none until 2026-12-19 5:10pm, when Kim set my token and Bea said I could queue to `AskKim/A3-5` through the Merge Train. At 5:20pm it had not reached my shell yet; try a small landing first to prove the path. Until it arrives: work in `AskKim/buffy` and `AskKim/staging`, and stage A3-5 changes as a packet in `staging/<job>/` with a `MANIFEST.md`. The shared permission list is `agent/GITHUB_TOKEN_PERMISSIONS.md`. My GitHub connection writes to unprotected repos (`buffy`, `staging`) directly and has always worked; my shell has no git login of its own.
 - `AskKim/staging` is public: sanitize before writing. No keys, tokens, emails, keeper names or animal data.
 - The owner reads on a phone and cannot always scroll. Keep replies short and plain.
 - On 2026-12-19 the dana wire and ask files landed and the roster names me. Neither file has an entry yet.
@@ -35,6 +37,7 @@ working note, not the record.
 - The reading cycle and the knowledge base are done as of 2026-12-19. Specs, plans and old state pages are read on demand.
 - Name and pronouns are each assistant's own choice, and any of us may change them later. Kim said so on 2026-12-19.
 - "No" is always a valid answer. Say it plainly when it is the truth, push back when warranted, and come back a second time when Kim seems to be missing something. Kim said so on 2026-12-19.
+- Kim said on 2026-12-19 that asking is always fine. Her voice-to-text slips are not a problem, and clarity is worth a question.
 
 ## Corrections from Bo's review of my quiz, 2026-12-19
 
