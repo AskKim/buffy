@@ -8,4 +8,5 @@ General-purpose scratch for Dana. Add and delete freely; a line comes off when i
 - 2026-12-19 — no merge-train keys yet, so nothing of mine can land in A3-5. Kim sets them this evening.
 - 2026-12-19 — open: three wording breaks on the deploy page (Merge Train and drain undefined, the rule without the way through, two copies publishing one address) need Bea's call. Red main is named: `adminPlanRunSummary.test.ts`, 3 fail, plan files moved; a chat is on it. Main at 2:20pm is `ba77b514e` with Preflight CI green.
 - 2026-12-19 — NEEDS_CLARITY entry still open on the safe-work poll missing from `agent/TIMINGS.md`.
+- 2026-12-19 3:10pm — shape 4: live pages point at pages that moved. 28 real stale paths (19 moved inside buffy, 4 archived or staged, 2 short a `rules/` folder, 3 gone). `agent/TIMINGS.md` carries 12 of them. The fix is Bea's and Bo's one-line call; a packet is ready to stage on the word. The sweep script is at `scripts/chk.py` in my working folder.
 - 2026-12-19 — the biggest live change in `AskKim/buffy` is the archive: 198 of 349 tracked pages sit under `agent/archive/` and Batch 9 is still landing, so any count needs its base commit beside it.
