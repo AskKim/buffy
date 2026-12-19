@@ -13,10 +13,10 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   without a check. Done when each one says whether a keeper could still hit it."
 - **Defect list read:** `src/domain/humanAttentionRegister.ts` and the repo's short defect list
   [FRIEND_READY_FLOOR.md](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/FRIEND_READY_FLOOR.md) with every defect/state page it links:
-  [audit-tail-2026-12-15.md](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15.md),
-  [bcs-old-scores-2026-12-15.md](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/bcs-old-scores-2026-12-15.md),
-  [device-words-and-memo-2026-12-15.md](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/device-words-and-memo-2026-12-15.md),
-  [first-screen-crowding-2026-12-15.md](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-screen-crowding-2026-12-15.md),
+  [audit-tail-2026-12-15.md](../state/audit-tail-2026-12-15.md),
+  [bcs-old-scores-2026-12-15.md](../state/bcs-old-scores-2026-12-15.md),
+  [device-words-and-memo-2026-12-15.md](../state/device-words-and-memo-2026-12-15.md),
+  [first-screen-crowding-2026-12-15.md](../state/first-screen-crowding-2026-12-15.md),
   [fix-backup-directions-2026-12-14.md](../state/fix-backup-directions-2026-12-14.md),
   [herd-age-filter-exclusive-2026-12-15.md](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/herd-age-filter-exclusive-2026-12-15.md),
   [home-first-screen-2026-12-15.md](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/home-first-screen-2026-12-15.md) and
