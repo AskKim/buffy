@@ -44,7 +44,7 @@ Blockers: a written cycle design before the jogger and starter can change; Kim's
 - Timings page landed (see ticked task above).
 - Reading cycle: draft in `AskKim/buffy` `ideas/reading-cycle-design-2026-12-18.md`, waiting on Kim's look. Open points: heaviest blocks Day 2 afternoon / Day 3 morning; same cycle for all or per seat; block times from the timings page. Next after her look: `docs/agent/rules/READING_CYCLE.md` + check, jogger line, team starter led by the cycle groups, timings reading-cycle row.
 - 2026-12-18 15:44: lesson 8 rewrite and the jogger priority ladder and quiet-teammate lines landed (see ticked task above). The A3-5 jogger line is no longer owed.
-- `/compact` works in the Buffy chat app (Kim tested it 2026-12-18); the slash menu only offers `/mission` and `/plan`; the agent cannot see it fire. Antigravity ignores it and only compacts by itself. Written into `AskKim/buffy` `agent/chat-with-buffy-guidance.md` (`9eedde6a`, `14acd031`).
+- `/compact` works in the Buffy chat app (Kim tested 2026-12-18); the slash menu only offers `/mission` and `/plan`; the agent cannot see it fire. Antigravity ignores it and only compacts by itself. Written into `AskKim/buffy` `agent/chat-with-buffy-guidance.md` (`9eedde6a`, `14acd031`).
 - Bea's memory slips: I keep a small log (time, slip, any platform error); hypothesis is platform restarts/load or a long thread with no refresh. Kim sent Bea to the jogger to look for what got too big and re-read.
 - My scratch and self files were missing from `bo/` until 2026-12-18 14:30; Bea spotted it.
 
@@ -54,3 +54,7 @@ Blockers: a written cycle design before the jogger and starter can change; Kim's
 - Red main: cleared twice, both times CI green after the fix. The second round was a unit test red and not on the known-red list; the same chat is on it now.
 - Docs no-reader audit: 698 docs pages, 116 read by a build, check or poll, 582 not; 45 move candidates with proposed `AskKim/buffy` paths; 434 state pages stay. Committed `70f0485ec` on a branch, waiting for a green main.
 - Who You Are pages: still not built. Needs a place and a shape first; the pages are team-written, so Bea and Casey need a look before I set one.
+
+## 2026-12-19 10:07 — standing task from Kim: prune the dev chat box three times a day
+
+- [ ] Prune the Dev Dash chat box (`01a270b8-36f0-795a-962c-6d5382f430b9`) three times a day, every day. Anything in it that belongs in A3-5 goes straight into the right file, or into a temporary file in `AskKim/buffy` or `AskKim/staging` if it has no home yet. Then cut what is landed or chatter and move the watermark. (Kim 2026-12-19 10:07: Bea will recreate the box later today under the owning account and give everyone access again; that is a Freebuff permission change and does not change how pruning works.)
