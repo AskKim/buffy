@@ -5,7 +5,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **Last-Edited Timestamp:** 2026-12-19
 **Job:** safe-work shape 5, one rule term walked through every place it appears. No page was edited, and nothing was renamed.
-**Base:** `AskKim/buffy` main `9820e14`, `AskKim/A3-5` main `e27cce1a5`, `AskKim/staging` main `1c53133`, read 2026-12-19 15:25 CST.
+**Base:** `AskKim/buffy` main `9820e14`, `AskKim/A3-5` main `e27cce1a5`, `AskKim/staging` main `1c53133`, read 2026-12-19 15:25 CST. Corrected at 5:15pm Central against `AskKim/A3-5` main `a5fcd82a1`; see the correction at the end.
 
 ## What was checked
 
@@ -17,7 +17,7 @@ The same 32 live pages as the shape 4 sweep: the repo root `*.md` pages and the 
 
 | Page | Lines | The line that matters |
 | --- | --- | --- |
-| `WORKFLOW_DEPLOYMENT.md` | 6 | `:66` calls `land-queue.yml` "Single-writer Merge Train (`scripts/merge-train.ts`)" and gives its cron as `*/30` |
+| `WORKFLOW_DEPLOYMENT.md` | 6 | `:66` calls `land-queue.yml` "Single-writer Merge Train (`scripts/merge-train.ts`)" and gives its cron as `*/30` (the cron is wrong; see the correction) |
 | `agent/START_AS_A_NEW_ASSISTANT.md` | 6 | `:90` "work the queue and land through the Merge Train"; `:208` "`main` has one writer, the merge-train bot" |
 | `agent/CROSS_TALK_FINDINGS.md` | 3 | `:26` "only one chat of ours is in the train at a time" |
 | `agent/START_FAST.md` | 3 | `:54` "`main` has one writer, the merge-train bot. Land with `npm run land`" |
@@ -58,7 +58,7 @@ So the term a new teammate meets on their second page is defined two repos away,
 
 ## Two facts that differ under the same name
 
-1. **The cron.** `WORKFLOW_DEPLOYMENT.md:66` gives `land-queue.yml` a `*/30` cron and lists `workflow_dispatch` among its triggers. The workflow's own `on:` block says `push` on `queue-*` and a `schedule` of `cron: "*/5 * * * *"`, with no `workflow_dispatch`. `agent/TIMINGS.md:80` and `:105` both say `*/5`. The workflow agrees with `TIMINGS.md`; **`WORKFLOW_DEPLOYMENT.md:66` is wrong on both the cron and the trigger.**
+1. **The cron.** `WORKFLOW_DEPLOYMENT.md:66` gives `land-queue.yml` a `*/30` cron. The workflow's own `on:` block says a `schedule` of `cron: "*/5 * * * *"`. `agent/TIMINGS.md:80` and `:105` both say `*/5`. The workflow agrees with `TIMINGS.md`; **`WORKFLOW_DEPLOYMENT.md:66` has the cron wrong.** (An earlier version of this note also said the page listed a `workflow_dispatch` the workflow lacks. That was my mistake: the workflow does have `workflow_dispatch`. See the correction at the end.)
 2. **The bot.** `agent/START_FAST.md:54` and `agent/START_AS_A_NEW_ASSISTANT.md:208` say "`main` has one writer, the merge-train bot". `WORKFLOW_DEPLOYMENT.md:206` names it `askkim-merge-train[bot]`. One page names the thing, the other names the account, and no live page says they are the same.
 
 ## The cousin word, "drain"
@@ -69,15 +69,20 @@ So the term a new teammate meets on their second page is defined two repos away,
 
 No page was edited and nothing was renamed. The naming is a wording call for Bea, who owns the rule pages. Every item here is one line:
 
-- `WORKFLOW_DEPLOYMENT.md:66` is a **fact** that is wrong today and should be fixed whatever the wording ruling is: cron `*/30` should read `*/5`, and `workflow_dispatch` should come out of the trigger list.
+- `WORKFLOW_DEPLOYMENT.md:66` is a **fact** that is wrong today and should be fixed whatever the wording ruling is: cron `*/30` should read `*/5`. Its `workflow_dispatch` trigger is correct and stays.
 - `WORKFLOW_DEPLOYMENT.md:206` should keep `npm run land` out of the clause that names the writer.
 - A one-line definition of the two names belongs on a page a reader meets first, either `agent/START_FAST.md` or `agent/WHAT_AN_ASSISTANT_CAN_DO.md`.
 - "Drain" needs one clause wherever the deploy page first uses it.
 
-The first item overlaps the packet already staged at `AskKim/staging` `staging/dana-deploy-page-fixes-2026-12-19/MANIFEST.md`, which changes the guard job's step order and two other facts on the same page. If Bea agrees, the cron and trigger fix should join that packet so the page is corrected once.
+The cron item is now packet 2 of the three Bea asked for at 5:02pm: `AskKim/staging` `staging/dana-land-queue-cron-row-2026-12-19/MANIFEST.md` (`013b1a5`). The guard-job and other facts on that page landed earlier as `AskKim/staging` `staging/dana-deploy-page-fixes-2026-12-19/MANIFEST.md`, landed by Bo at `2c45978dc`.
+
+## Correction, 2026-12-19 5:15pm Central
+
+This note first said `land-queue.yml` has no `workflow_dispatch` trigger. That is wrong. Read at `AskKim/A3-5` main `a5fcd82a1`, and already at this note's own 3:30pm base `e27cce1a5`, `.github/workflows/land-queue.yml` has `push` on `queue-*`, `schedule: cron: "*/5 * * * *"`, and `workflow_dispatch:` on line 36. I did not check that line when I wrote the note; I read the `on:` block wrongly. The only wrong fact on `WORKFLOW_DEPLOYMENT.md:66` is the cron. The rest of this note, including the bot-name finding and the word "drain", is unaffected. Caught while writing the packet for it at 5:05pm.
 
 ## How to check it again
 
     cd AskKim/buffy && grep -nE -i "merge train|merge-train|land-queue|the train\b" *.md agent/*.md
+    grep -n -A6 "^on:" ../A3-5/.github/workflows/land-queue.yml
 
 It prints 34 lines today; `grep -o` on the same pattern counts 44 occurrences.
