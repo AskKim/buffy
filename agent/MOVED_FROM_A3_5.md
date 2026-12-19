@@ -624,4 +624,25 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/state/network-gain-loss-1-nx-2026-12-19.md` | `agent/archive/state/network-gain-loss-1-nx-2026-12-19.md` | Batch 17, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/network-gain-loss-1-s-t-2026-12-19.md` | `agent/archive/state/network-gain-loss-1-s-t-2026-12-19.md` | Batch 17, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 
+| `docs/agent/state/readiness-base-audit-2026-12-15.md` | `agent/archive/state/readiness-base-audit-2026-12-15.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/network-gain-loss-1-u-v-2026-12-19.md` | `agent/archive/state/network-gain-loss-1-u-v-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/network-gain-loss-1-wy-2026-12-19.md` | `agent/archive/state/network-gain-loss-1-wy-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/plan-reconcile-after-tag-tidy-2026-12-19.md` | `agent/archive/state/plan-reconcile-after-tag-tidy-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/plan-reconcile-network-windows-2026-12-19.md` | `agent/archive/state/plan-reconcile-network-windows-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/plan-reconcile-v4-barrel-2026-12-19.md` | `agent/archive/state/plan-reconcile-v4-barrel-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/pre-birth-date-doors-2026-12-19.md` | `agent/archive/state/pre-birth-date-doors-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/reading-cycle-built-2026-12-19.md` | `agent/archive/state/reading-cycle-built-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/reading-cycle-decision-row-2026-12-19.md` | `agent/archive/state/reading-cycle-decision-row-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/reading-cycle-walkthrough-2026-12-19.md` | `agent/archive/state/reading-cycle-walkthrough-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/recurring-job-offload-design-2026-12-19.md` | `agent/archive/state/recurring-job-offload-design-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/recurring-job-offload-monitor-2026-12-19.md` | `agent/archive/state/recurring-job-offload-monitor-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/red-main-animal-editor-tests-2026-12-19.md` | `agent/archive/state/red-main-animal-editor-tests-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/sample-parent-reminder-1-2026-12-19.md` | `agent/archive/state/sample-parent-reminder-1-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/simulate-errors-1-2026-12-19.md` | `agent/archive/state/simulate-errors-1-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/species-age-bounds-1-2026-12-19.md` | `agent/archive/state/species-age-bounds-1-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/tab-close-mid-write-2026-12-19.md` | `agent/archive/state/tab-close-mid-write-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/tab-close-windows-web-half-2026-12-19.md` | `agent/archive/state/tab-close-windows-web-half-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/windows-installer-empty-tauri-config-2026-12-19.md` | `agent/archive/state/windows-installer-empty-tauri-config-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/windows-installer-icon-1-2026-12-19.md` | `agent/archive/state/windows-installer-icon-1-2026-12-19.md` | Batch 18, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.
