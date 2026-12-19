@@ -120,6 +120,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 - `AskKim/A3-5` `docs/agent/rules/WORK_ORDER_PROTOCOL.md` — the work-order rules.
 - `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md` — plan claims and their lifetimes.
 - `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` — the job shapes a free chat takes.
+- `AskKim/buffy` `agent/SAFE_WORK.md` — small, low-impact jobs for a new teammate, before any order in the protected repo.
 
 **Day 2 morning — changes and landing**
 - `AskKim/A3-5` `docs/agent/rules/LANDING.md` — how a landing reaches `main`.
