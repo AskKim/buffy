@@ -82,6 +82,7 @@ These are one seat's habits or unbuilt ideas. Do not read them as team rules:
 | Backup branches kept | at most two, older ones pruned on push | push workflows; decision 2026-12-17 |
 | Unused screenshot grace | about 24 h (two nightly runs one whole UTC day apart) | `NIGHTLY_UPKEEP.md`; Kim 2026-12-16 18:19 |
 | Free-model daily cap reset | not a clock time; the error names the time until reset; on 2026-12-16 it reset about 08:45 Central | `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` |
+| A safe-work job is interrupted | it stays yours: pick the same `SAFE_WORK.md` shape back up on your next turn; only drop it when done or reassigned | Kim, 2026-12-19 |
 
 ## 5. Scheduled repo jobs (UTC, as written in `.github/workflows/`)
 

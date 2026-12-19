@@ -16,6 +16,7 @@ The reusable friend of `agent/IDLE_WORK_SHAPES.md` and `agent/TOKEN_FREE_WORK.md
 - Quote the file and line for every claim. "Seems stale" is not a finding; `docs/agent/rules/X.md:41 says Y, main line 12 says Z` is.
 - Numbers carry the date and the commit you measured on.
 - Leave a note in `AskKim/buffy` `agent/AGENT_CHURN.md` or the chat box only when you find something worth a follow-up. Otherwise the one file you wrote is the record.
+- A safe job stays yours until it is done. If Kim pulls you off it or another message interrupts you, pick the same shape back up on your next turn, without waiting to be reminded. Only drop it when it is done or when Kim reassigns you. Note the open shape in your scratch file so a reset cannot lose it.
 
 ## Out of bounds for a new teammate, always
 
