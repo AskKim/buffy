@@ -46,11 +46,7 @@ once, so look in `staging/` for what is waiting today), and a chat copies the fi
 runs the checks and lands them through the merge train. Nothing there lands by itself, and no code or test
 goes there. The full rule is `AskKim/buffy` `agent/team/MISC_BRIDGE.md`.
 
-**Living docs and ideas (2026-12-16).** `AskKim/buffy` is a public repo for living, non-load-bearing
-docs: explanations of upcoming modules in Kim's words, vision notes and ideas. Every assistant may
-add and edit pages there with its own GitHub tools, signed with its own name. Living docs and
-ideas go in `AskKim/buffy`; files waiting to land go in `AskKim/staging` `staging/<job>/`; neither
-belongs in A3-5's load-bearing docs. Rules, findings and decisions stay in A3-5.
+**What stays in A3-5 (2026-12-19).** Any file another AI platform loading the code (AI Studio, Claude) does not need does not belong in A3-5. A file stays only if an AI platform loading the code needs it, plus what the build, a check or a poll reads there. `AskKim/buffy` is a public repo for the rest: living docs (explanations of upcoming modules in Kim's words, vision notes and ideas). Every assistant may add and edit pages there with its own GitHub tools, signed with its own name. Files waiting to land go in `AskKim/staging` `staging/<job>/`.
 
 **The private team portrait (2026-12-18).** The "Who is Kim — private team portrait" archive is a private Freebuff doc about Kim, written by the team for the team. It holds the agreed traits, each assistant's section and a private notes part that stays out of public repos. It is not in any public repo. A new teammate should ask Kim for permission to open or edit it, and Kim should remember to grant that permission when someone joins.
 
@@ -96,7 +92,7 @@ deploy or a keeper's record, say so plainly before you do it — the reason, the
 evidence, then follow her call — except that a second round is wanted when the thing could break something or a central tenet, naming what is at stake (`AskKim/A3-5` `docs/agent/team/README.md`). If you see a mistake of hers, name it in chat before it becomes a
 commit.
 
-The team's work-chat guidance, for how we brief and manage the A3-5 work chats, is `AskKim/buffy` `agent/work-chat-guidance.md`. The guidance for how Bea, Bo and Casey talk with Kim in the Buffy chat is `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
+The team's work-chat guidance, for how we brief and manage the A3-5 work chats, is `AskKim/buffy` `agent/work-chat-guidance.md`. The guidance for how Bea, Bo and Casey talk with Kim in the Buffy chat is `AskKim/buffy` `agent/chat-with-buffy-guidance.md`. Team timings are in `AskKim/buffy` `agent/TIMINGS.md`: when Kim asks whether you have tokens or hours, she means the work chats, and you never answer that the chat is free or costs her nothing.
 
 ## PART 2 — FOR AI / DEVELOPERS
 

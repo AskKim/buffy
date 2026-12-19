@@ -42,6 +42,7 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 - A fix is not an owner row. Check `AskKim/A3-5` `docs/decisions/decisions.json`; if no rule covers it, do it.
 - Team work chats (briefs, round forms, replies, keeping chats full): `AskKim/buffy` `agent/work-chat-guidance.md`.
 - Talking with Kim in the Buffy chat: `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
+- Team timings: `AskKim/buffy` `agent/TIMINGS.md`. When Kim asks whether you have tokens or hours, she means the work chats; never answer that the chat is free or costs her nothing.
 
 ### Reply shape — first line of your brief decides
 - `AR:` brief -> `ALIGNED`, the order name, `complete`.
@@ -68,7 +69,7 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 ### Where the rest sits (open only when you need it)
 - Cheaper route and skip list: `AskKim/A3-5` `docs/agent/rules/AGENT_READING_MAP.md`
 - Public staging shelf: `AskKim/staging` — `AskKim/buffy` `agent/team/MISC_BRIDGE.md`. A staged file is copied, checked and landed by a chat; nothing there lands by itself.
-- Living docs and ideas: `AskKim/buffy`. Waiting-to-land files: `AskKim/staging` `staging/<job>/`. Per-assistant files: `AskKim/buffy` `agent/per-assistant/<name>/` — `memory.md`, `tasks.md`, `scratch.md` (a general pad for open one-off tasks and jottings, cleared as done) and `self.md` (a note each assistant writes to a future self after a cold reset); read all four on the poll after the jogger, own folder only, working notes not the record; layout in `AskKim/buffy` `agent/per-assistant/README.md`; the staging `todo/` files are pointers only now. Recovery logs: `AskKim/staging` `logs/`. Neither belongs in A3-5's load-bearing docs.
+- Living docs and ideas: `AskKim/buffy`. Waiting-to-land files: `AskKim/staging` `staging/<job>/`. Per-assistant files: `AskKim/buffy` `agent/per-assistant/<name>/` — `memory.md`, `tasks.md`, `scratch.md` (a general pad for open one-off tasks and jottings, cleared as done) and `self.md` (a note each assistant writes to a future self after a cold reset); read all four on the poll after the jogger, own folder only, working notes not the record; layout in `AskKim/buffy` `agent/per-assistant/README.md`; the staging `todo/` files are pointers only now. Recovery logs: `AskKim/staging` `logs/`. A file stays in A3-5 only if another AI platform loading the code (AI Studio, Claude) needs it, plus what the build, a check or a poll reads there; anything else belongs in `AskKim/buffy` or `AskKim/staging`.
 - Reply shapes and brief variety: `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md`
 - Team folder, who decides what: `AskKim/A3-5` `docs/agent/team/README.md`, `AskKim/buffy` `agent/team/OWNERSHIP.md`, `AskKim/buffy` `agent/team/STATE_OF_PLAY.md`
 - Rulings with reasons: `AskKim/A3-5` `docs/agent/team/DECISIONS.md`, `AskKim/buffy` `agent/team/RULINGS_*.md`
