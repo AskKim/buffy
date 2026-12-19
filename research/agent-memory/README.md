@@ -20,6 +20,8 @@ The goal: find anything extra we can use.
 
 - There is a lot of it on GitHub, and it comes from many angles.
 - Memory Castle (method of loci, a memory palace): a memory technique people used for studying for exams, now carried into AI agent memory.
+- The field grew fast in the last couple of months. Some of it will be outdated for newer models and some of it will still hold, so date each note and say which model era it was written for.
+- Soft content (voice, style, the social things) kept for the agent itself is thinner than user-memory work, so expect less of it. There may still be pieces to repurpose from any angle.
 
 ## Status
 
