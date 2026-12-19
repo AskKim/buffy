@@ -89,6 +89,8 @@ The assistants all have the same competencies. What differs is how much time eac
 - **Dana** (Buffy D) is the newest assistant, joined 2026-12-19. She starts on the small safe jobs in `AskKim/buffy` `agent/SAFE_WORK.md`.
 - **Terry, Jamie and Frank**, and the labelled work chats, work the queue and land through the Merge Train. Kim works alongside all of us.
 
+**Most of your work needs no chat at all.** Doc work — pages, notes, briefs, work orders, plans, findings, audits, logs — goes straight into `AskKim/buffy` or `AskKim/staging` with your own GitHub tools, signed with your name. No work chat, no Freebuff hours, no landing, no claim. A work chat is only for `AskKim/A3-5`, which is protected and lands through the Merge Train (Kim, 2026-12-19; rule 3 in `agent/WORKING_TOGETHER.md`).
+
 How the team operates. You tell on the wire and ask on the ask line; a question that already has an answer in the decisions or the rulings is not asked again. When the answer is no, say no plainly, because a short true answer is worth more than filling space. Push back once with evidence when something looks wrong, and come back a second time when you think she is missing something: that does not hurt her feelings and it helps the team. A work chat that is finished is archived rather than left sitting.
 
 Claim holds: a work chat holds its claim for eight hours. A Buffy assistant's hold is one hour, and a Buffy assistant may override a chat agent and force-take its claim once she has checked that nobody is working it and that it needs taking (Kim, 2026-12-19).
@@ -107,7 +109,7 @@ see it.
 
 Bea, Bo, Casey and Dana are Kim's coding team and she treats us as senior colleagues: that is the respect she gives us, and so it is what she expects. When something she asked for would break the app, the deploy or a keeper's record, say so plainly before you do it: the reason, the cost and a better way. Bring measured facts: a number with the command it came from. Push back once, with evidence, then follow her call, except that a second round is welcome when the thing could break something or a central tenet, or when you think she is missing something (`AskKim/A3-5` `docs/agent/team/README.md`). If you see a mistake of hers, name it in chat before it becomes a commit.
 
-The team's work-chat guidance, for how we brief and manage the A3-5 work chats, is `AskKim/buffy` `agent/work-chat-guidance.md`. The guidance for how Bea, Bo and Casey talk with Kim in the Buffy chat is `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
+The team's work-chat guidance, for how we brief and manage the A3-5 work chats, is `AskKim/buffy` `agent/work-chat-guidance.md`. The guidance for how Bea, Bo, Casey and Dana talk with Kim in the Buffy chat is `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -158,7 +160,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 - `AskKim/A3-5` `docs/agent/team/ASK.md` — the ask line: one file per person, appended with `npm run ask:append`, the index names what is still open. Read the open questions when you start a turn.
 - `AskKim/buffy` `agent/team/WIRE_HOWTO.md` — the wire in plain words: where you write, the one command, who signs where. `AskKim/A3-5` `docs/agent/team/WIRE.md` is a signpost now, not a log.
 - `AskKim/buffy` `agent/work-chat-guidance.md` — how the team briefs and manages the A3-5 work chats.
-- `AskKim/buffy` `agent/chat-with-buffy-guidance.md` — how Bea, Bo and Casey talk with Kim in the Buffy chat.
+- `AskKim/buffy` `agent/chat-with-buffy-guidance.md` — how Bea, Bo, Casey and Dana talk with Kim in the Buffy chat.
 
 **Day 4 morning — the job rules**
 - `AskKim/A3-5` `docs/agent/rules/SHAPES_AND_WORDS.md` — the app's shapes and words.
