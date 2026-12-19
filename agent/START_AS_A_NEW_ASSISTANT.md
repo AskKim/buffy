@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **Required first read:** Read [`agent/START_FAST.md`](./START_FAST.md) first (about five minutes), then this page when a rule is needed in detail.
 
-**Last-Edited Timestamp:** 2026-12-18
+**Last-Edited Timestamp:** 2026-12-19
 
 ## PART 1 — FOR HUMANS
 
@@ -41,8 +41,8 @@ Adding a file costs storage; deleting one can take a keeper's record away for go
 **The public staging shelf (2026-12-15).** `AskKim/staging` is a second public repo open to Kim and
 the chats. It is a staging shelf, not the record: an assistant can write a fully authored public
 file there (a findings page, a work order, an image) under `staging/<job>/`, with a
-`MANIFEST.md` naming each file's exact destination in A3-5 (one live job folder,
-`staging/resume-briefs-2026-12-16/`, holds only `RESUME.md` today), and a chat copies the files,
+`MANIFEST.md` naming each file's exact destination in A3-5 (the shelf holds many job folders at
+once, so look in `staging/` for what is waiting today), and a chat copies the files,
 runs the checks and lands them through the merge train. Nothing there lands by itself, and no code or test
 goes there. The full rule is `AskKim/buffy` `agent/team/MISC_BRIDGE.md`.
 
@@ -135,7 +135,7 @@ Before you touch memory, restore or anything that quotes a heap, read this block
 
 Then the app itself: `AskKim/A3-5` `ARCHITECTURE.md`, `AskKim/A3-5` `MODULES.md`, `AskKim/A3-5` `docs/ARCHITECTURE_GUIDE.md`, `AskKim/A3-5` `docs/agent/rules/HIDE_MODULE.md`, `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md`.
 
-A lessons log by the assistant in this seat is in the archive (`AskKim/A3-5` `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md`), one of two logs; it was updated on 2026-12-16 (lesson 8 was replaced, and lesson 11 was added on the files read at every poll). The page names Bea's log at `LESSONS_BEA_2026-12-13.md`, but that file is not in the repo tree. They are two halves of one log, merged later.
+A lessons log by the assistant in this seat is in the archive (`AskKim/A3-5` `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md`), one of two logs; it was updated on 2026-12-18 (lesson 8 now names the email-wake limits, lesson 10 was restored on 2026-12-17, and lesson 11 was added on 2026-12-16 on the files read at every poll). The page names Bea's log at `LESSONS_BEA_2026-12-13.md`, but that file is not in the repo tree. They are two halves of one log, merged later.
 
 Five things a new agent gets wrong, with the page that holds the detail:
 
