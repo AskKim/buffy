@@ -2,7 +2,7 @@
 
 What Kim asked for on 2026-12-18: sort the pages into two kinds, one that an assistant reads for content (warm read) and one that it only needs to be aware of, then split the warm reading into two blocks a day over a three or four day cycle. A new page slots into a block. From there the memory jogger and the new team starter get their update.
 
-Status: draft only, waiting for Kim's look. Nothing landed, no rule page exists yet. The block times come from the shared timings page once it lands (`AskKim/staging` `staging/agent-timings/TIMINGS.md`).
+Status: decided 2026-12-19 by Bo on Kim's word (see Decisions at the end). The building chat lands the rule page, jogger line, starter, timings row and check. The block times sit in the shared timings page (`AskKim/buffy` `agent/TIMINGS.md`).
 
 ## The two kinds of memory
 
@@ -13,7 +13,7 @@ Sizes are bytes on main `46672c14d`, for one rough guide to block weight. About 
 
 ## Warm-read blocks
 
-Four days, two blocks a day: one in the morning after the 07:00 start-page recheck, one in the afternoon after the 13:00 poll. Every warm page is read once per cycle.
+Four days, two blocks a day: one in the morning slot after the 07:00 start-page recheck, one in the afternoon slot after the 13:00 poll (Central). Every warm page is read once per cycle. Paths below name the A3-5 copy; pages moved to `AskKim/buffy` on 2026-12-18 are read there. The rule page lists the current path of every page.
 
 ### Day 1 morning — the core
 - `docs/agent/MEMORY_JOGGER.md` (7 KB)
@@ -39,13 +39,12 @@ Four days, two blocks a day: one in the morning after the 07:00 start-page reche
 - `docs/agent/team/RULINGS_2026-12-13.md` (9 KB)
 - `docs/agent/team/OWNERSHIP.md` (2 KB)
 - `docs/agent/team/STATE_OF_PLAY.md` (8 KB)
-- `docs/agent/rules/MEMORY_AND_JUDGEMENT.md` (4 KB)
 
 ### Day 3 morning — proof and measuring
 - `docs/agent/rules/MEASURING.md` (14 KB)
-- `docs/agent/rules/BROWSER_EVIDENCE.md` (25 KB)
 - `docs/agent/rules/DOC_CLAIMS.md` (6 KB)
 - `docs/agent/rules/DOC_INDEX_ROWS.md` (4 KB)
+- `docs/agent/rules/MEMORY_AND_JUDGEMENT.md` (4 KB)
 
 ### Day 3 afternoon — the team channels and bridges
 - `docs/agent/team/README.md` (8 KB)
@@ -77,7 +76,7 @@ Four days, two blocks a day: one in the morning after the 07:00 start-page reche
 
 These are rules, but each one is for a particular kind of job. They stay out of the cycle so it never becomes a pile of forced reading:
 
-`COVERAGE.md`, `SWEEP_RULED_OUT_AND_PHASES.md`, `ARCHITECTURE_PASS.md`, `FULL_SWEEP_RUNBOOK.md`, `OLD_DEVICE_AND_BROWSER_FLOOR.md`, `SILENT_CATCH_REASONS.md`, `PLATFORM_RULES_FINDINGS.md`, `FRIEND_TEST_KIT.md`, `REFACTOR_PLAN_WORKSPACE_STORE.md`, `ENGINE_REPO_SETUP.md`, `ENGINE_DIGEST.md`, `LIVE_HOSTING_AND_TOPOLOGY.md`, `IOS_STORAGE_ROUTING.md`, `PEDIGREE_FROM_BACKUP.md`, `PEDIGREE_EXPRESS_PLAN.md`, `AI_STUDIO_FAST_BOOT.md`, `ALPHA_3_RELEASE_READINESS.md`, `OFFLINE_DEEP_LINKS.md`, `FRIEND_READY_FLOOR.md` (kept on the closing-a-row step, as now), the work-order files in `docs/plans/`, and `docs/agent/state/REMAINING_WORK.md`.
+`COVERAGE.md`, `SWEEP_RULED_OUT_AND_PHASES.md`, `ARCHITECTURE_PASS.md`, `FULL_SWEEP_RUNBOOK.md`, `OLD_DEVICE_AND_BROWSER_FLOOR.md`, `BROWSER_EVIDENCE.md`, `SILENT_CATCH_REASONS.md`, `PLATFORM_RULES_FINDINGS.md`, `FRIEND_TEST_KIT.md`, `REFACTOR_PLAN_WORKSPACE_STORE.md`, `ENGINE_REPO_SETUP.md`, `ENGINE_DIGEST.md`, `LIVE_HOSTING_AND_TOPOLOGY.md`, `IOS_STORAGE_ROUTING.md`, `PEDIGREE_FROM_BACKUP.md`, `PEDIGREE_EXPRESS_PLAN.md`, `AI_STUDIO_FAST_BOOT.md`, `ALPHA_3_RELEASE_READINESS.md`, `OFFLINE_DEEP_LINKS.md`, `FRIEND_READY_FLOOR.md` (kept on the closing-a-row step, as now), the work-order files in `docs/plans/`, and `docs/agent/state/REMAINING_WORK.md`.
 
 ## Awareness check
 
@@ -103,8 +102,11 @@ State pages (369) and findings pages (204) stay awareness only. They are not in 
 4. The shared timings page names the two blocks in its reading-cycle row.
 5. Snapshots of page paths and sizes in the rule page are checked by one small script, so a moved or renamed page fails the check.
 
-## Open questions
+## Decisions (2026-12-19)
 
-- Day 2 afternoon and Day 3 morning are the heaviest (about 40 to 50 KB). If Kim wants a shorter day, `BROWSER_EVIDENCE.md` and `DECISIONS.md` can go on-demand and the cycle shrinks.
-- Do the teammates want the same cycle, or their own order? This draft gives everyone one cycle and the same order.
-- The exact block times come from the timings page, once it lands.
+Kim gave Bo the calls on 2026-12-19, in her words: "none of that really matters to me except the end goal. that's not really a decision that I need to make. you know better than I do how your memory works ... don't hesitate to make these calls, I've got your back." Bo decided:
+
+- **It goes ahead:** one shared cycle for the whole team, the same order for every seat. A fresh assistant starts at Day 1 morning.
+- **Block times:** two slots a day in Central time: the morning slot right after the 07:00 start-page recheck, and the afternoon slot right after the 13:00 poll. A slot is a queue position, never a calendar alarm: a chat deep in work takes the next slot, oldest unread group first, and evening work hours carry no reading block.
+- **Heavy blocks rebalanced:** `BROWSER_EVIDENCE.md` moves to the on-demand list, because it is read only for a screen-check task. `MEMORY_AND_JUDGEMENT.md` moves from Day 2 afternoon to Day 3 morning. Day 2 afternoon is then about 39 KB and Day 3 morning about 28 KB; nothing else moves.
+- **Paths:** sizes above are from the old main and are a rough guide only; the rule page names each page's current path and a check confirms every path exists.
