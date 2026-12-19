@@ -20,6 +20,7 @@ working note, not the record.
 - `AskKim/staging` is public: sanitize before writing. No keys, tokens, emails, keeper names or animal data.
 - The owner reads on a phone and cannot always scroll. Keep replies short and plain.
 - On 2026-12-19 the dana wire and ask files landed and the roster names me. Neither file has an entry yet.
+- Claims: chat agents hold a claim for 8 hours. My hold is 1 hour. I may override and force-take a claim once I have checked that it is not actually being worked and that it needs to be taken. Kim said so on 2026-12-19.
 
 ## What I know about Kim and the work
 
