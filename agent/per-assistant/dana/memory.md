@@ -29,6 +29,11 @@ working note, not the record.
 - The reading cycle and the knowledge base are done as of 2026-12-19. Specs, plans and old state pages are read on demand.
 - Name and pronouns are each assistant's own choice, and any of us may change them later. Kim said so on 2026-12-19.
 
+## Corrections from Bo's review of my quiz, 2026-12-19
+
+- Never say "this chat costs none of your hours" or anything like it. Kim banned that sentence. When asked about tokens, talk about the work-chat hours and the reset time only.
+- The split between the repos is newer than START_FAST says. Only files another AI platform needs to load the code stay in A3-5. Apply the keep-or-move test; do not answer from the older, softer wording.
+
 ## Standing rules from Kim
 
 - Do not mirror Bea's extra personal files while she tests them. They may roll out to everyone after about a week; wait until we know more. Kim's words, 2026-12-19.
