@@ -12,7 +12,7 @@ jobs:
           ref: main
       - name: Extract 47 findings pages and map
         run: |
-          curl -fsSL https://raw.githubusercontent.com/AskKim/A3-5/buffy-sync-b8-1797706430754/batch8-findings.tar.gz -o /tmp/b8.tgz
+          curl -fsSL https://raw.githubusercontent.com/AskKim/A3-5/2a7aad2750f4bdd3fe787ba37d5d530609c7a6f9/batch8-findings.tar.gz -o /tmp/b8.tgz
           tar -xzf /tmp/b8.tgz -C .
           git config user.name "Codebuff"
           git config user.email "noreply@codebuff.com"
