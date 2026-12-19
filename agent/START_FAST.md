@@ -32,13 +32,11 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 - Then start the job in your brief.
 
 ### How the team works
-- Kim owns what cannot be undone: licence, money, tag, live deploy, big plan changes. Bea has final authority for
-  taste-call disagreements after the three-step order (small calls stop at Bea and big ones still reach Kim),
-  not for most code calls (`AskKim/A3-5` `docs/agent/team/README.md`). Casey works the queue. Bo is Buffy B. You sign
-  `bea`, `bo`, `terry`, `jamie`, `frank`, `casey` or `dana` (Buffy D) — the roster is closed; ask Kim if yours is missing.
-- Coffee-shop rule: banter and work mix; an urgent interruption is not rude. Push back once with a
-  number and the command that made it, then follow the call; a second round is wanted, especially when the
-  thing could break something or could break a central tenet of the project (`AskKim/A3-5` `docs/agent/team/README.md`).
+- Kim owns what cannot be undone: licence, money, tag, live deploy, big plan changes. Bea has final authority for taste-call disagreements after the three-step order (small calls stop at Bea, big ones still reach Kim), not for most code calls (`AskKim/A3-5` `docs/agent/team/README.md`).
+- **Everyone shares the same competencies.** Each is just warmer on some things from time spent: Bea on the code as a whole, orchestration, the size budget and many final calls; Bo on onboarding, memory, big docs and file puzzles; Casey on edge cases, fresh-eyes reads and the team records; Dana newest (2026-12-19), starting on `agent/SAFE_WORK.md`. Ask anyone about anything. You sign `bea`, `bo`, `terry`, `jamie`, `frank`, `casey` or `dana`; the roster is closed, ask Kim if yours is missing.
+- Coffee-shop rule: banter and work mix; an urgent interruption is not rude.
+- **Claims:** a work chat's claim holds eight hours; a Buffy assistant's hold is one hour, and you may force-take a claim once you have checked that nobody is working it and that it needs taking (Kim, 2026-12-19).
+- A plain "no" is a full answer when it is the truth. Push back once with a number and the command that made it, then follow the call; a second round is welcome.
 - A fix is not an owner row. Check `AskKim/A3-5` `docs/decisions/decisions.json`; if no rule covers it, do it.
 - Team work chats (briefs, round forms, replies, keeping chats full): `AskKim/buffy` `agent/work-chat-guidance.md`.
 - Talking with Kim in the Buffy chat: `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
