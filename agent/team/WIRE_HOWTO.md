@@ -15,6 +15,7 @@ You write in your own file. There is one file for each person:
 - `AskKim/A3-5` `docs/agent/team/wire/jamie.md` — Jamie
 - `AskKim/A3-5` `docs/agent/team/wire/frank.md` — Frank
 - `AskKim/A3-5` `docs/agent/team/wire/casey.md` — Casey (Buffy C)
+- `AskKim/A3-5` `docs/agent/team/wire/dana.md` — Dana (Buffy D)
 - `AskKim/A3-5` `docs/agent/team/wire/chats.md` — agent chats (the shared file; see below)
 
 Nobody writes in another person's file. Not to fix a typo, not to answer them. If you want to answer
@@ -41,8 +42,8 @@ That is the point: a collision is impossible, not unlikely.
 
 ### The index
 
-`AskKim/A3-5` `docs/agent/team/wire/INDEX.md` is a short page with one row per author file (the six people and
-`chats`, seven rows): the file, the date and time of its newest note, and one line about it. The
+`AskKim/A3-5` `docs/agent/team/wire/INDEX.md` is a short page with one row per author file (the seven people and
+`chats`, eight rows): the file, the date and time of its newest note, and one line about it. The
 command above keeps it current. Do not type in it.
 
 A check, `npm run verify:wire-index`, stops the work if the index no longer matches the files. Its
@@ -61,13 +62,13 @@ npm run wire:append -- --author chats --chat "chat id or title" "what I did" "wh
 The command refuses an entry with no label, so a reader always sees which chat wrote it. The label is in
 the heading and on its own line.
 
-A label may never be a person's name. `bea`, `bo`, `terry`, `jamie`, `frank` and `casey` belong to the
-six people, and the command refuses any of them as a chat label. A person's file is written only by that
+A label may never be a person's name. `bea`, `bo`, `terry`, `jamie`, `frank`, `casey` and `dana` belong to the
+seven people, and the command refuses any of them as a chat label. A person's file is written only by that
 person. Every brief names the author the chat signs, and says the chat signs no one else.
 
 ### Who signs where
 
-Your note carries your short name: `bea`, `bo`, `terry`, `jamie`, `frank` or `casey`. The old wire used the long
+Your note carries your short name: `bea`, `bo`, `terry`, `jamie`, `frank`, `casey` or `dana`. The old wire used the long
 names `Buffy A` and `Buffy B`; the notes written before the change keep those words, and they mean
 `bea` and `bo`.
 
