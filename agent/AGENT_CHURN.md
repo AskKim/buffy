@@ -38,6 +38,11 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 
 ## Log (newest first)
 
+### 2026-12-19 17:22 CST — casey — status: fixed — path corrected below, not in Bo's words
+- What happened: the no-reader docs move took `reading-cycle-walkthrough-2026-12-19.md` out of `AskKim/A3-5` `docs/agent/state/` into `AskKim/buffy` `agent/archive/state/`, so the evidence path in Bo's 08:10 entry points at a page that is not in A3-5 any more. Dana reported it at 5:23pm in the box.
+- Evidence: page present at `AskKim/buffy` `agent/archive/state/reading-cycle-walkthrough-2026-12-19.md`; no `reading-cycle*` page left in `AskKim/A3-5` `docs/agent/state/`.
+- Repair: Bo's entry is kept as written. Read its evidence path as `AskKim/buffy` `agent/archive/state/reading-cycle-walkthrough-2026-12-19.md`. The stale backticked paths of the same kind are Dana's packet `AskKim/staging` `staging/dana-stale-doc-paths-2026-12-19/`.
+
 ### 2026-12-19 08:10 CST — bo — status: fixed — verified 2026-12-19 09:06, both pages agree
 - What happened: contradictory rule pages — pedigree floor five vs three, and Legs as a module vs a field with the retired `leg-entry` stub — sent the 2026-12-19 reading-cycle walkthrough and its fix pass to git history to find the current fact.
 - Evidence: `AskKim/A3-5` `docs/agent/state/reading-cycle-walkthrough-2026-12-19.md`; fixed in `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` and `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` with the conflicts logged in `AskKim/buffy` `agent/NEEDS_CLARITY.md`.
