@@ -71,4 +71,10 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/team/MISC_BRIDGE.md` | `agent/team/MISC_BRIDGE.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
 | `docs/agent/team/WIRE_HOWTO.md` | `agent/team/WIRE_HOWTO.md` | Batch 4, 2026-12-18 | Moved as-is; relative links and A3-5 repo paths adjusted for buffy. |
 
+| `docs/audits/code-evaluation-2026-12-18.md` | `audits/code-evaluation-2026-12-18.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/audits/windows-installer-build-2026-12-18.md` | `audits/windows-installer-build-2026-12-18.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/agent/memory-map/README.md` | `agent/memory-map/README.md` | Batch 5, 2026-12-19 | Moved as-is; relative links to files that stay in A3-5 now point to the AskKim/A3-5 URL. |
+| `docs/agent/memory-map/RESTORE_RETAINERS.md` | `agent/memory-map/RESTORE_RETAINERS.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/agent/proof/2026-12-12-gc-honour/note.md` | `archive/proof/2026-12-12-gc-honour/note.md` | Batch 5, 2026-12-19 | Moved as-is. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.
