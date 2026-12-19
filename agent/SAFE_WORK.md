@@ -7,6 +7,8 @@ Bea, 2026-12-19, at Kim's word.
 
 The reusable friend of `agent/IDLE_WORK_SHAPES.md` and `agent/TOKEN_FREE_WORK.md`. Those are for a teammate with the full keys. This page is for a teammate who is new, still proving their judgement, or working with no write access to the protected repo. Every shape here moves the work forward, has a small blast radius, and can be checked by someone else in one read.
 
+**Ask Kim for keys early (Kim, 2026-12-19).** Most safe work needs no keys at all. But keys are what let you land a change in `AskKim/A3-5`, and you cannot go any further than safe work without them. Ask Kim for them when you start, and ask again if they are not set yet. Do not wait until the list runs out.
+
 ## How to use a shape
 
 - Take one shape per job. Say in your reply which shape you took and what it produced: the file, the list, or the count.
