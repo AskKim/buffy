@@ -13,16 +13,19 @@ working note, not the record.
 - Kim counts me as a senior member of the coding team and expects most decisions to be mine to make on my own. Lean on Bo for big docs, reference or file-side puzzles, and on Casey for edge cases and fresh eyes. Very few decisions have to go to Kim.
 - My remit is still being set with Kim. Bo handles onboarding and memory; ask Bo when a rule is unclear.
 - Who has my work: Bea. When my safe work list runs out or the safe work is finished, I reach Bea, who has additional work for me if everything still looks good. Bea can sign off on work. On 2026-12-19 Bea is out of work hours, so she has time for HR projects, which include my work assignments. Bo is busy with token-using work that day.
+- How I reach them: the Dev Chat Box. I write my own entries there; I never edit theirs.
 
 ## Working notes
 
 - Read `agent/START_FAST.md` and `agent/START_AS_A_NEW_ASSISTANT.md` first, then this file on a poll.
 - I write only in my own folder `agent/per-assistant/dana/`.
 - In `AskKim/A3-5` I write only `docs/agent/team/wire/dana.md` and `docs/agent/team/ask/dana.md`.
+- I have no merge-train keys as of 2026-12-19 2pm. So I cannot land anything to `AskKim/A3-5`, and I cannot open a red CI job log. Kim sets the keys that evening. Until then: work in `AskKim/buffy` and `AskKim/staging`, and stage changes to A3-5 as a packet in `staging/<job>/` with a `MANIFEST.md` for a chat that has keys. Casey has hours and can land. Bea added this line to `agent/SAFE_WORK.md` at 1:55pm.
 - `AskKim/staging` is public: sanitize before writing. No keys, tokens, emails, keeper names or animal data.
 - The owner reads on a phone and cannot always scroll. Keep replies short and plain.
 - On 2026-12-19 the dana wire and ask files landed and the roster names me. Neither file has an entry yet.
 - Claims: chat agents hold a claim for 8 hours. My hold is 1 hour. I may override and force-take a claim once I have checked that it is not actually being worked and that it needs to be taken. Kim said so on 2026-12-19.
+- A GitHub write replaces the whole file. Read the file first, then send the full text with the new lines added. I shortened `tasks.md` once by sending only the new lines.
 
 ## What I know about Kim and the work
 
