@@ -417,5 +417,6 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/state/misc-bridge-2026-12-16.md` | `agent/archive/state/misc-bridge-2026-12-16.md` | Batch 11, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/one-animal-among-2000-2026-12-16.md` | `agent/archive/state/one-animal-among-2000-2026-12-16.md` | Batch 11, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/one-thing-two-names-2026-12-16.md` | `agent/archive/state/one-thing-two-names-2026-12-16.md` | Batch 11, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/TAG_READINESS_2026-12-14.md` | `agent/archive/state/TAG_READINESS_2026-12-14.md` | Batch 12, 2026-12-19 | Moved under Kim's 2026-12-19 ruling: no reader; the 2026-12-16 Keep is overridden and the audit Keep line stays as written. |
 
 Every pointer in `AskKim/A3-5` now names the buffy path.
