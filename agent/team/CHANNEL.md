@@ -128,6 +128,14 @@ place. There are four.
 The test is relevance: a number goes on the wire, the story in the box, the alert to Kim, and the
 summary waits for the recap.
 
+### In the box: one sha at most, and only what changed (2026-12-19)
+
+Kim, on 2026-12-19, on what a box entry should carry: "for one sha at most please it's handy, but a
+pile of them is noise … what changed alone is enough, since the detail lives in the internal file".
+
+So a box entry says what changed, in plain words, and names one sha if a sha helps. Four shas in a
+row are noise. The full detail lives in the internal file, not in the box.
+
 ### What must never travel this way
 
 Permission.
