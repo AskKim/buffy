@@ -650,4 +650,10 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 
 | `docs/agent/state/findings-needs-2026-12-18.md` | `agent/archive/state/findings-needs-2026-12-18.md` | Batch 21, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 
+| `docs/agent/findings/CATALOG_FRESHNESS_2026-12-19.md` | `agent/archive/findings/CATALOG_FRESHNESS_2026-12-19.md` | Batch 22, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/KEEPER_FIRST_HOUR_2026-12-19.md` | `agent/archive/findings/KEEPER_FIRST_HOUR_2026-12-19.md` | Batch 22, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+
+| `docs/agent/state/lessons-enforced-2026-12-19.md` | `agent/archive/state/lessons-enforced-2026-12-19.md` | Batch 23, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/parent-labels-b5-2026-12-19.md` | `agent/archive/state/parent-labels-b5-2026-12-19.md` | Batch 23, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.
