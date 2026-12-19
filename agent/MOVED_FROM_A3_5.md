@@ -648,4 +648,6 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/state/refuse-old-and-foreign-backups-2026-12-19.md` | `agent/archive/state/refuse-old-and-foreign-backups-2026-12-19.md` | Batch 19, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/restore-drop-list-long-1-2026-12-19.md` | `agent/archive/state/restore-drop-list-long-1-2026-12-19.md` | Batch 19, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 
+| `docs/agent/state/findings-needs-2026-12-18.md` | `agent/archive/state/findings-needs-2026-12-18.md` | Batch 21, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.
