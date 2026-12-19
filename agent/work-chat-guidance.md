@@ -11,6 +11,13 @@ For Bo, Bea and Casey. How we brief and manage the A3-5 work chats. Short on pur
 
 Most work orders are not true priority unless Kim says we are in a sprint towards a tag or a feature. Some are biased in because they sit before a tag. This ladder changes only when Kim says my own work is super urgent or names a sprint. When unsure, ask Kim.
 
+## Before you start a chat: can you do it yourself?
+
+- A work chat spends hours and takes a slot. Ask first whether Buffy can finish the job in this turn with its own hands.
+- Do it directly, with no chat, using the GitHub tools: any edit to `AskKim/buffy` or `AskKim/staging`, one page or several, a typo, a one-line rule change, a per-assistant note, a copy between those two repos. Those repos take plain commits. `agent/TOKEN_FREE_WORK.md` says the same from the other side.
+- Start a chat for what A3-5 needs: code, tests, checks, gates, a landing through the Merge Train, or a job too big for one turn or that needs proof in the running app.
+- If you catch yourself about to send a one-file edit of buffy or staging to a work chat, stop and make it yourself.
+
 ## A quiet teammate
 
 - When a teammate has gone quiet and does not answer within normal time ranges, that is extreme priority. Ping them, and use email wake if it helps (see `agent/email-wake-shortcut.md`).
