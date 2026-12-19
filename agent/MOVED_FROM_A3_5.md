@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Moved from AskKim/A3-5
 
-**Last-Edited Timestamp:** 2026-12-18
+**Last-Edited Timestamp:** 2026-12-19
 
 Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER.md` rule 8. The old paths are in `AskKim/A3-5`; the new paths are in this repo.
 
@@ -117,5 +117,7 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/specs/V4_CONCEPT_06_PUBLIC_FRONT_DOORS.md` | `specs/V4_CONCEPT_06_PUBLIC_FRONT_DOORS.md` | Batch 5, 2026-12-19 | Moved as-is. |
 | `docs/specs/V4_CONCEPT_07_AGENT_ENTRY_POINT.md` | `specs/V4_CONCEPT_07_AGENT_ENTRY_POINT.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
 | `docs/specs/V4_CONCEPT_08_ISOLATED_PAGES_SITES.md` | `specs/V4_CONCEPT_08_ISOLATED_PAGES_SITES.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/agent/findings/KEEPER_WALK_CALENDAR_AND_IMPORT_2026-12-14.md` | `agent/archive/findings/KEEPER_WALK_CALENDAR_AND_IMPORT_2026-12-14.md` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/KEEPER_WALK_IMPORT_EXPORT_FLOWS_2026-12-14.md` | `furry` | Batch 6, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 
 Every pointer in `AskKim/A3-5` now names the buffy path.

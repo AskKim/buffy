@@ -36,6 +36,8 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 - `audits/` — old walk and audit reports moved from `AskKim/A3-5` `docs/agent/` on 2026-12-17 (batch 2), and `audits/legacy/code-spaghetti-audit.md` — see `agent/MOVED_FROM_A3_5.md`.
 - `archive/` — archived reports and old proof moved from `AskKim/A3-5` `docs/archive/` on 2026-12-17 (batch 3); `archive/README.md` is the map — see `agent/MOVED_FROM_A3_5.md`.
 
+- `agent/archive/` — old state and findings history moved from `AskKim/A3-5` `docs/agent/`, oldest first; the old-to-new map is in `agent/MOVED_FROM_A3_5.md`.
+
 ## Sanitize before you write
 
 This repo is public. No keys, no tokens, no passwords, no email addresses (the GitHub noreply address is the only one allowed), no private keeper data. Strip or paraphrase before you commit. When unsure, leave it out.
