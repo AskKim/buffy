@@ -121,4 +121,4 @@ A defect slips through when the test checks one thing at a time: offline, or upd
 
 Shapes do not expire. The examples do. When a row's page moves or lands, update the example or drop the row and keep the shape. When a job reveals the next one, add it here the same day.
 
-Every defect a person finds becomes a standing case in the network case table the same day, on `AskKim/A3-5` `docs/agent/findings/NETWORK_GAIN_LOSS_2026-12-17.md` or the page that replaces it. A defect that lives only in a report is not covered.
+Every defect a person finds becomes a standing case the same day in `AskKim/buffy` `agent/archive/findings/` (the four `NETWORK_GAIN_LOSS_1_*` pages dated 2026-12-18). A defect that lives only in a report is not covered.

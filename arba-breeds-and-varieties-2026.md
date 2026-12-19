@@ -13,9 +13,9 @@ Source: ARBA *Standard of Perfection* 2026–2030 (53 rabbit breeds, 13 cavy bre
 <https://arba.net/product/standard-of-perfection> ·
 <https://arba.net/wp-content/uploads/2026/02/BreedIDGuideUpdated-January2026.pdf>
 
-Owner-approved on 2026-12-11 for the breed/variety suggestion lists. Fed to
-`docs/plans/workorder-herd-hygiene-and-breeds.yaml` row 6. Keep the fields free-text: a breed or
-variety that is not listed here must still save.
+Owner-approved on 2026-12-11 for the breed/variety suggestion lists. Fed to a row of the
+herd-hygiene and breeds work order, which has left the repo; this page stays the reference for the
+list. Keep the fields free-text: a breed or variety that is not listed here must still save.
 
 Rules that come with this data:
 

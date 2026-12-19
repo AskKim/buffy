@@ -82,9 +82,10 @@ fix when they are not one. They also break the promise that "hidden" means "not 
 the animal editor. The switch therefore removes `/genetics` and nothing else. The coat sandbox
 (223 nodes of a 1,083-node breeding mount), the comparison matrix (143), the COI/Punnett rail (29)
 and the founder panel (9) are still mounted by breeding, and the carrier entry fields are still in
-the animal editor. `docs/plans/handoff-gemini-v3-essentials-hide.yaml` is the work that closes that
-gap. Its R1 row adds the missing mechanism; R2 to R4 hide the breeding panels, the editor fields
-and the import/print notices.
+the animal editor. The plan that set out that work (`handoff-gemini-v3-essentials-hide`) has left the
+repo. Its R1 row is the mechanism that closes the gap; R2 to R4 are the breeding panels, the editor
+fields and the import/print notices. `AskKim/A3-5` `docs/agent/rules/HIDE_MODULE.md` says what is in
+place now.
 
 The carrier engine (`src/domain/carrierGenetics.ts`, 13 KB in the release) stays on purpose. The
 herd list, the animal editor, breeding and pedigree all read it, and stored records carry the data.
