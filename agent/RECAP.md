@@ -47,10 +47,11 @@ learned about the site, the tests a keeper can ask for (`Tests You Can Ask For`)
 `Timer and watcher check`, where the run stopped, the files where I was cold (`Where I was cold`),
 and the one next action per platform (`Platform Quick Actions`, section 10).
 
-**Agent churn and needs clarity:** the recap's Agent churn items and its "What to clarify, or guide
-better" items are also written to two shared ledgers in `AskKim/buffy`: `agent/AGENT_CHURN.md` and
-`agent/NEEDS_CLARITY.md`. All three assistants append there with their own name; Casey keeps the
-files up to date and works the repairs. The recap names the items and points there.
+**Agent churn and needs clarity:** the Agent churn items and the "What to clarify, or guide
+better" items go in the two shared ledgers in `AskKim/buffy`: `agent/AGENT_CHURN.md` and
+`agent/NEEDS_CLARITY.md`. They are not sections of the Recap; the Recap names the items and points
+there. All three assistants append to the ledgers with their own name; Casey keeps the files up to
+date and works the repairs.
 
 **Saving and rotation:** the Recap is saved as its own document before it is sent to Kim — today as a
 doc artifact titled `Dev — Recap (YYYY-MM-DD)`. The newest Recap and the one before it are kept,

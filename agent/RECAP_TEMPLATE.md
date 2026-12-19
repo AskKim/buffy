@@ -15,7 +15,7 @@ Keep this template, the newest Recap and the one before it. When a third is writ
 
 The ten sections below are the whole shape. Do not add an eleventh.
 
-**Agent churn and needs clarity go in their own files.** Two things do not go in a Recap. Agent churn is a chat that stalled, failed, went quiet, hit a limit or wasted a turn. Needs clarity is a rule that is unclear, missing or in conflict, or guidance that did not fire. Each one now has a shared file in `AskKim/buffy`: `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`. At recap time, write each item into its file, not into the Recap. All three assistants add entries with their own name, and Casey works the repairs.
+**Agent churn and needs clarity go in the two shared ledgers.** Agent churn is a chat that stalled, failed, went quiet, hit a limit or wasted a turn. Needs clarity is a rule that is unclear, missing or in conflict, or guidance that did not fire. Both go in the two shared ledgers in `AskKim/buffy`: `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`. At recap time, write each item into its ledger, not as a section of the Recap; the Recap names the items and points there. All three assistants add entries with their own name, and Casey works the repairs.
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -23,7 +23,7 @@ Copy the block below into a new page, fill it in, and keep the ten sections in t
 
 Scope: report only the work you landed and the work from the chat you oversee. Other assistants report their own landings, so the same work is not written three times.
 
-Agent churn and needs clarity are written to their own files, not into the Recap: `AskKim/buffy` `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`. At recap time, put those items there in the entry shape the file gives. Do not add them as sections here.
+Agent churn and needs clarity are written to the two shared ledgers, not as sections of the Recap: `AskKim/buffy` `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`. At recap time, put those items there in the entry shape the file gives; the Recap names them and points there. Do not add them as sections here.
 
 ### The title line
 
@@ -86,7 +86,7 @@ it resets.
 
 Proof the timer system is alive. Each assistant, at recap time, checks its own wake card: the wire
 mark (main tip and time last seen), the next step, and the proof line. The channel page
-(`docs/agent/team/CHANNEL.md`) names three wake ways: a scheduled wake every 20 minutes, an event
+(`AskKim/buffy` `agent/team/CHANNEL.md`) names three wake ways: a scheduled wake every 20 minutes, an event
 watcher, and a background command. Timer state, next fire and last-fired times are platform-only and
 are not recorded in the tree. If a known timer is off, missing, or overdue, say so plainly at the top
 of this section. Do not read or write another assistant's wake card or timers; each assistant checks

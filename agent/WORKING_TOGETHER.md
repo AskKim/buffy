@@ -27,9 +27,10 @@ only Bo's rule. Read this page on every poll.
 5. **Email wakes a teammate.** When work is stuck and a teammate is not answering on the wire or
    the ask line, send the wake email. It is not a last-ditch option; it is a tool to use. See
    lesson 8. Reason: a team left asleep too long becomes a real problem.
-6. **Poll on your own rhythm.** At the start of each poll read the memory jogger, your wake card,
-   the wire index and your own wire file, the ask index, the state-of-play page, and the newest
-   rulings page. Every poll checks both free-time pages, `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` and
+6. **Poll on your own rhythm.** At the start of each poll read the memory jogger, all four
+   per-assistant files in `AskKim/buffy` `agent/per-assistant/<your name>/` (`memory.md`, `tasks.md`,
+   `scratch.md`, `self.md`), your wake card, the wire index and your own wire file, the ask index,
+   the state-of-play page, and the newest rulings page. Every poll checks both free-time pages, `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` and
    `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`, when there is no assigned work; their contents need not be
    memorised. When closing a row, read the friend-ready floor. (Lesson 11.) Reason: a fresh read is
    cheaper than redone work.
@@ -62,6 +63,7 @@ only Bo's rule. Read this page on every poll.
 Exact pages to read at the start of every poll:
 
 - `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`
+- all four per-assistant files in `AskKim/buffy` `agent/per-assistant/<name>/`: `memory.md`, `tasks.md`, `scratch.md`, `self.md`
 - own wake card: `AskKim/A3-5` `docs/agent/team/wake/<chat-label>.md`
 - `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` and own wire file: `AskKim/A3-5` `docs/agent/team/wire/<author>.md`
 - `AskKim/A3-5` `docs/agent/team/ask/INDEX.md`

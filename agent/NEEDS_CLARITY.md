@@ -41,6 +41,18 @@ entry's status line.
 
 ## Log (newest first)
 
+### 2026-12-19 08:10 CST — bo — status: fixed — reading-cycle fix pass
+- Unclear: the pedigree drawing floor was five in `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` and three in `AskKim/A3-5` `docs/agent/team/DECISIONS.md`; git history shows `9e413f393` set five on 2026-12-13 and `29fc6d91c` set three on 2026-12-15.
+- Where: `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` § Pedigree drawing depth; `AskKim/A3-5` `docs/agent/team/DECISIONS.md` 2026-12-13.
+- Proposed fix: RULINGS now states the current fact from git history: three is the screen floor for every device since `29fc6d91c`; four is the document floor; five was the floor from `9e413f393` until `29fc6d91c`.
+- Repair: fixed in this fix pass; Casey keeps the two pages aligned.
+
+### 2026-12-19 08:10 CST — bo — status: fixed — reading-cycle fix pass
+- Unclear: RULINGS said Legs gets its own module and `leg-entry` owns the Herd button, while `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` said Legs is not a module of its own.
+- Where: `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` § Tasks, Shows, Legs; `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` § The four cases.
+- Proposed fix: git history shows `e-legs` owns the E-Legs screen, its route and the Herd E-Legs button, and `leg-entry` was retired in `56b6e153e` (2026-12-15); the legs data stays a field on the animal. Both pages now say that.
+- Repair: fixed in this fix pass; Casey keeps the pages aligned.
+
 ### 2026-12-19 00:20 CST — bo — status: open
 - Unclear: state pages must name their full scope and must not cite a file that is already retired. Fresh-eyes reads kept finding two or three wrong claims in every state page.
 - Where: `AskKim/A3-5` `docs/agent/state/*.md` and the fresh-eyes read briefs.

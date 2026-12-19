@@ -31,7 +31,7 @@ Most work orders are not true priority unless Kim says we are in a sprint toward
 
 - `AR:` assistant-to-assistant work order. `WO:` docs or small saved job. No prefix: full block, except a pure Q&A.
 - Q&A needs no prefix. Any round that codes nothing and saves nothing is a Q&A: the chat answers directly and drops the whole status block (`ALIGNED`, clock line, `PLANS:`, `EXISTING INCOMPLETE:`, `STATUS:`), as `AGENTS.md` §7 says. It still reads the rules the question needs; if it turns out to need a save, the chat stops and says so.
-- Rule page: `docs/agent/rules/ASSISTANT_ROUND.md` in A3-5; its Q&A line is being repaired to match.
+- Rule page: `docs/agent/rules/ASSISTANT_ROUND.md` in A3-5; its Q&A line matches this one.
 
 ## Replies
 

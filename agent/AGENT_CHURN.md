@@ -38,6 +38,11 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 
 ## Log (newest first)
 
+### 2026-12-19 08:10 CST — bo — status: open
+- What happened: contradictory rule pages — pedigree floor five vs three, and Legs as a module vs a field with the retired `leg-entry` stub — sent the 2026-12-19 reading-cycle walkthrough and its fix pass to git history to find the current fact.
+- Evidence: `AskKim/A3-5` `docs/agent/state/reading-cycle-walkthrough-2026-12-19.md`; fixed in `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` and `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` with the conflicts logged in `AskKim/buffy` `agent/NEEDS_CLARITY.md`.
+- Repair: rule pages updated to the current fact from git history; Casey keeps them aligned.
+
 ### 2026-12-19 00:20 CST — bo — status: open
 - What happened: the daily free-model limit hit at about 17:11 on 2026-12-18. Every chat stopped and no agent chat worked from then until the reset.
 - Evidence: recap 2026-12-18, "What broke, and what is still broken"; chats that failed on the limit that evening.

@@ -24,7 +24,7 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 
 ### Start each session (in this order)
 - `npm run rules:load` once per session. Fallback: `npx tsx scripts/agent-rules.ts --load`.
-- Read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, then your wake card in `AskKim/A3-5` `docs/agent/team/wake/` (three lines: wire
+- Read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, then all four per-assistant files in your own `AskKim/buffy` `agent/per-assistant/<name>/` folder — `memory.md`, `tasks.md`, `scratch.md`, `self.md` — then your wake card in `AskKim/A3-5` `docs/agent/team/wake/` (three lines: wire
   mark, next step, proof line).
 - A person at a terminal runs `npm run start:here` to print the state of the checkout
   (`AskKim/A3-5` `docs/agent/rules/START_HERE.md`); an assistant reads [`agent/START_AS_A_NEW_ASSISTANT.md`](./START_AS_A_NEW_ASSISTANT.md)
@@ -70,8 +70,8 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 - Public staging shelf: `AskKim/staging` — `AskKim/buffy` `agent/team/MISC_BRIDGE.md`. A staged file is copied, checked and landed by a chat; nothing there lands by itself.
 - Living docs and ideas: `AskKim/buffy`. Waiting-to-land files: `AskKim/staging` `staging/<job>/`. Per-assistant files: `AskKim/buffy` `agent/per-assistant/<name>/` — `memory.md`, `tasks.md`, `scratch.md` (a general pad for open one-off tasks and jottings, cleared as done) and `self.md` (a note each assistant writes to a future self after a cold reset); read all four on the poll after the jogger, own folder only, working notes not the record; layout in `AskKim/buffy` `agent/per-assistant/README.md`; the staging `todo/` files are pointers only now. Recovery logs: `AskKim/staging` `logs/`. Neither belongs in A3-5's load-bearing docs.
 - Reply shapes and brief variety: `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md`
-- Team folder, who decides what: `AskKim/A3-5` `docs/agent/team/README.md`, `OWNERSHIP.md`, `STATE_OF_PLAY.md`
-- Rulings with reasons: `AskKim/A3-5` `docs/agent/team/DECISIONS.md`, `AskKim/A3-5` `docs/agent/team/RULINGS_*.md`
+- Team folder, who decides what: `AskKim/A3-5` `docs/agent/team/README.md`, `AskKim/buffy` `agent/team/OWNERSHIP.md`, `AskKim/buffy` `agent/team/STATE_OF_PLAY.md`
+- Rulings with reasons: `AskKim/A3-5` `docs/agent/team/DECISIONS.md`, `AskKim/buffy` `agent/team/RULINGS_*.md`
 - Wire and ask how-to: `AskKim/buffy` `agent/team/WIRE_HOWTO.md`, `AskKim/buffy` `agent/team/CHANNEL.md`
 - App shape: `AskKim/A3-5` `ARCHITECTURE.md` and `AskKim/A3-5` `docs/ARCHITECTURE_GUIDE.md`. `AskKim/A3-5` `MODULES.md` is a generated file list —
   read its summary only and query the rest.
