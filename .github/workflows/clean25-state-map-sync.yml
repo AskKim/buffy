@@ -1,0 +1,77 @@
+name: Clean25 state map sync (temporary)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Update MOVED map duplicate rows
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          names = {
+            "unexplained-controls-2026-12-15.md",
+            "unreachable-u5-2026-12-15.md",
+            "update-check-stale-2026-12-15.md",
+            "wake-card-2026-12-15.md",
+            "welcome-back-2026-12-15.md",
+            "browser-engines-firefox-webkit-2026-12-16.md",
+            "csv-review-one-button-live-2026-12-16.md",
+            "fix-reports-roster-active-only-2026-12-16.md",
+            "herd-add-above-list-2026-12-16.md",
+            "import-file-name-live-2026-12-16.md",
+            "job-10-delete-restore-counts-2026-12-16.md",
+            "job-12-counts-after-stress-2026-12-16.md",
+            "job-8-network-and-full-storage-2026-12-16.md",
+            "messy-1-4-6-fresh-eyes-2026-12-16.md",
+            "messy-1-6-followup-2026-12-16.md",
+            "messy-2-3-fresh-eyes-2026-12-16.md",
+            "messy-2-3-live-preview-2026-12-16.md",
+            "messy-5-fresh-eyes-2026-12-16.md",
+            "messy-5-live-preview-2026-12-16.md",
+            "messy-5-sex-warning-2026-12-16.md",
+            "messy-fix-check-2026-12-16.md",
+            "messy-fixes-live-preview-2026-12-16.md",
+            "one-animal-among-2000-2026-12-16.md",
+            "one-thing-two-names-2026-12-16.md",
+          }
+          p = Path("agent/MOVED_FROM_A3_5.md")
+          lines = p.read_text().splitlines()
+          before = sum(1 for l in lines if re.match(r"^\|\s*`", l))
+          updated = 0
+          out = []
+          for line in lines:
+              m = re.match(r"^\|\s*`([^`]+)`", line)
+              if m and m.group(1).startswith("docs/agent/state/"):
+                  name = m.group(1).split("/")[-1]
+                  if name in names:
+                      new = line.replace("Moved as-is; relative links adjusted for buffy. |", "duplicate, already in buffy; buffy commit 2111e6d. |")
+                      if new == line:
+                          raise SystemExit("row note shape changed: " + line[:160])
+                      out.append(new)
+                      updated += 1
+                      continue
+              out.append(line)
+          after = sum(1 for l in out if re.match(r"^\|\s*`", l))
+          if updated != 24:
+              raise SystemExit(f"expected 24 rows updated, got {updated}")
+          if before != after:
+              raise SystemExit(f"row count changed {before}->{after}")
+          p.write_text("\n".join(out) + "\n")
+          print(f"rows before={before} after={after} updated={updated}")
+          PY
+          git config user.name "Codebuff"
+          git config user.email "noreply@codebuff.com"
+          git rm -q .github/workflows/clean25-state-map-sync.yml
+          git add agent/MOVED_FROM_A3_5.md
+          if git diff --cached --quiet; then echo nothing to commit; exit 0; fi
+          git commit -m "docs: mark 24 state duplicate rows in MOVED map"
+          git pull --rebase origin main
+          git push origin HEAD:main
