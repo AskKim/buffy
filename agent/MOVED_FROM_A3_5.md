@@ -593,6 +593,7 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/state/ONE_OWNER_STORE.md` | `agent/archive/state/ONE_OWNER_STORE.md` | Batch 16, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/one-record-among-thousands-2026-12-18.md` | `agent/archive/state/one-record-among-thousands-2026-12-18.md` | Batch 16, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/one-record-end-to-end-2026-12-18.md` | `agent/archive/state/one-record-end-to-end-2026-12-18.md` | Batch 16, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/state/one-thing-two-names-2026-12-18.md` | `agent/archive/state/one-thing-two-names-2026-12-18.md` | Batch 16, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/red-main-release-readiness-2026-12-18.md` | `agent/archive/state/red-main-release-readiness-2026-12-18.md` | Batch 16, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/red-main-unit-suite-2026-12-18.md` | `agent/archive/state/red-main-unit-suite-2026-12-18.md` | Batch 16, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/s7c-cloud-app-folder-sync-refusals-2026-12-18.md` | `agent/archive/state/s7c-cloud-app-folder-sync-refusals-2026-12-18.md` | Batch 16, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
