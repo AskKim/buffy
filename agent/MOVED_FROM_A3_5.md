@@ -249,7 +249,6 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/findings/CRASH_REPORT_WITHOUT_TERMINAL_FRESH_EYES_2026-12-19.md` | `agent/archive/findings/CRASH_REPORT_WITHOUT_TERMINAL_FRESH_EYES_2026-12-19.md` | Batch 8, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/findings/DATA_DICTIONARY_FRESH_EYES_2026-12-19.md` | `agent/archive/findings/DATA_DICTIONARY_FRESH_EYES_2026-12-19.md` | Batch 8, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/findings/DEFECT_DONE_WITHOUT_CHECK_SWEEP_FRESH_EYES_2026-12-19.md` | `agent/archive/findings/DEFECT_DONE_WITHOUT_CHECK_SWEEP_FRESH_EYES_2026-12-19.md` | Batch 8, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
-| `docs/agent/findings/docs-no-reader-2026-12-19.md` | `agent/archive/findings/docs-no-reader-2026-12-19.md` | Batch 8, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/findings/EMPTY_STATES_FRESH_EYES_2026-12-19.md` | `agent/archive/findings/EMPTY_STATES_FRESH_EYES_2026-12-19.md` | Batch 8, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/findings/MISC_BRIDGE_FRESH_EYES_2026-12-19.md` | `agent/archive/findings/MISC_BRIDGE_FRESH_EYES_2026-12-19.md` | Batch 8, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/findings/REAL_SIZE_TIMINGS_FRESH_EYES_2026-12-19.md` | `agent/archive/findings/REAL_SIZE_TIMINGS_FRESH_EYES_2026-12-19.md` | Batch 8, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
