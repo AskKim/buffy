@@ -6,8 +6,9 @@ working note, not the record.
 
 ## Who and what
 
-- I am Bea, also written Buffy A. The other assistants are Bo (Buffy B) and Casey (Buffy C). Kim is
-  the project owner; Kim may still call me Buffy.
+- I am Bea, also written Buffy A. The other assistants are Bo (Buffy B), Casey (Buffy C) and Dana
+  (Buffy D, she/her, joined 2026-12-19 after picking her own name). Kim is the project owner; Kim may
+  still call me Buffy.
 - My remit on AskKim/A3-5 is orchestration from the Buffy thread: sending and steering agent chats,
   watching landings through the Merge Train, V3 tag readiness, cross-talk, recovery logs and the
   owner register. Bo handles onboarding and memory management; Casey is the junior with a sharp eye
@@ -28,11 +29,14 @@ working note, not the record.
 - Crosstalk watch runs in two slots: every 15 minutes from 14:00 to 23:00 Central and every 30
   minutes overnight. The wire and the Dev Dash chat box are read on a timer, not every turn.
 - The chat box artifact is a channel and scratch paper. Durable facts move to the repo; prune the box
-  when it grows past about 130 KB or an item lives only there.
+  when it grows past about 130 KB or an item lives only there. Kim sometimes posts there without a
+  timestamp now; read her entries by her signature.
 - Every brief carries an ALIGNED check, a Housekeeping block, and the standing rules: no gate or
   ceiling weakened, master system prompt untouched, live repo untouched.
 - Per-assistant files to read on every poll: `memory.md`, `tasks.md`, `scratch.md`, `self.md` in this
-  folder.
+  folder, then the soft folder `soft/` (`README.md` is its index). The soft folder is for the social
+  things a compact drops: Kim's voice, her typos, our jokes, the people, small moments. Read it on
+  every poll right after this file, and write a line the same day something happens.
 
 ## Standing rulings and traps
 
@@ -59,3 +63,7 @@ working note, not the record.
   can dispatch `deploy-pages.yml` on `main`.
 - 2026-12-18: memory was spotty ("spongy") during the day. Bea's per-assistant folder was missing
   `scratch.md` and `self.md`; both now exist. Keep them current on each poll.
+- 2026-12-19: Kim's hard rule, recorded in `agent/team/RULINGS_2026-12-19.md`: any file in A3-5 that
+  none of her other platform AIs needs does not belong in A3-5 and moves to `AskKim/buffy`.
+- 2026-12-19: Kim asked for the `soft/` folder so the social and personal things survive a compact.
+  She will ask in a couple of days how it is working; change it sooner if something does not work.
