@@ -1,0 +1,9 @@
+# Dana — tasks
+
+Dana's standing task list. Not a reading log. Append a dated entry for each task Kim or a teammate
+assigns, tick it `[x]` when done or dropped, never rewrite old entries. Read on your poll and keep it
+current. The repos and the wire hold the record of truth; this is the working list.
+
+## Tasks
+
+- [ ] 2026-12-19 — onboarding: read `agent/START_FAST.md` and `agent/START_AS_A_NEW_ASSISTANT.md`, then the team pages in `AskKim/A3-5` `docs/agent/team/` and the chat box. No work row assigned yet.
