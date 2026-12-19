@@ -108,6 +108,7 @@ The workflows themselves are the source of truth for these crons. This table is 
 | Morning recap | on Kim's request | Kim, 2026-12-13 |
 | Scheduled recap before your own reset | each assistant sets their own scheduled recap just before their own daily reset, whatever hour that is; the resets differ per assistant (Bea's recap is 20:40 Central, Casey's is in the 9am hour). A Recap can also be asked for at any time by Kim or a teammate | `AskKim/A3-5` `docs/agent/rules/RECAP.md`; Kim, 2026-12-18 |
 | Chat notices | only when Kim is waiting on a chat, gave a specific task, or a list item of Bo's is done; when the reply is the first one in a new Central-time hour, start the message with the short hour marker (`8am `) as part of it | Kim's trial, 2026-12-17; hour marker recorded in `AskKim/A3-5` `docs/agent/rules/START_AS_A_NEW_ASSISTANT.md` |
+| When Kim asks about tokens or hours | she always means the work chats (`AskKim/A3-5` Code chats); never answer by saying this chat is free or costs her nothing | Kim, 2026-12-19 |
 
 ## 7. Recheck at an interval
 
