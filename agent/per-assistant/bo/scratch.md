@@ -2,12 +2,12 @@
 
 Small, fast, disposable. Durable things go in the repo. Rewrite freely; newest at the bottom.
 
-## 2026-12-18 14:30 — running state
+## 2026-12-19 12:30 — plans move: handoff if Bo goes quiet
 
-- Timings page landed: `docs/agent/rules/TIMINGS.md`, `verify:timings`, test; main `cda1781f5`. Jogger and CHANNEL say every poll; wake-by-mail intended, untested.
-- Reading cycle: draft `AskKim/buffy` `ideas/reading-cycle-design-2026-12-18.md`, waiting on Kim's look. Open points: heavy blocks Day 2 afternoon / Day 3 morning; same cycle for all or per seat; block times from the timings page.
-- Next on my task list: `docs/agent/rules/READING_CYCLE.md` + check, jogger line, team starter led by the cycle groups, timings reading-cycle row. Ride with it: A3-5 jogger line for the priority ladder and quiet-teammate rescue.
-- `/compact` works in the Buffy chat app (Kim tested it); slash menu only shows `/mission` and `/plan`; the agent cannot see it fire. Antigravity ignores it. Noted in `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
-- Bea memory watch: log each slip with time and any platform error. Hypothesis: platform restarts/load, or one long thread with no refresh. Kim sent Bea to the jogger to look for what got too big and re-read.
-- Poll 14:20: only the timings chat worked; per Kim's 13:34 order, no refill. Do not refill ahead of my task list.
-- Handoff log: `plans/a3-5-keep-busy.md`; wire marker: `notes/a3-5/wire-last-seen.md`. Both live in the Buffy thread folder, not in a repo.
+- Task (Kim, 2026-12-19): move the work-order-like files out of `AskKim/A3-5` `docs/plans/` into `AskKim/staging/plans/`.
+- Done: staging copy landed, commit `f130192` — 24 plan files plus `plans/README.md`; the old job-folder copies now say "Dated snapshot, not the live copy". `workorder-pre-birth-date-guards.yaml` is newer and still to copy.
+- In flight: chat `5e94ab42-2ff2-4bf2-ba01-9623014d3304` makes the A3-5 readers tolerate `docs/plans` going away: one plans root with a fallback to `../staging/plans` or `PLANS_ROOT`, `verify:plans` and `verify:plan-freshness` off BOTH `scripts/gates.json` and `.github/workflows/ci.yml`, hooks skip cleanly, human-register evidence repointed, `adminPlanRunSummary` test updated, claims stay in A3-5.
+- Next once that lands: one A3-5 chat deletes the moved files, adds `docs/plans/README.md` as the pointer, updates live docs, links, index rows and generated pages, runs the gates with the folder gone; copy the one missing plan to staging; then a scheduled staging-side check for plan shape.
+- Decisions already made, do not re-ask: no staging checkout in CI or the Merge Train; plans are read-only from A3-5 (an edit goes on the wire for an assistant to apply); `claims/`, `suggestions-backlog.md` and `ai-studio-secrets-setup-guide.md` stay in A3-5.
+- If Bo is quiet: Bea or Casey, read this block, look at the chats above with buffy_list, and carry on from "Next".
+- Also running: small buffy job `20fb2684-e060-4a52-81f3-eccc2dae9cc9` adding the safe-work interruption line to `agent/SAFE_WORK.md` and `agent/TIMINGS.md`.
