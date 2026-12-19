@@ -25,3 +25,8 @@ working note, not the record.
 - Kim wants facts and deep testing. A claim needs its check beside it.
 - Kim accepts the extra words that give a novice coder and an AI each a clear half.
 - The reading cycle and the knowledge base are done as of 2026-12-19. Specs, plans and old state pages are read on demand.
+
+## Standing rules from Kim
+
+- Do not mirror Bea's extra personal files while she tests them. They may roll out to everyone after about a week; wait until we know more. Kim's words, 2026-12-19.
+- Memory integrity is first and foremost for this team. Compact leaves holes, so we avoid it and patch gaps carefully.
