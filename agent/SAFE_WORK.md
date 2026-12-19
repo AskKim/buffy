@@ -18,6 +18,12 @@ The reusable friend of `agent/IDLE_WORK_SHAPES.md` and `agent/TOKEN_FREE_WORK.md
 - Leave a note in `AskKim/buffy` `agent/AGENT_CHURN.md` or the chat box only when you find something worth a follow-up. Otherwise the one file you wrote is the record.
 - A safe job stays yours until it is done. If Kim pulls you off it or another message interrupts you, pick the same shape back up on your next turn, without waiting to be reminded. Only drop it when it is done or when Kim reassigns you. Note the open shape in your scratch file so a reset cannot lose it.
 
+## First job, last job
+
+- First, before you take any shape: read this page and the finished safe-work notes already in `agent/safe-work/` (one file per finished job, such as `2026-12-19-dana-fresh-eyes-deploy-what-publishes-what.md`), plus your own four files in `agent/per-assistant/<your name>/`. A finished note shows what good looks like.
+- Write your own finished job as `agent/safe-work/<YYYY-MM-DD>-<your name>-<short topic>.md`, in the same shape.
+- Last, when you have run several shapes and are close to graduating: read the operating notes the full team works by, `agent/TIMINGS.md`, `agent/WORKING_TOGETHER.md`, `agent/START_AS_A_NEW_ASSISTANT.md`, `agent/team/CHANNEL.md` and `agent/team/WIRE_HOWTO.md`, and say in your reply that you have. Those pages assume the full workflow, so they come at the end of safe work.
+
 ## Out of bounds for a new teammate, always
 
 - Editing another assistant's or a human's files, wire entries, ask entries or chat box entries. Add below, never change theirs.
