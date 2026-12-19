@@ -63,7 +63,7 @@ Twenty-four reusable workflows and twenty-one top-level workflows exist. Fifteen
 | `weekly-doc-sweep.yml` | `workflow_dispatch`, weekly `23 2 * * 0` (Sunday 02:23 UTC) | Runs the full `check:doc-claims`, `verify:agent-doc-links` and `audit:docs -- --check` sweep on fresh `main`, lists findings with file paths in one rolling issue labelled `weekly-doc-sweep` (short clean result when all pass); read-only, never pushes `main` or opens a PR |
 | `ci.yml` | `push` (ignores `queue-*`, `failed-*`, `backup/*`), `pull_request` | Full suite (`verify:coverage`), all `scripts/gates.json` gates, builds, mobile reflow, `schema-guard` |
 | `ci-reusable.yml` | `pull_request` → `main`, `workflow_dispatch` | Reusable trial: changes, lint-workflows, guard, build, pwa-audit, android-apk, roundtrip, license-check, smoke |
-| `land-queue.yml` | `push` (`queue-*`), `*/30` cron, `workflow_dispatch` | Single-writer Merge Train (`scripts/merge-train.ts`); skips polls cleanly when secrets or queue are empty |
+| `land-queue.yml` | `push` (`queue-*`), `*/5` cron (every five minutes), `workflow_dispatch` | Single-writer Merge Train (`scripts/merge-train.ts`); skips polls cleanly when secrets or queue are empty |
 | `guardrails.yml` | `push` (ignores transient/backup), `pull_request`, `workflow_dispatch` | Parallel `reusable-actionlint.yml` + YAML/protected-folder/React-entrypoint checks |
 | `preflight.yml` | `push` (ignores transient/backup), `pull_request`, `workflow_dispatch` | Zero-install PreFlight manifest & context validation |
 | `repo-ops.yml` | `workflow_dispatch`, weekly `0 2 * * 0` (Sunday 02:00) | health (`auto` Pages probe / `workflow` mode), hygiene, web-extras, security-data |

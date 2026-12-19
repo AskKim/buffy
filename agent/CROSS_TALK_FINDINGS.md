@@ -20,7 +20,7 @@ Keep each item in four lines: `What broke`, `Reproduce`, `Cost`, `What we did`. 
 
 ### 2026-12-13 09:45 — two landings in the same minute
 
-- What broke: two chats each added a wire entry at the same moment, so `npm run land` quarantined twice on a conflict in `docs/agent/team/WIRE.md` (the second attempt also in `LANDED.md`). Two `failed-*` branches, no work lost.
+- What broke: two chats each added a wire entry at the same moment, so `npm run land` quarantined twice on a conflict in the wire (`AskKim/A3-5` `docs/agent/team/wire/`) (the second attempt also in `LANDED.md`). Two `failed-*` branches, no work lost.
 - Reproduce: have two chats on separate branches, each with a new top wire entry, and queue both within the same minute.
 - Cost: two quarantined landings and a re-merge per attempt; the branch owner has to stop and redo.
 - What we did: merge `main` immediately before queueing, add the wire entry in that same final merge commit, and sequence landings so only one chat of ours is in the train at a time. Not yet enforced by a tool.

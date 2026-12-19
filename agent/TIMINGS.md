@@ -18,11 +18,11 @@ scheduled repo jobs, and section 6 is the human-facing rhythm.
 
 | What | Timing | Set or observed in |
 | --- | --- | --- |
-| Poll timer | your own watcher, 20 min default; 15 min is the platform floor across all of one assistant's schedules | `AskKim/A3-5` `docs/agent/team/CHANNEL.md` (scheduled wake every 20 minutes; at most one firing every 15 minutes across all schedules) |
-| Chat-finish wake | on the event, when a chat finishes | `AskKim/A3-5` `docs/agent/team/CHANNEL.md` "How an assistant gets woken" (event watcher: a chat finishing, a new email, a new issue) |
-| Mail wake | on the event, subject starting `WAKE` | intended, untested recipe: `AskKim/A3-5` `docs/agent/team/CHANNEL.md` "The wake-by-mail recipe"; no cursor file exists in the tree yet |
+| Poll timer | your own watcher, 20 min default; 15 min is the platform floor across all of one assistant's schedules | `AskKim/buffy` `agent/team/CHANNEL.md` (scheduled wake every 20 minutes; at most one firing every 15 minutes across all schedules) |
+| Chat-finish wake | on the event, when a chat finishes | `AskKim/buffy` `agent/team/CHANNEL.md` "How an assistant gets woken" (event watcher: a chat finishing, a new email, a new issue) |
+| Mail wake | on the event, subject starting `WAKE` | intended, untested recipe: `AskKim/buffy` `agent/team/CHANNEL.md` "The wake-by-mail recipe"; no cursor file exists in the tree yet |
 | App watcher | on the event | Freebuff watchers; costs no polling |
-| Background command | one run, at most 5 min, wakes on exit | `AskKim/A3-5` `docs/agent/team/CHANNEL.md` |
+| Background command | one run, at most 5 min, wakes on exit | `AskKim/buffy` `agent/team/CHANNEL.md` |
 
 - A failed chat never resumes by itself. When the free-model limit stops a chat, its turn is over and the queued work is gone. Read the reset time in the error message, set a one-off watcher for that time plus about five minutes, and resend the job then.
 - A running chat takes one message at a time. Anything to add waits for its wake.
@@ -36,10 +36,10 @@ Read at the start of each poll, in this order:
 1. `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`. If its content changed since your last poll (for example its md5 moved), reread it in full, not a skim for the delta.
 2. all four per-assistant files in `AskKim/buffy` `agent/per-assistant/<your name>/`: `memory.md`, `tasks.md`, `scratch.md` and `self.md` (working notes; read all four)
 3. your own wake card under `AskKim/A3-5` `docs/agent/team/wake/`, if one exists for your seat
-4. `AskKim/A3-5` `docs/agent/rules/WORKING_TOGETHER.md`
+4. `AskKim/buffy` `agent/WORKING_TOGETHER.md`
 5. `AskKim/A3-5` `docs/agent/team/wire/INDEX.md`, then your own wire file's new entries
 6. `AskKim/A3-5` `docs/agent/team/ask/INDEX.md`, then only new entries
-7. `AskKim/A3-5` `docs/agent/team/STATE_OF_PLAY.md`
+7. `AskKim/buffy` `agent/team/STATE_OF_PLAY.md`
 8. the newest rulings page under `AskKim/A3-5` `docs/agent/team/` (`RULINGS_*.md`)
 9. the Dev chat box artifact, for lines newer than the watermark
 10. call `buffy_list` with "status" and act on it. A chat of yours that failed, stopped or waits on an answer: answer with `buffy_answer` when the note or the thread gives the answer, or pick it up. A chat of yours that finished lately: read its last turn, check what it did against the brief, mark it done or send it back.
@@ -49,11 +49,11 @@ Read at the start of each poll, in this order:
 
 **A safe-work seat's poll is smaller.** A teammate working from `agent/SAFE_WORK.md` (no merge keys yet) reads the wire, the ask index, the chat box and their own four files, then takes the next shape from that page. The status step (10), the chat floor (11) and work orders belong to the full-key seats. That page now says so in its own words (added 2026-12-19, Dana's question).
 
-The indexes and the chat box are read on every poll (settled, Casey's point 6 and Bea's point 3). `AskKim/A3-5` `docs/agent/team/CHANNEL.md` and `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` both say the wire and the Dev chat box artifact are read at every poll. The cursor rule in `docs/agent/team/CHANNEL.md` "The cursor rule" is intended, not built yet; no cursor file or script exists in the tree.
+The indexes and the chat box are read on every poll (settled, Casey's point 6 and Bea's point 3). `AskKim/buffy` `agent/team/CHANNEL.md` and `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` both say the wire and the Dev chat box artifact are read at every poll. The cursor rule in `docs/agent/team/CHANNEL.md` "The cursor rule" is intended, not built yet; no cursor file or script exists in the tree.
 
 **Your poll note carries these steps too.** What you act on is not this page but the prompt in your own 20-minute poll watcher. That prompt must name the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), not only point at this page. On 2026-12-18 Bea's poll note said "act only on a chat of mine that failed, stopped or waits on an answer" and named no floor; she read every poll and started nothing on her own. Casey's note carries the floor line and she refills her chats and starts fresh work unprompted. Copy Casey's wording.
 
-Source: `AskKim/A3-5` `docs/agent/rules/WORKING_TOGETHER.md` rule 6, `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, `AskKim/A3-5` `docs/agent/team/CHANNEL.md` "The cursor rule", and Casey's poll note (2026-12-18).
+Source: `AskKim/buffy` `agent/WORKING_TOGETHER.md` rule 6, `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, `AskKim/buffy` `agent/team/CHANNEL.md` "The cursor rule", and Casey's poll note (2026-12-18).
 
 ## 3. Reading and memory upkeep
 
@@ -78,7 +78,7 @@ These are one seat's habits or unbuilt ideas. Do not read them as team rules:
 | Plan claim heartbeat | 8 h; a claim quiet longer than 8 h scores free | `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md` |
 | Claim expiry warning | a live claim within two hours of going quiet is reported on an `EXPIRING` line; touch it rather than lose it mid-run | `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md` |
 | Merge train | picked up on push to a `queue-*` branch; `*/5 * * * *` cron is the backstop; the train never consults GitHub check results and a red CI run does not stop it | `.github/workflows/land-queue.yml`; `AskKim/A3-5` `docs/agent/rules/LANDING.md` |
-| Follow-up on a landed change | wait for the `merge-train` status or check `origin/main`; the measured 2026-12-18 enqueue-to-merged time was 8m18s (status 8m27s) | `.github/workflows/land-queue.yml`; `AskKim/A3-5` `docs/agent/state/merge-train-timing-2026-12-18.md` |
+| Follow-up on a landed change | wait for the `merge-train` status or check `origin/main`; the measured 2026-12-18 enqueue-to-merged time was 8m18s (status 8m27s) | `.github/workflows/land-queue.yml`; `AskKim/buffy` `agent/archive/state/merge-train-timing-2026-12-18.md` |
 | Failed-branch cleanup | every 6 h, minute 17 (00:17, 06:17, 12:17, 18:17 UTC) | `.github/workflows/cleanup-failed-branches.yml` cron `17 */6 * * *` |
 | A failed branch older than 72 h | named "old" in the report | `.github/workflows/report-failed-branches.yml` |
 | Backup branches kept | at most two, older ones pruned on push | push workflows; decision 2026-12-17 |
@@ -109,8 +109,8 @@ The workflows themselves are the source of truth for these crons. This table is 
 | What | Timing | Set or observed in |
 | --- | --- | --- |
 | Morning recap | on Kim's request | Kim, 2026-12-13 |
-| Scheduled recap before your own reset | each assistant sets their own scheduled recap just before their own daily reset, whatever hour that is; the resets differ per assistant (Bea's recap is 20:40 Central, Casey's is in the 9am hour). A Recap can also be asked for at any time by Kim or a teammate | `AskKim/A3-5` `docs/agent/rules/RECAP.md`; Kim, 2026-12-18 |
-| Chat notices | only when Kim is waiting on a chat, gave a specific task, or a list item of Bo's is done; when the reply is the first one in a new Central-time hour, start the message with the short hour marker (`8am `) as part of it | Kim's trial, 2026-12-17; hour marker recorded in `AskKim/A3-5` `docs/agent/rules/START_AS_A_NEW_ASSISTANT.md` |
+| Scheduled recap before your own reset | each assistant sets their own scheduled recap just before their own daily reset, whatever hour that is; the resets differ per assistant (Bea's recap is 20:40 Central, Casey's is in the 9am hour). A Recap can also be asked for at any time by Kim or a teammate | `AskKim/buffy` `agent/RECAP.md`; Kim, 2026-12-18 |
+| Chat notices | only when Kim is waiting on a chat, gave a specific task, or a list item of Bo's is done; when the reply is the first one in a new Central-time hour, start the message with the short hour marker (`8am `) as part of it | Kim's trial, 2026-12-17; hour marker recorded in `AskKim/buffy` `agent/START_AS_A_NEW_ASSISTANT.md` |
 | When Kim asks about tokens or hours | she always means the work chats (`AskKim/A3-5` Code chats); never answer by saying this chat is free or costs her nothing | Kim, 2026-12-19 |
 
 ## 7. Recheck at an interval

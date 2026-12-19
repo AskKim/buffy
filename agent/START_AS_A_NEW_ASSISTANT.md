@@ -160,7 +160,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 - `AskKim/buffy` `agent/team/CHANNEL.md` — how assistants reach each other, the three wake ways, the wake-by-mail token, the cursor rule and what is not built yet.
 - `AskKim/buffy` `agent/team/MISC_BRIDGE.md` — the public staging shelf and the bridge repos.
 - `AskKim/A3-5` `docs/agent/team/ASK.md` — the ask line: one file per person, appended with `npm run ask:append`, the index names what is still open. Read the open questions when you start a turn.
-- `AskKim/buffy` `agent/team/WIRE_HOWTO.md` — the wire in plain words: where you write, the one command, who signs where. `AskKim/A3-5` `docs/agent/team/WIRE.md` is a signpost now, not a log.
+- `AskKim/buffy` `agent/team/WIRE_HOWTO.md` — the wire in plain words: where you write, the one command, who signs where. `AskKim/buffy` `agent/team/WIRE.md` is the wire rule page; the entries are one file per author in `AskKim/A3-5` `docs/agent/team/wire/`.
 - `AskKim/buffy` `agent/work-chat-guidance.md` — how the team briefs and manages the A3-5 work chats.
 - `AskKim/buffy` `agent/chat-with-buffy-guidance.md` — how Bea, Bo, Casey and Dana talk with Kim in the Buffy chat.
 
@@ -189,12 +189,12 @@ The recap has one rule: when Kim or any teammate asks any assistant for a recap,
 Before you touch memory, restore or anything that quotes a heap, read this block:
 
 - `AskKim/A3-5` `docs/agent/state/MEMORY_MAP.md` — what the app holds while it is used: the heap after first paint and after each of eight steps, the data set, the top three consumers, what is safe to reduce, and where a browser reading stops being a device reading.
-- `AskKim/A3-5` `docs/agent/memory-map/README.md` — the folder: the data set, the generator, the seed, the measuring script, the result files, and the fact that nothing in it is imported, bundled or shipped.
-- `AskKim/A3-5` `docs/agent/memory-map/RESTORE_RETAINERS.md` — the memo across one restore: the two readings, the retainers that arrived, the code path behind each, and the restore-payload question that is now closed.
+- `AskKim/buffy` `agent/memory-map/README.md` — the folder: the data set, the generator, the seed, the measuring script, the result files, and the fact that nothing in it is imported, bundled or shipped.
+- `AskKim/buffy` `agent/memory-map/RESTORE_RETAINERS.md` — the memo across one restore: the two readings, the retainers that arrived, the code path behind each, and the restore-payload question that is now closed.
 - The steps that produced those files, in order: `node docs/agent/memory-map/generate.mjs` writes the CSVs; `node docs/agent/memory-map/seed.mjs` builds the seed profile with no click; `npx tsx docs/agent/memory-map/seed-backup.ts <path>` writes the seed as one backup `.JSON`; `node docs/agent/memory-map/measure.mjs 390` (and `1280`) runs the eight steps on the keeper build, base `/`, and writes `measure-<width>.json`; `node docs/agent/memory-map/measure-pedigree-cap.mjs 390 before` measures the 8 Gen and 7 Gen pedigree draw (DOM nodes and heap).
 - The rule for both pages and for you: a figure is quoted with the command and the base that produced it, never on its own. A number without a command is not evidence, and a number from one build is not a number from another. Do not add a stored figure to this page; name the command and let the reader run it.
 
-Then the app itself: `AskKim/A3-5` `ARCHITECTURE.md`, `AskKim/A3-5` `MODULES.md`, `AskKim/A3-5` `docs/ARCHITECTURE_GUIDE.md`, `AskKim/A3-5` `docs/agent/rules/HIDE_MODULE.md`, `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md`.
+Then the app itself: `AskKim/A3-5` `ARCHITECTURE.md`, `AskKim/A3-5` `MODULES.md`, `AskKim/buffy` `ARCHITECTURE_GUIDE.md`, `AskKim/A3-5` `docs/agent/rules/HIDE_MODULE.md`, `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md`.
 
 A lessons log by the assistant in this seat is in the archive (`AskKim/A3-5` `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md`), one of two logs; it was updated on 2026-12-18 (lesson 8 now names the email-wake limits, lesson 10 was restored on 2026-12-17, and lesson 11 was added on 2026-12-16 on the files read at every poll). The page names Bea's log at `LESSONS_BEA_2026-12-13.md`, but that file is not in the repo tree. They are two halves of one log, merged later.
 

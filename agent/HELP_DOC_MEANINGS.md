@@ -57,5 +57,5 @@ Kim gave these meanings out loud at 14:10–14:29 CST on 2026-12-15. They matter
 
 - These are the intended meanings for all future copy work.
 - The present app wording is unchanged by this page.
-- The finding that recorded the present confusion is `docs/agent/findings/ONE_THING_TWO_NAMES_2026-12-15.md`, pair 1.
+- The finding that recorded the present confusion is `AskKim/buffy` `agent/archive/findings/ONE_THING_TWO_NAMES_2026-12-15.md`, pair 1.
 - The copy fix still waits on Kim.

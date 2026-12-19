@@ -934,7 +934,7 @@ The four Storage Stress pass boxes stay empty: the state and build date were not
 
 | Step | Proves | Where it comes from |
 | --- | --- | --- |
-| 1A | The app opens in the phone's own browser and takes a first workspace there, with nothing installed, and the address bar shows it is still a tab. | The three setup screens and the bottom bar are what `docs/agent/FRIEND_TEST_KIT.md` walked at `0eb059da1`, in a browser. |
+| 1A | The app opens in the phone's own browser and takes a first workspace there, with nothing installed, and the address bar shows it is still a tab. | The three setup screens and the bottom bar are what `AskKim/A3-5` `docs/agent/rules/FRIEND_TEST_KIT.md` walked at `0eb059da1`, in a browser. |
 | 1B | The app installs to the home screen, opens from that icon, and whether it remembered the 1A workspace or started fresh. | The install door and the workspace it opens are new to this page: no walk has run this pair. |
 | 2 | Where this device stops, in rows and bytes: the edge a fixed 20,000-row Detonate cannot show, or the tool's cap when the phone is bigger than the plan. | `handleFindEdge` in `src/components/StorageStressPage.tsx`, the plan and cap in `STORAGE_STRESS_GROWTH`. |
 | 3 | The four named sizes, their rows in seconds, their bytes written, and Clear's freed space. | `STORAGE_STRESS_PRESETS`, `writeStressRun`, the finished panel and the `Cleared` panel. |
@@ -942,7 +942,7 @@ The four Storage Stress pass boxes stay empty: the state and build date were not
 | 5 | That a carrier flag survives the app's own whole-workspace backup out and back, and that the bloat export and the restore door take a large file on this phone. | `Timestamped Full Backup (.JSON)`, the rabbit's `Confirmed Carrier Of`, then `Restore / Replace (.JSON / .ZIP)` and `Pre-Restore Inspector`. 5B is `Export the bloat workspace`, as `FRIEND_TEST_KIT.md` step 7 words it. |
 | 6 | Clear removes exactly the marked rows and the space comes back. | The `Cleared` panel and the merged generated-row set: the card, the Clear question and Clear use one count. |
 | 7 | The service worker serves the app shell offline, after a reload. | Same check as `PRE_RELEASE_DEVICE_VERIFICATION.md` Phase 4. |
-| 8 | Two tabs on the same animal: the second tab catches up; a second save on the same field stops and says so, and a one-click save keeps the other tab's change. | `docs/agent/findings/TWO_TABS.md`, which pins the mechanism in Node tests and was driven in two tabs of Chromium at 390 on 2026-12-14; the last of its fixes is `73944561a`. |
+| 8 | Two tabs on the same animal: the second tab catches up; a second save on the same field stops and says so, and a one-click save keeps the other tab's change. | `AskKim/buffy` `agent/archive/findings/TWO_TABS.md`, which pins the mechanism in Node tests and was driven in two tabs of Chromium at 390 on 2026-12-14; the last of its fixes is `73944561a`. |
 | 9 | That an import of rows the phone already has says something, instead of doing nothing quietly. | Defect 3, the import path; the step is the clean case because step 6 leaves the phone empty first. |
 | 10 | That a weight typed in kilograms reads back in kilograms, on the same screen and in the header. | Defect 1, the weight unit path; `Settings` → `Species & Units` → `Default Weight Display Unit` → `Kilograms (Metric)` → `Save Workspace Preferences` sets the workspace unit, the box label `Weight (kg)` follows it, and the read-back is the journal line and the page header. |
 | 11 | That the main weight unit offers all five units with an override note, the phone keyboard can type `#`, dot and named-unit entry parse as Kim asked, hints show real examples with no slash notation, and an ounce count of 16 or more shows a plain message. | `WEIGHT-UNITS-ENTRY-1`; parser rules in `parseWeightInputToGrams` and `getWeightInputError`, the Settings control in `SpeciesStandardsSection`, and the weigh-in box in `AnimalEditorModal` and `BenchScreen`. |
@@ -1000,7 +1000,7 @@ step is written as a keeper step at all.
 - **Two real windows.** Step 8 drives two tabs on one phone. `TWO_TABS.md` says the same: no real
   windows, no OPFS lane, no open editor form.
 - **Apple's native storage route.** On an iPhone inside a wrapper the app must route through the native
-  bridge (`docs/agent/IOS_STORAGE_ROUTING.md`). This list drives the browser or the installed PWA.
+  bridge (`AskKim/A3-5` `docs/agent/rules/IOS_STORAGE_ROUTING.md`). This list drives the browser or the installed PWA.
 - **The two states sharing one workspace.** Step 1B asks what the installed app shows after the
   browser made a workspace. The list records the answer and promises nothing: the browser and the
   installed app can keep separate storage, and a wrapper routes storage differently again.

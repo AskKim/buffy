@@ -27,7 +27,7 @@ is finished. When Kim says "Good Housekeeping" at or near the end of a mission, 
 cleanup pass and report it.
 
 "Tidy" is not our word. It stays for the keeper's cleanup step: DB-TIDY-1, the Tidy button beside
-Backup in `AskKim/A3-5` `docs/plans/workorder-after-tag-tidy.yaml`, and the home-repo tidy row
+Backup in `AskKim/staging` `plans/workorder-after-tag-tidy.yaml`, and the home-repo tidy row
 `settings-about-and-branches` in `AskKim/A3-5` `src/domain/humanAttentionRegister.ts`. Agent cleanup is called
 Housekeeping, so briefs and docs do not say "tidy up" for it.
 
@@ -78,7 +78,7 @@ they cover.
 - **Trigger phrase:** "Good Housekeeping" from Kim at or near the end of a mission means run the full
   final cleanup pass and report it.
 - **Word use:** "Tidy" stays for the keeper's cleanup step (DB-TIDY-1, the Tidy button beside Backup in
-  `AskKim/A3-5` `docs/plans/workorder-after-tag-tidy.yaml`) and the home-repo tidy row `settings-about-and-branches`
+  `AskKim/staging` `plans/workorder-after-tag-tidy.yaml`) and the home-repo tidy row `settings-about-and-branches`
   in `AskKim/A3-5` `src/domain/humanAttentionRegister.ts`. Agent cleanup is Housekeeping; briefs and docs must not
   say "tidy up" for it.
 - **No new gate, checklist or owner-only row:** reuse the existing checks and records

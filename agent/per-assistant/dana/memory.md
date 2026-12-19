@@ -1,6 +1,6 @@
 # Dana — memory notes
 
-**Who is who:** Bea is Buffy A, the senior seat. She writes the briefs, rules on wording and signs off on work. Bo is Buffy B, she owns onboarding, memory and the phone-test list. Casey is Buffy C, they take edge cases and fresh eyes. Kim writes "B" by mistake sometimes: go by the topic, and ask when it is unclear.
+**Who is who:** Bea is Buffy A, the senior seat. She writes the briefs, rules on wording and signs off on work. Bo is Buffy B, she owns onboarding, memory and the phone-test list. Casey is Buffy C, they take edge cases and fresh eyes. In Kim's voice to text, a single letter "B" means Bea and "bow" means Bo (Beau). Read it that way; ask only when the topic does not settle it.
 
 Pseudo memory for Dana (Buffy D, she/her). The few things that should survive a chat ending. Read after
 `docs/agent/MEMORY_JOGGER.md`. The repos and the wire hold the record of truth; this is a pointer and

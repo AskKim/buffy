@@ -75,7 +75,7 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 - Team folder, who decides what: `AskKim/A3-5` `docs/agent/team/README.md`, `AskKim/buffy` `agent/team/OWNERSHIP.md`, `AskKim/buffy` `agent/team/STATE_OF_PLAY.md`
 - Rulings with reasons: `AskKim/A3-5` `docs/agent/team/DECISIONS.md`, `AskKim/buffy` `agent/team/RULINGS_*.md`
 - Wire and ask how-to: `AskKim/buffy` `agent/team/WIRE_HOWTO.md`, `AskKim/buffy` `agent/team/CHANNEL.md`
-- App shape: `AskKim/A3-5` `ARCHITECTURE.md` and `AskKim/A3-5` `docs/ARCHITECTURE_GUIDE.md`. `AskKim/A3-5` `MODULES.md` is a generated file list —
+- App shape: `AskKim/A3-5` `ARCHITECTURE.md` and `AskKim/buffy` `ARCHITECTURE_GUIDE.md`. `AskKim/A3-5` `MODULES.md` is a generated file list —
   read its summary only and query the rest.
 - `AskKim/buffy` `agent/team/LANDED.md` is big: grep it, do not open it.
 - Memory, restore, heaps: read `AskKim/A3-5` `docs/agent/state/MEMORY_MAP.md` and the memory-map folder first.
