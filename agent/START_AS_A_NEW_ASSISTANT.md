@@ -106,22 +106,67 @@ Load the binding rules once per session: `npm run rules:load`. On a fresh sandbo
 
 On every poll, read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` first, then all four per-assistant files in your own `AskKim/buffy` `agent/per-assistant/<your name>/` folder — `memory.md`, `tasks.md`, `scratch.md` and `self.md` (layout: `AskKim/buffy` `agent/per-assistant/README.md`; write in your own folder only; working notes, not the record) — then your own wake card under `AskKim/A3-5` `docs/agent/team/wake/README.md`, the wire (the `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` and your own author file), the ask line (the `AskKim/A3-5` `docs/agent/team/ask/INDEX.md` for open questions), [`agent/team/STATE_OF_PLAY.md`](./team/STATE_OF_PLAY.md) and the newest `AskKim/A3-5` `docs/agent/team/RULINGS_*.md` page. Read the state pages under `AskKim/A3-5` `docs/agent/state/` too: `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` and `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` when looking for work, and `AskKim/A3-5` `docs/agent/state/FRIEND_READY_FLOOR.md` when closing a row. A wake card is one file per chat named by its chat label, holding exactly three single-line fields — the wire mark it last saw, the one next step, and the proof line that closes that step. Copy `TEMPLATE.md`; the jogger stays standing memory with one pointer line and no per-chat state, and `npm run verify:wake-cards` gates both. The shared working rules for every assistant are in [`agent/WORKING_TOGETHER.md`](./WORKING_TOGETHER.md).
 
-Read in this order, then work:
+Read in the reading cycle order, then work. Start at Day 1 morning and work through the eight groups; each group is one warm-read block, and a missed block takes the next slot. The rule page is `AskKim/A3-5` `docs/agent/rules/READING_CYCLE.md`.
 
-1. `AskKim/A3-5` `docs/agent/rules/AGENT_READING_MAP.md` — the cheap route through the repo: every file an assistant is required to read, with its cost, and the reply-shape rule.
-2. `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md` — the `AR:` and `WO:` reply shapes, and the rule that briefs must vary in shape.
-3. `AskKim/A3-5` `docs/agent/team/README.md` — the team folder and what each file is for; before opening a gate, the chunk budget, the merge train or a plan file, read `AskKim/A3-5` `docs/agent/team/HANDS_OFF.md`.
-4. `AskKim/buffy` `agent/team/STATE_OF_PLAY.md` — where the code is, the freeze that ended on 2026-12-14, what lands next.
-5. `AskKim/buffy` `agent/team/OWNERSHIP.md` — who decides what, and what you may do without asking.
-6. `AskKim/A3-5` `docs/agent/team/DECISIONS.md` — the rulings already made, with the reason kept.
-7. `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` and `AskKim/buffy` `agent/team/WIRE_HOWTO.md` — the wire: one append-only file per author, and the index says who wrote last, when, and the gist. `WIRE_HOWTO.md` is the wire in plain words: where you write, the one command, who signs where. `AskKim/A3-5` `docs/agent/team/WIRE.md` is a signpost now, not a log: it keeps one job, telling a reader that the entries moved into `wire/` and which file is theirs, so read it when you are unsure where to write, and never look there for the day's news.
-8. `AskKim/A3-5` `docs/agent/team/ASK.md` and `AskKim/A3-5` `docs/agent/team/ask/INDEX.md` — the ask line: questions and answers in one file per person, appended with `npm run ask:append`, and the index names what is still open. Read the open questions when you start a turn.
-9. `AskKim/buffy` `agent/team/CHANNEL.md` — how assistants reach each other: what the wire is and is not, the three ways an assistant is woken and which to use when, the wake-by-mail subject token, the cursor rule that makes polling safe, what permission may never travel this way, and what is not built yet.
-10. `AskKim/A3-5` `docs/agent/team/RULINGS_*.md` — the owner's rulings by date, newest wins. The newest is `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md`.
-11. `AskKim/buffy` `agent/CROSS_TALK_FINDINGS.md` — how the shared system has failed before, and how to avoid it.
-12. `AskKim/buffy` `agent/team/LANDED.md` — what landed and at which commit.
-13. `AskKim/buffy` `agent/work-chat-guidance.md` — how the team briefs and manages the A3-5 work chats.
-14. `AskKim/buffy` `agent/chat-with-buffy-guidance.md` — how Bea, Bo and Casey talk with Kim in the Buffy chat.
+**Day 1 morning — the core**
+- `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` — the standing memory read on every poll.
+- `AskKim/buffy` `agent/START_FAST.md` — the first five minutes.
+- `AskKim/buffy` `agent/START_AS_A_NEW_ASSISTANT.md` — this page.
+- `AskKim/buffy` `agent/WORKING_TOGETHER.md` — the shared working rules every assistant reads on every poll.
+
+**Day 1 afternoon — how a brief and a reply work**
+- `AskKim/A3-5` `docs/agent/rules/AGENT_READING_MAP.md` — the cheap route through the repo: every file an assistant is required to read, with its cost, and the reply-shape rule.
+- `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md` — the `AR:` and `WO:` reply shapes, and the rule that briefs must vary in shape.
+- `AskKim/A3-5` `docs/agent/rules/WORK_ORDER_PROTOCOL.md` — the work-order rules.
+- `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md` — plan claims and their lifetimes.
+- `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` — the job shapes a free chat takes.
+
+**Day 2 morning — changes and landing**
+- `AskKim/A3-5` `docs/agent/rules/LANDING.md` — how a landing reaches `main`.
+- `AskKim/buffy` `agent/HOUSEKEEPING.md` — cleanup and housekeeping.
+- `AskKim/A3-5` `docs/agent/team/HANDS_OFF.md` — read before you open a gate, the chunk budget, the merge train or a plan file.
+- `AskKim/buffy` `agent/RECAP.md` — who writes a recap, when, and where it is kept.
+
+**Day 2 afternoon — who decides and where we stand**
+- `AskKim/A3-5` `docs/agent/team/DECISIONS.md` — the rulings already made, with the reason kept.
+- `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` — the owner's rulings by date, newest wins.
+- `AskKim/buffy` `agent/team/OWNERSHIP.md` — who decides what, and what you may do without asking.
+- `AskKim/buffy` `agent/team/STATE_OF_PLAY.md` — where the code is, the freeze that ended on 2026-12-14, what lands next.
+
+**Day 3 morning — proof and measuring**
+- `AskKim/A3-5` `docs/agent/rules/MEASURING.md` — one command per quoted number.
+- `AskKim/A3-5` `docs/agent/rules/DOC_CLAIMS.md` — a page that names something the tree does not have.
+- `AskKim/A3-5` `docs/agent/rules/DOC_INDEX_ROWS.md` — the daily doc index row check.
+- `AskKim/buffy` `agent/MEMORY_AND_JUDGEMENT.md` — what memory is for and how to judge it.
+
+**Day 3 afternoon — the team channels and bridges**
+- `AskKim/A3-5` `docs/agent/team/README.md` — the team folder and what each file is for.
+- `AskKim/buffy` `agent/team/CHANNEL.md` — how assistants reach each other, the three wake ways, the wake-by-mail token, the cursor rule and what is not built yet.
+- `AskKim/buffy` `agent/team/MISC_BRIDGE.md` — the public staging shelf and the bridge repos.
+- `AskKim/A3-5` `docs/agent/team/ASK.md` — the ask line: one file per person, appended with `npm run ask:append`, the index names what is still open. Read the open questions when you start a turn.
+- `AskKim/buffy` `agent/team/WIRE_HOWTO.md` — the wire in plain words: where you write, the one command, who signs where. `AskKim/A3-5` `docs/agent/team/WIRE.md` is a signpost now, not a log.
+- `AskKim/buffy` `agent/work-chat-guidance.md` — how the team briefs and manages the A3-5 work chats.
+- `AskKim/buffy` `agent/chat-with-buffy-guidance.md` — how Bea, Bo and Casey talk with Kim in the Buffy chat.
+
+**Day 4 morning — the job rules**
+- `AskKim/A3-5` `docs/agent/rules/SHAPES_AND_WORDS.md` — the app's shapes and words.
+- `AskKim/A3-5` `docs/agent/rules/RULE_DETAILS.md` — late-biting rule detail moved out of `AGENTS.md`.
+- `AskKim/A3-5` `docs/agent/rules/WORKER_UPDATE.md` — the worker update check.
+- `AskKim/A3-5` `docs/agent/rules/NIGHTLY_UPKEEP.md` — nightly upkeep.
+- `AskKim/A3-5` `docs/agent/rules/WEEKLY_DOC_SWEEP.md` — the weekly doc sweep.
+- `AskKim/A3-5` `docs/agent/rules/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS.md` — orphan docs and retired wake cards.
+- `AskKim/A3-5` `docs/agent/rules/OWNER_REGISTER_DIGEST.md` — the daily owner register digest.
+
+**Day 4 afternoon — the role and the lessons**
+- `AskKim/A3-5` `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md` — lessons from the seat before you.
+- `AskKim/buffy` `agent/WHAT_AN_ASSISTANT_CAN_DO.md` — what an assistant can do.
+- `AskKim/A3-5` `docs/agent/rules/START_HERE.md` — **Start here.** `npm run start:here` prints this checkout's state.
+- `AskKim/A3-5` `docs/agent/rules/PLATFORM_SHELLS.md` — browser, WebView, Apple and desktop shells.
+- `AskKim/A3-5` `docs/agent/rules/HIDE_MODULE.md` — how a module leaves the build when hidden.
+- `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` — where a field or button belongs.
+- `AskKim/A3-5` `docs/agent/rules/MODULES_AND_OVERLAPS.md` — the modules and their overlaps.
+
+Outside the cycle, keep at hand `AskKim/buffy` `agent/CROSS_TALK_FINDINGS.md` (how the shared system has failed before) and `AskKim/buffy` `agent/team/LANDED.md` (what landed and at which commit; grep it, do not open it). The wire index `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` is a poll read: one append-only file per author, and the index says who wrote last, when, and the gist.
 
 The recap has one rule: when Kim or any teammate asks any assistant for a recap, the answer is a Recap in the shape of `agent/RECAP_TEMPLATE.md` in `AskKim/buffy`, saved as its own doc artifact before it is sent. Who writes one, when, and where it is kept: [`agent/RECAP.md`](./RECAP.md).
 
