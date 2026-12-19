@@ -16,6 +16,11 @@ The goal: find anything extra we can use.
 - Then deep dive each one.
 - Then go back over the earlier notes with what was learned later. A thing seen in one tool may have been present in another and missed the first time. Grow the notes as the knowledge grows.
 
+## Leads from Kim
+
+- There is a lot of it on GitHub, and it comes from many angles.
+- Memory Castle (method of loci, a memory palace): a memory technique people used for studying for exams, now carried into AI agent memory.
+
 ## Status
 
 Not started. Waiting for the file move and its checks to finish.
