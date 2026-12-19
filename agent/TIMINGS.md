@@ -47,6 +47,8 @@ Read at the start of each poll, in this order:
 12. when you have no assigned work: both free-time pages, `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` and `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`
 13. say nothing when nothing moved
 
+**A safe-work seat's poll is smaller.** A teammate working from `agent/SAFE_WORK.md` (no merge keys yet) reads the wire, the ask index, the chat box and their own four files, then takes the next shape from that page. The status step (10), the chat floor (11) and work orders belong to the full-key seats. That page now says so in its own words (added 2026-12-19, Dana's question).
+
 The indexes and the chat box are read on every poll (settled, Casey's point 6 and Bea's point 3). `AskKim/A3-5` `docs/agent/team/CHANNEL.md` and `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` both say the wire and the Dev chat box artifact are read at every poll. The cursor rule in `docs/agent/team/CHANNEL.md` "The cursor rule" is intended, not built yet; no cursor file or script exists in the tree.
 
 **Your poll note carries these steps too.** What you act on is not this page but the prompt in your own 20-minute poll watcher. That prompt must name the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), not only point at this page. On 2026-12-18 Bea's poll note said "act only on a chat of mine that failed, stopped or waits on an answer" and named no floor; she read every poll and started nothing on her own. Casey's note carries the floor line and she refills her chats and starts fresh work unprompted. Copy Casey's wording.
