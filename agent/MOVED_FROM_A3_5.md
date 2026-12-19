@@ -77,4 +77,45 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/memory-map/RESTORE_RETAINERS.md` | `agent/memory-map/RESTORE_RETAINERS.md` | Batch 5, 2026-12-19 | Moved as-is. |
 | `docs/agent/proof/2026-12-12-gc-honour/note.md` | `archive/proof/2026-12-12-gc-honour/note.md` | Batch 5, 2026-12-19 | Moved as-is. |
 
+| `docs/ARCHITECTURE_GUIDE.md` | `ARCHITECTURE_GUIDE.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/CONTRIBUTING_VISION.md` | `CONTRIBUTING_VISION.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/GLOSSARY.md` | `GLOSSARY.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/HOW_TO_CREATE_A_RELEASE.md` | `HOW_TO_CREATE_A_RELEASE.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/PRIVACY_AND_DATA_MAP.md` | `PRIVACY_AND_DATA_MAP.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/PRODUCT_CHARTER.md` | `PRODUCT_CHARTER.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/V3_SHIPPABLE_SURFACE.md` | `V3_SHIPPABLE_SURFACE.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/WORKFLOW_DEPLOYMENT.md` | `WORKFLOW_DEPLOYMENT.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/arba-breeds-and-varieties-2026.md` | `arba-breeds-and-varieties-2026.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/agent/PHONE_TEST_LIST.md` | `agent/PHONE_TEST_LIST.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/agent/STATE_PAGES.md` | `agent/STATE_PAGES.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/agent/team/WIRE.md` | `agent/team/WIRE.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/fixtures/edge-cases/README.md` | `fixtures/edge-cases/README.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/fixtures/import-samples/messy-2026-12-16/README.md` | `fixtures/import-samples/messy-2026-12-16/README.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/fixtures/mock-herds/README.md` | `fixtures/mock-herds/README.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/fixtures/tier-sample-sets/README.md` | `fixtures/tier-sample-sets/README.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/plans/ai-studio-secrets-setup-guide.md` | `plans/ai-studio-secrets-setup-guide.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/plans/claims/README.md` | `plans/claims/README.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/plans/v4-engine-prep-set-1-of-5-boundary-hooks.md` | `plans/v4-engine-prep-set-1-of-5-boundary-hooks.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/plans/v4-engine-prep-set-2-of-5-diagnostic-sink-and-event-bus.md` | `plans/v4-engine-prep-set-2-of-5-diagnostic-sink-and-event-bus.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/plans/v4-engine-prep-set-3-of-5-schema-migrator.md` | `plans/v4-engine-prep-set-3-of-5-schema-migrator.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/plans/v4-engine-prep-set-4-of-5-content-importer-exporter.md` | `plans/v4-engine-prep-set-4-of-5-content-importer-exporter.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/plans/v4-engine-prep-set-5-of-5-route-descriptors.md` | `plans/v4-engine-prep-set-5-of-5-route-descriptors.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/plans/windows-installer-rebuild-2026-12-18.md` | `plans/windows-installer-rebuild-2026-12-18.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/plans/workorder-scanner-posttag.md` | `plans/workorder-scanner-posttag.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/ALPHA_TO_BETA_SPEC.md` | `specs/ALPHA_TO_BETA_SPEC.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/BACKUP_RECOVERY_SPEC.md` | `specs/BACKUP_RECOVERY_SPEC.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/BARN_UX_SPEC.md` | `specs/BARN_UX_SPEC.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/LONG_WAY_OFF.md` | `specs/LONG_WAY_OFF.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/LOSSLESS_IMPORTS_SPEC.md` | `specs/LOSSLESS_IMPORTS_SPEC.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/SPECIES_AND_SHARING_SPEC.md` | `specs/SPECIES_AND_SHARING_SPEC.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/V4_CONCEPT_00_PROPOSED_RULES.md` | `specs/V4_CONCEPT_00_PROPOSED_RULES.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/V4_CONCEPT_01_REPO_IDENTITY_AND_OWNER_SETTINGS.md` | `specs/V4_CONCEPT_01_REPO_IDENTITY_AND_OWNER_SETTINGS.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/specs/V4_CONCEPT_02_ZERO_DOMAIN_LEAKAGE.md` | `specs/V4_CONCEPT_02_ZERO_DOMAIN_LEAKAGE.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/specs/V4_CONCEPT_03_OPT_IN_SUBPATH_EXPORTS.md` | `specs/V4_CONCEPT_03_OPT_IN_SUBPATH_EXPORTS.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/V4_CONCEPT_04_STANDALONE_ANDROID_BRIDGE.md` | `specs/V4_CONCEPT_04_STANDALONE_ANDROID_BRIDGE.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/V4_CONCEPT_05_FIVE_MINUTE_STARTER.md` | `specs/V4_CONCEPT_05_FIVE_MINUTE_STARTER.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/V4_CONCEPT_06_PUBLIC_FRONT_DOORS.md` | `specs/V4_CONCEPT_06_PUBLIC_FRONT_DOORS.md` | Batch 5, 2026-12-19 | Moved as-is. |
+| `docs/specs/V4_CONCEPT_07_AGENT_ENTRY_POINT.md` | `specs/V4_CONCEPT_07_AGENT_ENTRY_POINT.md` | Batch 5, 2026-12-19 | Moved as-is; relative links and repo paths adjusted for buffy. |
+| `docs/specs/V4_CONCEPT_08_ISOLATED_PAGES_SITES.md` | `specs/V4_CONCEPT_08_ISOLATED_PAGES_SITES.md` | Batch 5, 2026-12-19 | Moved as-is. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.

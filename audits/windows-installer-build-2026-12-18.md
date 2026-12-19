@@ -37,7 +37,7 @@ workflows, Rust sources, `public/` shell pages, `vite.config.ts`, `scripts/siteI
 PWA bridge/OAuth files were read at that commit. Only this page and one row in `docs/README.md` are
 added; no claim row is touched.
 
-**Plan status.** `docs/plans/windows-installer-rebuild-2026-12-18.md` (only commit `b179702c5`):
+**Plan status.** `plans/windows-installer-rebuild-2026-12-18.md` (only commit `b179702c5`):
 step 1 DONE (`38092ef66`, `c71eb2497`), steps 2 to 5 open. Step 2 asks for one shared workflow with
 one pin block, one portable marker and one set of build steps. Step 3 asks for a verify check that
 guards both variants (no `latest`, hash before extraction, runtime version and signature checked).
@@ -188,14 +188,14 @@ Read at `f250d58f8`: `.github/workflows/build-windows-installer.yml`,
 `src/utils/googleCalendarClient.ts`, `src/storage/cloudAppFolderSync.ts`,
 `src/hooks/workspaceStore/useCloudOAuthCallbackEffect.ts`, `src/app/ports/oauthRedirect.ts`,
 `src/domain/__tests__/windowsShellPhase1.test.ts`, `vite.config.ts`, `scripts/siteIdentity.ts`,
-`scripts/gates.json`, `scripts/run-gates.ts`, `docs/plans/windows-installer-rebuild-2026-12-18.md`.
+`scripts/gates.json`, `scripts/run-gates.ts`, `plans/windows-installer-rebuild-2026-12-18.md`.
 
 Commands run:
 
 - `git fetch origin main`; `git rev-parse FETCH_HEAD` -> `f250d58f80294e62aeb8d9872b63de0cfe68df17`
   (the local `origin/main` tracking ref was stale at `5a5a22c2f`; the branch was reset to
   `FETCH_HEAD`, which matches `git ls-remote origin refs/heads/main`).
-- `git log --oneline -- docs/plans/windows-installer-rebuild-2026-12-18.md` -> only `b179702c5`;
+- `git log --oneline -- plans/windows-installer-rebuild-2026-12-18.md` -> only `b179702c5`;
   workflow history includes `e53ad62f5`, `325bbc2e8`, `0921dff43`, `3a6e9a189`.
 - `diff -u .github/workflows/build-windows-installer.yml .github/workflows/build-windows-admin-test.yml`
   -> only the differences listed in finding 1 and 4.
