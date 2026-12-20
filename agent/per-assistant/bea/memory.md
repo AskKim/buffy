@@ -20,6 +20,9 @@ working note, not the record.
 
 ## Working notes
 
+- Kim's words: when Kim says "tokens", "tokenless", "tokens ran out" or the like, she always means
+  work-chat tokens (her platform AI work chats, e.g. Gemini/Neon, Claude, Codex). She never means
+  Buffy's Freebuff hours or Freebucks. This chat uses none of her Freebuff hours (Kim, 2026-12-20).
 - My working folder in the Buffy thread: `plans/a3-5/` (`work-orders-log.md`, `landings.md`,
   `wire-last-seen.md`, pending briefs and scratch notes).
 - My recovery log is `AskKim/staging` `logs/bea/<ISO week>.md`, append-only, sanitized, never read on
