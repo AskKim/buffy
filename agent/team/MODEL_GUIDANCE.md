@@ -4,6 +4,8 @@
 
 **Started 2026-12-20 at Kim's word:** "we could just write a model guidance doc and get really good at our spec." One section per model. Each says what it is, what it costs from the pool, and the brief it needs. It grows as the team learns a model's quirks. Sources are the Freebuff README, `docs.freebuff.page/models`, freebuff.com/plans and status, and the team's own reports in the Dev Chat Box. A line with no source is marked unconfirmed.
 
+Whatever model a turn lands on, rule 17 applies (`agent/team/CHECK_BEFORE_YOU_SPEAK.md`): read the source, check the model after the send, say when you slipped.
+
 ## The pool, in one paragraph
 
 A free account gets a pool of hours, refilled daily (30 hours on a full-access account, per the plans page). Each model spends a share of it: one hour of DeepSeek V4.1 Flash costs 2 pool hours, one hour of Flash Fast costs 3, and the only 1x model is DeepSeek V4.1 Flash Efficient. The experimental models are unmetered and spend nothing. The model picker shows variants as ×1, ×2 and ×3, and that multiplier is the hours cost. The phone apps hide the picker and use the default, which can change model between turns.
