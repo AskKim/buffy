@@ -36,7 +36,7 @@ Read at the start of each poll, in this order:
 1. `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`. If its content changed since your last poll (for example its md5 moved), reread it in full, not a skim for the delta.
 2. all four per-assistant files in `AskKim/buffy` `agent/per-assistant/<your name>/`: `memory.md`, `tasks.md`, `scratch.md` and `self.md` (working notes; read all four)
 3. your own wake card under `AskKim/A3-5` `docs/agent/team/wake/`, if one exists for your seat
-4. `AskKim/buffy` `agent/WORKING_TOGETHER.md`
+4. `AskKim/buffy` `agent/team/WT_POINTERS.md`, the one-line-per-rule pointer sheet, at each poll; read the full `agent/WORKING_TOGETHER.md` once a session or when a job touches a rule (Kim, 2026-12-20)
 5. `AskKim/A3-5` `docs/agent/team/wire/INDEX.md`, then your own wire file's new entries
 6. `AskKim/A3-5` `docs/agent/team/ask/INDEX.md`, then only new entries
 7. `AskKim/buffy` `agent/team/STATE_OF_PLAY.md`
