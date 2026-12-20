@@ -144,24 +144,24 @@ All screenshots were taken in the Cloud browser at 1024 × 659 on `https://askki
 
 | File | Where it was taken |
 | --- | --- |
-| [01-landing.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/01-landing.png) | First load of `/A3-5/`: Getting Started Step 1 of 3 with the Device Setup Check panel. |
-| [02-step2-species.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/02-step2-species.png) | Step 2 of 3: "Choose your species" after typing the farm name. |
-| [03-step3-start.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/03-step3-start.png) | Step 3 of 3: "Choose how to start". |
-| [04-after-setup.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/04-after-setup.png) | Home right after Finish setup: Install app banner, "Start your herd", "Your Livestock (1)". |
-| [05-install-click.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/05-install-click.png) | Home after pressing "Install app": the button is gone and the note stays. |
-| [10-herd-empty-direct.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/10-herd-empty-direct.png) | `/A3-5/herd/` with no rabbits yet. |
-| [11-add-rabbit-dialog.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/11-add-rabbit-dialog.png) | Add Rabbit dialog opened from "Register First Rabbit" on the empty Herd. |
-| [12-add-rabbit-filled.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/12-add-rabbit-filled.png) | Add Rabbit dialog filled for Maple / OAK-1 before Save Rabbit. |
-| [13-herd-one-rabbit.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/13-herd-one-rabbit.png) | Herd after "Maple (OAK-1) saved." (backup warning now at the top). |
-| [14-backups-screen.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/14-backups-screen.png) | `/A3-5/import-export/` reached from Herd "Open Backups": the System Backup screen before any backup. |
-| [15-after-backup-click.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/15-after-backup-click.png) | The same screen after "Complete Backup (.ZIP)": the saved file message. |
-| [16-imports-section.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/16-imports-section.png) | Import/Export "02 · Imports": 2A Native, 2B External Platform Importer, 2C Calendar. |
-| [17-exporters-section.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/17-exporters-section.png) | Import/Export "03 · Exporters". |
-| [18-import-review.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/18-import-review.png) | Review panel after choosing the downloaded `free-pedigree-starter-template.csv` in 2B (seen, not merged). |
-| [19-offline-herd.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/19-offline-herd.png) | Herd reloaded with the network cut (one rabbit at this point, `Maple`). |
-| [20-offline-second-rabbit.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/20-offline-second-rabbit.png) | Herd after adding `Clover` (OAK-2) while the network was cut: 2 active, new "since your last backup" banner. |
-| [21-add-rabbit-from-home-empty.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/21-add-rabbit-from-home-empty.png) | A second fresh browser context: Home with zero rabbits, after pressing "Register your first animal" — it opens Herd with the Add Rabbit dialog (this verified the Home button works). |
-| [22-settings.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/keeper-first-hour-2026-12-19/22-settings.png) | `/A3-5/settings/` after the walk: build stamp, Storage Model, quick launchers, erase-all. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/01-landing.png (image removed 2026-12-20)` | First load of `/A3-5/`: Getting Started Step 1 of 3 with the Device Setup Check panel. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/02-step2-species.png (image removed 2026-12-20)` | Step 2 of 3: "Choose your species" after typing the farm name. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/03-step3-start.png (image removed 2026-12-20)` | Step 3 of 3: "Choose how to start". |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/04-after-setup.png (image removed 2026-12-20)` | Home right after Finish setup: Install app banner, "Start your herd", "Your Livestock (1)". |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/05-install-click.png (image removed 2026-12-20)` | Home after pressing "Install app": the button is gone and the note stays. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/10-herd-empty-direct.png (image removed 2026-12-20)` | `/A3-5/herd/` with no rabbits yet. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/11-add-rabbit-dialog.png (image removed 2026-12-20)` | Add Rabbit dialog opened from "Register First Rabbit" on the empty Herd. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/12-add-rabbit-filled.png (image removed 2026-12-20)` | Add Rabbit dialog filled for Maple / OAK-1 before Save Rabbit. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/13-herd-one-rabbit.png (image removed 2026-12-20)` | Herd after "Maple (OAK-1) saved." (backup warning now at the top). |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/14-backups-screen.png (image removed 2026-12-20)` | `/A3-5/import-export/` reached from Herd "Open Backups": the System Backup screen before any backup. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/15-after-backup-click.png (image removed 2026-12-20)` | The same screen after "Complete Backup (.ZIP)": the saved file message. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/16-imports-section.png (image removed 2026-12-20)` | Import/Export "02 · Imports": 2A Native, 2B External Platform Importer, 2C Calendar. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/17-exporters-section.png (image removed 2026-12-20)` | Import/Export "03 · Exporters". |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/18-import-review.png (image removed 2026-12-20)` | Review panel after choosing the downloaded `free-pedigree-starter-template.csv` in 2B (seen, not merged). |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/19-offline-herd.png (image removed 2026-12-20)` | Herd reloaded with the network cut (one rabbit at this point, `Maple`). |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/20-offline-second-rabbit.png (image removed 2026-12-20)` | Herd after adding `Clover` (OAK-2) while the network was cut: 2 active, new "since your last backup" banner. |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/21-add-rabbit-from-home-empty.png (image removed 2026-12-20)` | A second fresh browser context: Home with zero rabbits, after pressing "Register your first animal" — it opens Herd with the Add Rabbit dialog (this verified the Home button works). |
+| `docs/agent/findings/keeper-first-hour-2026-12-19/22-settings.png (image removed 2026-12-20)` | `/A3-5/settings/` after the walk: build stamp, Storage Model, quick launchers, erase-all. |
 
 ## PART 2 — FOR AI / DEVELOPERS
 

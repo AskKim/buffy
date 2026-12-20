@@ -27,7 +27,7 @@ button gave no words at all.
 | Stamp on screen (Settings top bar) | `v0.1.0-alpha.3 · build BIkf6OoB · 17cf3c13 · built 2026-12-16 04:41` |
 | Fresh `origin/main` at start | `c865f7b4c` (all 12 GitHub check runs on that commit `completed / success`) |
 | Device/browser | Cloud browser, Chrome 158 on Windows; viewports 390 × 844 and 1280 × 900 |
-| State folder | [`docs/agent/state/offline-inventory-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/offline-inventory-2026-12-16/) (35 PNGs) |
+| State folder | `docs/agent/state/offline-inventory-2026-12-16/ (images removed 2026-12-20)` (35 PNGs) |
 
 ### Method
 
@@ -80,8 +80,8 @@ and 1280 × 900 unless noted.
    `/build.json` served by the service worker (`fetch` to `/A3-5/build.json` returned `200` offline;
    `https://example.com` failed), so the check cannot know what the server serves. This is the worst
    message in the walk: it tells the keeper something untrue and gives no way out.
-   Screenshots: [19-update-check-offline-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/19-update-check-offline-390.png),
-   [d07b-update-check-offline-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d07b-update-check-offline-1280.png).
+   Screenshots: `docs/agent/state/offline-inventory-2026-12-16/19-update-check-offline-390.png (image removed 2026-12-20)`,
+   `docs/agent/state/offline-inventory-2026-12-16/d07b-update-check-offline-1280.png (image removed 2026-12-20)`.
 2. **Startup Recovery Guard** — seen once during the offline route sweep (moving between offline
    page loads inside 60 seconds). The whole screen reads:
    `Startup Recovery Guard` / `Crash-Loop Protection Activated` /
@@ -147,46 +147,46 @@ worker with the same records.
 
 ### Screenshot files
 
-All under [`docs/agent/state/offline-inventory-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/offline-inventory-2026-12-16/).
+All under `docs/agent/state/offline-inventory-2026-12-16/ (images removed 2026-12-20)`.
 All are 390 × 844 or 1280 × 900 except `17-calendar-import-matched-1024.png` (the match result was
 captured before the second pass at the right widths; the 390 dialog is `16-calendar-import-390.png`).
 
-- **390 × 844:** [01-home-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/01-home-390.png),
-  [02-herd-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/02-herd-390.png),
-  [03-animal-record-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/03-animal-record-390.png),
-  [04-weigh-form-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/04-weigh-form-390.png),
-  [05-weigh-saved-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/05-weigh-saved-390.png),
-  [05-reports-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/05-reports-390.png),
-  [06-birth-cert-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/06-birth-cert-390.png),
-  [06-economics-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/06-economics-390.png),
-  [07-add-animal-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/07-add-animal-390.png),
-  [08-breeding-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/08-breeding-390.png),
-  [11-tasks-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/11-tasks-390.png),
-  [13-pedigree-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/13-pedigree-390.png),
-  [14-pedigree-print-preview-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/14-pedigree-print-preview-390.png),
-  [15-import-export-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/15-import-export-390.png),
-  [16-calendar-import-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/16-calendar-import-390.png),
-  [17-calendar-import-matched-1024.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/17-calendar-import-matched-1024.png),
-  [18-settings-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/18-settings-390.png),
-  [19-update-check-offline-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/19-update-check-offline-390.png),
-  [20-storage-settings-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/20-storage-settings-390.png),
-  [21-batch-print-preview-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/21-batch-print-preview-390.png),
-  [22-print-share-offline-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/22-print-share-offline-390.png),
-  [24-qr-handoff-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/24-qr-handoff-390.png).
-- **1280 × 900:** [d01-home-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d01-home-1280.png),
-  [d02-herd-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d02-herd-1280.png),
-  [d03-animal-record-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d03-animal-record-1280.png),
-  [d04-add-animal-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d04-add-animal-1280.png),
-  [d05-breeding-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d05-breeding-1280.png),
-  [d06-pedigree-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d06-pedigree-1280.png),
-  [d07-settings-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d07-settings-1280.png),
-  [d07b-update-check-offline-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d07b-update-check-offline-1280.png),
-  [d08-storage-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d08-storage-1280.png),
-  [d09-import-export-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d09-import-export-1280.png),
-  [d10-tasks-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d10-tasks-1280.png),
-  [d11-reports-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d11-reports-1280.png),
-  [d12-economics-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/d12-economics-1280.png),
-  [24-qr-handoff-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/offline-inventory-2026-12-16/24-qr-handoff-1280.png).
+- **390 × 844:** `docs/agent/state/offline-inventory-2026-12-16/01-home-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/02-herd-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/03-animal-record-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/04-weigh-form-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/05-weigh-saved-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/05-reports-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/06-birth-cert-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/06-economics-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/07-add-animal-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/08-breeding-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/11-tasks-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/13-pedigree-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/14-pedigree-print-preview-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/15-import-export-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/16-calendar-import-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/17-calendar-import-matched-1024.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/18-settings-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/19-update-check-offline-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/20-storage-settings-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/21-batch-print-preview-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/22-print-share-offline-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/24-qr-handoff-390.png (image removed 2026-12-20)`.
+- **1280 × 900:** `docs/agent/state/offline-inventory-2026-12-16/d01-home-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d02-herd-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d03-animal-record-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d04-add-animal-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d05-breeding-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d06-pedigree-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d07-settings-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d07b-update-check-offline-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d08-storage-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d09-import-export-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d10-tasks-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d11-reports-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/d12-economics-1280.png (image removed 2026-12-20)`,
+  `docs/agent/state/offline-inventory-2026-12-16/24-qr-handoff-1280.png (image removed 2026-12-20)`.
 
 ## PART 2 — FOR AI / DEVELOPERS
 

@@ -79,29 +79,29 @@ below; every count and step is detailed in PART 2.
 
 ### Screenshots
 
-![Empty-herd review: 67 entries, 0 ready, 14 not a pairing, 53 species unreadable](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/01-empty-herd-review-1280.png)
+Empty-herd review: 67 entries, 0 ready, 14 not a pairing, 53 species unreadable — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/01-empty-herd-review-1280.png (image removed 2026-12-20)`
 
-![Show every calendar entry reveals the in-window skipped rows and reasons](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/02-empty-herd-review-show-all-1280.png)
+Show every calendar entry reveals the in-window skipped rows and reasons — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/02-empty-herd-review-show-all-1280.png (image removed 2026-12-20)`
 
-![Edited Rabbit milestones: Palpation Check +2 days, Place Nestbox 7 days before, Candling Test +10 days](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/03-rabbit-milestones-edited-1280.png)
+Edited Rabbit milestones: Palpation Check +2 days, Place Nestbox 7 days before, Candling Test +10 days — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/03-rabbit-milestones-edited-1280.png (image removed 2026-12-20)`
 
-![Fallback species Rabbit makes 53 pairings ready, default choice Create the animals the title names](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/04-review-fallback-species-53-ready-1280.png)
+Fallback species Rabbit makes 53 pairings ready, default choice Create the animals the title names — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/04-review-fallback-species-53-ready-1280.png (image removed 2026-12-20)`
 
-![After apply: Created 53 breeding records. 14 entries skipped.](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/05-after-apply-53-breedings-1280.png)
+After apply: Created 53 breeding records. 14 entries skipped. — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/05-after-apply-53-breedings-1280.png (image removed 2026-12-20)`
 
-![Herd after import: Active (106), Bucks (53), Does (53), duplicates and ? names visible](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/06-herd-106-after-import-1280.png)
+Herd after import: Active (106), Bucks (53), Does (53), duplicates and ? names visible — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/06-herd-106-after-import-1280.png (image removed 2026-12-20)`
 
-![After Clear outdated tasks: Open (64), Done (0), Cleared 160 outdated tasks., a task due today remains](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/07-tasks-cleared-64-1280.png)
+After Clear outdated tasks: Open (64), Done (0), Cleared 160 outdated tasks., a task due today remains — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/07-tasks-cleared-64-1280.png (image removed 2026-12-20)`
 
-![Fresh-workspace CSV review: 106 animals, 0 parent links, 0 breedings, 0 chores](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/08-fresh-csv-review-106-1280.png)
+Fresh-workspace CSV review: 106 animals, 0 parent links, 0 breedings, 0 chores — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/08-fresh-csv-review-106-1280.png (image removed 2026-12-20)`
 
-![Second ICS import still offers Create 52 pairings even though 52 breedings already exist](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/09-repeat-ics-review-52-1280.png)
+Second ICS import still offers Create 52 pairings even though 52 breedings already exist — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/09-repeat-ics-review-52-1280.png (image removed 2026-12-20)`
 
-![Import review at 390 x 844](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/10-review-390.png)
+Import review at 390 x 844 — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/10-review-390.png (image removed 2026-12-20)`
 
-![Clear outdated tasks confirm at 390 x 844: Clear 128 tasks / Keep tasks, no Cancel](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/11-tasks-clear-confirm-390.png)
+Clear outdated tasks confirm at 390 x 844: Clear 128 tasks / Keep tasks, no Cancel — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/11-tasks-clear-confirm-390.png (image removed 2026-12-20)`
 
-![Rabbit Master Task List at 390 x 844, no horizontal overflow](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/12-tasks-list-390.png)
+Rabbit Master Task List at 390 x 844, no horizontal overflow — `docs/agent/findings/ics-auto-add-csv-roundtrip-2026-12-17/12-tasks-list-390.png (image removed 2026-12-20)`
 
 ### Needs from Kim
 

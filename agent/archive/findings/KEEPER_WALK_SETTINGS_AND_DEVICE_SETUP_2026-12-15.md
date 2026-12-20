@@ -215,66 +215,66 @@ right: Appearance, Calendar, Backup) in the same DOM order.
 
 Preview build `Zt31DP-N` (before the fixes):
 
-- [Settings top, install bar dismissed](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/10-settings-top-390.png)
-- [Settings install tap note](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/11-settings-install-tap-390.png)
-- [Identity section](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/12-settings-identity-390.png)
-- [Species, Workspace & Pedigree Standards, with the Judge's Notebook checkbox](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/12-settings-species_standards-390.png)
-- [Device Storage, Photos & Memory, including the low-power notice and Device Setup card](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/12-settings-storage_memory-390.png)
-- [Appearance & Custom Color Studio](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/12-settings-appearance-390.png)
-- [Calendar Integration & Task Alarms](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/12-settings-calendar-390.png)
-- [Backup, Sync, Install & Shortcuts, showing 10 shortcuts and hidden-module shortcuts](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/12-settings-backup_install_shortcuts-390.png)
-- [Device Setup card, expanded](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/13-device-setup-card-390.png)
-- [Device Setup browser paths matrix](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/14-device-setup-browser-paths-390.png)
-- [Device Setup closed, with reopen strip](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/15-device-setup-closed-390.png)
-- [Backup Hub opened from the Settings alert](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/16-backup-hub-from-alert-390.png)
-- [Admin quick launcher](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/17-admin-390.png)
-- [Hide Module Helper switch](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/18-hide-module-helper-switch-390.png)
-- [tasks hidden in the switch list](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/19-module-tasks-hidden-390.png)
-- [Home after tasks hidden: agenda strip still present](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/20-home-after-tasks-hidden-390.png)
-- [Settings calendar after tasks hidden: task rows still present](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/21-settings-calendar-tasks-hidden-390.png)
-- [Rabbit hub after tasks hidden](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/22-hub-tasks-hidden-390.png)
-- [Rabbit hub cage card after tasks hidden: `5 open tasks:` and `+ Assign...`](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/23-hub-tasks-hidden-pointer-390.png)
-- [Species section showing the hidden judge checkbox](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/24-settings-species-judge-390.png)
+- Settings top, install bar dismissed — `docs/agent/findings/settings-device-setup-2026-12-15/10-settings-top-390.png (image removed 2026-12-20)`
+- Settings install tap note — `docs/agent/findings/settings-device-setup-2026-12-15/11-settings-install-tap-390.png (image removed 2026-12-20)`
+- Identity section — `docs/agent/findings/settings-device-setup-2026-12-15/12-settings-identity-390.png (image removed 2026-12-20)`
+- Species, Workspace & Pedigree Standards, with the Judge's Notebook checkbox — `docs/agent/findings/settings-device-setup-2026-12-15/12-settings-species_standards-390.png (image removed 2026-12-20)`
+- Device Storage, Photos & Memory, including the low-power notice and Device Setup card — `docs/agent/findings/settings-device-setup-2026-12-15/12-settings-storage_memory-390.png (image removed 2026-12-20)`
+- Appearance & Custom Color Studio — `docs/agent/findings/settings-device-setup-2026-12-15/12-settings-appearance-390.png (image removed 2026-12-20)`
+- Calendar Integration & Task Alarms — `docs/agent/findings/settings-device-setup-2026-12-15/12-settings-calendar-390.png (image removed 2026-12-20)`
+- Backup, Sync, Install & Shortcuts, showing 10 shortcuts and hidden-module shortcuts — `docs/agent/findings/settings-device-setup-2026-12-15/12-settings-backup_install_shortcuts-390.png (image removed 2026-12-20)`
+- Device Setup card, expanded — `docs/agent/findings/settings-device-setup-2026-12-15/13-device-setup-card-390.png (image removed 2026-12-20)`
+- Device Setup browser paths matrix — `docs/agent/findings/settings-device-setup-2026-12-15/14-device-setup-browser-paths-390.png (image removed 2026-12-20)`
+- Device Setup closed, with reopen strip — `docs/agent/findings/settings-device-setup-2026-12-15/15-device-setup-closed-390.png (image removed 2026-12-20)`
+- Backup Hub opened from the Settings alert — `docs/agent/findings/settings-device-setup-2026-12-15/16-backup-hub-from-alert-390.png (image removed 2026-12-20)`
+- Admin quick launcher — `docs/agent/findings/settings-device-setup-2026-12-15/17-admin-390.png (image removed 2026-12-20)`
+- Hide Module Helper switch — `docs/agent/findings/settings-device-setup-2026-12-15/18-hide-module-helper-switch-390.png (image removed 2026-12-20)`
+- tasks hidden in the switch list — `docs/agent/findings/settings-device-setup-2026-12-15/19-module-tasks-hidden-390.png (image removed 2026-12-20)`
+- Home after tasks hidden: agenda strip still present — `docs/agent/findings/settings-device-setup-2026-12-15/20-home-after-tasks-hidden-390.png (image removed 2026-12-20)`
+- Settings calendar after tasks hidden: task rows still present — `docs/agent/findings/settings-device-setup-2026-12-15/21-settings-calendar-tasks-hidden-390.png (image removed 2026-12-20)`
+- Rabbit hub after tasks hidden — `docs/agent/findings/settings-device-setup-2026-12-15/22-hub-tasks-hidden-390.png (image removed 2026-12-20)`
+- Rabbit hub cage card after tasks hidden: `5 open tasks:` and `+ Assign...` — `docs/agent/findings/settings-device-setup-2026-12-15/23-hub-tasks-hidden-pointer-390.png (image removed 2026-12-20)`
+- Species section showing the hidden judge checkbox — `docs/agent/findings/settings-device-setup-2026-12-15/24-settings-species-judge-390.png (image removed 2026-12-20)`
 
 Local production build after the fixes:
 
-- [Fixed Settings top at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/50-fixed-settings-top-390.png)
-- [Fixed identity contact and privacy copy](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/51-fixed-identity-390.png)
-- [Fixed Species section without the hidden judge checkbox](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/52-fixed-species-390.png)
-- [Fixed storage section with `960px · Max Space Savings`](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/53-fixed-storage-390.png)
-- [Fixed shortcut grid with `8 shortcuts`](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/54-fixed-shortcuts-390.png)
-- [Fixed Device Setup card with `6 monthly`](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/55-fixed-device-setup-390.png)
+- Fixed Settings top at 390 — `docs/agent/findings/settings-device-setup-2026-12-15/50-fixed-settings-top-390.png (image removed 2026-12-20)`
+- Fixed identity contact and privacy copy — `docs/agent/findings/settings-device-setup-2026-12-15/51-fixed-identity-390.png (image removed 2026-12-20)`
+- Fixed Species section without the hidden judge checkbox — `docs/agent/findings/settings-device-setup-2026-12-15/52-fixed-species-390.png (image removed 2026-12-20)`
+- Fixed storage section with `960px · Max Space Savings` — `docs/agent/findings/settings-device-setup-2026-12-15/53-fixed-storage-390.png (image removed 2026-12-20)`
+- Fixed shortcut grid with `8 shortcuts` — `docs/agent/findings/settings-device-setup-2026-12-15/54-fixed-shortcuts-390.png (image removed 2026-12-20)`
+- Fixed Device Setup card with `6 monthly` — `docs/agent/findings/settings-device-setup-2026-12-15/55-fixed-device-setup-390.png (image removed 2026-12-20)`
 
 ### Screenshot set — 1280 × 900
 
 Preview build `Zt31DP-N` (before the fixes):
 
-- [Settings top with the wide install banner saying "Home screen"](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/30-settings-top-banner-1280.png)
-- [Settings top with all sections open](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/32-settings-open-top-1280.png)
-- [Farm & Breeder Identity](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/31-settings-identity-1280.png)
-- [Species, Workspace & Pedigree Standards](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/31-settings-species_standards-1280.png)
-- [Device Storage, Photos & Memory](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/31-settings-storage_memory-1280.png)
-- [Appearance & Custom Color Studio](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/31-settings-appearance-1280.png)
-- [Calendar Integration & Task Alarms](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/31-settings-calendar-1280.png)
-- [Backup, Sync, Install & Shortcuts with `10 shortcuts`](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/31-settings-backup_install_shortcuts-1280.png)
-- [Device Setup card at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/33-device-setup-card-1280.png)
-- [Device Setup browser paths at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/34-device-setup-browser-paths-1280.png)
-- [Settings backup alert at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/35-settings-backup-alert-1280.png)
-- [Backup Hub opened from the alert at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/36-backup-hub-from-alert-1280.png)
-- [Hide Module Helper at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/39-hide-module-helper-1280.png)
-- [Module switch list with `tasks` hidden in sandbox](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/40-module-switch-list-1280.png)
-- [Home after tasks hidden: Workspace Agenda still present](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/41-home-tasks-hidden-1280.png)
-- [Settings calendar after tasks hidden: task rows still present](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/42-settings-calendar-tasks-hidden-1280.png)
-- [Rabbit hub top after tasks hidden](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/43-workspace-tasks-hidden-1280.png)
-- [Rabbit hub cage cards after tasks hidden: `5 open tasks:` and `+ Assign...`](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/44-hub-tasks-hidden-pointer-1280.png)
+- Settings top with the wide install banner saying "Home screen" — `docs/agent/findings/settings-device-setup-2026-12-15/30-settings-top-banner-1280.png (image removed 2026-12-20)`
+- Settings top with all sections open — `docs/agent/findings/settings-device-setup-2026-12-15/32-settings-open-top-1280.png (image removed 2026-12-20)`
+- Farm & Breeder Identity — `docs/agent/findings/settings-device-setup-2026-12-15/31-settings-identity-1280.png (image removed 2026-12-20)`
+- Species, Workspace & Pedigree Standards — `docs/agent/findings/settings-device-setup-2026-12-15/31-settings-species_standards-1280.png (image removed 2026-12-20)`
+- Device Storage, Photos & Memory — `docs/agent/findings/settings-device-setup-2026-12-15/31-settings-storage_memory-1280.png (image removed 2026-12-20)`
+- Appearance & Custom Color Studio — `docs/agent/findings/settings-device-setup-2026-12-15/31-settings-appearance-1280.png (image removed 2026-12-20)`
+- Calendar Integration & Task Alarms — `docs/agent/findings/settings-device-setup-2026-12-15/31-settings-calendar-1280.png (image removed 2026-12-20)`
+- Backup, Sync, Install & Shortcuts with `10 shortcuts` — `docs/agent/findings/settings-device-setup-2026-12-15/31-settings-backup_install_shortcuts-1280.png (image removed 2026-12-20)`
+- Device Setup card at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/33-device-setup-card-1280.png (image removed 2026-12-20)`
+- Device Setup browser paths at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/34-device-setup-browser-paths-1280.png (image removed 2026-12-20)`
+- Settings backup alert at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/35-settings-backup-alert-1280.png (image removed 2026-12-20)`
+- Backup Hub opened from the alert at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/36-backup-hub-from-alert-1280.png (image removed 2026-12-20)`
+- Hide Module Helper at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/39-hide-module-helper-1280.png (image removed 2026-12-20)`
+- Module switch list with `tasks` hidden in sandbox — `docs/agent/findings/settings-device-setup-2026-12-15/40-module-switch-list-1280.png (image removed 2026-12-20)`
+- Home after tasks hidden: Workspace Agenda still present — `docs/agent/findings/settings-device-setup-2026-12-15/41-home-tasks-hidden-1280.png (image removed 2026-12-20)`
+- Settings calendar after tasks hidden: task rows still present — `docs/agent/findings/settings-device-setup-2026-12-15/42-settings-calendar-tasks-hidden-1280.png (image removed 2026-12-20)`
+- Rabbit hub top after tasks hidden — `docs/agent/findings/settings-device-setup-2026-12-15/43-workspace-tasks-hidden-1280.png (image removed 2026-12-20)`
+- Rabbit hub cage cards after tasks hidden: `5 open tasks:` and `+ Assign...` — `docs/agent/findings/settings-device-setup-2026-12-15/44-hub-tasks-hidden-pointer-1280.png (image removed 2026-12-20)`
 
 Local production build after the fixes:
 
-- [Fixed Settings top at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/60-fixed-settings-open-top-1280.png)
-- [Fixed identity copy at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/61-fixed-identity-1280.png)
-- [Fixed Species section at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/62-fixed-species-1280.png)
-- [Fixed storage section at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/63-fixed-storage-1280.png)
-- [Fixed shortcut grid at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-device-setup-2026-12-15/64-fixed-shortcuts-1280.png)
+- Fixed Settings top at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/60-fixed-settings-open-top-1280.png (image removed 2026-12-20)`
+- Fixed identity copy at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/61-fixed-identity-1280.png (image removed 2026-12-20)`
+- Fixed Species section at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/62-fixed-species-1280.png (image removed 2026-12-20)`
+- Fixed storage section at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/63-fixed-storage-1280.png (image removed 2026-12-20)`
+- Fixed shortcut grid at 1280 — `docs/agent/findings/settings-device-setup-2026-12-15/64-fixed-shortcuts-1280.png (image removed 2026-12-20)`
 
 ### What was not checked
 

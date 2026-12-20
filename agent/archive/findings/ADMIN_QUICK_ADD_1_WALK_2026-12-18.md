@@ -48,7 +48,7 @@ See [Fix re-walk — 2026-12-18](#fix-re-walk--2026-12-18) for geometry, test an
 | Keeper build (check 5) | `npm run build`, base `/`; `build.json`: entry `assets/index-DXhtEASy.js`, `builtAt` `2026-12-18T03:50:25.774Z`, `commit` `3346a588`, `dev: false`; served on loopback port 3009 |
 | Browser | Playwright Chromium 159 (Chrome for Testing 159.0.8154.6), headless on Linux; fresh browser context per width; **390 × 844** and **1280 × 900**, DPR 1 |
 | Workspace | fresh empty Rabbit workspace plus one real rabbit `Real Walk Rabbit` / `WALK-REAL-1`; no sample herd; the photo pack was downloaded once in each width's fresh context |
-| Screenshots | 30 PNGs under [`docs/screenshots/admin-quick-add-walk-2026-12-18/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/admin-quick-add-walk-2026-12-18/) — 15 at 390 × 844 and 15 at 1280 × 900 |
+| Screenshots | 30 PNGs under `docs/screenshots/admin-quick-add-walk-2026-12-18/ (images removed 2026-12-20)` — 15 at 390 × 844 and 15 at 1280 × 900 |
 
 ### Fix re-walk build stamp
 
@@ -59,7 +59,7 @@ See [Fix re-walk — 2026-12-18](#fix-re-walk--2026-12-18) for geometry, test an
 | Dev preview build | `GITHUB_REPOSITORY=AskKim/A3-5 DEV_PAGES_REPO=AskKim/A3-5 npx vite build --base /A3-5/`; `admin` active; entry hash varies with the build timestamp |
 | Keeper build | `npm run build`, base `/`; entry hash varies with the build timestamp |
 | Browser | Playwright Chromium 159, headless on Linux; fresh browser context per width; **390 × 844** and **1280 × 900**, DPR 1; zero console/page errors |
-| Screenshots | 20 PNGs under [`docs/screenshots/admin-quick-add-fix-2026-12-18/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/admin-quick-add-fix-2026-12-18/) — 10 at 390 × 844 and 10 at 1280 × 900 |
+| Screenshots | 20 PNGs under `docs/screenshots/admin-quick-add-fix-2026-12-18/ (images removed 2026-12-20)` — 10 at 390 × 844 and 10 at 1280 × 900 |
 
 ### The five checks
 

@@ -56,7 +56,7 @@ the walk (`89fe8a338`); the rest are findings for Kim and were left alone.
    y 743–785 on open with 0 px of scroll needed; at 1280 × 900 it was clipped at y 870–912 on open
    with 82 px of scroll needed, and after the fix it is fully visible at y 796–838 on open while
    the fields scroll 78 px. Screenshots: `before-390x844`, `after-390x844`, `before-1280x900` and
-   `after-1280x900` under [`docs/agent/state/save-fix-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/save-fix-2026-12-15/).
+   `after-1280x900` under `docs/agent/state/save-fix-2026-12-15/ (images removed 2026-12-20)`.
 
 3. **Open — the record says `Weight 4 lb 8 oz` and also `No care or weight entries yet.`**
    Screen: animal record, at 390 and 1280. After saving a 4.5 lb weight on the add form, the
@@ -149,43 +149,43 @@ the walk (`89fe8a338`); the rest are findings for Kim and were left alone.
 
 The 390 × 844 set:
 
-- [Onboarding: workspace](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-01-onboarding-workspace.png)
-- [Onboarding: species](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-02-onboarding-species.png)
-- [Onboarding: records](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-03-onboarding-records.png)
-- [Empty Herd](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-04-herd-empty.png)
-- [Add Rabbit, top of form](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-05-add-rabbit-top.png)
-- [Blank save: new name refusal](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-06-add-rabbit-blank-save.png)
-- [Both optional sections open](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-07-add-rabbit-more-details.png)
-- [Add form bottom: Cancel and Save Rabbit](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-08-add-rabbit-bottom.png)
-- [Filled fields: breed, cage, birth date, weight and unit](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-09-add-rabbit-filled.png)
-- [Filled form bottom before save](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-10-add-rabbit-filled-bottom.png)
-- [Herd after add: toast and Juniper row](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-11-herd-after-save.png)
-- [Record top](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-12-record-top.png)
-- [Record middle: COI, photos and lineage](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-13-record-mid.png)
-- [Record bottom: weight above the empty journal](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-14-record-bottom.png)
-- [Edit Juniper, top](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-15-edit-top.png)
-- [Edit Juniper, bottom](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-16-edit-bottom.png)
-- [Record after edit: Hutch H-02, no toast in this pass](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-17-record-after-edit.png)
-- [Name-only rabbit Solo saved](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/390-18-name-only-saved.png)
+- Onboarding: workspace — `docs/agent/state/animal-record-walk-2026-12-15/390-01-onboarding-workspace.png (image removed 2026-12-20)`
+- Onboarding: species — `docs/agent/state/animal-record-walk-2026-12-15/390-02-onboarding-species.png (image removed 2026-12-20)`
+- Onboarding: records — `docs/agent/state/animal-record-walk-2026-12-15/390-03-onboarding-records.png (image removed 2026-12-20)`
+- Empty Herd — `docs/agent/state/animal-record-walk-2026-12-15/390-04-herd-empty.png (image removed 2026-12-20)`
+- Add Rabbit, top of form — `docs/agent/state/animal-record-walk-2026-12-15/390-05-add-rabbit-top.png (image removed 2026-12-20)`
+- Blank save: new name refusal — `docs/agent/state/animal-record-walk-2026-12-15/390-06-add-rabbit-blank-save.png (image removed 2026-12-20)`
+- Both optional sections open — `docs/agent/state/animal-record-walk-2026-12-15/390-07-add-rabbit-more-details.png (image removed 2026-12-20)`
+- Add form bottom: Cancel and Save Rabbit — `docs/agent/state/animal-record-walk-2026-12-15/390-08-add-rabbit-bottom.png (image removed 2026-12-20)`
+- Filled fields: breed, cage, birth date, weight and unit — `docs/agent/state/animal-record-walk-2026-12-15/390-09-add-rabbit-filled.png (image removed 2026-12-20)`
+- Filled form bottom before save — `docs/agent/state/animal-record-walk-2026-12-15/390-10-add-rabbit-filled-bottom.png (image removed 2026-12-20)`
+- Herd after add: toast and Juniper row — `docs/agent/state/animal-record-walk-2026-12-15/390-11-herd-after-save.png (image removed 2026-12-20)`
+- Record top — `docs/agent/state/animal-record-walk-2026-12-15/390-12-record-top.png (image removed 2026-12-20)`
+- Record middle: COI, photos and lineage — `docs/agent/state/animal-record-walk-2026-12-15/390-13-record-mid.png (image removed 2026-12-20)`
+- Record bottom: weight above the empty journal — `docs/agent/state/animal-record-walk-2026-12-15/390-14-record-bottom.png (image removed 2026-12-20)`
+- Edit Juniper, top — `docs/agent/state/animal-record-walk-2026-12-15/390-15-edit-top.png (image removed 2026-12-20)`
+- Edit Juniper, bottom — `docs/agent/state/animal-record-walk-2026-12-15/390-16-edit-bottom.png (image removed 2026-12-20)`
+- Record after edit: Hutch H-02, no toast in this pass — `docs/agent/state/animal-record-walk-2026-12-15/390-17-record-after-edit.png (image removed 2026-12-20)`
+- Name-only rabbit Solo saved — `docs/agent/state/animal-record-walk-2026-12-15/390-18-name-only-saved.png (image removed 2026-12-20)`
 
 The 1280 × 900 set:
 
-- [Onboarding: workspace](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-01-onboarding-workspace.png)
-- [Onboarding: species](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-02-onboarding-species.png)
-- [Onboarding: records](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-03-onboarding-records.png)
-- [Empty Herd](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-04-herd-empty.png)
-- [Add Rabbit top: footer clipped](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-05-add-rabbit-top.png)
-- [Blank save: new name refusal](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-06-add-rabbit-blank-save.png)
-- [Both optional sections open](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-07-add-rabbit-more-details.png)
-- [Add form bottom](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-08-add-rabbit-bottom.png)
-- [Filled fields](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-09-add-rabbit-filled.png)
-- [Filled form bottom before save](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-10-add-rabbit-filled-bottom.png)
-- [Herd after add: toast and Juniper row](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-11-herd-after-save.png)
-- [Record top](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-12-record-top.png)
-- [Record bottom: weight above the empty journal](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-14-record-bottom.png)
-- [Edit Juniper, top: footer clipped](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-15-edit-top.png)
-- [Edit Juniper, bottom](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-16-edit-bottom.png)
-- [Record after edit: Hutch H-02 with toast](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/animal-record-walk-2026-12-15/1280-17-record-after-edit.png)
+- Onboarding: workspace — `docs/agent/state/animal-record-walk-2026-12-15/1280-01-onboarding-workspace.png (image removed 2026-12-20)`
+- Onboarding: species — `docs/agent/state/animal-record-walk-2026-12-15/1280-02-onboarding-species.png (image removed 2026-12-20)`
+- Onboarding: records — `docs/agent/state/animal-record-walk-2026-12-15/1280-03-onboarding-records.png (image removed 2026-12-20)`
+- Empty Herd — `docs/agent/state/animal-record-walk-2026-12-15/1280-04-herd-empty.png (image removed 2026-12-20)`
+- Add Rabbit top: footer clipped — `docs/agent/state/animal-record-walk-2026-12-15/1280-05-add-rabbit-top.png (image removed 2026-12-20)`
+- Blank save: new name refusal — `docs/agent/state/animal-record-walk-2026-12-15/1280-06-add-rabbit-blank-save.png (image removed 2026-12-20)`
+- Both optional sections open — `docs/agent/state/animal-record-walk-2026-12-15/1280-07-add-rabbit-more-details.png (image removed 2026-12-20)`
+- Add form bottom — `docs/agent/state/animal-record-walk-2026-12-15/1280-08-add-rabbit-bottom.png (image removed 2026-12-20)`
+- Filled fields — `docs/agent/state/animal-record-walk-2026-12-15/1280-09-add-rabbit-filled.png (image removed 2026-12-20)`
+- Filled form bottom before save — `docs/agent/state/animal-record-walk-2026-12-15/1280-10-add-rabbit-filled-bottom.png (image removed 2026-12-20)`
+- Herd after add: toast and Juniper row — `docs/agent/state/animal-record-walk-2026-12-15/1280-11-herd-after-save.png (image removed 2026-12-20)`
+- Record top — `docs/agent/state/animal-record-walk-2026-12-15/1280-12-record-top.png (image removed 2026-12-20)`
+- Record bottom: weight above the empty journal — `docs/agent/state/animal-record-walk-2026-12-15/1280-14-record-bottom.png (image removed 2026-12-20)`
+- Edit Juniper, top: footer clipped — `docs/agent/state/animal-record-walk-2026-12-15/1280-15-edit-top.png (image removed 2026-12-20)`
+- Edit Juniper, bottom — `docs/agent/state/animal-record-walk-2026-12-15/1280-16-edit-bottom.png (image removed 2026-12-20)`
+- Record after edit: Hutch H-02 with toast — `docs/agent/state/animal-record-walk-2026-12-15/1280-17-record-after-edit.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -244,7 +244,7 @@ The 1280 × 900 set:
     bottom and the button stayed at y 743–785). At 1280 × 900 it moved from y 870–912 (clipped,
     30 px visible, 82 px of internal scroll needed) to y 796–838 (fully visible on open; after a
     1,600 px wheel the 78 px field pane was at the bottom and the button stayed at y 796–838).
-    Before/after screenshots: [`docs/agent/state/save-fix-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/save-fix-2026-12-15/).
+    Before/after screenshots: `docs/agent/state/save-fix-2026-12-15/ (images removed 2026-12-20)`.
 - **Blank-save copy — commit `c2c73cac5`.**
   - **Failing-first test:** `npx vitest run src/components/herd/__tests__/editorValidation.test.ts`
     exited 1 with 1 failed / 3 passed. The failure showed received `Enter a name for this animal

@@ -92,7 +92,7 @@ The top nav, banner wording, Home card contents, gates, ceilings, budgets and pr
   header bottom 56 (clear of the sticky header), `scrollY = 30` in the dev build with its 30 px dev
   banner — native hash target handling still works.
 - After-Back screenshot at `1280 × 900`:
-  [`after-back-1280x900.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/home-content-order-1-2026-12-18/after-back-1280x900.png).
+  `docs/agent/state/home-content-order-1-2026-12-18/after-back-1280x900.png (image removed 2026-12-20)`.
 - Merged tree (fresh `origin/main` `7055c9420`): keeper 107 chunks, 626 edges, largest code chunk
   371 KiB, precache 127 entries / 4,587 KiB, boot 25 chunks / 1,213 KiB (1,242,101 B = 1,212.99 KiB,
   11 B spare under the unchanged 1,213 KiB ceiling). Dev preview budget rerun after the merge passed

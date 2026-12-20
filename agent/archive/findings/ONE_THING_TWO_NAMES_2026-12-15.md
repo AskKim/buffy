@@ -27,7 +27,7 @@ animals dialog, the Archived empty state and long care-log footers), I read the 
 and name its file and line.
 
 **Screenshots.** 34 files at 390 × 844 and 1280 × 900 under
-[`docs/agent/state/one-thing-two-names-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/one-thing-two-names-2026-12-15/),
+`docs/agent/state/one-thing-two-names-2026-12-15/ (images removed 2026-12-20)`,
 one pair per screen listed below. Only the pairs a keeper meets on a screen have shots.
 
 ### The worst pair, first
@@ -101,7 +101,7 @@ culled animal is inside `Archived`, what `Archived` means when `Retired` is also
 ### Pair evidence and screenshots
 
 Screenshot paths are relative to this page. Each name is prefixed `390-` or `1280-` in
-[`docs/agent/state/one-thing-two-names-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/one-thing-two-names-2026-12-15/).
+`docs/agent/state/one-thing-two-names-2026-12-15/ (images removed 2026-12-20)`.
 
 **1. Archived vs Retired vs Sold vs Deceased vs Culled / Non-Active**
 - Screen quotes: Herd Active: `Archived (282)`, `Active hides 282 retired.`; Herd Archived rows:

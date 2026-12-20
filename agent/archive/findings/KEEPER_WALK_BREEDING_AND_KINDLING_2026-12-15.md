@@ -193,54 +193,54 @@ tests; everything else below is a finding for Kim.
 
 The 390 × 844 set:
 
-- [Onboarding: workspace](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-01-onboarding-workspace.png)
-- [Onboarding: species](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-02-onboarding-species.png)
-- [Onboarding: records](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-03-onboarding-records.png)
-- [Home after setup](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-04-home-after-setup.png)
-- [Add-doe form](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-05-add-doe-form.png)
-- [Herd with two animals](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-06-herd-two-animals.png)
-- [Doe record, no breeding door](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-07-doe-record-no-breeding-door.png)
-- [Breeding screen, empty](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-08-breeding-empty.png)
-- [Breeding screen, pair picked](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-09-breeding-pair-filled.png)
-- [Breeding saved](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-10-breeding-saved.png)
-- [Hub, active pairing](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-11-hub-active-pairing.png)
-- [Tasks, six cascade chores](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-12-tasks-cascade.png)
-- [Breeding calendar at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-13-breeding-calendar-modal.png)
-- [Kindling modal, top](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-14-kindling-modal-top.png)
-- [Kindling modal, bottom](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-15-kindling-modal-bottom.png)
-- [Zero-kit confirmation](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-16-kindling-zero-kits-confirm.png)
-- [Empty-date error, three copies](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-17-kindling-empty-date-error.png)
-- [Future-date warning](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-18-kindling-future-date-warning.png)
-- [Future-date kindling saved](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-19-kindling-future-saved.png)
-- [Herd with six animals](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-20-herd-six-animals.png)
-- [Kit record, old COI sentence](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-21-kit-record.png)
-- [Herd after reopening and saving the kindled litter](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-22-herd-after-outcome-reopen-save.png)
-- [Tasks after kindling](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-23-tasks-after-kindling.png)
-- [Reopened litter, duplicate-ID alert against its own kits](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-24-reopen-kindled-litter-duplicate-ids.png)
-- [Daisy breeding saved](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-25-breeding-saved-daisy.png)
-- [Zero-kit save, ledger hides counts](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-26-zero-kits-saved.png)
-- [Fixed “cage or pen when one is recorded” line at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-27-fix-kit-join-copy.png)
-- [Fixed “Earlier generations are missing” line at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/390-28-fix-kit-coi-copy.png)
+- Onboarding: workspace — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-01-onboarding-workspace.png (image removed 2026-12-20)`
+- Onboarding: species — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-02-onboarding-species.png (image removed 2026-12-20)`
+- Onboarding: records — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-03-onboarding-records.png (image removed 2026-12-20)`
+- Home after setup — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-04-home-after-setup.png (image removed 2026-12-20)`
+- Add-doe form — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-05-add-doe-form.png (image removed 2026-12-20)`
+- Herd with two animals — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-06-herd-two-animals.png (image removed 2026-12-20)`
+- Doe record, no breeding door — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-07-doe-record-no-breeding-door.png (image removed 2026-12-20)`
+- Breeding screen, empty — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-08-breeding-empty.png (image removed 2026-12-20)`
+- Breeding screen, pair picked — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-09-breeding-pair-filled.png (image removed 2026-12-20)`
+- Breeding saved — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-10-breeding-saved.png (image removed 2026-12-20)`
+- Hub, active pairing — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-11-hub-active-pairing.png (image removed 2026-12-20)`
+- Tasks, six cascade chores — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-12-tasks-cascade.png (image removed 2026-12-20)`
+- Breeding calendar at 390 — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-13-breeding-calendar-modal.png (image removed 2026-12-20)`
+- Kindling modal, top — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-14-kindling-modal-top.png (image removed 2026-12-20)`
+- Kindling modal, bottom — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-15-kindling-modal-bottom.png (image removed 2026-12-20)`
+- Zero-kit confirmation — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-16-kindling-zero-kits-confirm.png (image removed 2026-12-20)`
+- Empty-date error, three copies — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-17-kindling-empty-date-error.png (image removed 2026-12-20)`
+- Future-date warning — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-18-kindling-future-date-warning.png (image removed 2026-12-20)`
+- Future-date kindling saved — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-19-kindling-future-saved.png (image removed 2026-12-20)`
+- Herd with six animals — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-20-herd-six-animals.png (image removed 2026-12-20)`
+- Kit record, old COI sentence — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-21-kit-record.png (image removed 2026-12-20)`
+- Herd after reopening and saving the kindled litter — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-22-herd-after-outcome-reopen-save.png (image removed 2026-12-20)`
+- Tasks after kindling — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-23-tasks-after-kindling.png (image removed 2026-12-20)`
+- Reopened litter, duplicate-ID alert against its own kits — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-24-reopen-kindled-litter-duplicate-ids.png (image removed 2026-12-20)`
+- Daisy breeding saved — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-25-breeding-saved-daisy.png (image removed 2026-12-20)`
+- Zero-kit save, ledger hides counts — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-26-zero-kits-saved.png (image removed 2026-12-20)`
+- Fixed “cage or pen when one is recorded” line at 390 — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-27-fix-kit-join-copy.png (image removed 2026-12-20)`
+- Fixed “Earlier generations are missing” line at 390 — `docs/agent/state/breeding-kindling-walk-2026-12-15/390-28-fix-kit-coi-copy.png (image removed 2026-12-20)`
 
 The 1280 × 900 set:
 
-- [Breeding screen at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-01-breeding-screen.png)
-- [Breeding pair picked at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-02-breeding-pair-filled.png)
-- [Breeding saved at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-03-breeding-saved.png)
-- [Hub active pairings at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-04-hub-active-pairings.png)
-- [Tasks cascade at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-05-tasks-cascade.png)
-- [Breeding calendar at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-06-breeding-calendar.png)
-- [Doe record at 1280, no breeding door](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-07-doe-record.png)
-- [Kindling modal at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-08-kindling-modal-top.png)
-- [Zero-kit confirmation at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-09-kindling-zero-kits-confirm.png)
-- [Kit drafts at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-10-kindling-kit-drafts.png)
-- [Empty-date error at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-11-kindling-empty-date-error.png)
-- [Future-date warning at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-12-kindling-future-date-warning.png)
-- [Kindling saved at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-13-kindling-saved.png)
-- [Herd after kindling at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-14-herd-after-kindling.png)
-- [Kit record at 1280, old COI sentence](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-15-kit-record.png)
-- [Fixed COI line at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-16-fix-kit-coi-copy.png)
-- [Fixed kit-join line at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-walk-2026-12-15/1280-17-fix-kit-join-copy.png)
+- Breeding screen at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-01-breeding-screen.png (image removed 2026-12-20)`
+- Breeding pair picked at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-02-breeding-pair-filled.png (image removed 2026-12-20)`
+- Breeding saved at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-03-breeding-saved.png (image removed 2026-12-20)`
+- Hub active pairings at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-04-hub-active-pairings.png (image removed 2026-12-20)`
+- Tasks cascade at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-05-tasks-cascade.png (image removed 2026-12-20)`
+- Breeding calendar at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-06-breeding-calendar.png (image removed 2026-12-20)`
+- Doe record at 1280, no breeding door — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-07-doe-record.png (image removed 2026-12-20)`
+- Kindling modal at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-08-kindling-modal-top.png (image removed 2026-12-20)`
+- Zero-kit confirmation at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-09-kindling-zero-kits-confirm.png (image removed 2026-12-20)`
+- Kit drafts at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-10-kindling-kit-drafts.png (image removed 2026-12-20)`
+- Empty-date error at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-11-kindling-empty-date-error.png (image removed 2026-12-20)`
+- Future-date warning at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-12-kindling-future-date-warning.png (image removed 2026-12-20)`
+- Kindling saved at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-13-kindling-saved.png (image removed 2026-12-20)`
+- Herd after kindling at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-14-herd-after-kindling.png (image removed 2026-12-20)`
+- Kit record at 1280, old COI sentence — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-15-kit-record.png (image removed 2026-12-20)`
+- Fixed COI line at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-16-fix-kit-coi-copy.png (image removed 2026-12-20)`
+- Fixed kit-join line at 1280 — `docs/agent/state/breeding-kindling-walk-2026-12-15/1280-17-fix-kit-join-copy.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 

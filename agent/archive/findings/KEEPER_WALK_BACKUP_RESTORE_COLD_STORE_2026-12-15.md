@@ -12,7 +12,7 @@ prompt states, and the cold store. The walk used the dev build in Chromium 158 a
 and **1280 × 900**. Steps 1–3 and the cold-store walk ran on `main` at `6b74200a3`; during the
 walk another chat landed the marker-only restore prompt on `main` (`c16b1073b`), which this branch
 merged (`dd7bc99b3`) and the marker-only state was re-walked on the merged build. Screenshots are
-under [`docs/agent/state/walk-backup-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/walk-backup-2026-12-15/).
+under `docs/agent/state/walk-backup-2026-12-15/ (images removed 2026-12-20)`.
 
 ### The workspace I started with
 
@@ -90,7 +90,7 @@ plain line: `Each file goes to your browser's Downloads folder. On a phone, open
 to find it. Copy the file to another device or drive for a copy off this phone.` Every hub export
 toast now starts `Saved <file> to your browser's Downloads folder (...)` for the complete ZIP,
 timestamped JSON, records-only JSON, photos ZIP, raw SQLite and CSV. Screenshots `01`–`04` in
-[`docs/agent/state/backup-destination-and-cold-store-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/backup-destination-and-cold-store-2026-12-15/).
+`docs/agent/state/backup-destination-and-cold-store-2026-12-15/ (images removed 2026-12-20)`.
 
 ### 2. Restore into an empty workspace on a new phone
 

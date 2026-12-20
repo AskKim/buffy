@@ -60,15 +60,15 @@ Every defect row is **OPEN**; this job names no fix. Design calls are marked as 
 
 ### Screenshots
 
-All under [`docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/):
+All under `docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/ (images removed 2026-12-20)`:
 
-- [Pedigree first screen at 390 × 844](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/01-pedigree-390-first.png)
-- [Pedigree full page at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/02-pedigree-390-full.png)
-- [Pedigree scrolled to the chart](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/03-pedigree-390-scrolled.png)
-- [Pedigree chart scrolled to its right end (Gen 3 cards and `+ Gen 4+`)](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/08-pedigree-390-chart-right-end.png)
-- [Formal certificate dialog at 390 (36% preview, clipped title)](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/04-certificate-dialog-390.png)
-- [Blank template print preview dialog at 390 (36% preview, clipped title)](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/06-blank-template-dialog-390.png)
-- [Blank template dialog at 6G with the 38% warning](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/07-blank-template-6g-dialog-390.png)
+- Pedigree first screen at 390 × 844 — `docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/01-pedigree-390-first.png (image removed 2026-12-20)`
+- Pedigree full page at 390 — `docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/02-pedigree-390-full.png (image removed 2026-12-20)`
+- Pedigree scrolled to the chart — `docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/03-pedigree-390-scrolled.png (image removed 2026-12-20)`
+- Pedigree chart scrolled to its right end (Gen 3 cards and `+ Gen 4+`) — `docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/08-pedigree-390-chart-right-end.png (image removed 2026-12-20)`
+- Formal certificate dialog at 390 (36% preview, clipped title) — `docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/04-certificate-dialog-390.png (image removed 2026-12-20)`
+- Blank template print preview dialog at 390 (36% preview, clipped title) — `docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/06-blank-template-dialog-390.png (image removed 2026-12-20)`
+- Blank template dialog at 6G with the 38% warning — `docs/agent/state/phone-width-pedigree-certificate-print-2026-12-15/07-blank-template-6g-dialog-390.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 

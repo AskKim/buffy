@@ -8,7 +8,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Build walked:** live preview `https://askkim.github.io/A3-5/` at 390 × 844, build stamp
 `e60b7ec8` (`assets/index-Ds7I8yup.js`, built `2026-12-16T10:41:54.836Z`, `dev: false`).
 **Branch base:** fresh `origin/main` `d4e760e19` on `walk/screen-reader-flow-2026-12-16`.
-**Screenshots:** [`docs/agent/state/screen-reader-flow-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/screen-reader-flow-2026-12-16/).
+**Screenshots:** `docs/agent/state/screen-reader-flow-2026-12-16/ (images removed 2026-12-20)`.
 
 ## PART 1 — FOR HUMANS
 
@@ -206,16 +206,16 @@ The 57 breed option names, in order: `American`, `American Fuzzy Lop`, `American
 
 All 10 captures are 390 × 844 from the live preview build `e60b7ec8`:
 
-- [Species Hub / Dashboard](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/08-dashboard-home.png)
-- [Herd list top](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/04-herd-list-top.png)
-- [Herd list bottom](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/05-herd-list-bottom.png)
-- [Sample rabbit data is still here dialog](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/09-sample-before-add-dialog.png)
-- [Add Rabbit Record top](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/10-add-rabbit-form-top.png)
-- [Add Rabbit Record optional details open](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/11-add-rabbit-form-details.png)
-- [Add Rabbit Record Breed list open](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/12-add-rabbit-breed-list.png)
-- [Add Rabbit Record with name entered](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/13-add-rabbit-filled-top.png)
-- [Add Rabbit Record bottom and Save Rabbit](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/14-add-rabbit-bottom.png)
-- [Herd after save: toast, Active (12) and new row](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/screen-reader-flow-2026-12-16/15-herd-after-save.png)
+- Species Hub / Dashboard — `docs/agent/state/screen-reader-flow-2026-12-16/08-dashboard-home.png (image removed 2026-12-20)`
+- Herd list top — `docs/agent/state/screen-reader-flow-2026-12-16/04-herd-list-top.png (image removed 2026-12-20)`
+- Herd list bottom — `docs/agent/state/screen-reader-flow-2026-12-16/05-herd-list-bottom.png (image removed 2026-12-20)`
+- Sample rabbit data is still here dialog — `docs/agent/state/screen-reader-flow-2026-12-16/09-sample-before-add-dialog.png (image removed 2026-12-20)`
+- Add Rabbit Record top — `docs/agent/state/screen-reader-flow-2026-12-16/10-add-rabbit-form-top.png (image removed 2026-12-20)`
+- Add Rabbit Record optional details open — `docs/agent/state/screen-reader-flow-2026-12-16/11-add-rabbit-form-details.png (image removed 2026-12-20)`
+- Add Rabbit Record Breed list open — `docs/agent/state/screen-reader-flow-2026-12-16/12-add-rabbit-breed-list.png (image removed 2026-12-20)`
+- Add Rabbit Record with name entered — `docs/agent/state/screen-reader-flow-2026-12-16/13-add-rabbit-filled-top.png (image removed 2026-12-20)`
+- Add Rabbit Record bottom and Save Rabbit — `docs/agent/state/screen-reader-flow-2026-12-16/14-add-rabbit-bottom.png (image removed 2026-12-20)`
+- Herd after save: toast, Active (12) and new row — `docs/agent/state/screen-reader-flow-2026-12-16/15-herd-after-save.png (image removed 2026-12-20)`
 
 ### How this was checked and what was not proved
 
