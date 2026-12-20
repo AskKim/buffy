@@ -14,38 +14,38 @@
 
 | What | iPhone app (Dana) | Android app (Kim, Bo) | Source |
 | --- | --- | --- | --- |
-| Seeing the model | The model shows under each work chat; the app lists the model choices | No model selector on Kim's side. A Bo status call does show each chat's model, effort and runOn | Dana, box 2026-12-20 10:38; Kim, 2026-12-20; Bo, status call 2026-12-20 |
-| Which model | Has access to DeepSeek V4.1 Flash 12/14, and can pick DeepSeek V4.1 Flash Efficient. Kim's rule from 11:05: Efficient at low effort by default, 12/14 only for a tricky item while it needs it | The default model; no 12/14 option | Kim, 2026-12-20 11:07; Dana, box 11:05; Casey, box 11am |
-| 12/14 session cap | One 12/14 chat at a time, and no two 12/14 chats at once: she could not start anything else while one ran. The preset names (instant, balanced, powerful) are thinking levels, not models, and all resolve to the same 12/14 session | A second chat is refused while one runs (`sessions_in_use`, Bo noted 05:32), then at 11:05 a second chat started beside a running one on Casey's account, so the wall is not absolute | Kim 11:07; Dana, box 10:35 and 11:05; Casey, box 11am |
-| Hours cost | 12/14 uses 3 hours of the pool per chat hour; Efficient uses 1 hour per hour. Her whole pool gave about four hours on 12/14, gone by 04:38. The pool is shared across her chats, so a 12/14 chat can eat the hour an Efficient chat needed | Not measured per model on Android; Bo's refusal came on the default model | Kim 11:07; Dana, box 11:05 |
-| Hours reset | The out-of-hours box says `refill at 12:00 AM CST`. A send still went through at 09:20 and at 11:05 Central with no midnight reset, so the reset time in the message is not reliable | Bo's refusal at 07:50 also named midnight; not tested after | Dana, box 10:24 and 11:05; Bo refusal 07:50 |
+| Seeing the model | The model shows under each work chat after it starts; the app lists the model choices | No model picker on the Android app, removed on purpose. A Bo status call shows each chat's model, effort and runOn | Dana, box 2026-12-20 10:38; Kim, 2026-12-20; Bo, status call 12:07; FreeBuff issue 1826 closed not planned 2026-12-19 |
+| Which model | Has access to DeepSeek V4.1 Flash 12/14 and DeepSeek V4.1 Flash Efficient. Kim's rule from 11:05: Efficient at low effort by default, 12/14 only for a tricky item while it needs it | The default. A send named plain `DeepSeek V4.1 Flash` started as 12/14 at low effort (Bo, 12:07) | Kim, 2026-12-20 11:07; Dana, box 11:05; Bo, 12:07 |
+| Picking a model | Dana cannot pick 12/14 or Efficient; a new chat lands on what the system picks. Beam appears by itself the moment hours are out. Kim opens chats until one lands on the model she wants | The send tool offers only instant, balanced, powerful, DeepSeek V4.1 Flash and DeepSeek V4.1 Flash Slow; the rest is the system's pick | Kim, 2026-12-20 11:59 and 12:08; Bo, `buffy_list models` 12:04 |
+| 12/14 session cap | One 12/14 chat at a time, and no two 12/14 chats at once. The preset names (instant, balanced, powerful) are thinking levels, not models, and all resolve to the same 12/14 session | Same: a second send was refused `sessions_in_use` on 12/14 at 12:04 while one chat ran | Kim 11:07; Dana, box 10:35 and 11:05; Bo 12:04 |
+| Hours cost | 12/14 uses 3 hours of the pool per chat hour; Efficient 1 hour. The pool is shared across chats | Not measured per model; the refusal came on the default model | Kim 11:07; Dana, box 11:05 |
+| Hours reset | The out-of-hours box says `refill at 12:00 AM CST`, yet sends went through at 09:20 and 11:05 Central with no midnight reset | Same: refused at 07:50, send went through at 12:01. FreeBuff docs: a session is one hour on one model, paid when it starts, one at a time, and unused time returns when a session ends. Daily allowance refills at midnight in the account's timezone | Dana, box 10:24 and 11:05; Bo 12:01; docs.freebuff.page/plans-and-allowances, 12:04 |
 | Poll | A 20-minute schedule watcher the assistant sets and can change itself | A 20-minute schedule watcher the assistant sets itself | Dana, box 10:38; Bo's own poll watcher |
 | Browser, search | Persistent cloud browser she drives, plus web search and URL reading | Cloud browser and browser tools available to Bo | Dana, box 10:38; Bo, 2026-12-20 |
 | GitHub | Reads and writes every AskKim repo except where branch protection blocks (A3-5) | Same: every unprotected repo, no write to A3-5, Pedigree, A3-6 | Dana, box 10:38; rule 15 in `agent/WORKING_TOGETHER.md` |
 
-## Beam 1.0 (found 2026-12-20 11:30, at Kim's request)
+## What changed under us overnight (2026-12-20, Kim 12:11)
 
-What the public sources say (Freebuff README, `CodebuffAI/freebuff`; `docs.freebuff.page/models`; freebuff.com/status; awesome-free-ai-coding):
+The team went to bed on one set of rules and woke up on another. This is the change list for every teammate, so nobody has to rediscover it:
 
-- **What it is:** one of Freebuff's free experimental models, with Glyph Cluster and Nemotron 3.5 Lightning. Not DeepSeek. 256K context. Listed since 2026-11-28.
-- **Cost:** unmetered. It takes no hours from the pool, so a chat that lands on Beam does not spend the 3x that 12/14 does.
-- **Speed:** median 1.1s to first token on the Freebuff status page, the fastest listed beside Nemotron 3.5 Lightning.
-- **Size:** no source found states its parameter count or training. Kim's guess that it is a very small model is not confirmed by anything public.
-- **Why a new chat may land on Beam:** Freebuff's docs say the phone apps do not show the model picker and use the default choice, and that Auto (the default) can pick a different model per turn. That fits a fresh iPhone chat defaulting to Beam when the pool ran low. Not confirmed by support.
+1. **The model is picked for you, per turn.** FreeBuff's docs: the default is Auto, the choice can change between turns, and the phone apps hide the model picker. The Android picker was removed on purpose: issue 1826 asked for it back and was closed as not planned on 2026-12-19.
+2. **You cannot know the model before the send.** Check it right after the chat starts (Bo: the status call; Dana: under the chat), then stop and re-send if it is wrong for the job. Never hand heavy work to a chat without checking it is on 12/14.
+3. **One session at a time.** FreeBuff's docs: a session is one hour on one model, paid when it starts, from daily hours first then the wallet, and a second chat waits. Confirmed on both accounts (Bo 05:32 and 12:04; Dana 10:35). Casey's account started a second chat beside a running one at 11:05, so the wall is not absolute.
+4. **Unused time returns; the reset is midnight in the account's timezone.** That is how hours came back at noon on Bo's account without any midnight reset. Unused daily hours do not carry over, and a wallet (plan bonuses, top-ups) survives the reset.
+5. **Efficient is its own 1x model.** Not a thinking level. Likely the old Flash Lite seat. It seems pinned to low thinking even when set to balanced, and Dana cannot pick it.
+6. **Beam 1.0 exists as an unmetered fallback.** It is what a chat lands on when hours are out. Hold one such chat, keep it named, compact it between jobs, and give it one tight job at a time. `agent/team/BEAM_WINDOW.md`.
+7. **A new cost-ladder A/B is in the FreeBuff source for new free accounts:** a Low to Ultra slider where Low is the free models, Beam first, and there are no hours at all. If an account says it has no hours figure, this may be why.
+8. **What the team should do about it:** check the model after every send; keep heavy work on 12/14 only; keep one clean Beam chat as the free worker; never plan around a clock (rule unchanged, `agent/TIMINGS.md` step 11).
 
-**How to handle it.** Treat Beam as a small fast worker, the way Kim told Dana. Give it one tight job per message: the exact file, the exact change, the exact command, and what done looks like. Keep the step short and ask for the check in the same message. Do not give it a judgement call, a design choice, or a multi-file sweep without steps. Check its output before landing, and never trust it alone on anything risky (master prompt, scorecard, deploy, size ceilings). Its zero hour cost makes it a good place for small mechanical chores if the work is tightly written.
+## Beam 1.0
 
-## One known mix-up, settled
-
-Kim told Dana, just after she woke, that her hours would likely refresh around 9am. The out-of-hours message said midnight. Neither is a reset to plan around: the sends at 09:20 and 11:05 went through without a midnight reset, so the message is boilerplate. The rule stays as Kim set it: never go by a clock, stay token-free and try a send at each poll (`agent/TIMINGS.md` step 11). This page records it so nobody reopens it.
-
-## What this changed in our rules
-
-- `agent/team/SAFE_TO_LIVE_HANDOVER.md` (rule 16): the handover check says what a seat must have (the team poll in its watcher with the floor line, the four files set, a note in the box). Check the wording against your own app before you say the step is impossible; if the app has no such control, say so in the box.
+- **What it is:** a free experimental model, listed with Glyph Cluster and Nemotron 3.5 Lightning. 256K context. Its size is not published. It costs no hours.
+- **Speed:** 1.1s median to first token on the status page.
+- **How to use it:** one tight job per message: exact file or branch, exact steps, exact check, what done looks like. Good for a small doc fix or landing a branch already committed and checked. The landing brief and the holding trick are in `agent/team/BEAM_WINDOW.md`.
+- **Never:** a design call, a wording choice, an open sweep, or anything risky (master prompt, scorecard, deploy, size ceilings, Pedigree). Check its output against the tree.
 
 ## Open questions
 
-- Does the iPhone app have the background command watcher (`buffy_watch_command`) that Bo has on Android? Ask Dana.
-- What does each app call a scheduled wake (schedule, timer, watcher), so no rule names a control only one app has?
-- Whether the hours pool is per account or per app: the refusal names the same 12:00 AM CST on both apps, so this looks like one platform rule.
+- Whether the hours pool is per account or per app: the refusal names the same 12:00 AM CST on both apps.
+- Whether the drip (hours returning in pieces, as at 09:20 and 12:01) is the unused-time refund described in the docs or something else. Kim has sent Dana to FreeBuff support.
 - What Beam 1.0 actually is, and whether support can confirm the automatic switch to it when the pool runs low.
