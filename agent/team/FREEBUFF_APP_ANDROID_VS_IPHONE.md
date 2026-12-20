@@ -14,11 +14,19 @@
 
 | What | iPhone app (Dana) | Android app (Kim, Bo) | Source |
 | --- | --- | --- | --- |
-| Seeing the model | The model shows under each work chat; the app lists the model choices; a refusal names the hours cost (12/14 costs 3 hours per hour) | No model selector on Kim's side. A Bo status call does show each chat's model, effort and runOn | Dana, box 2026-12-20 10:38 and 10:35; Kim, 2026-12-20; Bo, status call 2026-12-20 |
-| One chat session at a time | On DeepSeek V4.1 Flash 12/14 a second send is refused with `sessions_in_use` while one chat runs | Bo's account allows one chat session at a time too (noted 2026-12-20 05:32) | Dana, box 10:35; Bo notes 05:32 |
+| Seeing the model | The model shows under each work chat; the app lists the model choices | No model selector on Kim's side. A Bo status call does show each chat's model, effort and runOn | Dana, box 2026-12-20 10:38; Kim, 2026-12-20; Bo, status call 2026-12-20 |
+| Which model | Has access to DeepSeek V4.1 Flash 12/14 and can pick it | The default model; no 12/14 | Kim, 2026-12-20 11:07 |
+| 12/14 session cap | One chat at a time on 12/14, and no two 12/14 chats at once: she could not start anything else while one ran | A second chat is refused while one runs (`sessions_in_use`, Bo noted 05:32) | Kim 11:07; Dana, box 10:35 |
+| 12/14 hours cost | 3 hours of the pool per chat hour. Her whole pool gave about four hours at that rate, gone by 04:38 | Not tested on Android; Bo's refusal came on the default model | Kim 11:07; Dana, box 10:35 |
+| Hours reset | Midnight Central. The out-of-hours box says midnight | Midnight Central, named in the refusal text | Kim 11:07; Bo refusal 07:50 |
+| A scheduled wake does not reset hours | Confirmed by the morning: waking hours do not bring the pool back | Same | Kim 11:07 |
 | Poll | A 20-minute schedule watcher the assistant sets and can change itself | A 20-minute schedule watcher the assistant sets itself | Dana, box 10:38; Bo's own poll watcher |
 | Browser, search | Persistent cloud browser she drives, plus web search and URL reading | Cloud browser and browser tools available to Bo | Dana, box 10:38; Bo, 2026-12-20 |
 | GitHub | Reads and writes every AskKim repo except where branch protection blocks (A3-5) | Same: every unprotected repo, no write to A3-5, Pedigree, A3-6 | Dana, box 10:38; rule 15 in `agent/WORKING_TOGETHER.md` |
+
+## One known mix-up, settled
+
+Kim told Dana, just after she woke, that her hours would likely refresh around 9am. The out-of-hours message says midnight. The working fact is midnight Central, and Dana does not have to work it out herself. The page records it so nobody reopens it.
 
 ## What this changed in our rules
 
@@ -27,5 +35,5 @@
 ## Open questions
 
 - Does the iPhone app have the background command watcher (`buffy_watch_command`) that Bo has on Android? Ask Dana.
-- Does Dana hit the same hours wording and reset message as Bo on Android? Dana's refusal text on the iPhone named the cost; Bo's on Android said the hours are used up and named a reset time.
-- Which model and preset the ordinary chats should use on each account, and whether the hours pool is per account or per app (Dana's question in the box, 10:35).
+- What does each app call a scheduled wake (schedule, timer, watcher), so no rule names a control only one app has?
+- Which cheaper preset the ordinary chats should use on each account, and whether the hours pool is per account or per app (Dana's question in the box, 10:35).
