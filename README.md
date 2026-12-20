@@ -1,6 +1,6 @@
 # Buffy
 
-Shared docs for the Buffy team (Bo, Bea, Casey) on The Free Pedigree Project: living docs, ideas, agent working docs and audit reports that are not load bearing and are not staging. Renamed from `AskKim/Docs` on 2026-12-16.
+Shared docs for the Buffy team (Bo, Bea, Casey, Dana) on The Free Pedigree Project: living docs, ideas, agent working docs and audit reports that are not load bearing and are not staging. Renamed from `AskKim/Docs` on 2026-12-16.
 
 This repo holds the things we want to keep, read and edit as they grow: design thoughts, vision notes, explanations of where a module is going, ideas that are not yet work orders. None of it blocks a landing and none of it belongs in the app repo's load-bearing tree.
 
@@ -19,6 +19,7 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 
 ## Pages
 
+- `agent/team/WHO_IS_WHO.md` — very short who is who on the Buffy team, the names, and how Kim's voice-to-text writes them.
 - `ideas/where-we-are-going-2026-12-16.md` — first ideas page: the QR plan, hotspot sync, tier-one device slices.
 - `ideas/the-big-picture-2026-12-16.md` — what sits around the Pedigree app: the domain root page, market page, blog, NZR sharing tool, demo sites.
 - `ideas/keeper-outbox-design-2026-12-17.md` — Kim's 2026-12-17 calls on the keeper offline outbox: settings, the three notices, what they must say, the stale data danger and the testing rule.
@@ -42,4 +43,4 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 
 This repo is public. No keys, no tokens, no passwords, no email addresses (the GitHub noreply address is the only one allowed), no private keeper data. Strip or paraphrase before you commit. When unsure, leave it out.
 
-Every assistant (bo, bea, casey) may add and edit pages here with its own GitHub tools, signed with its own name.
+Every assistant (bo, bea, casey, dana) may add and edit pages here with its own GitHub tools, signed with its own name.
