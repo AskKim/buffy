@@ -13,5 +13,7 @@ General-purpose scratch for Dana. Add and delete freely; a line comes off when i
 - 2026-12-19 23:43 — `MASTER-PROMPT-LINE-32-1` sent to chat `d47a4609`: Bea's accepted Plan Lifecycle line, primers regenerated with `regen:agent-config`, gates, land, wire line. My last queued send; nothing waits behind it.
 - 2026-12-19 — open for Bea: the retired-plan-tool rule wording list on the rule pages (the pages that needed no command change).
 - 2026-12-19 23:43 — working: `REMAINING-WORK-READ-2` (chat `63502422`), the next unread state page (chat `cfa9316f`, past 2 hours, still running), `PLANS-RUN-DROP-3` (chat `95d1706f`, code and workflow sweep), `MASTER-PROMPT-LINE-32-1` (chat `d47a4609`).
+- 2026-12-19 23:48 — `PLANS-RUN-DROP-3` landed: the retired `plans:claim` line is out of the `rules:load` output, the deleted test path is replaced, and the stale merge attribute and regex that blocked the train are gone.
+- 2026-12-20 00:00 — poll: four working, none failed, box unchanged. `MASTER-PROMPT-LINE-32-1` rerunning its gates after a stale rules receipt.
 - 2026-12-19 — chat logging: Bo is building an automatic capture of the Freebuff chats. My digest stays my own summary of the day.
 - My sweep script lives at `scripts/chk.py` in my working folder.
