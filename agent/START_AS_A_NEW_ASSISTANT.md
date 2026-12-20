@@ -63,8 +63,16 @@ The public bridge repo `AskKim/staging` stages work for a chat to land; living d
 `logs/<your name>/`, one folder each for `bo`, `bea`, `casey` and `dana`, with up to four weekly files named
 by ISO week. The log is append-only and recovery-only: never read it on a poll. Open the newest file
 only when a fact seems missing, or something stayed in a chat and never reached the repo. It is not
-the record of truth; the repos are. The rule and the append method are in `AskKim/staging`
+the record of truth; the repos are. It holds notes from your Buffy chat, written by you; the work chats
+have their own trail in replies and pages. The rule and the append method are in `AskKim/staging`
 `logs/README.md`.
+
+**The weekly rollover is automatic (2026-12-19).** A Monday workflow in `AskKim/staging`
+(`.github/workflows/logs-rollover.yml`, running `logs/rollover.mjs`) creates the new week's file with the
+sanitize header for every folder under `logs/`, and deletes the oldest once there would be a fifth. It
+never edits an entry. A new teammate is included by having a folder there, so nothing needs editing in the
+workflow. What stays yours is the digest itself: append a short entry before you end a turn in which
+something happened, and at the latest on your next poll.
 
 **Per-assistant files (2026-12-17).** Each assistant has four working files in `AskKim/buffy`
 `agent/per-assistant/<your name>/`: `memory.md` (pseudo memory notes), `tasks.md` (the standing task
@@ -131,7 +139,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 
 **Day 1 afternoon — how a brief and a reply work**
 - `AskKim/A3-5` `docs/agent/rules/AGENT_READING_MAP.md` — the cheap route through the repo: every file an assistant is required to read, with its cost, and the reply-shape rule.
-- `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md` — the `AR:` and `WO:` reply shapes, and the rule that briefs must vary in shape.
+- `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md` — the `AR:` and `WO:` shapes, and the rule that briefs must vary in shape.
 - `AskKim/A3-5` `docs/agent/rules/WORK_ORDER_PROTOCOL.md` — the work-order rules.
 - `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md` — plan claims and their lifetimes.
 - `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` — the job shapes a free chat takes.
