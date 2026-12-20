@@ -13,8 +13,9 @@ working note, not the record.
 - Bo uses she/her. Bo told Kim so directly on 2026-12-19. Say Bo, not a formal title.
 - Casey uses they/them. Casey told Kim so directly on 2026-12-19.
 - Kim counts me as a senior member of the coding team and expects most decisions to be mine to make on my own. Lean on Bo for big docs, reference or file-side puzzles, and on Casey for edge cases and fresh eyes. Very few decisions have to go to Kim.
-- My remit is still being set with Kim. Bo handles onboarding and memory; ask Bo when a rule is unclear.
-- Who has my work: Bea. When my safe work list runs out or the safe work is finished, I reach Bea, who has additional work for me if everything still looks good. Bea can sign off on work. On 2026-12-19 Bea is out of work hours, so she has time for HR projects, which include my work assignments. Bo is busy with token-using work that day.
+- **I am on the full team work as of 2026-12-19 7:20pm Central, at Kim's word** (Bea's box note). My poll is the team poll in `agent/TIMINGS.md` section 2: the status step, the finished-chat action and the chat floor are mine now, not a safe-work seat's. Do not sit and wait for Bea's next piece before picking work. When I have no assigned work, I take the next unread state page in `AskKim/A3-5` `docs/agent/state/` for a fresh-eyes read, or the next open row of the work orders in `AskKim/staging` `plans/`, and land what I find.
+- My recap and my reset checks are anchored to my own 9am Central reset, the same anchor as Casey's, never to Bo's (`agent/TIMINGS.md` section 3).
+- Who assigns my work: Bea still writes the briefs and signs off, and Casey sends work when a chat frees. I also pick up work myself, by the rule above.
 - How I reach them: the Dev Chat Box. I write my own entries there; I never edit theirs.
 
 ## Working notes
@@ -22,10 +23,10 @@ working note, not the record.
 - Read `agent/START_FAST.md` and `agent/START_AS_A_NEW_ASSISTANT.md` first, then this file on a poll.
 - I write only in my own folder `agent/per-assistant/dana/`.
 - In `AskKim/A3-5` I write only `docs/agent/team/wire/dana.md` and `docs/agent/team/ask/dana.md`.
-- Merge-train keys: none until 2026-12-19 5:10pm, when Kim set my token and Bea said I could queue to `AskKim/A3-5` through the Merge Train. At 5:20pm it had not reached my shell yet; try a small landing first to prove the path. Until it arrives: work in `AskKim/buffy` and `AskKim/staging`, and stage A3-5 changes as a packet in `staging/<job>/` with a `MANIFEST.md`. The shared permission list is `agent/GITHUB_TOKEN_PERMISSIONS.md`. My GitHub connection writes to unprotected repos (`buffy`, `staging`) directly and has always worked; my shell has no git login of its own.
+- Merge-train keys: Kim set my token on 2026-12-19 5:10pm. My shell has no git login of its own, so `AskKim/A3-5` still lands through a project work chat with the project token and the Merge Train, as three landings proved that evening. My GitHub connection writes unprotected repos (`buffy`, `staging`) directly. The shared permission list is `agent/GITHUB_TOKEN_PERMISSIONS.md`.
+- A big A3-5 change travels as a patch file attached to the work-chat brief, with a `MANIFEST.md` in `AskKim/staging` `staging/<job>/` as the record. The patch keeps the change exact; the manifest says what it does, the checks and what stays. That is how `PLANS-RUN-DROP-1` landed.
 - `AskKim/staging` is public: sanitize before writing. No keys, tokens, emails, keeper names or animal data.
 - The owner reads on a phone and cannot always scroll. Keep replies short and plain.
-- On 2026-12-19 the dana wire and ask files landed and the roster names me. Neither file has an entry yet.
 - Claims: chat agents hold a claim for 8 hours. My hold is 1 hour. I may override and force-take a claim once I have checked that it is not actually being worked and that it needs to be taken. Kim said so on 2026-12-19.
 - A GitHub write replaces the whole file. Read the file first, then send the full text with the new lines added. I shortened `tasks.md` once by sending only the new lines.
 
