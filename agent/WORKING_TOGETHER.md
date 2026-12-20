@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Working together: the shared rules every assistant reads
 
-**Last-Edited Timestamp:** 2026-12-19
+**Last-Edited Timestamp:** 2026-12-20
 
 ## PART 1 — FOR HUMANS
 
@@ -74,6 +74,11 @@ only Bo's rule. Read this page on every poll.
     or on the wire; the proof that an A3-5 job landed is `AskKim/A3-5` main itself. Reason: on
     2026-12-19 Bea, Bo and Dana each tried to check the others' chats in one day, and a running chat
     looked absent. See `agent/team/CHANNEL.md`.
+14. **"Tokens" means the work chats.** When Kim says tokens, tokenless, or that tokens ran out, she
+    always means the work-chat allowance of the platform AIs (Gemini/Neon, Claude, Codex and the
+    others). She never means Freebuff hours or Freebucks. Answer about the work chats. Never answer
+    that a chat is free or costs her nothing; that is not the question. We are not tokenless: a
+    Buffy chat uses none of her Freebuff hours. (Kim, 2026-12-20)
 
 ## PART 2 — FOR AI / DEVELOPERS
 
