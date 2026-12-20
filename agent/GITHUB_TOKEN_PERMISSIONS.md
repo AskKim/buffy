@@ -23,7 +23,18 @@ write. See "Write access" above.
 - `AskKim/A3-5` (protected; the token reaches branches only through the Merge Train queue)
 - `AskKim/buffy`
 - `AskKim/staging`
+- `AskKim/offline-pwa-engine` and `AskKim/offline-pwa-starter` (public)
+- `AskKim/model-dash-test` (public; the suite pushes straight to main, no train)
+- `AskKim/private` (real sample data; never public)
+- `AskKim/A3-6` (AI Studio only, off limits to every assistant)
 - any repo the merch train lives in, added when it exists
+
+Updated 2026-12-20 with the repos opened since the page was written.
+
+## Where the writes come from
+
+- Assistant shells have no GitHub credentials: `git push` fails from a work chat's terminal. Every write to GitHub goes through the connected GitHub app on the account, not through `git push`.
+- A chat therefore cannot create a claim in `AskKim/staging` from its shell; claims and pushes go through the GitHub tools.
 
 ## Permissions, in the order GitHub lists them
 
