@@ -89,18 +89,18 @@ overrides above; fresh profile at each width. Care journal animal:
 
 Before and after at 390 × 844 and 1280 × 900, all under this folder:
 
-- Before care: [before-care-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/before-care-390.png),
-  [before-care-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/before-care-1280.png);
-  pressed: [before-care-pressed-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/before-care-pressed-390.png),
-  [before-care-pressed-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/before-care-pressed-1280.png)
-- After care: [after-care-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/after-care-390.png),
-  [after-care-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/after-care-1280.png);
-  pressed: [after-care-pressed-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/after-care-pressed-390.png),
-  [after-care-pressed-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/after-care-pressed-1280.png)
-- Before growth: [before-growth-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/before-growth-390.png),
-  [before-growth-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/before-growth-1280.png)
-- After growth: [after-growth-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/after-growth-390.png),
-  [after-growth-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unexplained-controls-2026-12-15/after-growth-1280.png)
+- Before care: `docs/agent/state/unexplained-controls-2026-12-15/before-care-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/unexplained-controls-2026-12-15/before-care-1280.png (image removed 2026-12-20)`;
+  pressed: `docs/agent/state/unexplained-controls-2026-12-15/before-care-pressed-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/unexplained-controls-2026-12-15/before-care-pressed-1280.png (image removed 2026-12-20)`
+- After care: `docs/agent/state/unexplained-controls-2026-12-15/after-care-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/unexplained-controls-2026-12-15/after-care-1280.png (image removed 2026-12-20)`;
+  pressed: `docs/agent/state/unexplained-controls-2026-12-15/after-care-pressed-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/unexplained-controls-2026-12-15/after-care-pressed-1280.png (image removed 2026-12-20)`
+- Before growth: `docs/agent/state/unexplained-controls-2026-12-15/before-growth-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/unexplained-controls-2026-12-15/before-growth-1280.png (image removed 2026-12-20)`
+- After growth: `docs/agent/state/unexplained-controls-2026-12-15/after-growth-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/unexplained-controls-2026-12-15/after-growth-1280.png (image removed 2026-12-20)`
 
 The after walk measured `overflowOk = true` at both widths. At 390 × 844 the explanation
 paragraph is 316 px wide (`scrollWidth` 316 = `clientWidth` 316), height 89 px, right edge

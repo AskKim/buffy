@@ -165,26 +165,26 @@ This is separate from the V3 month-grid read-back, and the result is narrower:
 
 ### Screenshots
 
-All screenshots are in [`docs/screenshots/v3-bar-recheck-2026-12-14/`](../screenshots/v3-bar-recheck-2026-12-14/).
+All screenshots are in `docs/screenshots/v3-bar-recheck-2026-12-14/ (images removed 2026-12-20)`.
 The files are 390×844 or 1280×900 as named.
 
-- CSV, 390: [empty workspace](../screenshots/v3-bar-recheck-2026-12-14/csv-390-empty-workspace.png),
-  [preview](../screenshots/v3-bar-recheck-2026-12-14/csv-390-preview.png),
-  [merge button](../screenshots/v3-bar-recheck-2026-12-14/csv-390-merge-button.png),
-  [toast](../screenshots/v3-bar-recheck-2026-12-14/csv-390-toast.png),
-  [Herd counts](../screenshots/v3-bar-recheck-2026-12-14/csv-390-herd.png),
-  [Clover weight and lineage](../screenshots/v3-bar-recheck-2026-12-14/csv-390-clover.png)
-- CSV, 1280: [empty workspace](../screenshots/v3-bar-recheck-2026-12-14/csv-1280-empty-workspace.png),
-  [preview](../screenshots/v3-bar-recheck-2026-12-14/csv-1280-preview.png),
-  [merge button](../screenshots/v3-bar-recheck-2026-12-14/csv-1280-merge-button.png),
-  [toast](../screenshots/v3-bar-recheck-2026-12-14/csv-1280-toast.png),
-  [Herd counts](../screenshots/v3-bar-recheck-2026-12-14/csv-1280-herd.png),
-  [Clover weight and lineage](../screenshots/v3-bar-recheck-2026-12-14/csv-1280-clover.png)
-- Calendar: [1280 logged breeding](../screenshots/v3-bar-recheck-2026-12-14/calendar-1280-logged.png),
-  [1280 December grid](../screenshots/v3-bar-recheck-2026-12-14/calendar-1280-december.png),
-  [1280 January grid](../screenshots/v3-bar-recheck-2026-12-14/calendar-1280-january.png),
-  [390 December grid](../screenshots/v3-bar-recheck-2026-12-14/calendar-390-december.png),
-  [390 January grid](../screenshots/v3-bar-recheck-2026-12-14/calendar-390-january.png)
+- CSV, 390: empty workspace — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-390-empty-workspace.png (image removed 2026-12-20)`,
+  preview — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-390-preview.png (image removed 2026-12-20)`,
+  merge button — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-390-merge-button.png (image removed 2026-12-20)`,
+  toast — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-390-toast.png (image removed 2026-12-20)`,
+  Herd counts — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-390-herd.png (image removed 2026-12-20)`,
+  Clover weight and lineage — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-390-clover.png (image removed 2026-12-20)`
+- CSV, 1280: empty workspace — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-1280-empty-workspace.png (image removed 2026-12-20)`,
+  preview — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-1280-preview.png (image removed 2026-12-20)`,
+  merge button — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-1280-merge-button.png (image removed 2026-12-20)`,
+  toast — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-1280-toast.png (image removed 2026-12-20)`,
+  Herd counts — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-1280-herd.png (image removed 2026-12-20)`,
+  Clover weight and lineage — `docs/screenshots/v3-bar-recheck-2026-12-14/csv-1280-clover.png (image removed 2026-12-20)`
+- Calendar: 1280 logged breeding — `docs/screenshots/v3-bar-recheck-2026-12-14/calendar-1280-logged.png (image removed 2026-12-20)`,
+  1280 December grid — `docs/screenshots/v3-bar-recheck-2026-12-14/calendar-1280-december.png (image removed 2026-12-20)`,
+  1280 January grid — `docs/screenshots/v3-bar-recheck-2026-12-14/calendar-1280-january.png (image removed 2026-12-20)`,
+  390 December grid — `docs/screenshots/v3-bar-recheck-2026-12-14/calendar-390-december.png (image removed 2026-12-20)`,
+  390 January grid — `docs/screenshots/v3-bar-recheck-2026-12-14/calendar-390-january.png (image removed 2026-12-20)`
 
 — Casey
 

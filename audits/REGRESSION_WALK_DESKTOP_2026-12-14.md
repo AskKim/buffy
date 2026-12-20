@@ -24,7 +24,7 @@ This is a report-only desktop walk, the same seven checks as the 2026-12-14 phon
 
 **Note on step 5:** the two Manual Offline sentences differ on purpose because the phone sentence is `lg:hidden` at 1280, and a keeper reading both would see two different promises; the words are left unchanged.
 
-Screenshots are in [`docs/screenshots/regression-walk-desktop-2026-12-14/`](../screenshots/regression-walk-desktop-2026-12-14/), 14 PNGs at 1280×900. The primary frames are `01-herd-chips-1280.png`, `01-herd-bucks-1280.png`, `02-archived-empty-1280.png`, `03-goat-sample-hub-1280.png`, `03-alpaca-sample-hub-1280.png`, `03-home-after-goat-1280.png`, `03-sample-counts-1280.png`, `04-csv-preview-clean-1280.png`, `04-csv-merge-button-1280.png`, `04-csv-toast-clean-1280.png`, `05-offline-bar-1280.png`, `05-offline-settings-1280.png`, `06-pedigree-chart-1280.png`, and `07-print-doors-1280.png`.
+Screenshots are in `docs/screenshots/regression-walk-desktop-2026-12-14/ (images removed 2026-12-20)`, 14 PNGs at 1280×900. The primary frames are `01-herd-chips-1280.png`, `01-herd-bucks-1280.png`, `02-archived-empty-1280.png`, `03-goat-sample-hub-1280.png`, `03-alpaca-sample-hub-1280.png`, `03-home-after-goat-1280.png`, `03-sample-counts-1280.png`, `04-csv-preview-clean-1280.png`, `04-csv-merge-button-1280.png`, `04-csv-toast-clean-1280.png`, `05-offline-bar-1280.png`, `05-offline-settings-1280.png`, `06-pedigree-chart-1280.png`, and `07-print-doors-1280.png`.
 
 ### What I pressed, step by step
 

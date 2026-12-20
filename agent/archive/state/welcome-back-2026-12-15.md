@@ -101,17 +101,17 @@ At both widths:
 
 Screenshots under `docs/agent/state/welcome-back-2026-12-15/`:
 
-- [`390x844-first-screen.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/welcome-back-2026-12-15/390x844-first-screen.png) — quiet button
+- `docs/agent/state/welcome-back-2026-12-15/390x844-first-screen.png (image removed 2026-12-20)` — quiet button
   above the wizard card.
-- [`390x844-welcome-back.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/welcome-back-2026-12-15/390x844-welcome-back.png) — the calm question
+- `docs/agent/state/welcome-back-2026-12-15/390x844-welcome-back.png (image removed 2026-12-20)` — the calm question
   with the three answers and the way back.
-- [`390x844-accident-no-backup.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/welcome-back-2026-12-15/390x844-accident-no-backup.png) — the
+- `docs/agent/state/welcome-back-2026-12-15/390x844-accident-no-backup.png (image removed 2026-12-20)` — the
   honest empty backup state with the backup-file loader and the way back.
-- [`1280x900-first-screen.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/welcome-back-2026-12-15/1280x900-first-screen.png) — the same first
+- `docs/agent/state/welcome-back-2026-12-15/1280x900-first-screen.png (image removed 2026-12-20)` — the same first
   screen at desktop width.
-- [`1280x900-welcome-back.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/welcome-back-2026-12-15/1280x900-welcome-back.png) — the question at
+- `docs/agent/state/welcome-back-2026-12-15/1280x900-welcome-back.png (image removed 2026-12-20)` — the question at
   desktop width.
-- [`1280x900-accident-no-backup.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/welcome-back-2026-12-15/1280x900-accident-no-backup.png) — the
+- `docs/agent/state/welcome-back-2026-12-15/1280x900-accident-no-backup.png (image removed 2026-12-20)` — the
   empty backup state at desktop width.
 
 ### Tests and checks

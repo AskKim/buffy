@@ -6,7 +6,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Last-Edited Timestamp:** 2026-12-16
 **Branch:** `fix/share-card-qr-words`
 **Base:** `origin/main` `d4e760e19` (red; not landed)
-**Images:** [`./share-card-qr-words-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/share-card-qr-words-2026-12-16/)
+**Images:** `docs/agent/state/share-card-qr-words-2026-12-16/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 
@@ -42,12 +42,12 @@ herd backup, browser-local module override `{"pedigree-cards":"active"}`, Playwr
 
 Screenshots:
 
-- [Share card screen 390 × 844](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/share-card-qr-words-2026-12-16/screen-share-card-390x844.png)
-- [Share card screen 1280 × 900](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/share-card-qr-words-2026-12-16/screen-share-card-1280x900.png)
-- [Card 390 × 844](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/share-card-qr-words-2026-12-16/card-390x844.png)
-- [Card 1280 × 900](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/share-card-qr-words-2026-12-16/card-1280x900.png)
-- [Exporters screen 390 × 844](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/share-card-qr-words-2026-12-16/screen-exporters-share-card-390x844.png)
-- [Exporters screen 1280 × 900](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/share-card-qr-words-2026-12-16/screen-exporters-share-card-1280x900.png)
+- Share card screen 390 × 844 — `docs/agent/state/share-card-qr-words-2026-12-16/screen-share-card-390x844.png (image removed 2026-12-20)`
+- Share card screen 1280 × 900 — `docs/agent/state/share-card-qr-words-2026-12-16/screen-share-card-1280x900.png (image removed 2026-12-20)`
+- Card 390 × 844 — `docs/agent/state/share-card-qr-words-2026-12-16/card-390x844.png (image removed 2026-12-20)`
+- Card 1280 × 900 — `docs/agent/state/share-card-qr-words-2026-12-16/card-1280x900.png (image removed 2026-12-20)`
+- Exporters screen 390 × 844 — `docs/agent/state/share-card-qr-words-2026-12-16/screen-exporters-share-card-390x844.png (image removed 2026-12-20)`
+- Exporters screen 1280 × 900 — `docs/agent/state/share-card-qr-words-2026-12-16/screen-exporters-share-card-1280x900.png (image removed 2026-12-20)`
 
 ### Checks
 

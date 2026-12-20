@@ -8,7 +8,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Branch:** `docs/walk-rows-2-and-4-at-tip-2026-12-15`
 **Base:** fresh `origin/main` at `12be65e18040092903272bd3ec2e7942f0e0c253` (`12be65e18`), fetched 2026-12-16
 **Page updated:** [`../TAG_READINESS_2026-12-14.md`](https://github.com/AskKim/A3-5/blob/main/docs/agent/TAG_READINESS_2026-12-14.md)
-**Screenshots:** [`../../screenshots/walk-rows-2-and-4-at-tip-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/walk-rows-2-and-4-at-tip-2026-12-15/)
+**Screenshots:** `docs/screenshots/walk-rows-2-and-4-at-tip-2026-12-15/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 

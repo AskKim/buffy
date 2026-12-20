@@ -35,10 +35,10 @@ When the network returns, `Check for update` works as before and shows `up to da
 - Red: `npx vitest run src/components/__tests__/adminBuildStamp.updateCheck.test.tsx` —
   **1 failed | 11 passed**. The new test expected `"Could not check while offline."` and received
   `"v0.1.0-alpha.3·build BgdWjW-J·89d99461·built 2026-12-15 18:02· up to dateCheck for update"`.
-  Full log: [`update-check-offline-words-2026-12-16/red-test.txt`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/update-check-offline-words-2026-12-16/red-test.txt).
+  Full log: `docs/agent/state/update-check-offline-words-2026-12-16/red-test.txt (image removed 2026-12-20)`.
 - Green: `npx vitest run src/components/__tests__/adminBuildStamp.updateCheck.test.tsx
   src/components/__tests__/adminBuildStamp.render.test.tsx` — **2 files, 27 tests passed**.
-  Log: [`update-check-offline-words-2026-12-16/green-test.txt`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/update-check-offline-words-2026-12-16/green-test.txt).
+  Log: `docs/agent/state/update-check-offline-words-2026-12-16/green-test.txt (image removed 2026-12-20)`.
 
 ### Browser look at 390 × 844 and 1280 × 900
 
@@ -57,7 +57,7 @@ build `assets/index-53lnWmQL.js`, commit `512ed119`, built 2026-12-16T11:03:18Z)
 - **Offline, 1280 × 900:** the same offline sentence, no `up to date` or `checked just now`; the
   sentence wraps once and the button stays on the row below, inside the card.
 
-Screenshots and browser log: [`update-check-offline-words-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/update-check-offline-words-2026-12-16/).
+Screenshots and browser log: `docs/agent/state/update-check-offline-words-2026-12-16/ (images removed 2026-12-20)`.
 
 ### Checks
 

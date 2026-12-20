@@ -146,11 +146,11 @@ available in this box; the cloud browser and jsdom tests are the evidence here.
 
 ### Evidence
 
-- Before red log: [`update-check-stale-2026-12-15/before-red-tests.txt`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/update-check-stale-2026-12-15/before-red-tests.txt)
+- Before red log: `docs/agent/state/update-check-stale-2026-12-15/before-red-tests.txt (image removed 2026-12-20)`
   — fresh `main` code plus the new tests: **5 failed, 48 passed**.
-- After green log: [`update-check-stale-2026-12-15/after-green-tests.txt`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/update-check-stale-2026-12-15/after-green-tests.txt)
+- After green log: `docs/agent/state/update-check-stale-2026-12-15/after-green-tests.txt (image removed 2026-12-20)`
   — code commit `848378b93`: **54 passed** in the two changed test files.
-- Summary: [`update-check-stale-2026-12-15/console-evidence.txt`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/update-check-stale-2026-12-15/console-evidence.txt).
+- Summary: `docs/agent/state/update-check-stale-2026-12-15/console-evidence.txt (image removed 2026-12-20)`.
 
 ### Room
 

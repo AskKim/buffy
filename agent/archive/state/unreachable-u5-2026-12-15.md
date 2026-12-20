@@ -80,12 +80,12 @@ plan is open.
   precache, 129/133 precache entries, 108/112 chunks; `npm run verify:gates` PASS.
 - Audit build size: `npm run build:audit` exit 0; PWA precache 158 entries (6382.14 KiB).
 - Screenshots (6), all under `docs/agent/state/unreachable-u5-2026-12-15/`:
-  - 390 × 844: [`u5-390-hub-empty.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unreachable-u5-2026-12-15/u5-390-hub-empty.png),
-    [`u5-390-activation.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unreachable-u5-2026-12-15/u5-390-activation.png),
-    [`u5-390-hub-seeded.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unreachable-u5-2026-12-15/u5-390-hub-seeded.png).
-  - 1280 × 900: [`u5-1280-hub-empty.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unreachable-u5-2026-12-15/u5-1280-hub-empty.png),
-    [`u5-1280-activation.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unreachable-u5-2026-12-15/u5-1280-activation.png),
-    [`u5-1280-hub-seeded.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/unreachable-u5-2026-12-15/u5-1280-hub-seeded.png).
+  - 390 × 844: `docs/agent/state/unreachable-u5-2026-12-15/u5-390-hub-empty.png (image removed 2026-12-20)`,
+    `docs/agent/state/unreachable-u5-2026-12-15/u5-390-activation.png (image removed 2026-12-20)`,
+    `docs/agent/state/unreachable-u5-2026-12-15/u5-390-hub-seeded.png (image removed 2026-12-20)`.
+  - 1280 × 900: `docs/agent/state/unreachable-u5-2026-12-15/u5-1280-hub-empty.png (image removed 2026-12-20)`,
+    `docs/agent/state/unreachable-u5-2026-12-15/u5-1280-activation.png (image removed 2026-12-20)`,
+    `docs/agent/state/unreachable-u5-2026-12-15/u5-1280-hub-seeded.png (image removed 2026-12-20)`.
 - Report correction in this run: `AskKim/buffy` `audits/AUDIT_BUILD_SCREENS.md` item 3 now says the
   sweep's reach into the Notebook is written down by U6 (`scripts/fixtures/reflow-seed.json` sets
   `enableJudgeNotebook: true`), instead of calling it unwritten.

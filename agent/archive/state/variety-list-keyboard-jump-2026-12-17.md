@@ -8,7 +8,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Branch:** `freebuff/99dfd7820c1548c9b986bd95`
 **Base:** fresh `origin/main` `2a2e7e459`, merged 2026-12-17
 **Defect id:** `VARIETY-LIST-KEYBOARD-JUMP-1`
-**Images:** [`./variety-list-keyboard-jump-2026-12-17/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/variety-list-keyboard-jump-2026-12-17/)
+**Images:** `docs/agent/state/variety-list-keyboard-jump-2026-12-17/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 
@@ -73,7 +73,7 @@ shrink/return; the picker did not move the dialog on close. At 1280 × 900 the l
 tall and 4 px below the field, with 224 px clear at rest, 0 px at the footer edge when keyboard
 open (height capped to 164 px), and 198 px opening above the field when the viewport shrank to
 1280 × 600. Console errors: 0 at both widths. The two phone screenshots are in
-[`variety-list-keyboard-jump-2026-12-17/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/variety-list-keyboard-jump-2026-12-17/).
+`docs/agent/state/variety-list-keyboard-jump-2026-12-17/ (images removed 2026-12-20)`.
 
 **Not proved:** a real Android phone or native keyboard was not available to this run. The overlay
 state used the hook's published HTML values and the viewport-shrink state used headless viewport

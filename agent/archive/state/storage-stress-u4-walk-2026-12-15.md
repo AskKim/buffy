@@ -81,20 +81,20 @@ this plan is open.
   after the three Clear runs; Detonate then refused before writing. No app source or build was changed
   for the refusal.
 - Screenshots, 14 files under `docs/agent/state/`:
-  - 390 × 844: [before](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-390-before.png),
-    [Small](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-390-small.png),
-    [Medium](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-390-medium.png),
-    [Large](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-390-large.png),
-    [Cleared](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-390-cleared.png),
-    [refusal](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-390-refusal.png),
-    [Find the edge question](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-390-edge-question.png).
-  - 1280 × 900: [before](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-1280-before.png),
-    [Small](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-1280-small.png),
-    [Medium](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-1280-medium.png),
-    [Large](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-1280-large.png),
-    [Cleared](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-1280-cleared.png),
-    [refusal](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-1280-refusal.png),
-    [Find the edge question](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-storage-stress-1280-edge-question.png).
+  - 390 × 844: before — `docs/agent/state/shots-storage-stress-390-before.png (image removed 2026-12-20)`,
+    Small — `docs/agent/state/shots-storage-stress-390-small.png (image removed 2026-12-20)`,
+    Medium — `docs/agent/state/shots-storage-stress-390-medium.png (image removed 2026-12-20)`,
+    Large — `docs/agent/state/shots-storage-stress-390-large.png (image removed 2026-12-20)`,
+    Cleared — `docs/agent/state/shots-storage-stress-390-cleared.png (image removed 2026-12-20)`,
+    refusal — `docs/agent/state/shots-storage-stress-390-refusal.png (image removed 2026-12-20)`,
+    Find the edge question — `docs/agent/state/shots-storage-stress-390-edge-question.png (image removed 2026-12-20)`.
+  - 1280 × 900: before — `docs/agent/state/shots-storage-stress-1280-before.png (image removed 2026-12-20)`,
+    Small — `docs/agent/state/shots-storage-stress-1280-small.png (image removed 2026-12-20)`,
+    Medium — `docs/agent/state/shots-storage-stress-1280-medium.png (image removed 2026-12-20)`,
+    Large — `docs/agent/state/shots-storage-stress-1280-large.png (image removed 2026-12-20)`,
+    Cleared — `docs/agent/state/shots-storage-stress-1280-cleared.png (image removed 2026-12-20)`,
+    refusal — `docs/agent/state/shots-storage-stress-1280-refusal.png (image removed 2026-12-20)`,
+    Find the edge question — `docs/agent/state/shots-storage-stress-1280-edge-question.png (image removed 2026-12-20)`.
 - Changed wording:
   - `docs/decisions/decisions.json` — the `2026-12-13-dev-preview-two-build-split` decision now says
     the page lives in the tree and opens from the Admin room.

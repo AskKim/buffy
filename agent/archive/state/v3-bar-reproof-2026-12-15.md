@@ -86,11 +86,11 @@ four file animals. No user-owned record was lost.
 
 **Screenshots per run**
 
-- Run 1, sample herd present + mixed CSV: [390×844](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-run1-sample-mixed.png) · [1280×900](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-run1-sample-mixed.png)
-- Run 2, empty workspace + mixed CSV: [390×844](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-run2-empty-mixed.png) · [1280×900](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-run2-empty-mixed.png)
-- Run 3, exported CSV re-imported into a clean workspace: [390×844](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-run3-roundtrip.png) · [1280×900](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-run3-roundtrip.png)
+- Run 1, sample herd present + mixed CSV: 390×844 — `docs/agent/state/v3-bar-reproof-2026-12-15/390-run1-sample-mixed.png (image removed 2026-12-20)` · 1280×900 — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-run1-sample-mixed.png (image removed 2026-12-20)`
+- Run 2, empty workspace + mixed CSV: 390×844 — `docs/agent/state/v3-bar-reproof-2026-12-15/390-run2-empty-mixed.png (image removed 2026-12-20)` · 1280×900 — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-run2-empty-mixed.png (image removed 2026-12-20)`
+- Run 3, exported CSV re-imported into a clean workspace: 390×844 — `docs/agent/state/v3-bar-reproof-2026-12-15/390-run3-roundtrip.png (image removed 2026-12-20)` · 1280×900 — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-run3-roundtrip.png (image removed 2026-12-20)`
 
-![Run 1 receipt at 390×844](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-run1-sample-mixed.png)
+Run 1 receipt at 390×844 — `docs/agent/state/v3-bar-reproof-2026-12-15/390-run1-sample-mixed.png (image removed 2026-12-20)`
 
 ### Calendar import and Breeding page read-back — MET
 
@@ -148,12 +148,12 @@ is dam × sire), and its 31-day due date lands on 15, 18 and 20 January 2027. De
 
 **Screenshots**
 
-- Import dialog, 1280×900: [matched view](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-dialog-matched.png) · [every entry + skipped wording](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-dialog-all.png) · [created status](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-applied.png)
-- Import dialog, 390×844: [matched view](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dialog-matched.png) · [every entry + skipped wording](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dialog-all.png) · [created status](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-applied.png)
-- December 2026, before → after reload: 1280 [before](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-dec-before-reload.png) · [after](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-dec-after-reload.png); 390 [top before](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dec-before-reload.png) · [grid before](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dec-before-reload-grid.png) · [grid after](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dec-after-reload-grid.png)
-- January 2027, before → after reload: 1280 [before](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-jan-before-reload.png) · [after](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-jan-after-reload.png); 390 [top before](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-jan-before-reload.png) · [grid before](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-jan-before-reload-grid.png) · [grid after](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-jan-after-reload-grid.png)
+- Import dialog, 1280×900: matched view — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-dialog-matched.png (image removed 2026-12-20)` · every entry + skipped wording — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-dialog-all.png (image removed 2026-12-20)` · created status — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-applied.png (image removed 2026-12-20)`
+- Import dialog, 390×844: matched view — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dialog-matched.png (image removed 2026-12-20)` · every entry + skipped wording — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dialog-all.png (image removed 2026-12-20)` · created status — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-applied.png (image removed 2026-12-20)`
+- December 2026, before → after reload: 1280 before — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-dec-before-reload.png (image removed 2026-12-20)` · after — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-dec-after-reload.png (image removed 2026-12-20)`; 390 top before — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dec-before-reload.png (image removed 2026-12-20)` · grid before — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dec-before-reload-grid.png (image removed 2026-12-20)` · grid after — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-dec-after-reload-grid.png (image removed 2026-12-20)`
+- January 2027, before → after reload: 1280 before — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-jan-before-reload.png (image removed 2026-12-20)` · after — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-jan-after-reload.png (image removed 2026-12-20)`; 390 top before — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-jan-before-reload.png (image removed 2026-12-20)` · grid before — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-jan-before-reload-grid.png (image removed 2026-12-20)` · grid after — `docs/agent/state/v3-bar-reproof-2026-12-15/390-calendar-jan-after-reload-grid.png (image removed 2026-12-20)`
 
-![January 2027 calendar at 1280×900 before reload](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-jan-before-reload.png)
+January 2027 calendar at 1280×900 before reload — `docs/agent/state/v3-bar-reproof-2026-12-15/1280-calendar-jan-before-reload.png (image removed 2026-12-20)`
 
 ### Defects
 
@@ -213,7 +213,7 @@ navigation as `docs/agent/memory-map/measure.mjs` does; it did not cover any rec
   the three imported pairing dates.
 - Run results were identical at both widths and are stored in scratch JSON
   (`csv-results-{390,1280}.json`, `calendar-results-{390,1280}.json`) and in the 24 PNGs under
-  [`docs/agent/state/v3-bar-reproof-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/v3-bar-reproof-2026-12-15/).
+  `docs/agent/state/v3-bar-reproof-2026-12-15/ (images removed 2026-12-20)`.
 
 ### Checks output
 

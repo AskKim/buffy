@@ -42,7 +42,7 @@ the total row at `327`. Nothing is printed twice.
 
 ### Screenshots (390 × 844)
 
-All in [`docs/screenshots/sample-rows-counts-2026-12-14/`](../screenshots/sample-rows-counts-2026-12-14/):
+All in `docs/screenshots/sample-rows-counts-2026-12-14/ (images removed 2026-12-20)`:
 
 - `01-card-one-species-390.png` — card: 327 records across 1 species.
 - `02-menu-one-species-390.png` — menu: Rabbit 327, Remove all 327.

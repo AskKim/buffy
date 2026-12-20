@@ -26,7 +26,7 @@ The tip is nine or more fixes past the tag walk's `84e9bb3a6`. The regression is
 
 **Decision amended 2026-12-14:** the row `2026-12-14-herd-chips-are-filters-not-a-breakdown` now records that `0f209f9a5` grouped the chips under `Sex`, `Age` and `Flags`, replacing the single `Filter:` label; the row and the app no longer disagree, and the measurement above stands as written.
 
-Screenshots are in [`docs/screenshots/regression-walk-2026-12-14/`](../screenshots/regression-walk-2026-12-14/), 16 PNGs at 390×844. The primary frames are `01-herd-chips-390.png`, `02-archived-empty-390.png`, `03-sample-counts-390.png`, `04-csv-preview-clean-390.png`, `04-csv-toast-clean-390.png`, `05-offline-bar-390.png`, `06-pedigree-chart-390.png`, and `07-print-doors-390.png`.
+Screenshots are in `docs/screenshots/regression-walk-2026-12-14/ (images removed 2026-12-20)`, 16 PNGs at 390×844. The primary frames are `01-herd-chips-390.png`, `02-archived-empty-390.png`, `03-sample-counts-390.png`, `04-csv-preview-clean-390.png`, `04-csv-toast-clean-390.png`, `05-offline-bar-390.png`, `06-pedigree-chart-390.png`, and `07-print-doors-390.png`.
 
 ### What I pressed, step by step
 

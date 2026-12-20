@@ -30,7 +30,7 @@ the tag does not include them.
 | 7 | Manual App Offline Mode on, three ordinary screens | PASS | PASS | Switch read "Status: Manual App Offline Mode" and "Manual App Offline Mode — network actions held locally."; Home, Herd and Breeding all drew with that banner, and no request left for another host on any of the three. |
 
 Screenshots for every step at both widths are in
-[`docs/screenshots/release-walk-2026-12-14/`](../screenshots/release-walk-2026-12-14/), named
+`docs/screenshots/release-walk-2026-12-14/ (images removed 2026-12-20)`, named
 `step<number>-<what>-<width>.png`.
 
 ### What I pressed, step by step
