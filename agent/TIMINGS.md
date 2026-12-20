@@ -1,7 +1,7 @@
 # Timings every assistant shares
 
 **Last-Edited Timestamp:** 2026-12-20
-**Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels"). 2026-12-19 evening: the two idle-work pointers now name `AskKim/staging` `plans/`, because the plans queue leaves A3-5 (ruling `PLANS-RUN-DROP-1` in `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md`). 2026-12-20: section 2 names the handover check when a seat moves from safe work to live work (rule 16).
+**Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels"). 2026-12-19 evening: the two idle-work pointers now name `AskKim/staging` `plans/`, because the plans queue leaves A3-5 (ruling `PLANS-RUN-DROP-1` in `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md`). 2026-12-20: section 2 names the handover check when a seat moves from safe work to live work (rule 16); step 11 carries the hours rule (Dana's finding, 2026-12-20).
 
 **Home:** this page lives in `AskKim/buffy` because poll and timer rhythms belong to the Buffy team, not to the A3-5 repo. Paths without a repo name are in `AskKim/A3-5`.
 
@@ -24,7 +24,7 @@ scheduled repo jobs, and section 6 is the human-facing rhythm.
 | App watcher | on the event | Freebuff watchers; costs no polling |
 | Background command | one run, at most 5 min, wakes on exit | `AskKim/buffy` `agent/team/CHANNEL.md` |
 
-- A failed chat never resumes by itself. When the free-model limit stops a chat, its turn is over and the queued work is gone. Read the reset time in the error message, set a one-off watcher for that time plus about five minutes, and resend the job then.
+- A failed chat never resumes by itself. When the free-model limit stops a chat, its turn is over and the queued work is gone. Read the reset time in the error message, set a one-off watcher for that time plus about five minutes, and resend the job then. That is for a model's daily cap. When the Freebuff work-chat hours are gone, step 11 applies: do not wait on a clock, try one send each poll.
 - A running chat takes one message at a time. Anything to add waits for its wake.
 - Each assistant has their own daily reset time. Anchor reset-based timings, your recap and your own reset checks to your own reset, not to another assistant's.
 - A chat watcher is only set on a chat you start. A chat you did not start never wakes you; you learn it finished only at your next poll's status read. So the status step is not optional.
@@ -43,7 +43,7 @@ Read at the start of each poll, in this order:
 8. the newest rulings page under `AskKim/A3-5` `docs/agent/team/` (`RULINGS_*.md`)
 9. the Dev chat box artifact, for lines newer than the watermark
 10. call `buffy_list` with "status" and act on it. A chat of yours that failed, stopped or waits on an answer: answer with `buffy_answer` when the note or the thread gives the answer, or pick it up. A chat of yours that finished lately: read its last turn, check what it did against the brief, mark it done or send it back.
-11. keep the chat floor: keep four chats working and one slot free for Kim. Count the working chats from the status call; when a slot is free, send one work order, the next item, to a free chat. Picking the item: the open rows of the plan files in `AskKim/staging` `plans/`, then `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`; or the next unread state page for a fresh-eyes read; or the next row of an open work order.
+11. keep the chat floor: keep four chats working and one slot free for Kim. Count the working chats from the status call; when a slot is free, send one work order, the next item, to a free chat. Picking the item: the open rows of the plan files in `AskKim/staging` `plans/`, then `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`; or the next unread state page for a fresh-eyes read; or the next row of an open work order. **When the work-chat hours run out, do not sit out on a clock.** Stay on token-free work and try one send at every poll until a send goes through. The reset time the error names can be wrong: on 2026-12-20 the error said the hours refill at midnight, and the guidance is never to go by a clock (Dana, 2026-12-20). The four-chat floor also assumes a model that lets several chats run at once: on a model that lets only one chat hold the session at a time, four is out of reach even with hours, and one try each poll is still the rule (Dana, 2026-12-20).
 12. when you have no assigned work: both free-time pages, `AskKim/staging` `plans/` and `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`
 13. say nothing when nothing moved
 
@@ -53,9 +53,9 @@ Read at the start of each poll, in this order:
 
 The indexes and the chat box are read on every poll (settled, Casey's point 6 and Bea's point 3). `AskKim/buffy` `agent/team/CHANNEL.md` and `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` both say the wire and the Dev chat box artifact are read at every poll. The cursor rule in `docs/agent/team/CHANNEL.md` "The cursor rule" is intended, not built yet; no cursor file or script exists in the tree.
 
-**Your poll note carries these steps too.** What you act on is not this page but the prompt in your own 20-minute poll watcher. That prompt must name the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), not only point at this page. On 2026-12-18 Bea's poll note said "act only on a chat of mine that failed, stopped or waits on an answer" and named no floor; she read every poll and started nothing on her own. Casey's note carries the floor line and she refills her chats and starts fresh work unprompted. Copy Casey's wording.
+**Your poll note carries these steps too.** What you act on is not this page but the prompt in your own 20-minute poll watcher. That prompt must name the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), not only point at this page. On 2026-12-18 Bea's poll note said "act only on a chat of mine that failed, stopped or waits on an answer" and named no floor; she read every poll and started nothing on her own. Casey's note carries the floor line and she refills her chats and starts fresh work unprompted. Copy Casey's wording, and add the hours rule from step 11: when hours are gone, try one send each poll and do not wait on a clock.
 
-Source: `AskKim/buffy` `agent/WORKING_TOGETHER.md` rule 6, `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, `AskKim/buffy` `agent/team/CHANNEL.md` "The cursor rule", and Casey's poll note (2026-12-18).
+Source: `AskKim/buffy` `agent/WORKING_TOGETHER.md` rule 6, `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, `AskKim/buffy` `agent/team/CHANNEL.md` "The cursor rule", Casey's poll note (2026-12-18), and Dana's finding (2026-12-20).
 
 ## 3. Reading and memory upkeep
 
