@@ -1,0 +1,46 @@
+# Model guidance: what each model is, and how to brief it
+
+**Last-Edited Timestamp:** 2026-12-20
+
+**Started 2026-12-20 at Kim's word:** "we could just write a model guidance doc and get really good at our spec." One section per model. Each says what it is, what it costs from the pool, and the brief it needs. It grows as the team learns a model's quirks. Sources are the Freebuff README, `docs.freebuff.page/models`, freebuff.com/plans and status, and the team's own reports in the Dev Chat Box. A line with no source is marked unconfirmed.
+
+## The pool, in one paragraph
+
+A free account gets a pool of hours, refilled daily (30 hours on a full-access account, per the plans page). Each model spends a share of it: one hour of DeepSeek V4.1 Flash costs 2 pool hours, one hour of Flash Fast costs 3, one hour of Efficient costs 1. The experimental models are unmetered and spend nothing. The model picker shows variants as ×1, ×2 and ×3, and that multiplier is the hours cost, not a speed setting. The phone apps hide the picker and use the default, which can change model between turns.
+
+## DeepSeek V4.1 Flash 12/14 (Dana's, on the iPhone app)
+
+- **What it is:** the strongest free model (the README puts it at Claude Opus 5 level on its own benchmarks). 1M context.
+- **Cost:** 3 pool hours per chat hour. A full pool gave Dana about four hours on 2026-12-20.
+- **Limit:** one chat at a time holds a 12/14 session, and the preset names (instant, balanced, powerful) all resolve to the same session.
+- **Brief it with:** the whole job in one message, in the master-prompt shape the repo already uses. It can carry a full work order, a multi-file change and its own checks. It still gets the checks named, because its report is its word for it.
+- **Do not:** open a second 12/14 chat expecting it to run, or spend it on a small chore that Efficient or Beam could do.
+
+## DeepSeek V4.1 Flash Efficient
+
+- **What it is:** the same DeepSeek model in efficient mode; the default in Chat mode and Kim's default for Dana's chats (2026-12-20 11:05).
+- **Cost:** 1 pool hour per chat hour.
+- **Brief it with:** an ordinary work order, a single file or a small set, with the check named. It is the everyday seat when 12/14 is too expensive.
+
+## Beam 1.0
+
+- **What it is:** a free experimental model, listed with Glyph Cluster and Nemotron 3.5 Lightning. 256K context. Its size is not published.
+- **Cost:** unmetered, so it takes no hours. It is the only model a seat can still run when the pool is empty.
+- **Speed:** 1.1s median to first token on the status page, among the fastest listed.
+- **Brief it with:** one tightly written job per message: exact file or branch, exact steps, exact check, and what done looks like. It is good for a small doc fix or for landing a branch that is already committed and checked. `agent/team/BEAM_WINDOW.md` has the landing brief.
+- **Do not:** give it a design call, a wording choice, an open sweep, or anything risky (master prompt, scorecard, deploy, size ceilings, Pedigree). Check its output against the tree before calling it done.
+
+## The other free models
+
+From the README and the free-model list: Solar Pro 4 (Upstage, larger, 500K context, text only), Solar Mini 4.5 (Upstage, fast and compact, 500K, text only), Glyph Cluster and Nemotron 3.5 Lightning (experimental, 256K, unmetered). Their hour costs and behaviour are not recorded here yet; add a line when the team learns one.
+
+## Writing the brief, whatever the model
+
+1. Name the repo, the branch and the base.
+2. Name the exact files, or the exact command.
+3. Say what done looks like, as something checkable.
+4. Name the checks to run, and say a failure is reported, never worked around.
+5. Say what must not be touched.
+6. End with: report what you did, and what you need.
+
+The smaller the model, the shorter and more literal every line gets. A small model given a judgement call will make one.
