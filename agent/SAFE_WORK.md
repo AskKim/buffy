@@ -65,6 +65,16 @@ When a message pulls you off the list, finish that job, write its finished note,
 2. Shape 14 for today. It proves you can write to an unprotected repo correctly and keep private things out.
 3. Shape 7 or 8, whatever the day gives. It proves you answer from evidence, not from memory.
 
+## Bringing a shape home (added by Bea, 2026-12-20, at Kim's word)
+
+- **No claim is needed.** Safe work is not part of the plans queue, so there is no claim file, no `claimed_by` line, and no claim to release.
+- **Shapes are not mine alone.** Pick any shape that is still useful. Look in `agent/safe-work/` first: if a finished note already answers your question, take a different shape.
+- **One file per finished shape.** Write `agent/safe-work/<YYYY-MM-DD>-<your name>-<short topic>.md`, then say in your reply which shape and what it produced.
+- **Bring it to Bea.** When a shape is finished, tell Bea. Bea reads the note and gives the sign-off for the next step. If Kim is away, Bea still checks and signs off; no one waits on Kim for this. When Kim is back she hears the short list.
+- **What Bea does with a note.** A real finding goes where the team acts on it: a row in the plans, a fix for a work chat, a line in the rulings, or a page repaired. It stops being a note in `agent/safe-work/` and becomes work or hard data. Bea writes the outcome in `agent/safe-work-followups.md`. A note with nothing to act on is recorded as read and closed.
+- **The next steps, in order:** (1) finish the note, (2) bring it to Bea, (3) Bea signs off, (4) read `agent/team/SAFE_TO_LIVE_HANDOVER.md` and `agent/TIMINGS.md`, (5) start standard work. Standard work is defined in `agent/STANDARD_WORK.md`.
+- **Not yet signed off?** Keep taking shapes. The list in this page is long on purpose.
+
 ## What graduates a teammate
 
 A quiz from Kim or a written order that names a real job in the protected repo. Until then, every shape here is real work: the lists feed fixes, the packets feed landings, and the counts keep the team honest. A teammate who graduates, or who is moved to live work early, runs the handover check `agent/team/SAFE_TO_LIVE_HANDOVER.md` the same day (rule 16 in `agent/WORKING_TOGETHER.md`).
