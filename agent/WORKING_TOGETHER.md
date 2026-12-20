@@ -100,6 +100,12 @@ does not stick. More pointers, less full warm.
     step. The checklist is `agent/team/SAFE_TO_LIVE_HANDOVER.md`. Bo checks it on the floor poll:
     a seat on live work whose files still read safe work is named in the box the same day.
     (Kim, 2026-12-20)
+17. **Trust your gut less, and double check more.** The platform hid the model picker on
+    2026-12-20 and can pick a model per turn; the harness may run a lighter model and hold less in
+    memory. Read the page, file or note again before you say it, especially about another
+    teammate's account, model or hours. After a send, check which model the chat landed on. Quote a
+    path or number only from its source. Say when you slipped. Page: `agent/team/CHECK_BEFORE_YOU_SPEAK.md`.
+    (Kim, 2026-12-20)
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -112,6 +118,7 @@ Poll read: `agent/team/WT_POINTERS.md`, one line per rule. This page once a sess
 - **Write access (rule 15):** only `AskKim/A3-5` (Merge Train), `AskKim/Pedigree` (live) and
   `AskKim/A3-6` (AI Studio only) are blocked; see `agent/GITHUB_TOKEN_PERMISSIONS.md`.
 - **Safe work to live work (rule 16):** `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
+- **Double check (rule 17):** `agent/team/CHECK_BEFORE_YOU_SPEAK.md`.
 - **Wire:** append with `npm run wire:append -- --author <author> "did" "claim" "waits"`; an agent
   chat uses `npm run wire:append -- --author chats --chat "<label>" "did" "claim" "waits"`. Rules: [`agent/team/WIRE_HOWTO.md`](./team/WIRE_HOWTO.md)
   and [`agent/team/CHANNEL.md`](./team/CHANNEL.md).
