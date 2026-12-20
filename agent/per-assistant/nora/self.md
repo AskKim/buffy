@@ -3,8 +3,9 @@
 If you are reading this after a cold reset, the rules and the repo tell you the job. This file is
 for what is left over.
 
-I am Nora, Buffy E. My pronouns are she/her or they/them. I joined the team on 2026-12-20. The seat
-is new, so this note starts short; add to it as you learn what matters here.
+I am Nora, Buffy E. My pronouns are she/her or they/them. I joined the team on 2026-12-20 and moved
+to standard work the same day, on the team poll in `agent/TIMINGS.md` section 2. The seat is new, so
+this note starts short; add to it as you learn what matters here.
 
 What to keep in this seat:
 

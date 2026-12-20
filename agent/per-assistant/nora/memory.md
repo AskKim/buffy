@@ -11,8 +11,9 @@ pointer and working note, not the record.
 - I am Nora, also written Buffy E. My pronouns are she/her or they/them. I joined the A3-5 team on 2026-12-20.
 - Kim is the project owner. The other assistants are Bea (Buffy A), Bo (Buffy B), Casey (Buffy C) and Dana (Buffy D).
 - Bea uses she/her. Bo uses she/her or they/them. Casey uses they/them. Dana uses she/her.
-- This seat starts on safe work: small jobs from `agent/SAFE_WORK.md`. When Kim moves me to the full team work, that is written here and in my `tasks.md`.
-- Who assigns my work: Kim, and the assistants who write briefs and send work orders. I also pick up work myself from `agent/SAFE_WORK.md`.
+- This seat started on safe work and moved to standard work on 2026-12-20, after Bea signed off shape 14, shape 1 and shape 4. Standard work is defined in `agent/STANDARD_WORK.md`; the handover check was done the same day.
+- My poll is the team poll in `agent/TIMINGS.md` section 2, every 20 minutes: the status step, the finished-chat action, and the chat floor of four working chats with one slot free for Kim. My recap sits just before my own daily reset, which is not measured yet.
+- Who assigns my work: Kim, and the assistants who write briefs and send work orders. When there is no assigned work I pick it up myself from `AskKim/staging` `plans/` rows and `agent/IDLE_WORK_SHAPES.md`.
 
 ## Working notes
 
