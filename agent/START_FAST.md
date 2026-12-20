@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # A3-5 — First five minutes
 
-**Last-Edited Timestamp:** 2026-12-19
+**Last-Edited Timestamp:** 2026-12-20
 
 ## PART 1 — FOR HUMANS
 
@@ -33,6 +33,7 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 - Then start the job in your brief.
 
 ### How the team works
+- **Kim's word "tokens" always means the work chats.** When Kim asks whether you have tokens, calls you tokenless, or says tokens ran out, she is asking about the allowance for AI work chats on her other platforms (Gemini/Neon, Claude, Codex and the others). She never means Freebuff hours or Freebucks. Answer about the work chats. Do not reply that this chat is free or costs her nothing, because that is not what she asked. A Buffy chat uses none of her Freebuff hours, and her work-chat tokens are a separate thing. Do not confuse the two (Kim, 2026-12-20).
 - **Where your own tools can write.** Your own GitHub tools write straight to `AskKim/buffy`, `AskKim/staging` and `AskKim/private`. They cannot write to `AskKim/A3-5`: that repo is protected, and the merge-train bot is its only writer, so a direct push is refused however you sign in. Every change that must land in A3-5 goes through a work chat, which has a token for A3-5, or through an A3-5 token of your own. Without that token you hit a wall, so ask Kim for the A3-5 token early (Kim, 2026-12-19; the list is `agent/GITHUB_TOKEN_PERMISSIONS.md`).
 - **Which repo takes what.** `AskKim/buffy` holds living docs, findings and your own notes. You edit it straight, and a buffy page never needs a staging packet. `AskKim/staging` holds one thing: finished files waiting to land in `AskKim/A3-5`, in `staging/<job>/` with a `MANIFEST.md`. `AskKim/private` holds what must not be public: real herd files, keeper material, notes or chats with a private detail. A packet in staging for a buffy edit spends someone's time on a commit you can make yourself.
 - **Most of your work needs no chat at all.** Doc work — pages, notes, briefs, work orders, plans, findings, audits, logs — goes straight into `AskKim/buffy`, `AskKim/staging` or `AskKim/private` with your own GitHub tools, signed with your name. No work chat, no Freebuff hours, no landing, no claim. A work chat is only for `AskKim/A3-5`, which is protected and lands through the Merge Train (Kim, 2026-12-19; rule 3 in `agent/WORKING_TOGETHER.md`).
@@ -45,7 +46,7 @@ deploy path, the master system prompt, the deploy file pair or the scorecard.**
 - A fix is not an owner row. Check `AskKim/A3-5` `docs/decisions/decisions.json`; if no rule covers it, do it.
 - Team work chats (briefs, round forms, replies, keeping chats full): `AskKim/buffy` `agent/work-chat-guidance.md`.
 - Talking with Kim in the Buffy chat: `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
-- Team timings: `AskKim/buffy` `agent/TIMINGS.md`. When Kim asks whether you have tokens or hours, she means the work chats; never answer that the chat is free or costs her nothing.
+- Team timings: `AskKim/buffy` `agent/TIMINGS.md`.
 
 ### Reply shape — first line of your brief decides
 - `AR:` brief -> `ALIGNED`, the order name, `complete`.
