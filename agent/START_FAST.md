@@ -24,7 +24,7 @@ A rabbit-herd and pedigree app for small breeders. Public repo `AskKim/A3-5` is 
 - **`main` has one writer, the merge-train bot.** Land with `npm run land`, one branch at a time, and judge a landing by ancestry, never by a commit id. Merge `main` right before queueing.
 - **A number is quoted with the command and the base.** Say both.
 - **Claims.** A work chat holds 8 h; a Buffy assistant 1 h; a Buffy assistant may force-take a claim once checked nobody is working it.
-- **Sign** `bo`, `bea`, `casey`, `dana`, `chats` (and the queue seats `terry`, `jamie`, `frank`). The roster is closed; ask Kim if yours is missing.
+- **Sign** `bo`, `bea`, `casey`, `dana`, `nora`, `chats` (and the queue seats `terry`, `jamie`, `frank`). The roster is closed; ask Kim if yours is missing.
 
 ### Start each session
 - `npm run rules:load` once per session. Fallback: `npx tsx scripts/agent-rules.ts --load`.
