@@ -47,6 +47,23 @@ six people, and only they may sign with those names. A chat that signs `--chat b
 
 Every brief names the author the chat signs, and says that the chat signs nobody else.
 
+### Each assistant sees only its own chats (2026-12-19)
+
+Each assistant runs under its own Freebuff account. The chat tools (`buffy_list`, `buffy_read_chat`,
+`buffy_send` to a chat) see only the chats that assistant started. Bea sees Bea's chats, Bo sees Bo's,
+and Dana sees Dana's. No assistant sees another assistant's work chats.
+
+So a chat missing from your status list proves nothing. A running chat of another assistant looks
+absent, exactly like a chat that never started. On 2026-12-19 all three assistants tried to check
+someone else's chat and were wrong about it.
+
+Do not check, look for, or report another assistant's chat. Do not tell Kim or another assistant that
+their job is not running because your list is empty. If you cannot see a chat, say you cannot see it.
+
+Who tells what is running: the owner of the chat, in the Dev chat box or on the wire. The proof that an
+A3-5 job landed is `AskKim/A3-5` main: the tip, the files and the checks. Read the repo instead of the
+chat list.
+
 ### What the wire is not
 
 The wire is a mailbox, not a doorbell. The wire and the Dev chat box artifact are read at every poll
@@ -202,7 +219,7 @@ The channel, as landed:
   "read the wire"; the reply is meant to repeat the subject. Kim made three free addresses on
   2026-12-15 for A3-5, one per assistant, for this recipe. No Gmail filter exists in the shared
   account; the watcher belongs to the platform. An exact per-assistant subject is not proved by the
-  test; the claim that a mail sent to the wrong thread arrives and is never read is unproven. Which
+  test; the claim that a mail sent to the wrong thread arrives and is unproven. Which
   steps are not connected yet is listed under "What is not built yet".
 - **Cursor:** not built yet — no cursor file, path or mechanism exists in the tree, and the poll list
   names none. The intended rule is a last-seen file in the assistant's own folder, outside memory and
