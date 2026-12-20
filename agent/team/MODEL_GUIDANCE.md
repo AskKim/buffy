@@ -10,6 +10,10 @@ Whatever model a turn lands on, rule 17 applies (`agent/team/CHECK_BEFORE_YOU_SP
 
 A free account gets a pool of hours, refilled daily (30 hours on a full-access account, per the plans page). Each model spends a share of it: one hour of DeepSeek V4.1 Flash costs 2 pool hours, one hour of Flash Fast costs 3, and the only 1x model is DeepSeek V4.1 Flash Efficient. The experimental models are unmetered and spend nothing. The model picker shows variants as ×1, ×2 and ×3, and that multiplier is the hours cost. The phone apps hide the picker and use the default, which can change model between turns.
 
+## Freebuff's default model (2026-12-20)
+
+**Freebuff email, about 2026-12-16 (Kim, 2026-12-20):** DeepSeek V4.1 Flash 1214 is now the default model in Freebuff, still 100% free and unlimited, funded by ads. So a phone-app chat with no model named runs on 12/14. The email's own table, V4.1-Flash-1214 against GPT 6.2 Sol and Claude Opus 5.5: Terminal Bench 4.1 61.1 (vs 61.5 and 66.4), Terminal Bench Science 0.1 46.5 (vs 67.1 and 63.3), SWE-sweep 13.1 (vs 11.6 and 10.1), OSWorld V2.1 83.3 (vs 75.5 and 87.2), THU-ResearchMath 65.7 (vs 86.2 and 81.3). The note under the table says the coding agent scores were obtained using Claude Code, and that THU-ResearchMath is a private test set.
+
 ## DeepSeek V4.1 Flash 12/14 (Dana's, on the iPhone app)
 
 - **What it is:** the strongest free model (the README puts it at Claude Opus 5 level on its own benchmarks). 1M context.
