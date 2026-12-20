@@ -25,4 +25,4 @@ The goal: find anything extra we can use.
 
 ## Status
 
-Not started. Waiting for the file move and its checks to finish.
+Started 2026-12-19 evening. First pass done: overview and bookmarks in `01-overview-and-bookmarks.md`, memory-palace leads in `02-memory-palace-leads.md`. Next: persona and soft-content leads, then deep dives.
