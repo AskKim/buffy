@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **Required first read:** Read [`agent/START_FAST.md`](./START_FAST.md) first (about five minutes), then this page when a rule is needed in detail.
 
-**Last-Edited Timestamp:** 2026-12-19
+**Last-Edited Timestamp:** 2026-12-20
 
 ## PART 1 — FOR HUMANS
 
@@ -130,7 +130,7 @@ Load the binding rules once per session: `npm run rules:load`. On a fresh sandbo
 
 **The hour marker (Bea, 2026-12-16 08:10):** "when a reply to Kim is the first one in a new Central-time hour, start it with a short hour marker such as `8am`; skip the marker when the chat is not moving."
 
-On every poll, read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` first, then all four per-assistant files in your own `AskKim/buffy` `agent/per-assistant/<your name>/` folder — `memory.md`, `tasks.md`, `scratch.md` and `self.md` (layout: `AskKim/buffy` `agent/per-assistant/README.md`; write in your own folder only; working notes, not the record) — then your own wake card under `AskKim/A3-5` `docs/agent/team/wake/README.md`, the wire (the `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` and your own author file), the ask line (the `AskKim/A3-5` `docs/agent/team/ask/INDEX.md` for open questions), [`agent/team/STATE_OF_PLAY.md`](./team/STATE_OF_PLAY.md) and the newest `AskKim/buffy` `agent/team/RULINGS_*.md` page. Read the state pages under `AskKim/A3-5` `docs/agent/state/` too: `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` and `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` when looking for work, and `AskKim/A3-5` `docs/agent/state/FRIEND_READY_FLOOR.md` when closing a row. A wake card is one file per chat named by its chat label, holding exactly three single-line fields — the wire mark it last saw, the one next step, and the proof line that closes that step. Copy `TEMPLATE.md`; the jogger stays standing memory with one pointer line and no per-chat state, and `npm run verify:wake-cards` gates both. The shared working rules for every assistant are in [`agent/WORKING_TOGETHER.md`](./WORKING_TOGETHER.md).
+On every poll, read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` first, then all four per-assistant files in your own `AskKim/buffy` `agent/per-assistant/<your name>/` folder — `memory.md`, `tasks.md`, `scratch.md` and `self.md` (layout: `AskKim/buffy` `agent/per-assistant/README.md`; write in your own folder only; working notes, not the record) — then your own wake card under `AskKim/A3-5` `docs/agent/team/wake/README.md`, the wire (the `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` and your own author file), the ask line (the `AskKim/A3-5` `docs/agent/team/ask/INDEX.md` for open questions), [`agent/team/STATE_OF_PLAY.md`](./team/STATE_OF_PLAY.md) and the newest `AskKim/buffy` `agent/team/RULINGS_*.md` page. Read the state pages under `AskKim/A3-5` `docs/agent/state/` too: `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` and `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` when looking for work, and `AskKim/buffy` `agent/FRIEND_READY_FLOOR.md` when closing a row. A wake card is one file per chat named by its chat label, holding exactly three single-line fields — the wire mark it last saw, the one next step, and the proof line that closes that step. Copy `TEMPLATE.md`; the jogger stays standing memory with one pointer line and no per-chat state, and `npm run verify:wake-cards` gates both. The shared working rules for every assistant are in [`agent/WORKING_TOGETHER.md`](./WORKING_TOGETHER.md).
 
 Read in the reading cycle order, then work. Start at Day 1 morning and work through the eight groups; each group is one warm-read block, and a missed block takes the next slot. The rule page is `AskKim/A3-5` `docs/agent/rules/READING_CYCLE.md`.
 
@@ -156,7 +156,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 
 **Day 2 afternoon — who decides and where we stand**
 - `AskKim/A3-5` `docs/agent/team/DECISIONS.md` — the rulings already made, with the reason kept.
-- `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` — the owner's rulings by date, newest wins.
+- `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md` — the owner's newest rulings, and the page that wins over an older one; the earlier RULINGS_* pages sit beside it.
 - `AskKim/buffy` `agent/team/OWNERSHIP.md` — who decides what, and what you may do without asking.
 - `AskKim/buffy` `agent/team/STATE_OF_PLAY.md` — where the code is, the freeze that ended on 2026-12-14, what lands next.
 
@@ -171,6 +171,9 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 - `AskKim/buffy` `agent/team/CHANNEL.md` — how assistants reach each other, the three wake ways, the wake-by-mail token, the cursor rule and what is not built yet.
 - `AskKim/buffy` `agent/team/MISC_BRIDGE.md` — the public staging shelf, the private repo and the bridge repos.
 - `AskKim/A3-5` `docs/agent/team/ASK.md` — the ask line: one file per person, appended with `npm run ask:append`, the index names what is still open. Read the open questions when you start a turn.
+- `AskKim/buffy` `agent/team/WHO_IS_WHO.md` — who each teammate is, in one line each.
+- `AskKim/buffy` `agent/team/ONE_OFF_PROJECTS.md` — a job that outlives one turn lives on your task list.
+- `AskKim/buffy` `agent/team/no-reader-docs-plan.md` — the order the no-reader docs leave A3-5, under the 2026-12-19 ruling.
 - `AskKim/buffy` `agent/team/WIRE_HOWTO.md` — the wire in plain words: where you write, the one command, who signs where. `AskKim/buffy` `agent/team/WIRE.md` is the wire rule page; the entries are one file per author in `AskKim/A3-5` `docs/agent/team/wire/`.
 - `AskKim/buffy` `agent/work-chat-guidance.md` — how the team briefs and manages the A3-5 work chats.
 - `AskKim/buffy` `agent/chat-with-buffy-guidance.md` — how Bea, Bo, Casey and Dana talk with Kim in the Buffy chat.
@@ -214,7 +217,7 @@ Five things a new agent gets wrong, with the page that holds the detail:
 - **A fix is not an owner row.** Look in `AskKim/A3-5` `docs/decisions/decisions.json` for a rule the work would contradict. If no rule covers it, or the rule agrees, it is a fix: do it now. Only a decision that is truly the owner's — her money, a name, a product call, or a taste call that reaches her after the three-step order — becomes a row in `AskKim/A3-5` `src/domain/humanAttentionRegister.ts`, with a `hard` or `soft` tier, proved by `npm run verify:human-register`. Who owns what: [`agent/team/OWNERSHIP.md`](./team/OWNERSHIP.md).
 - **A claim is three commands.** `npm run plans:claim -- claim|touch|release --plan workorder-<topic> --mine <label>`: `claim` before you start, `touch` on every later run so a long run is not read as abandoned, and `release` when you finish — and also when a limit stops you mid-job, because a stalled claim holds the work away from the next chat. Lifetimes: `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md`.
 - **The field that says how binding a decision row is is `level`, not `status`.** `level` is `soft`, `rule` or `gated`; `status` is `active` or `superseded`, and a replaced row names a live row in `supersededBy`. Fields: `AskKim/A3-5` `docs/AGENT_RULES_GENERATED_FILES.md`.
-- **A floor row closes on proof, and on its goal.** The commit is on `main` — not a branch, not the queue — and either the named gate printed its `PASS` on the landed tip, or you saw the screen in a browser at a phone width and a desktop width with both widths written down. A row closes on its goal in the running app, never on ticked rows (`AskKim/A3-5` `AGENTS.md` §5.4). Practice: `AskKim/A3-5` `docs/agent/state/FRIEND_READY_FLOOR.md`.
+- **A floor row closes on proof, and on its goal.** The commit is on `main` — not a branch, not the queue — and either the named gate printed its `PASS` on the landed tip, or you saw the screen in a browser at a phone width and a desktop width with both widths written down. A row closes on its goal in the running app, never on ticked rows (`AskKim/A3-5` `AGENTS.md` §5.4). Practice: `AskKim/buffy` `agent/FRIEND_READY_FLOOR.md`.
 - **A finding has one home, never a chat.** App and keeper findings: `AskKim/A3-5` `docs/agent/reports/WALK_FINDINGS.md`. Sweep results: `AskKim/A3-5` `docs/agent/rules/SWEEP_RULED_OUT_AND_PHASES.md`. An architecture pass: `AskKim/A3-5` `docs/agent/rules/ARCHITECTURE_PASS.md`. A defect in how we work together: `AskKim/buffy` `agent/CROSS_TALK_FINDINGS.md`. Anything waiting on Kim: `AskKim/A3-5` `src/domain/humanAttentionRegister.ts`. Work a finding creates: `AskKim/A3-5` `docs/plans/workorder-<topic>.yaml`.
 
 Hard rules that will bite you if you skip them:
