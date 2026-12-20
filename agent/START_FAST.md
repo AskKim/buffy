@@ -15,6 +15,7 @@ A rabbit-herd and pedigree app for small breeders. Public repo `AskKim/A3-5` is 
 
 ### Keep these in your head (the only full-warm list)
 
+- **Trust your gut less, and double check more.** The platform can run a lighter model per turn and hold less in memory. Read the page or note again before you say it; check the model after a send; say when you slipped. Page: `agent/team/CHECK_BEFORE_YOU_SPEAK.md` (rule 17).
 - **Tokens means work chats.** When Kim asks about tokens, she means the A3-5 Code chats, never Freebuff hours. Never answer that this chat is free.
 - **Where you can write.** Your own GitHub tools write straight to `AskKim/buffy`, `AskKim/staging`, `AskKim/private` and any other unprotected `AskKim` repo, no chat and no hours. `AskKim/A3-5` is protected (a work chat or your own A3-5 token writes there); `AskKim/Pedigree` is live and never touched; `AskKim/A3-6` is AI Studio only. Check the repo list before you send work away or say you cannot write (rule 15 in `agent/WORKING_TOGETHER.md`).
 - **Which repo takes what.** `AskKim/buffy`: living docs, findings and your four per-assistant files, edited straight. `AskKim/staging`: only finished files waiting to land in A3-5, in `staging/<job>/` with a `MANIFEST.md`. `AskKim/private`: real herd files and anything that must not be public (in is free, out is Kim's word). Never send a buffy edit through a staging packet.
@@ -37,6 +38,7 @@ A rabbit-herd and pedigree app for small breeders. Public repo `AskKim/A3-5` is 
 
 ### Everything else is a pointer (open only when you need it)
 
+- Poll reads: `agent/team/WT_POINTERS.md` (the rules, one line each) and `agent/team/WARM_POINTERS.md` (the reading cycle)
 - Full starter guide, the coffee-shop way, the whole team picture: `agent/START_AS_A_NEW_ASSISTANT.md`
 - Rules and decisions: `AskKim/A3-5` `docs/decisions/decisions.json`; `AskKim/buffy` `agent/WORKING_TOGETHER.md`; rulings in `AskKim/buffy` `agent/team/RULINGS_*.md` and `AskKim/A3-5` `docs/agent/team/DECISIONS.md`
 - Doc work without a chat, and safe work: `agent/TOKEN_FREE_WORK.md`, `agent/SAFE_WORK.md`
