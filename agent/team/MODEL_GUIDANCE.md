@@ -6,7 +6,7 @@
 
 ## The pool, in one paragraph
 
-A free account gets a pool of hours, refilled daily (30 hours on a full-access account, per the plans page). Each model spends a share of it: one hour of DeepSeek V4.1 Flash costs 2 pool hours, one hour of Flash Fast costs 3, one hour of Efficient costs 1. The experimental models are unmetered and spend nothing. The model picker shows variants as ×1, ×2 and ×3, and that multiplier is the hours cost, not a speed setting. The phone apps hide the picker and use the default, which can change model between turns.
+A free account gets a pool of hours, refilled daily (30 hours on a full-access account, per the plans page). Each model spends a share of it: one hour of DeepSeek V4.1 Flash costs 2 pool hours, one hour of Flash Fast costs 3, and the only 1x model is DeepSeek V4.1 Flash Efficient. The experimental models are unmetered and spend nothing. The model picker shows variants as ×1, ×2 and ×3, and that multiplier is the hours cost. The phone apps hide the picker and use the default, which can change model between turns.
 
 ## DeepSeek V4.1 Flash 12/14 (Dana's, on the iPhone app)
 
@@ -16,18 +16,19 @@ A free account gets a pool of hours, refilled daily (30 hours on a full-access a
 - **Brief it with:** the whole job in one message, in the master-prompt shape the repo already uses. It can carry a full work order, a multi-file change and its own checks. It still gets the checks named, because its report is its word for it.
 - **Do not:** open a second 12/14 chat expecting it to run, or spend it on a small chore that Efficient or Beam could do.
 
-## DeepSeek V4.1 Flash Efficient
+## DeepSeek V4.1 Flash Efficient (the only 1x model)
 
-- **What it is:** the same DeepSeek model in efficient mode; the default in Chat mode and Kim's default for Dana's chats (2026-12-20 11:05).
-- **Cost:** 1 pool hour per chat hour.
-- **Brief it with:** an ordinary work order, a single file or a small set, with the check named. It is the everyday seat when 12/14 is too expensive.
+- **What it is:** its own model, not a thinking level of Flash (Kim, 2026-12-20 11:59). Likely the seat the former Flash Lite held; unconfirmed. It appears pinned to a low thinking level: setting it to balanced still ran low (Kim, 2026-12-20), so it may be hard-coded that way.
+- **Cost:** 1 pool hour per chat hour. The only 1x option.
+- **Limit:** Dana cannot pick it in her app; Kim has to open chats until the system hands her one.
+- **Brief it with:** an ordinary work order, a single file or a small set, with the check named. Because it thinks only a little, give it the steps and the check outright rather than the judgement.
 
 ## Beam 1.0
 
 - **What it is:** a free experimental model, listed with Glyph Cluster and Nemotron 3.5 Lightning. 256K context. Its size is not published.
 - **Cost:** unmetered, so it takes no hours. It is the only model a seat can still run when the pool is empty.
 - **Speed:** 1.1s median to first token on the status page, among the fastest listed.
-- **Brief it with:** one tightly written job per message: exact file or branch, exact steps, exact check, and what done looks like. It is good for a small doc fix or for landing a branch that is already committed and checked. `agent/team/BEAM_WINDOW.md` has the landing brief.
+- **Brief it with:** one tightly written job per message: exact file or branch, exact steps, exact check, and what done looks like. It is good for a small doc fix or for landing a branch that is already committed and checked. `agent/team/BEAM_WINDOW.md` has the landing brief and the trick of holding a Beam chat.
 - **Do not:** give it a design call, a wording choice, an open sweep, or anything risky (master prompt, scorecard, deploy, size ceilings, Pedigree). Check its output against the tree before calling it done.
 
 ## The other free models
