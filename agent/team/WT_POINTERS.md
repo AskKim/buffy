@@ -2,7 +2,7 @@
 
 **Last-Edited Timestamp:** 2026-12-20
 
-**Why this sheet (Kim, 2026-12-20):** the rules page `agent/WORKING_TOGETHER.md` is 11.8 KB and the poll read it whole every time. Warm memory does not survive that. This sheet is the poll read: one line per rule. Open the full rule in `agent/WORKING_TOGETHER.md` only when a job touches it, and read that page once a session.
+**Why this sheet (Kim, 2026-12-20):** the rules page `agent/WORKING_TOGETHER.md` was 11.8 KB and the poll read it whole every time. Warm memory does not survive that. This sheet is the poll read: one line per rule. Open the full rule in `agent/WORKING_TOGETHER.md` only when a job touches it, and read that page once a session.
 
 | Rule | One line | Full rule |
 | --- | --- | --- |
@@ -22,5 +22,6 @@
 | 14 | "Tokens" means the work chats, never Freebuff hours | 14 |
 | 15 | Check the repository list before saying you cannot write there | 15 |
 | 16 | Moving off safe work is a handover with a check | 16 |
+| 17 | Trust your gut less and double check more: read the source and say when you slipped (`agent/team/CHECK_BEFORE_YOU_SPEAK.md`) | 17 |
 
-**Where the rule pages for each one live:** rule 3 and 9 in `agent/TOKEN_FREE_WORK.md` and `agent/HOUSEKEEPING.md`; rule 7 in `agent/TIMINGS.md`; rule 11 in `agent/MEMORY_AND_JUDGEMENT.md`; rule 12 in `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`; rule 13 in `agent/team/CHANNEL.md`; rule 15 in `agent/GITHUB_TOKEN_PERMISSIONS.md`; rule 16 in `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
+**Where the other rule pages live:** rule 12 in `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`; rule 13 in `agent/team/CHANNEL.md`; rule 15 in `agent/GITHUB_TOKEN_PERMISSIONS.md`; rule 16 in `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
