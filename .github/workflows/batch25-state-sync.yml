@@ -1,0 +1,45 @@
+name: Batch 25 buffy state sync (temporary)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Archive delete-restore-counts page and record the map row
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/AskKim/A3-5/buffy-sync-b25-1797730945/buffy25.tgz -o /tmp/buffy25.tgz
+          tar -xzf /tmp/buffy25.tgz -C /tmp
+          mkdir -p agent/archive/state
+          cp /tmp/agent/archive/state/delete-restore-counts-2026-12-19.md agent/archive/state/delete-restore-counts-2026-12-19.md
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p = Path('agent/MOVED_FROM_A3_5.md')
+          text = p.read_text()
+          old = 'docs/agent/state/delete-restore-counts-2026-12-19.md'
+          if old not in text:
+              row = '| `docs/agent/state/delete-restore-counts-2026-12-19.md` | `agent/archive/state/delete-restore-counts-2026-12-19.md` | Batch 25, 2026-12-20 | Moved as-is; relative links adjusted for buffy. |'
+              text = re.sub(r'\*\*Last-Edited Timestamp:\*\*.*', '**Last-Edited Timestamp:** 2026-12-20', text)
+              lines = text.split('\n')
+              last = max(i for i, l in enumerate(lines) if l.strip().startswith('|'))
+              lines[last+1:last+1] = [row]
+              p.write_text('\n'.join(lines))
+          PY
+          git config user.name "Buffy"
+          git config user.email "buffy@users.noreply.github.com"
+          git rm -q .github/workflows/batch25-state-sync.yml
+          git add agent/archive/state/delete-restore-counts-2026-12-19.md agent/MOVED_FROM_A3_5.md
+          if git diff --cached --quiet; then echo nothing; exit 0; fi
+          git commit -m "docs: archive delete-restore-counts-2026-12-19.md from A3-5 (Batch 25)"
+          for attempt in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort || true
+            sleep 5
+          done
+          exit 1
