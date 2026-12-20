@@ -32,8 +32,11 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 - `agent/work-chat-guidance.md` — how we brief and manage the A3-5 work chats: short briefs, round forms, brief replies, keeping chats full, and when to start a fresh one.
 - `agent/chat-with-buffy-guidance.md` — how Bea, Bo and Casey talk with Kim in the Buffy chat: hour markers, no noise, a plain word when work lands, promises on the scratch file, her being the last stop.
 - `agent/email-wake-shortcut.md` — Kim's 2026-12-17 words on using email to wake a teammate: a shortcut past the poll wait, also a last ditch rescue, not only emergencies, not set up yet.
+- `agent/SAFE_WORK.md` — safe work: small jobs for a new teammate, and how a finished one comes home.
+- `agent/STANDARD_WORK.md` — what standard work means and how a seat enters it.
+- `agent/safe-work-followups.md` — where each finished safe-work note went.
 - `audits/evans-naming-audit-2026-12-15.md` — read-only survey of every Evans mention in A3-5.
-- `audits/windows-wrapper-fresh-eyes-2026-12-15-audit.md` and `-notes.md` — fresh-eyes read of the Windows installer Phase 1 handoff.
+- `audits/windows-wrapper-fresh-eyes-2026-12-15-audit.md` and `audits/windows-wrapper-fresh-eyes-2026-12-15-notes.md` — fresh-eyes read of the Windows installer Phase 1 handoff.
 - `audits/branch-triage-audit-2026-12-19.md` — the 321-branch A3-5 triage result: A landed (267), B superseded (40), C wanted (8), D cannot tell (6), with the path to the per-branch rows in staging; its two C findings pages sit beside it (`audits/findings-breeding-due-date-check-2026-12-19.md`, `audits/findings-healthreference-backlog-tests-2026-12-19.md`).
 - `audits/` — old walk and audit reports moved from `AskKim/A3-5` `docs/agent/` on 2026-12-17 (batch 2), and `audits/legacy/code-spaghetti-audit.md` — see `agent/MOVED_FROM_A3_5.md`.
 - `archive/` — archived reports and old proof moved from `AskKim/A3-5` `docs/archive/` on 2026-12-17 (batch 3); `archive/README.md` is the map — see `agent/MOVED_FROM_A3_5.md`.
@@ -44,4 +47,4 @@ This repo holds the things we want to keep, read and edit as they grow: design t
 
 This repo is public. No keys, no tokens, no passwords, no email addresses (the GitHub noreply address is the only one allowed), no private keeper data. Strip or paraphrase before you commit. When unsure, leave it out.
 
-Every assistant (bo, bea, casey, dana) may add and edit pages here with its own GitHub tools, signed with its own name.
+Every assistant (bo, bea, casey, dana, nora) may add and edit pages here with its own GitHub tools, signed with its own name.
