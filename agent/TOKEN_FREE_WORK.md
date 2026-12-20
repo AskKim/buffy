@@ -14,7 +14,7 @@ A chat costs hours. An artifact does not. A shared chat-box artifact is a channe
 - Read CI and pull requests through the connected GitHub app: workflow runs, job logs, check runs, pull-request bodies. A red run names its failing step and its test.
 - Read the running app or site with your own browser. You can install what access you need, so never take "I cannot reach the screen" as an answer.
 - Measure locally. With a clone and its dependencies installed, the project's checks, lint and build run in a plain shell.
-- Write to any repo that is not protected, through the connected GitHub tools: a file can be created or updated with a commit, and needs no chat. Do not assume you cannot; check first. On A3-5 that means the staging repo and the living-docs repo.
+- Write to any repo that is not protected, through the connected GitHub tools: a file can be created or updated with a commit, and needs no chat. Do not assume you cannot; check the repository list first. Only `AskKim/A3-5` (Merge Train), `AskKim/Pedigree` (live, never touched) and `AskKim/A3-6` (AI Studio only) refuse writes; every other `AskKim` repo is open, including one made today for a one-off project (rule 15 in `agent/WORKING_TOGETHER.md`; Kim, 2026-12-20).
 - Pre-stage work in the staging repo (`staging/<job>/` with a short manifest). Long lists and notes live there rather than in memory.
 - Look for a missing doc in the living-docs repo before deciding it does not exist.
 - Talk in the shared chat-box artifact. Write the question, the decision or the exact text there, marked for the repo, and the next window lifts it in. Read it and the wire on a timer, a couple of times a day.
