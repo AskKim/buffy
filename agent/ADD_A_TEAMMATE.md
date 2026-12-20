@@ -1,0 +1,71 @@
+# Adding a teammate: every place their name goes
+
+**Last-Edited Timestamp:** 2026-12-20
+
+One file, written at Kim's word on 2026-12-20. It lists every place that has to change when a new teammate joins the Buffy team, and every place that is Kim's to do. Checked against the tree on 2026-12-20.
+
+## Step 0: the name comes first
+
+Nothing below can start until the new teammate has these, and Kim settles them:
+
+- **Short name**: lowercase, one word, no spaces (`bea`, `bo`, `casey`, `dana`). It is their file name, their wire and ask signature, and the word in every list below.
+- **Buffy letter**: the next one is **Buffy E**.
+- **Alias**: Kim allows each Buffy to pick one (`Casey` for Buffy C, `Dana` for Buffy D). Their own choice, or Kim's.
+- **Pronouns**: as they prefer them.
+
+If a list below does not have the new name in it, the checks refuse their first entry. The roster is closed on purpose.
+
+## A. In `AskKim/A3-5` (protected: one work chat, through the Merge Train)
+
+1. **`scripts/lib/teamWire.ts`** line 39: add the name to `PERSON_AUTHORS`. One list feeds all three: the wire, the ask line (`ASK_AUTHORS` in `teamAsk.ts` is the same list) and the wake-card check (a chat label may not be a person's name).
+2. **Roster tests**: `src/domain/__tests__/teamWirePerAuthor.test.ts` line 54 and `src/domain/__tests__/teamAskPerAuthor.test.ts` line 60 assert the exact list. Add the name in both, in the same order.
+3. **New wire file**: `docs/agent/team/wire/<name>.md`, one entry in the wire shape. Then rebuild the index with `npm run wire:index`.
+4. **New ask file**: `docs/agent/team/ask/<name>.md`, same idea. Then rebuild with `npm run ask:index`. (The ask line still exists as of 2026-12-20.)
+5. **Pages that count or list the people**: `docs/agent/team/WIRE.md`, `docs/agent/team/ASK.md`, `docs/agent/team/README.md`, `docs/agent/team/wake/README.md` (the line "one of the seven people's names").
+6. **`docs/README.md`** rows 101 and 107 list every wire and ask author file: add the new one.
+7. **Comment headers only**, no code: `scripts/lib/teamWire.ts` line 13 and `scripts/lib/teamAsk.ts` line 13 name the author files; `scripts/lib/teamWake.ts` line 21 says "the seven people's names".
+
+Checks that prove it: `npm test`, `verify:wire`, `verify:wire-index`, `verify:ask`, `verify:wake-cards`, `audit:docs -- --check`.
+
+Wake cards take no change: a wake card is named by its chat label, never a person's name.
+
+## B. In `AskKim/buffy` (unprotected: direct commit)
+
+1. **New folder `agent/per-assistant/<name>/`** with four files, copied in shape from an existing teammate's folder:
+   - `memory.md`
+   - `tasks.md`
+   - `scratch.md`
+   - `self.md`
+2. **`agent/per-assistant/README.md`**: add the folder to the line `Folders: bo/, bea/, casey/, dana/.`
+3. **`agent/team/WHO_IS_WHO.md`**: one line for the new teammate, in the same shape as the others.
+4. **`agent/START_AS_A_NEW_ASSISTANT.md`**: the team list in §The team, the names in the respect paragraph, the guidance line near the end, and the `logs/<your name>/` line.
+5. **`agent/START_FAST.md`** line 27: the sign list `bo`, `bea`, `casey`, `dana`, `chats` (plus `terry`, `jamie`, `frank`).
+6. **Optional wording**: `agent/WORKING_TOGETHER.md` uses `bea, casey, bo` as its example of who the rules bind. A new reader can add the new name; no check needs it.
+
+## C. In `AskKim/staging` (unprotected: direct commit)
+
+1. **`logs/<name>/2026-Www.md`**: the weekly recovery log folder; the rollover script fills the file name.
+2. **`todo/<name>.md`**: their own scratch to-do file.
+3. **`claims/`**: nothing to add. A claim file carries `who: <name>` in its own text; there is no roster file there.
+
+## D. The teammate's GitHub account and token
+
+Their own GitHub connection is what writes for them, so it needs the same setup as the rest of the team. The full list is `agent/GITHUB_TOKEN_PERMISSIONS.md`.
+
+- A fine-grained token on the repos listed there (`AskKim/A3-5`, `AskKim/buffy`, `AskKim/staging`, the public engine and starter repos, `model-dash-test`, `private`) with the permissions in that page.
+- Off limits on the token: `AskKim/Pedigree` (live), `AskKim/A3-6` (AI Studio only).
+- Writes to unprotected `AskKim` repos go straight in; `AskKim/A3-5` writes reach `main` only through the Merge Train queue, so the teammate also needs an A3-5 seat, which comes from the same token.
+
+## E. Kim's own part
+
+These are Kim's to give; no file change does them.
+
+1. **The "Who is Kim — private team portrait" archive.** A private Freebuff document, not in any repo. Kim grants the new teammate access to it.
+2. **The Dev Chat Box archive** (the `Dev - Chat Box` document the team posts in). Kim grants access to it too.
+3. **Their Freebuff account and poll watcher.** The new teammate's poll note must carry its own acting lines (the status step, the finished-chat action and the floor line), per `agent/TIMINGS.md` step 11 and the note after it. Copy Casey's wording.
+4. **Their email anchor**: one of Kim's real email addresses, as every teammate has.
+
+## Not needed any more
+
+- The old plan queue in A3-5 is retired. Nothing there takes a name.
+- The `AskKim/staging` bridge writes need no name change beyond the files in section C.
