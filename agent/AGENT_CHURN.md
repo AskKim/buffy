@@ -60,7 +60,8 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 - Evidence: recap 2026-12-18; the chat box entry and the two lines added to her poll note at 20:38, after which she started four network chats.
 - Repair: keep the acting lines inside the poll note itself; check whether she refills without a nudge. Casey checks at the next Bea poll note change.
 
-### 2026-12-19 00:20 CST — bo — status: open
+### 2026-12-19 00:20 CST — bo — status: fixed — `c9c45ac`
 - What happened: shared wire, INDEX and README files kept colliding while main moved fast, on chat branches and on the Merge Train.
 - Evidence: recap 2026-12-18, "What the agents struggled with"; earlier failed branches on README and wire conflicts.
 - Repair: one page per branch where possible; rebuild the indexes before queueing; the train's auto-resolve covers the regenerated files.
+- Repair result: the rule is now one bullet in `AskKim/buffy` `agent/work-chat-guidance.md` § Briefs, landed in `c9c45ac`: one page per branch where the chat can, rebuild `npm run wire:index` or `npm run ask:index` right before queueing, and treat a conflict in a generated file as a rebuild with its own command, never a hand merge.
