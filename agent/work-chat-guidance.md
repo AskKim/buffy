@@ -53,6 +53,15 @@ Most work orders are not true priority unless Kim says we are in a sprint toward
 2. Keep the work chats full from the queue, aiming for four running. A free chat takes a job shape from `agent/IDLE_WORK_SHAPES.md` and an open row from `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md`, and starts.
 3. Four is a target and short gaps are fine. A quick refill or a one-off job needs no explanation and no apology. Report the count only when work chats sit empty while open rows wait, or when the count drops and stays down.
 
+## Archive a chat when you are done with it (Kim, 2026-12-19)
+
+Archive every chat you are finished with. When its job is landed and you need nothing more from it, archive it, even if you think you may come back to that screen later.
+
+- Keep it open while you are waiting on something to come in, or expecting something to come back from it. An answer owed to you is still work.
+- Archive it once the job is finished, the report is checked, and nothing is running or waiting.
+- A chat you keep for a follow-up on the same work stays open until that follow-up is done, then it goes too.
+- So the chat list shows only what is still alive: what is running, what waits on an answer, and what you are about to use. Finished chats sit in the archive.
+
 ## When they cannot all be full
 
 - Hours gone: say which work orders did not land, stay on token-free work (`agent/TOKEN_FREE_WORK.md`), resend when the limit lifts. Never go by a clock; the reset time moves.
