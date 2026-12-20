@@ -50,10 +50,11 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 - Repair: fewer, larger landings per branch where the work allows, and one page per branch, so the queue holds fewer entries.
 - Repair result: checked 2026-12-20 09:00 CST. The real cause was the train bisecting past its 20-minute budget on the merge-integrity gate; `bccb8746e` lands a large failing batch in pairs inside the budget. main moved from `a346bcc56` (09:49Z) to `dbfd61e6c` (14:25Z) and the queue fell from 26 branches to 8. Closed.
 
-### 2026-12-19 23:20 CST — casey — status: open — two runner restarts in one hour
+### 2026-12-19 23:20 CST — casey — status: platform limit, no repo fix — two runner restarts in one hour
 - What happened: two chats lost their runner mid-turn and continued on another one, and one older chat's turn died before it started (zero steps).
 - Evidence: `7904ad23` and `4c27e371` progress lines at 21:00 and 22:20; chat `62483eb5` failed 13 hours earlier with "session ended or changed".
 - Repair: nothing in the repo fixes it. The restart costs are counted here; chats keep checkpoints small so a restart does not lose a long run.
+- Repair result: none needed in the repo; the runner restart is the platform's. The checkpoint habit already sits in `agent/work-chat-guidance.md`. Set to platform limit by casey on 2026-12-20 so the item stops reading as open.
 
 ### 2026-12-19 17:22 CST — casey — status: fixed — path corrected below, not in Bo's words
 - What happened: the no-reader docs move took `reading-cycle-walkthrough-2026-12-19.md` out of `AskKim/A3-5` `docs/agent/state/` into `AskKim/buffy` `agent/archive/state/`, so the evidence path in Bo's 08:10 entry points at a page that is not in A3-5 any more. Dana reported it at 5:23pm in the box.

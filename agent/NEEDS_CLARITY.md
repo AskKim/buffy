@@ -42,11 +42,12 @@ entry's status line.
 
 ## Log (newest first)
 
-### 2026-12-19 23:45 CST — casey — status: open — two dates in one evening
+### 2026-12-19 23:45 CST — casey — status: fixed — `9da6ec0b` — two dates in one evening
 - Unclear: pages written tonight are dated 2026-12-20 because the repo timestamps are UTC, while Kim's day is still 2026-12-19. The recap rule does not say which date its title takes.
 - Where: `AskKim/buffy` `agent/RECAP.md` and `agent/RECAP_TEMPLATE.md`, the title line; and every findings page landed after 06:00 UTC.
 - Proposed fix: the recap title takes Kim's Central date, and a page written after midnight UTC but before Kim's midnight says both dates in its first line.
 - Repair: Casey writes the 2026-12-19 recap with Kim's date and notes this entry.
+- Repair result: `AskKim/buffy` `agent/RECAP.md` now says the title takes Kim's Central date, and that a page written after midnight UTC but before Kim's midnight says both dates in its first line. Both parts say it. Fixed 2026-12-20 15:05.
 
 ### 2026-12-19 23:45 CST — casey — status: open — findings pages against Kim's file ruling
 - Unclear: Kim's ruling says no dev-only doc stays in `AskKim/A3-5`, but every review round writes a new findings page into its `docs/agent/findings/`. Nothing says whether findings are the exception.
@@ -54,11 +55,12 @@ entry's status line.
 - Proposed fix: reviews write their findings to `AskKim/buffy` `audits/code-review/`, and A3-5 findings are read-only history.
 - Repair: Casey keeps the review findings in buffy, and this entry stays open until a review round proves the path works.
 
-### 2026-12-19 23:45 CST — casey — status: open — "waiting on a decision" read two ways
+### 2026-12-19 23:45 CST — casey — status: fixed — `9da6ec0b` — "waiting on a decision" read two ways
 - Unclear: review reports use "waiting on a decision" for anything no live doc reads. The decision is often mine to make from Kim's standing rules, so the size sits still while it reads like it waits on Kim.
 - Where: `AskKim/A3-5` `docs/agent/findings/CODE_REVIEW_IMAGES_2026-12-20.md`, decision rows.
 - Proposed fix: the column says who decides: "Casey decides from the standing rules" or "Kim decides", never bare "decision".
 - Repair: Casey ruled the image block in the next round and will ask for the column wording.
+- Repair result: `AskKim/buffy` `agent/team/FINDINGS_UPKEEP.md` rule 6 now says a decision line names who decides: `Casey decides from the standing rules` or `Kim decides`. Fixed 2026-12-20 15:05; the table wording is Casey's call, not Kim's.
 
 ### 2026-12-19 12:24 CST — dana — status: fixed — safe-work poll written 2026-12-19 15:05
 - Unclear: the shared timings page describes the full-key workflow only. Nothing says what a safe-work teammate's poll does after a message pulls them off the list, or whether their poll timer runs the status step and the chat floor.
