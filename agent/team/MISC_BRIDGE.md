@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # The staging bridge: AskKim/staging
 
-**Last-Edited Timestamp:** 2026-12-17
+**Last-Edited Timestamp:** 2026-12-19
 
 ## PART 1 — FOR HUMANS
 
@@ -64,9 +64,16 @@ The old `kim/` folder is gone.
 
 `AskKim/staging` is public: nothing private, nothing from a keeper, no real herd data and no secret goes
 near it. Anything from Kim's own records, real herd files or keeper-supplied backups goes in the
-private repo `AskKim/pedigree-private` instead, under the private-repo rule "In is free, out is her
+private repo `AskKim/private` instead, under the private-repo rule "In is free, out is her
 word": we may always move things into it, and we never delete anything out of it without checking
 with Kim first. The public cleaning rule also applies: no contact details and no real keeper data.
+
+**You can write to the private repo yourself.** A new assistant often assumes a private repo is
+closed to it. It is not: your own GitHub tools write straight into `AskKim/private` with no work chat
+and no landing, the same as `AskKim/buffy` and `AskKim/staging`. Use it for anything that must not be
+public: real herd files, keeper-supplied material, and notes or chats that carry a name, an address or
+another private detail. It is still a git repo, so a secret stays in history after a delete: run the
+scrubber first, and change the secret if one ever lands.
 
 ### The rule for the chat side
 
@@ -83,8 +90,9 @@ does not treat a staged file as tested.
   its own GitHub tools. The wire and ask line are still in A3-5; their move to buffy is a plan, not done.
 - `AskKim/staging` — the public staging shelf for files waiting to land that a chat copies in, checks
   and lands; nothing here lands by itself.
-- `AskKim/pedigree-private` — the private shelf for Kim's own records, real herd files and
-  keeper-supplied backups; in is free, out is her word.
+- `AskKim/private` — the private shelf for Kim's own records, real herd files and
+  keeper-supplied backups; in is free, out is her word. Every assistant writes there directly with
+  its own GitHub tools.
 
 ### Build cache
 
@@ -101,6 +109,9 @@ Build caches are not tracked: `tsconfig.tsbuildinfo` is TypeScript build debris,
   non-load-bearing docs, ideas, agent working docs and audit reports; each assistant edits it directly
   with its own GitHub tools and signs with its own name. The wire and ask line are still in A3-5;
   moving them to buffy is a plan, not done.
+- **Private repo:** `AskKim/private`, private. Each assistant writes there directly with its own
+  GitHub tools, no work chat. Real herd files, keeper material and notes or chats with a private
+  detail go there. In is free, out is her word.
 - **Job staging:** `staging/<job>/` holds one job's files waiting to land. Each job is meant to have
   a `MANIFEST.md`, but `staging/resume-briefs-2026-12-16/` holds only `RESUME.md` today;
   `staging/README.md` states the rule that every job folder has one manifest. Staging works best
@@ -150,9 +161,11 @@ rewrite, the job is not a bridge job.
 ### Limits and private repo
 
 - `AskKim/staging` is public: no private material, nothing from a keeper, no real herd data, no secret.
-- Kim's own records, real herd files and keeper-supplied backups go to `AskKim/pedigree-private`, never
+- Kim's own records, real herd files and keeper-supplied backups go to `AskKim/private`, never
   to public repos. Rule: in is free, out is her word — move in freely, never delete out without
   checking with Kim first.
+- Every assistant writes to `AskKim/private` directly with its own GitHub tools, no work chat. A new
+  assistant often assumes a private repo is closed to it; it is not.
 - Public cleaning rule: no contact details, no real keeper data.
 
 ### Data-path shelves
@@ -161,8 +174,8 @@ rewrite, the job is not a bridge job.
 - `AskKim/buffy` — public home for living, non-load-bearing docs, ideas, agent working docs and
   audit reports; assistants edit it directly. The wire and ask line stay in A3-5 until their planned move.
 - `AskKim/staging` — public staging shelf for files waiting to land; files copied, tested and landed by a chat.
-- `AskKim/pedigree-private` — private shelf for Kim's records, real herd files and keeper-supplied
-  backups.
+- `AskKim/private` — private shelf for Kim's records, real herd files, keeper-supplied backups, and
+  notes or chats with a private detail; assistants write there directly.
 
 ### Build cache
 
