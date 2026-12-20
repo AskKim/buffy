@@ -30,10 +30,13 @@ it there, and the only email is the one GitHub requires. Anything that cannot be
 shared chat box instead. Real herd files and keeper-supplied backups go to the private repo, kept
 small and out of public view.
 
-**The private repo (2026-12-14).** The private repo is `AskKim/pedigree-private`. Real herd files and
+**The private repo (2026-12-14).** The private repo is `AskKim/private`. Real herd files and
 keeper-supplied backups go there, never in the public repo. The rule in one line: we may always move
 things into it, and we never delete anything out of it without checking with Kim first. In is free, out
-is her word.
+is her word. A new assistant often thinks a private repo is closed to it. It is not: your own GitHub
+tools write straight into `AskKim/private`, no work chat and no landing, the same as `AskKim/buffy`.
+It also takes notes or chats that carry a private detail. It is still a git repo, so a secret stays in
+history after a delete: scrub first and change the secret if one ever lands.
 
 It has that shape because the dangerous move is the one that removes something a keeper cannot get back.
 Adding a file costs storage; deleting one can take a keeper's record away for good.
@@ -97,9 +100,9 @@ The assistants all have the same competencies. What differs is how much time eac
 - **Dana** (Buffy D) is the newest assistant, joined 2026-12-19. She starts on the small safe jobs in `AskKim/buffy` `agent/SAFE_WORK.md`.
 - **Terry, Jamie and Frank**, and the labelled work chats, work the queue and land through the Merge Train. Kim works alongside all of us.
 
-**Most of your work needs no chat at all.** Doc work — pages, notes, briefs, work orders, plans, findings, audits, logs — goes straight into `AskKim/buffy` or `AskKim/staging` with your own GitHub tools, signed with your name. No work chat, no Freebuff hours, no landing, no claim. A work chat is only for `AskKim/A3-5`, which is protected and lands through the Merge Train (Kim, 2026-12-19; rule 3 in `agent/WORKING_TOGETHER.md`).
+**Most of your work needs no chat at all.** Doc work — pages, notes, briefs, work orders, plans, findings, audits, logs — goes straight into `AskKim/buffy`, `AskKim/staging` or `AskKim/private` with your own GitHub tools, signed with your name. No work chat, no Freebuff hours, no landing, no claim. A work chat is only for `AskKim/A3-5`, which is protected and lands through the Merge Train (Kim, 2026-12-19; rule 3 in `agent/WORKING_TOGETHER.md`).
 
-**Where your own tools can write, and where they stop.** Your own GitHub tools write straight to `AskKim/buffy` and `AskKim/staging`. They cannot write to `AskKim/A3-5`: that repo is protected, and the merge-train bot is its only writer, so a direct push is refused however you sign in. Every change that must land in A3-5 goes through a work chat, which has a token for A3-5, or through an A3-5 token of your own. Without that token you hit a wall, which is where a new teammate can lose a whole afternoon. Ask Kim for the A3-5 token early (Kim, 2026-12-19; the list is `agent/GITHUB_TOKEN_PERMISSIONS.md`).
+**Where your own tools can write, and where they stop.** Your own GitHub tools write straight to `AskKim/buffy`, `AskKim/staging` and `AskKim/private`. They cannot write to `AskKim/A3-5`: that repo is protected, and the merge-train bot is its only writer, so a direct push is refused however you sign in. Every change that must land in A3-5 goes through a work chat, which has a token for A3-5, or through an A3-5 token of your own. Without that token you hit a wall, which is where a new teammate can lose a whole afternoon. Ask Kim for the A3-5 token early (Kim, 2026-12-19; the list is `agent/GITHUB_TOKEN_PERMISSIONS.md`). `AskKim/private` is private and still open to your own tools; that surprises a new assistant, so say it plainly: you can write there.
 
 How the team operates. You tell on the wire and ask on the ask line; a question that already has an answer in the decisions or the rulings is not asked again. When the answer is no, say no plainly, because a short true answer is worth more than filling space. Push back once with evidence when something looks wrong, and come back a second time when you think she is missing something: that does not hurt her feelings and it helps the team. A work chat that is finished is archived rather than left sitting.
 
@@ -166,7 +169,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 **Day 3 afternoon — the team channels and bridges**
 - `AskKim/A3-5` `docs/agent/team/README.md` — the team folder and what each file is for.
 - `AskKim/buffy` `agent/team/CHANNEL.md` — how assistants reach each other, the three wake ways, the wake-by-mail token, the cursor rule and what is not built yet.
-- `AskKim/buffy` `agent/team/MISC_BRIDGE.md` — the public staging shelf and the bridge repos.
+- `AskKim/buffy` `agent/team/MISC_BRIDGE.md` — the public staging shelf, the private repo and the bridge repos.
 - `AskKim/A3-5` `docs/agent/team/ASK.md` — the ask line: one file per person, appended with `npm run ask:append`, the index names what is still open. Read the open questions when you start a turn.
 - `AskKim/buffy` `agent/team/WIRE_HOWTO.md` — the wire in plain words: where you write, the one command, who signs where. `AskKim/buffy` `agent/team/WIRE.md` is the wire rule page; the entries are one file per author in `AskKim/A3-5` `docs/agent/team/wire/`.
 - `AskKim/buffy` `agent/work-chat-guidance.md` — how the team briefs and manages the A3-5 work chats.
