@@ -12,7 +12,7 @@ A file in `AskKim/A3-5` that none of Kim's other platform AIs (Gemini via AI Stu
 
 ## Tier 1: move now (45 pages)
 
-Bo's list: 9 in `docs/` root, 15 in `docs/specs/`, 9 in `docs/plans/`, 4 fixture READMEs, 3 top-level `docs/agent/` pages (PHONE_TEST_LIST, STATE_PAGES, memory-map README), 2 audit records, 2 memory-map pages, 1 proof note, 1 team signpost (WIRE.md), plus the rest named in the audit's "45 pages that should move" section. None is read by the app, a check, a rule or a poll.
+Bo's list: 9 in `docs/` root, 15 in `AskKim/buffy` `specs/`, 9 in `docs/plans/`, 4 fixture READMEs, 3 top-level `docs/agent/` pages (PHONE_TEST_LIST, STATE_PAGES, memory-map README), 2 audit records, 2 memory-map pages, 1 proof note, 1 team signpost (WIRE.md), plus the rest named in the audit's "45 pages that should move" section. None is read by the app, a check, a rule or a poll.
 
 Job for a chat: copy each page to `AskKim/buffy` at the path the audit proposes, remove it from A3-5, fix any links the scanners flag, keep the two indexes correct, and land. No page changes words on the way out.
 
