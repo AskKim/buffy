@@ -17,7 +17,7 @@ lbs/oz, and Kindling/Litter/Kits/Offspring. Every wording choice is left open fo
 **What was checked:** the production keeper build at 390 × 844 and 1280 × 900 in the app browser
 tools, one seeded Rabbit workspace (`Names Walk 390`: 293 sample animals, 327 records, 11 Active,
 282 Archived, 3 breedings, 7 chores), 17 screens, 34 screenshots under
-[`docs/agent/state/one-thing-two-names-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/one-thing-two-names-2026-12-16/).
+`docs/agent/state/one-thing-two-names-2026-12-16/ (images removed 2026-12-20)`.
 
 **Branch and main:** branch `job-23-one-thing-two-names`, cut from `origin/main` `90ff630dd`.
 `origin/main` was **red** at that commit, so the branch was pushed and not landed through the
@@ -34,7 +34,7 @@ Pages run `49616069891` job `build` (`152798456974`).
 - Browser: Playwright headless Chromium through the app browser tools; one seeded Rabbit workspace
   (`Names Walk 390`) walked at 390 × 844, then the same tab resized to 1280 × 900.
 - Screenshots: 34 PNG files under
-  [`docs/agent/state/one-thing-two-names-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/one-thing-two-names-2026-12-16/).
+  `docs/agent/state/one-thing-two-names-2026-12-16/ (images removed 2026-12-20)`.
 - No source, copy, gate, ceiling, budget or count change. Only docs, screenshots and the `bo` wire
   entry were added.
 

@@ -28,7 +28,7 @@ I also viewed the changed screens in the chat browser at 390 × 844 and 1280 × 
 build: a file holding one show, a file with no shows, and a replace preview on a workspace with
 one local animal the file lacks. The `Shows` tile fits the 390 row with no overflow or bad wrap,
 and the replace warning reads cleanly at both widths. The screenshots are in
-[`walk-restore-preview-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/walk-restore-preview-2026-12-15/). No copy or layout fault
+`docs/agent/state/walk-restore-preview-2026-12-15/ (images removed 2026-12-20)`. No copy or layout fault
 was found in those views, so there was no further code change.
 
 ## PART 2 — FOR AI / DEVELOPERS

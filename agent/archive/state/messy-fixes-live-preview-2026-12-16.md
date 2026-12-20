@@ -85,25 +85,25 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   `The date window left out no entries. 1 entry has a date that could not be read. It was left out.`
   Both `m1_errs` and `cal_errs` were `[]` at both widths.
 - **Screenshots (390 × 844 and 1280 × 900):**
-  - [`m1-review-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/m1-review-390.png),
-    [`m1-review-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/m1-review-1280.png)
-  - [`m1-review-merge-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/m1-review-merge-390.png),
-    [`m1-review-merge-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/m1-review-merge-1280.png)
-  - [`m1-receipt-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/m1-receipt-390.png),
-    [`m1-receipt-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/m1-receipt-1280.png)
-  - [`m1-herd-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/m1-herd-390.png),
-    [`m1-herd-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/m1-herd-1280.png)
-  - [`calendar-review-top-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-review-top-390.png),
-    [`calendar-review-top-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-review-top-1280.png)
-  - [`calendar-review-timed-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-review-timed-390.png),
-    [`calendar-review-timed-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-review-timed-1280.png)
-  - [`calendar-created-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-created-390.png),
-    [`calendar-created-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-created-1280.png)
-  - [`calendar-hub-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-hub-390.png),
-    [`calendar-hub-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-hub-1280.png)
-  - [`calendar-ledger-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-ledger-390.png),
-    [`calendar-ledger-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-ledger-1280.png)
-  - [`calendar-chores-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-chores-390.png),
-    [`calendar-chores-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-fixes-live-2026-12-16/calendar-chores-1280.png)
+  - `docs/screenshots/messy-fixes-live-2026-12-16/m1-review-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/m1-review-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/m1-review-merge-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/m1-review-merge-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/m1-receipt-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/m1-receipt-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/m1-herd-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/m1-herd-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/calendar-review-top-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/calendar-review-top-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/calendar-review-timed-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/calendar-review-timed-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/calendar-created-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/calendar-created-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/calendar-hub-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/calendar-hub-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/calendar-ledger-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/calendar-ledger-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-fixes-live-2026-12-16/calendar-chores-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-fixes-live-2026-12-16/calendar-chores-1280.png (image removed 2026-12-20)`
 - **Checks:** docs checks recorded in the landing handoff for this branch. No prompt, scorecard,
   deploy file, budget, ceiling, keep-off list or `AskKim/Pedigree` file was touched.

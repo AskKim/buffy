@@ -86,7 +86,7 @@ A fresh persistent browser profile was used for each width. Getting Started: wor
 
 ### Screenshots
 
-Both widths sit in [`sample-remove-proof-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/sample-remove-proof-2026-12-15/):
+Both widths sit in `docs/agent/state/sample-remove-proof-2026-12-15/ (images removed 2026-12-20)`:
 `01-empty-card`, `02-chooser-empty`, `03-rabbit-loaded`, `04-dashboard-rabbit`,
 `05-chooser-goat`, `06-two-loaded`, `07-dashboard-two-rabbit`, `07-dashboard-two-goat`,
 `08-remove-menu`, `09-confirm-remove-all`, `10-after-remove`, `11-empty-card-returned`,
@@ -94,15 +94,15 @@ Both widths sit in [`sample-remove-proof-2026-12-15/`](https://github.com/AskKim
 
 The after-removal banner at both widths:
 
-![390 after removal: banner and empty sample card](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/sample-remove-proof-2026-12-15/390-10-after-remove.png)
+390 after removal: banner and empty sample card — `docs/agent/state/sample-remove-proof-2026-12-15/390-10-after-remove.png (image removed 2026-12-20)`
 
-![1280 after removal: banner and empty sample card](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/sample-remove-proof-2026-12-15/1280-10-after-remove.png)
+1280 after removal: banner and empty sample card — `docs/agent/state/sample-remove-proof-2026-12-15/1280-10-after-remove.png (image removed 2026-12-20)`
 
 The confirmation panel at both widths:
 
-![390 confirm removal](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/sample-remove-proof-2026-12-15/390-09-confirm-remove-all.png)
+390 confirm removal — `docs/agent/state/sample-remove-proof-2026-12-15/390-09-confirm-remove-all.png (image removed 2026-12-20)`
 
-![1280 confirm removal](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/sample-remove-proof-2026-12-15/1280-09-confirm-remove-all.png)
+1280 confirm removal — `docs/agent/state/sample-remove-proof-2026-12-15/1280-09-confirm-remove-all.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 

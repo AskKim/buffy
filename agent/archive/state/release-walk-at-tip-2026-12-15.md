@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Branch:** `docs/release-walk-at-tip-2026-12-15`
 **Base:** fresh `origin/main` at `4601742cf3654d652a678ce1710f2750a725509f`, fetched 2026-12-16
 **Page updated:** [`../TAG_READINESS_2026-12-14.md`](https://github.com/AskKim/A3-5/blob/main/docs/agent/TAG_READINESS_2026-12-14.md)
-**Screenshots:** [`../../screenshots/release-walk-at-tip-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/release-walk-at-tip-2026-12-15/)
+**Screenshots:** `docs/screenshots/release-walk-at-tip-2026-12-15/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 

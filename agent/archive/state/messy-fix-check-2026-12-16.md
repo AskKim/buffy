@@ -70,17 +70,17 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 - **MESSY-6 observation:** the same review still showed `The date window left out 1 entry.` at both
   widths. This is the old wording, not the fixed wording.
 - **Screenshots (390 × 844 and 1280 × 900):**
-  - [`m4-review-top-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-review-top-390.png),
-    [`m4-review-top-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-review-top-1280.png)
-  - [`m4-review-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-review-390.png),
-    [`m4-review-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-review-1280.png)
-  - [`m4-created-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-created-390.png),
-    [`m4-created-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-created-1280.png)
-  - [`m4-hub-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-hub-390.png),
-    [`m4-hub-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-hub-1280.png)
-  - [`m4-ledger-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-ledger-390.png),
-    [`m4-ledger-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-ledger-1280.png)
-  - [`m4-chores-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-chores-390.png),
-    [`m4-chores-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-4-check-2026-12-16/m4-chores-1280.png)
+  - `docs/screenshots/messy-4-check-2026-12-16/m4-review-top-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-4-check-2026-12-16/m4-review-top-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-4-check-2026-12-16/m4-review-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-4-check-2026-12-16/m4-review-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-4-check-2026-12-16/m4-created-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-4-check-2026-12-16/m4-created-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-4-check-2026-12-16/m4-hub-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-4-check-2026-12-16/m4-hub-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-4-check-2026-12-16/m4-ledger-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-4-check-2026-12-16/m4-ledger-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-4-check-2026-12-16/m4-chores-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-4-check-2026-12-16/m4-chores-1280.png (image removed 2026-12-20)`
 - **Checks:** docs checks recorded in the landing handoff for this branch. No prompt, scorecard,
   deploy file, budget, ceiling, keep-off list or `AskKim/Pedigree` file was touched.
