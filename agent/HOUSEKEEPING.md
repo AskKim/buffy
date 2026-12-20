@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Housekeeping: during the work and after it
 
-**Last-Edited Timestamp:** 2026-12-17
+**Last-Edited Timestamp:** 2026-12-20
 
 ## PART 1 — FOR HUMANS
 
@@ -55,8 +55,9 @@ they cover.
   claim, and finish with a clean working tree. Remove worktrees, background servers and test data you
   started. Never touch a keep file or the live repo.
 - **After the work or at handoff:** merge or delete temp branches; remove worktrees; remove scratch
-  and temp files and claim files (release a claim with `npm run plans:claim -- release --plan
-  workorder-<topic> --mine <label>` per `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md`); export or delete
+  and temp files and claim files (a plan is claimed and released on the wire: the old `plans:claim`
+  and `plans:sync` commands are retired, `AskKim/staging` `plans/README.md`, and the lifetimes are in
+  `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md`); export or delete
   shelfable test data. Report what was removed, what was kept and why.
 - **Quarantined `failed-*` branch:** it is not dead. Compare the work against current `main`; find
   any part `main` still needs or that benefited from the landing but was left out; keep or resubmit
@@ -82,5 +83,5 @@ they cover.
   in `AskKim/A3-5` `src/domain/humanAttentionRegister.ts`. Agent cleanup is Housekeeping; briefs and docs must not
   say "tidy up" for it.
 - **No new gate, checklist or owner-only row:** reuse the existing checks and records
-  (`verify:landing-tree`, `AskKim/A3-5` `scripts/cleanup-failed-branches.ts`, `PLAN_LIFECYCLE.md` claim files); add
+  (`verify:landing-tree`, `AskKim/A3-5` `scripts/cleanup-failed-branches.ts`); add
   a new gate only when no existing check covers the case.
