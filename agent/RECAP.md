@@ -58,7 +58,7 @@ and the one next action per platform (`Platform Quick Actions`, section 10).
 **Agent churn and needs clarity:** the Agent churn items and the "What to clarify, or guide
 better" items go in the two shared ledgers in `AskKim/buffy`: `agent/AGENT_CHURN.md` and
 `agent/NEEDS_CLARITY.md`. They are not sections of the Recap; the Recap names the items and points
-there. All three assistants append to the ledgers with their own name; Casey keeps the files up to
+there. All four assistants append to the ledgers with their own name; Casey keeps the files up to
 date and works the repairs.
 
 **Saving and rotation:** the Recap is saved as its own document before it is sent to Kim — today as a
