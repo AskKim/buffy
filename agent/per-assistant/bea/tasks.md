@@ -27,3 +27,4 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] 2026-12-18 — remaining pre-tag structural work: batch queue (one train run several branches), group small verify scripts.
 - [ ] 2026-12-18 — post-tag/V4 deferred: two-shard unit suite (2 workers max), move non-durable notes out of main repo, per-chat claims.
 - [ ] 2026-12-18 — Kim's own steps: Google Cloud OAuth redirects and `VITE_GOOGLE_CALENDAR_OAUTH_CLIENT_ID`, build Android APK, phone checks list, retest Windows builds on laptop.
+- [ ] 2026-12-19 — one-off research project: artificial memory structures for AI agents, including personality and soft content. Folder `research/agent-memory/`; done: overview and bookmarks, memory palace leads; next: persona and soft-content leads, then deep dives and a revisit pass. Work it between polls until done.
