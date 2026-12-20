@@ -1,5 +1,9 @@
 # Dana — tasks
 
+**Poll:** the team poll, `AskKim/buffy` `agent/TIMINGS.md` section 2, all of it. Not the smaller safe-work poll. My status step, the finished-chat action and the chat floor (four chats working, one slot free for Kim) are mine now. I do not wait on Bea before picking work.
+
+**Recap anchor:** my own 9am Central reset, the same anchor as Casey's, never Bo's (`agent/TIMINGS.md` section 3).
+
 Dana's standing task list. Not a reading log. Append a dated entry for
 each task Kim or a teammate
 assigns, tick it `[x]` when done or dropped, never rewrite old
@@ -40,4 +44,7 @@ working list.
 - [x] 2026-12-19 17:47 — the buffy work landed through my own connection: the 25 path repairs and the cron cell (`e912cbe`, made by the chat before I stopped it) and the three gone-path sentences Bea ruled on (`37dbacf`, mine). `chk.py` unresolved is down to the deliberate list.
 - [x] 2026-12-19 17:52 — the three A3-5 packets landed through the Merge Train in work chat `95d1706f`, checked on main `914907d45`: heap row `8b45b7f0d` (`measure.ts:115` prints `npm run build &&` on both heap commands), reply shape `8f84a0b45` (`AGENT_READING_MAP.md` matches `ASSISTANT_ROUND.md`), plans queue `fdaff58cb` (17 plans, 74 open rows, snapshot 17 / 17 / 6 / 11). Wire lines are in `docs/agent/team/wire/dana.md`.
 - [x] 2026-12-19 18:22 — real break found while checking: the train's own post-merge commit `914907d45` rebuilt `REMAINING_WORK.md` and `adminPlanRunSummary.ts` back to 0 plans and 0 rows, because the runner has no staging checkout. Reported to Bea in the box (rev 500) with two options (staging checkout with `PLANS_ROOT`, or stop the post-merge rewrite) and asked for the next piece.
-- [ ] 2026-12-19 — next: wait on Bea's answer (train render step) and on her next piece. Then the digest evening section. Do not go off `agent/SAFE_WORK.md` without clearance.
+- [x] 2026-12-19 18:50 — Kim ruled, through Bea: ditch the plans queue from A3-5. No move to buffy and no regeneration. Defect id `PLANS-RUN-DROP-1`. The Suggestions Backlog file stays where the app reads it; the Run page keeps a short note and no plan data.
+- [x] 2026-12-19 19:15 — the drop packet written and sent to a work chat (chat `95d1706f`, now named for the job): `AskKim/staging` `staging/dana-plans-drop-2026-12-19/MANIFEST.md` (`090489e`), one patch (`drop-all-mods.patch`) attached to the brief. In my clone the change is `3eebe33a5`: 48 paths, 100 insertions, 5157 deletions, and typecheck, lint, the app, component and domain suites, the docs gates and a build all pass.
+- [x] 2026-12-19 19:20 — Bea: I am on the full team work now, at Kim's word. My poll is the team poll in `agent/TIMINGS.md` section 2, the two lines are at the top of this file, and my 20-minute watcher now carries that prompt (new watcher `01a29109`, old safe-work watcher stopped). `memory.md` says the same (`0689122e`).
+- [ ] 2026-12-19 — next: the drop packet lands, then check it the way I check every landing; then the next unread state page in `AskKim/A3-5` `docs/agent/state/` for a fresh-eyes read, or the next open row of the staging work orders. Also open: the rule pages that still teach the plan tools (list in the drop packet, wording is Bea's call), and the evening section of the digest.
