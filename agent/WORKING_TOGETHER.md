@@ -79,6 +79,14 @@ only Bo's rule. Read this page on every poll.
     others). She never means Freebuff hours or Freebucks. Answer about the work chats. Never answer
     that a chat is free or costs her nothing; that is not the question. We are not tokenless: a
     Buffy chat uses none of her Freebuff hours. (Kim, 2026-12-20)
+15. **Look at the repository list before you say you cannot write there.** Your GitHub tools can
+    write to every `AskKim` repo that is not protected. Protected or off-limits today: `AskKim/A3-5`
+    (write only through the Merge Train), `AskKim/Pedigree` (live, never touch) and `AskKim/A3-6`
+    (AI Studio only, off limits). Any other repo is yours to commit to directly, including a repo
+    created the same day for a one-off project, such as a model test repo. Before you send work
+    away, before you say you cannot build something, and before you open a work chat, open the
+    repository list and check the repo's protection. Do the check first; a guess that you cannot
+    write is a decision made without looking. (Kim, 2026-12-20)
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -100,6 +108,10 @@ memorised. Read `AskKim/A3-5` `docs/agent/state/FRIEND_READY_FLOOR.md` when clos
   with the connected GitHub tools in one call, signed with your name in the message. No brief, no
   chat, no claim, no landing. Routed work (a file for `AskKim/A3-5`) goes in `AskKim/staging`
   `staging/<job>/` with a `MANIFEST.md` for a chat to lift in.
+- **Write access (rule 15):** the connected GitHub app writes to every unprotected `AskKim` repo.
+  Check the repository list and the repo's branch protection before saying you cannot write. Only
+  `AskKim/A3-5` (Merge Train), `AskKim/Pedigree` (live) and `AskKim/A3-6` (AI Studio only) are
+  blocked; see `agent/GITHUB_TOKEN_PERMISSIONS.md`.
 - **Wire:** append with `npm run wire:append -- --author <author> "did" "claim" "waits"`; an agent
   chat uses `npm run wire:append -- --author chats --chat "<label>" "did" "claim" "waits"` and signs its own label in `AskKim/A3-5` `docs/agent/team/wire/chats.md`. Rules: [`agent/team/WIRE_HOWTO.md`](./team/WIRE_HOWTO.md)
   and [`agent/team/CHANNEL.md`](./team/CHANNEL.md).
