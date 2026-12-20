@@ -1,5 +1,7 @@
 # A3-5 — State of play
 
+**Repo prefixes (added 2026-12-20, Nora's shape 4):** the paths on this page live in three repos. Each one carries its own `AskKim/...` prefix, so read the prefix and not the folder alone. The plans are in `AskKim/staging`, the specs and archived state pages are in `AskKim/buffy`, and the app and its rules are in `AskKim/A3-5`.
+
 ## PART 1 — FOR HUMANS
 
 As of 2026-12-14 12:25 Central, the freeze is over. Kim ended it herself: the merge mess was sorted out and the work got back on track. The five fixes that blocked the V3 tag landed on 2026-12-13, and the pull-request queue behind them was cleared.
@@ -29,8 +31,8 @@ Kim's decision, in her words:
   means the Everbreed importer here. Both imports land after V3 and before V4, and the gap between V3
   and V4 is to be kept short.
 - **What this replaces.** The tree promised both imports before V3: row T2 of
-  `AskKim/A3-5` `docs/plans/workorder-mvp-transfer-importers-and-photos.yaml`
-  waited for `0.1.0-alpha.3`, and `AskKim/A3-5` `ROADMAP.md` and `AskKim/A3-5` `docs/specs/ALPHA_TO_BETA_SPEC.md` put the Alpha Preview
+  `AskKim/staging` `plans/workorder-mvp-transfer-importers-and-photos.yaml`
+  waited for `0.1.0-alpha.3`, and `AskKim/A3-5` `ROADMAP.md` and `AskKim/buffy` `specs/ALPHA_TO_BETA_SPEC.md` put the Alpha Preview
   Import at V5-V6. Both now read post-V3 and pre-V4.
 - **The keeper build.** The hidden Evans `.HTM` chart reader was removed on 2026-12-15 by Bea's
   ruling: it was hidden, had only ever run on an invented sample, and no real Evans `.HTM` file exists
@@ -47,14 +49,14 @@ export, so they cannot carry that claim.
 
 | Export | What it must be | Who can supply it | State |
 | --- | --- | --- | --- |
-| Evans | Evans Software Services' own export: their XML export (File → Data Management → Export Data as XML File, the HerdMaster option) as flat `.XPEDX` files, and a printed pedigree as a PDF, plus whether photos are carried. | Kim's own Evans program, 2026-12-14: 132 printed pedigree PDFs and 111 flat `.XPEDX` files. | The flat file's shape is measured and written down: `AskKim/A3-5` `docs/agent/state/EVANS_XPEDX_FORMAT.md`. A `.XPEDX` reader and exporter remain post-V3 work; the hidden `.HTM` reader was removed on 2026-12-15. No Evans import is claimed to work. |
+| Evans | Evans Software Services' own export: their XML export (File → Data Management → Export Data as XML File, the HerdMaster option) as flat `.XPEDX` files, and a printed pedigree as a PDF, plus whether photos are carried. | Kim's own Evans program, 2026-12-14: 132 printed pedigree PDFs and 111 flat `.XPEDX` files. | The flat file's shape is measured and written down: `AskKim/buffy` `agent/archive/state/EVANS_XPEDX_FORMAT.md`. A `.XPEDX` reader and exporter remain post-V3 work; the hidden `.HTM` reader was removed on 2026-12-15. No Evans import is claimed to work. |
 | Everbreed / Hutch | Everbreed's own export, as three separate things: the full backup exactly as the app makes it (whole, not hand-picked), a single-animal export (the flat file a seller sends a buyer), and a printed pedigree as a PDF, plus how animal photos come out. Their own pages say a keeper gets a per-page CSV download, so photos are the open question. | Everbreed, `support@everbreed.com`. Asked 2026-12-14 05:52, followed up twice in the same thread. | No reply yet. The Everbreed importer stays marked unproven. |
 
 Kim's real Evans export arrived on 2026-12-14, and the Evans sample-data ban is lifted with it. The flat
 `.XPEDX` file's shape is now known from real exports: 111 files, 2,668 animal records, 47 fields each, four
 generations flattened into the records. The reader and exporter are still not built; the hidden `.HTM`
 chart reader was removed on 2026-12-15. The shape is written down in
-`AskKim/A3-5` `docs/agent/state/EVANS_XPEDX_FORMAT.md`, so it does not live only in one person's notes.
+`AskKim/buffy` `agent/archive/state/EVANS_XPEDX_FORMAT.md`, so it does not live only in one person's notes.
 
 **What her own file proves.** Kim's own Evans data, exported by her own Evans program, counts as a real
 Evans export. It proves only the `.XPEDX` shape it contains; a reader and exporter for that shape remain
@@ -75,7 +77,7 @@ plan, screen sentence or report may claim either import works. Kim's Evans file 
 
 ## PART 2 — FOR AI / DEVELOPERS
 
-The `main` tip moves with every landing, so read it instead of trusting a hash: run `git fetch origin main`, then `git log --oneline -1 origin/main`. The suite reading below is dated for the same reason: on `ee8331ab6` (2026-12-13) the suite was 6,973 tests: 6,970 passed, 3 skipped, 0 failed, across 617 test files plus 1 skipped. Later readings are in `AskKim/A3-5` `docs/agent/state/tag-gates-at-tip-2026-12-16.md` (8,306 tests across 764 files on `1909ebfbe`) and `AskKim/A3-5` `docs/agent/state/coverage-weak-spots-2026-12-17.md` (8,475 tests after coverage rows 8-14). `AskKim/A3-5` `docs/agent/known-red-tests.json` holds `"tests": []` and stays empty.
+The `main` tip moves with every landing, so read it instead of trusting a hash: run `git fetch origin main`, then `git log --oneline -1 origin/main`. The suite reading below is dated for the same reason: on `ee8331ab6` (2026-12-13) the suite was 6,973 tests: 6,970 passed, 3 skipped, 0 failed, across 617 test files plus 1 skipped. Later readings are in `AskKim/buffy` `agent/archive/state/tag-gates-at-tip-2026-12-16.md` (8,306 tests across 764 files on `1909ebfbe`) and `AskKim/buffy` `agent/archive/state/coverage-weak-spots-2026-12-17.md` (8,475 tests after coverage rows 8-14). `AskKim/A3-5` `docs/agent/known-red-tests.json` holds `"tests": []` and stays empty.
 
 Landing order, one at a time, each proven by the new tip:
 
