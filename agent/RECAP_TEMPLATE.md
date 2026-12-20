@@ -15,7 +15,7 @@ Keep this template, the newest Recap and the one before it. When a third is writ
 
 The ten sections below are the whole shape. Do not add an eleventh.
 
-**Agent churn and needs clarity go in the two shared ledgers.** Agent churn is a chat that stalled, failed, went quiet, hit a limit or wasted a turn. Needs clarity is a rule that is unclear, missing or in conflict, or guidance that did not fire. Both go in the two shared ledgers in `AskKim/buffy`: `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`. At recap time, write each item into its ledger, not as a section of the Recap; the Recap names the items and points there. All three assistants add entries with their own name, and Casey works the repairs.
+**Agent churn and needs clarity go in the two shared ledgers.** Agent churn is a chat that stalled, failed, went quiet, hit a limit or wasted a turn. Needs clarity is a rule that is unclear, missing or in conflict, or guidance that did not fire. Both go in the two shared ledgers in `AskKim/buffy`: `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`. At recap time, write each item into its ledger, not as a section of the Recap; the Recap names the items and points there. All four assistants add entries with their own name, and Casey works the repairs.
 
 ## PART 2 — FOR AI / DEVELOPERS
 
