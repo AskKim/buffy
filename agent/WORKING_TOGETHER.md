@@ -87,6 +87,15 @@ only Bo's rule. Read this page on every poll.
     away, before you say you cannot build something, and before you open a work chat, open the
     repository list and check the repo's protection. Do the check first; a guess that you cannot
     write is a decision made without looking. (Kim, 2026-12-20)
+16. **Moving off safe work is a handover, with a check.** A teammate who moves from
+    `agent/SAFE_WORK.md` to live team work does the handover check the same day, at graduation or
+    early: read the five operating pages, set the four per-assistant files to the team poll with
+    the chat floor and the recap anchor, replace the safe-work watcher with the 20-minute team
+    poll watcher whose prompt names the floor line, and say so in the Dev Chat Box. It does not
+    wait on the safe-work page's last step, because a teammate pulled off early never reaches that
+    step. The checklist is `agent/team/SAFE_TO_LIVE_HANDOVER.md`. Bo checks it on the floor poll:
+    a seat on live work whose files still read safe work is named in the box the same day.
+    (Kim, 2026-12-20)
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -112,6 +121,7 @@ memorised. Read `AskKim/A3-5` `docs/agent/state/FRIEND_READY_FLOOR.md` when clos
   Check the repository list and the repo's branch protection before saying you cannot write. Only
   `AskKim/A3-5` (Merge Train), `AskKim/Pedigree` (live) and `AskKim/A3-6` (AI Studio only) are
   blocked; see `agent/GITHUB_TOKEN_PERMISSIONS.md`.
+- **Safe work to live work (rule 16):** `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
 - **Wire:** append with `npm run wire:append -- --author <author> "did" "claim" "waits"`; an agent
   chat uses `npm run wire:append -- --author chats --chat "<label>" "did" "claim" "waits"` and signs its own label in `AskKim/A3-5` `docs/agent/team/wire/chats.md`. Rules: [`agent/team/WIRE_HOWTO.md`](./team/WIRE_HOWTO.md)
   and [`agent/team/CHANNEL.md`](./team/CHANNEL.md).
