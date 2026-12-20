@@ -1,7 +1,7 @@
 # Timings every assistant shares
 
 **Last-Edited Timestamp:** 2026-12-19
-**Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels").
+**Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels"). 2026-12-19 evening: the two idle-work pointers now name `AskKim/staging` `plans/`, because the plans queue leaves A3-5 (ruling `PLANS-RUN-DROP-1` in `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md`).
 
 **Home:** this page lives in `AskKim/buffy` because poll and timer rhythms belong to the Buffy team, not to the A3-5 repo. Paths without a repo name are in `AskKim/A3-5`.
 
@@ -43,8 +43,8 @@ Read at the start of each poll, in this order:
 8. the newest rulings page under `AskKim/A3-5` `docs/agent/team/` (`RULINGS_*.md`)
 9. the Dev chat box artifact, for lines newer than the watermark
 10. call `buffy_list` with "status" and act on it. A chat of yours that failed, stopped or waits on an answer: answer with `buffy_answer` when the note or the thread gives the answer, or pick it up. A chat of yours that finished lately: read its last turn, check what it did against the brief, mark it done or send it back.
-11. keep the chat floor: keep four chats working and one slot free for Kim. Count the working chats from the status call; when a slot is free, send one work order, the next item, to a free chat. Picking the item: the open work in `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md`, then `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`; or the next unread state page for a fresh-eyes read; or the next row of an open work order.
-12. when you have no assigned work: both free-time pages, `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` and `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`
+11. keep the chat floor: keep four chats working and one slot free for Kim. Count the working chats from the status call; when a slot is free, send one work order, the next item, to a free chat. Picking the item: the open rows of the plan files in `AskKim/staging` `plans/`, then `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`; or the next unread state page for a fresh-eyes read; or the next row of an open work order.
+12. when you have no assigned work: both free-time pages, `AskKim/staging` `plans/` and `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`
 13. say nothing when nothing moved
 
 **A safe-work seat's poll is smaller.** A teammate working from `agent/SAFE_WORK.md` (no merge keys yet) reads the wire, the ask index, the chat box and their own four files, then takes the next shape from that page. The status step (10), the chat floor (11) and work orders belong to the full-key seats. That page now says so in its own words (added 2026-12-19, Dana's question).
