@@ -17,6 +17,7 @@ Most work orders are not true priority unless Kim says we are in a sprint toward
 - Do it directly, with no chat, using the GitHub tools: any edit to `AskKim/buffy` or `AskKim/staging`, one page or several, a typo, a one-line rule change, a per-assistant note, a copy between those two repos. Those repos take plain commits. `agent/TOKEN_FREE_WORK.md` says the same from the other side.
 - Start a chat for what A3-5 needs: code, tests, checks, gates, a landing through the Merge Train, or a job too big for one turn or that needs proof in the running app.
 - If you catch yourself about to send a one-file edit of buffy or staging to a work chat, stop and make it yourself.
+- **Check the repository list before you say you cannot write.** Your GitHub tools write to every unprotected `AskKim` repo. Only three refuse you: `AskKim/A3-5` (protected, Merge Train only), `AskKim/Pedigree` (live, never touched) and `AskKim/A3-6` (AI Studio only, off limits). Every other repo is open, including one made today for a one-off project, such as a model test repo. A one-off project in its own unprotected repo needs no work chat either: open the repo list, check its protection, and commit there directly. Never tell Kim you cannot build something before you have looked (Kim, 2026-12-20; rule 15 in `agent/WORKING_TOGETHER.md`, and the list is `agent/GITHUB_TOKEN_PERMISSIONS.md`).
 
 ## A quiet teammate
 
