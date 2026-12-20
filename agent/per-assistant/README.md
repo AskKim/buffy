@@ -11,6 +11,6 @@ A small folder per assistant:
 - `scratch.md` — the scratch file: general-purpose, for one-off tasks handed over outside the day's operations and for whatever the assistant wants to jot down. Add and delete freely; a line comes off when it is done or dropped.
 - `self.md` — the assistant's own note to a future self after a cold reset: who it is in the seat, beyond what the rules and the repo say. Edit it freely as it grows.
 
-Folders: `bo/`, `bea/`, `casey/`, `dana/`. Each assistant writes only in its own folder. These files are working notes; the repos and the wire hold the record of truth.
+Folders: `bo/`, `bea/`, `casey/`, `dana/`, `nora/`. Each assistant writes only in its own folder. These files are working notes; the repos and the wire hold the record of truth.
 
 Before writing: this repo is public. No keys, no tokens, no passwords, no email addresses (the GitHub noreply address is the only one allowed), no private keeper data.
