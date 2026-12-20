@@ -219,8 +219,8 @@ The channel, as landed:
   "read the wire"; the reply is meant to repeat the subject. Kim made three free addresses on
   2026-12-15 for A3-5, one per assistant, for this recipe. No Gmail filter exists in the shared
   account; the watcher belongs to the platform. An exact per-assistant subject is not proved by the
-  test; the claim that a mail sent to the wrong thread arrives and is unproven. Which
-  steps are not connected yet is listed under "What is not built yet".
+  test; the claim that a mail sent to the wrong thread arrives and is never read has no test behind
+  it, so it stays unproven. Which steps are not connected yet is listed under "What is not built yet".
 - **Cursor:** not built yet — no cursor file, path or mechanism exists in the tree, and the poll list
   names none. The intended rule is a last-seen file in the assistant's own folder, outside memory and
   outside the wire: read the index, then entries newer than the cursor, then rewrite the cursor. Report
