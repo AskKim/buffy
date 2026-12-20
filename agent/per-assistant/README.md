@@ -1,5 +1,7 @@
 # Per-assistant memory and tasks
 
+Who is who on the Buffy team: [`agent/team/WHO_IS_WHO.md`](../team/WHO_IS_WHO.md).
+
 A small folder per assistant:
 
 - `memory.md` — pseudo memory: the few things about this assistant, its remit and its working notes that should survive a chat ending. Read it on your poll after the memory jogger.
