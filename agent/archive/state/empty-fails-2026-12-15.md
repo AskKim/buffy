@@ -43,9 +43,9 @@ in the page text.
 
 | Row | 390 × 844 | 1280 × 900 |
 | --- | --- | --- |
-| 7 | [07-animal-parents-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/empty-fails-2026-12-15/07-animal-parents-390.png) | [07-animal-parents-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/empty-fails-2026-12-15/07-animal-parents-1280.png) |
-| 18 | [18-reports-empty-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/empty-fails-2026-12-15/18-reports-empty-390.png) | [18-reports-empty-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/empty-fails-2026-12-15/18-reports-empty-1280.png) |
-| 26 | [26-economics-youth-books-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/empty-fails-2026-12-15/26-economics-youth-books-390.png) | [26-economics-youth-books-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/empty-fails-2026-12-15/26-economics-youth-books-1280.png) |
+| 7 | `docs/agent/state/empty-fails-2026-12-15/07-animal-parents-390.png (image removed 2026-12-20)` | `docs/agent/state/empty-fails-2026-12-15/07-animal-parents-1280.png (image removed 2026-12-20)` |
+| 18 | `docs/agent/state/empty-fails-2026-12-15/18-reports-empty-390.png (image removed 2026-12-20)` | `docs/agent/state/empty-fails-2026-12-15/18-reports-empty-1280.png (image removed 2026-12-20)` |
+| 26 | `docs/agent/state/empty-fails-2026-12-15/26-economics-youth-books-390.png (image removed 2026-12-20)` | `docs/agent/state/empty-fails-2026-12-15/26-economics-youth-books-1280.png (image removed 2026-12-20)` |
 
 Rows 23 and 24 (economics margins) were not touched. The two unreachable sentences recorded at
 the end of the findings page were left in place as asked; they should be removed in a separate

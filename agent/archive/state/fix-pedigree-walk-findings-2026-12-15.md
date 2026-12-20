@@ -89,7 +89,7 @@ Flint's parents Cedar/Ivy and Willow's parents Flint/Hazel:
   modal shows `Share Web Page`, `Save Web Page`, `Save PDF` and `Print` on one row, all in view
   (`Save PDF` x 942–1043, `Print` x 1049–1126), page `scrollWidth 1280`.
 
-Screenshots in [`docs/agent/state/fix-pedigree-walk-findings-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/fix-pedigree-walk-findings-2026-12-15/):
+Screenshots in `docs/agent/state/fix-pedigree-walk-findings-2026-12-15/ (images removed 2026-12-20)`:
 
 - `390-pedigree-first-open.png`
 - `390-pedigree-controls-arba.png`

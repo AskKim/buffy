@@ -47,19 +47,19 @@ Walked in the built app at both widths (390 × 844 and 1280 × 900); behaviour a
 
 Before, empty workspace at 390 × 844 and 1280 × 900 (one press loaded all three):
 
-![Empty workspace before: Load a sample herd](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/explore-more-chooser-2026-12-15/before-390-empty-before-press.png)
+Empty workspace before: Load a sample herd — `docs/screenshots/explore-more-chooser-2026-12-15/before-390-empty-before-press.png (image removed 2026-12-20)`
 
 After, the chooser at 390 × 844 (empty workspace, then the existing-sample card):
 
-![Empty workspace chooser at 390](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/explore-more-chooser-2026-12-15/after-390-empty-chooser.png)
+Empty workspace chooser at 390 — `docs/screenshots/explore-more-chooser-2026-12-15/after-390-empty-chooser.png (image removed 2026-12-20)`
 
-![Explore more chooser at 390](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/explore-more-chooser-2026-12-15/after-390-card-chooser.png)
+Explore more chooser at 390 — `docs/screenshots/explore-more-chooser-2026-12-15/after-390-card-chooser.png (image removed 2026-12-20)`
 
 After, the chooser at 1280 × 900 (empty workspace, then the existing-sample card):
 
-![Empty workspace chooser at 1280](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/explore-more-chooser-2026-12-15/after-1280-empty-chooser.png)
+Empty workspace chooser at 1280 — `docs/screenshots/explore-more-chooser-2026-12-15/after-1280-empty-chooser.png (image removed 2026-12-20)`
 
-![Explore more chooser at 1280](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/explore-more-chooser-2026-12-15/after-1280-card-chooser.png)
+Explore more chooser at 1280 — `docs/screenshots/explore-more-chooser-2026-12-15/after-1280-card-chooser.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 

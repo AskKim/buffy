@@ -50,7 +50,7 @@ The shared Species bar was left alone on purpose. It is shell chrome that every 
 block of the pedigree screen, and moving it to help one screen would change a piece of the whole app
 before the tag.
 
-Screenshots in [`docs/screenshots/pedigree-phone-order-2026-12-14/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/pedigree-phone-order-2026-12-14/):
+Screenshots in `docs/screenshots/pedigree-phone-order-2026-12-14/ (images removed 2026-12-20)`:
 
 - `390-before-open.png` — before, 390 px, first screen on arrival
 - `390-after-open.png` — after, 390 px, first screen on arrival (re-taken on the merged tree)

@@ -21,9 +21,9 @@ Both screens now show the next step at once:
 
 Seen at 390 × 844 on 2026-12-15:
 
-![The sample banner with its own door at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-finding-5-sample-390.png)
+The sample banner with its own door at 390 — `docs/agent/state/fix-finding-5-sample-390.png (image removed 2026-12-20)`
 
-![The import screen opening on its imports section at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-finding-5-import-390.png)
+The import screen opening on its imports section at 390 — `docs/agent/state/fix-finding-5-import-390.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 

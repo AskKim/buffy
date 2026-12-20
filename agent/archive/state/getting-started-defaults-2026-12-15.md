@@ -85,15 +85,15 @@ At both widths:
 
 Screenshots under `docs/agent/state/getting-started-defaults-2026-12-15/`:
 
-- [`390x844-farm.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/getting-started-defaults-2026-12-15/390x844-farm.png) — `Use My Workspace`
+- `docs/agent/state/getting-started-defaults-2026-12-15/390x844-farm.png (image removed 2026-12-20)` — `Use My Workspace`
   at the top right of the Farm card, beside the step 1 explanation sentence.
-- [`390x844-species.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/getting-started-defaults-2026-12-15/390x844-species.png) — `Use Rabbit`
+- `docs/agent/state/getting-started-defaults-2026-12-15/390x844-species.png (image removed 2026-12-20)` — `Use Rabbit`
   at the top right of `Choose your species`, with the 11 choices below.
-- [`390x844-records.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/getting-started-defaults-2026-12-15/390x844-records.png) — `Use sample herd`
+- `docs/agent/state/getting-started-defaults-2026-12-15/390x844-records.png (image removed 2026-12-20)` — `Use sample herd`
   at the top right of `Choose how to start`, with all three modes below.
-- [`1280x900-farm.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/getting-started-defaults-2026-12-15/1280x900-farm.png) — desktop Farm card.
-- [`1280x900-species.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/getting-started-defaults-2026-12-15/1280x900-species.png) — desktop Species card.
-- [`1280x900-records.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/getting-started-defaults-2026-12-15/1280x900-records.png) — desktop Records card.
+- `docs/agent/state/getting-started-defaults-2026-12-15/1280x900-farm.png (image removed 2026-12-20)` — desktop Farm card.
+- `docs/agent/state/getting-started-defaults-2026-12-15/1280x900-species.png (image removed 2026-12-20)` — desktop Species card.
+- `docs/agent/state/getting-started-defaults-2026-12-15/1280x900-records.png (image removed 2026-12-20)` — desktop Records card.
 
 ### Tests and checks
 

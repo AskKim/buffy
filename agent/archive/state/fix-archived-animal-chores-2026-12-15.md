@@ -26,13 +26,13 @@ left behind.
 
 Seen on 2026-12-15 at 390 × 844 and 1280 × 900:
 
-![Tasks screen at 390 with Clover marked Sold](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-archived-animal-chores-390-tasks.png)
+Tasks screen at 390 with Clover marked Sold — `docs/agent/state/fix-archived-animal-chores-390-tasks.png (image removed 2026-12-20)`
 
-![Tasks screen at 1280 with Clover marked Sold](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-archived-animal-chores-1280-tasks.png)
+Tasks screen at 1280 with Clover marked Sold — `docs/agent/state/fix-archived-animal-chores-1280-tasks.png (image removed 2026-12-20)`
 
-![Delete dialog at 390 with Open chores: 1](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-archived-animal-chores-390-delete.png)
+Delete dialog at 390 with Open chores: 1 — `docs/agent/state/fix-archived-animal-chores-390-delete.png (image removed 2026-12-20)`
 
-![Delete dialog at 1280 with Open chores: 1](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-archived-animal-chores-1280-delete.png)
+Delete dialog at 1280 with Open chores: 1 — `docs/agent/state/fix-archived-animal-chores-1280-delete.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 

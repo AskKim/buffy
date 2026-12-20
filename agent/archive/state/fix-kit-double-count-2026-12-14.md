@@ -52,7 +52,7 @@ Kits (3)  Juniors (0)
 - The true total is on screen twice and is right both times: `Active (5)` in the status box, and
   the list footer `Viewing 1–5 of 5`. The dashboard reads `Rabbit Herd 5 (5 active)`.
 
-Screenshot: [`shots-kit-count-herd-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-kit-count-herd-390.png).
+Screenshot: `docs/agent/state/shots-kit-count-herd-390.png (image removed 2026-12-20)`.
 
 ### The hole in her arithmetic
 
@@ -97,8 +97,8 @@ Kits (3)  Juniors (0)
 ```
 
 At 1280×900 all of it sits on one line, and `Viewing 1–5 of 5` is below the list.
-Screenshots: [`shots-kit-count-herd-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-kit-count-herd-390.png) and
-[`shots-kit-count-herd-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-kit-count-herd-1280.png).
+Screenshots: `docs/agent/state/shots-kit-count-herd-390.png (image removed 2026-12-20)` and
+`docs/agent/state/shots-kit-count-herd-1280.png (image removed 2026-12-20)`.
 
 ## PART 2 — FOR AI / DEVELOPERS
 

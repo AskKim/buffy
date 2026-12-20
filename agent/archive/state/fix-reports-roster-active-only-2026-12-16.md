@@ -74,10 +74,10 @@ The Reports roster header read:
 `Rabbit Only · Inventory · Sex & Age: All · Active (11) · Active hides 282 retired. · 11 rows`
 
 - At 1280 × 900 the line fits on one line; screenshot
-  [`1280-reports-roster-active.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-reports-roster-active-only-2026-12-16/1280-reports-roster-active.png).
+  `docs/agent/state/fix-reports-roster-active-only-2026-12-16/1280-reports-roster-active.png (image removed 2026-12-20)`.
 - At 390 × 844 the same words wrap onto two lines without clipping or sideways scroll (scroll width
   380 of 390); screenshot
-  [`390-reports-roster-active.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-reports-roster-active-only-2026-12-16/390-reports-roster-active.png).
+  `docs/agent/state/fix-reports-roster-active-only-2026-12-16/390-reports-roster-active.png (image removed 2026-12-20)`.
 - `Active (11)` and `Active hides 282 retired.` match the Herd screen's words from the
   2026-12-15 one-thing-two-names walk. `Filter: All` is gone. Console showed only the preview
   proxy's manifest 403 and the blocked Cloudflare beacon; no app error.

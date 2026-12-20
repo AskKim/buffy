@@ -19,9 +19,9 @@ visit.
 
 Seen on 2026-12-15 at 390 px:
 
-![The register form, already open at 390 after one press](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-first-animal-door-2026-12-15-form-open-390.png)
+The register form, already open at 390 after one press — `docs/agent/state/fix-first-animal-door-2026-12-15-form-open-390.png (image removed 2026-12-20)`
 
-![The later empty-herd visit keeps its own door](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-first-animal-door-2026-12-15-herd-door-390.png)
+The later empty-herd visit keeps its own door — `docs/agent/state/fix-first-animal-door-2026-12-15-herd-door-390.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -91,9 +91,9 @@ Later landing, same width, herd opened from the bottom `Herd` nav instead of the
 `No rabbit in your herd yet. Add the first one to start.` and `Register First Rabbit`, no dialog, ask
 `null`. Read in the browser, not only in jsdom.
 
-![Form open at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-first-animal-door-2026-12-15-form-open-390.png)
+Form open at 390 — `docs/agent/state/fix-first-animal-door-2026-12-15-form-open-390.png (image removed 2026-12-20)`
 
-![Empty herd door at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-first-animal-door-2026-12-15-herd-door-390.png)
+Empty herd door at 390 — `docs/agent/state/fix-first-animal-door-2026-12-15-herd-door-390.png (image removed 2026-12-20)`
 
 **What this does not prove.** No real phone, no touch tap, no screen reader; the walk is a desktop
 Chromium at a 390 px viewport. The 844 px first-screen check is a document-y measurement. Findings 4 and 5

@@ -66,11 +66,11 @@ byte-identical (SHA-256 `6e068a950a2040ae51f515ddef8eda05db98dfa94aaf8f49352d699
 
 Before, at 1024 × 768 with Manual Offline on (Settings off-screen and the pill clipped):
 
-![1024 Manual Offline before: Settings is pushed off the right edge](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/header-offline-1024-2026-12-15/before-1024-manual-offline.png)
+1024 Manual Offline before: Settings is pushed off the right edge — `docs/screenshots/header-offline-1024-2026-12-15/before-1024-manual-offline.png (image removed 2026-12-20)`
 
 After, at 1024 × 768 with Manual Offline on (five old links, pill, help and Settings all visible):
 
-![1024 Manual Offline after: five links, pill, help and Settings fit](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/header-offline-1024-2026-12-15/after-1024-manual-offline.png)
+1024 Manual Offline after: five links, pill, help and Settings fit — `docs/screenshots/header-offline-1024-2026-12-15/after-1024-manual-offline.png (image removed 2026-12-20)`
 
 The same look was checked at 1024 online (`after-1024-online.png`), 1280 online and Manual Offline
 (`after-1280-online.png`, `after-1280-manual-offline.png`) and 390 (`after-390.png`) in the same

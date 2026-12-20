@@ -29,17 +29,17 @@ With the alarm tick off, the toasts stay short and make no alarm promise:
 
 Seen on 2026-12-15 at 390 × 844 and 1280 × 900:
 
-![Settings calendar summary at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-reminder-copy-390-settings.png)
+Settings calendar summary at 390 — `docs/agent/state/fix-reminder-copy-390-settings.png (image removed 2026-12-20)`
 
-![Settings calendar summary at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-reminder-copy-1280-settings.png)
+Settings calendar summary at 1280 — `docs/agent/state/fix-reminder-copy-1280-settings.png (image removed 2026-12-20)`
 
-![Alarm tick label at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-reminder-copy-390-alarm.png)
+Alarm tick label at 390 — `docs/agent/state/fix-reminder-copy-390-alarm.png (image removed 2026-12-20)`
 
-![Alarm tick label at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-reminder-copy-1280-alarm.png)
+Alarm tick label at 1280 — `docs/agent/state/fix-reminder-copy-1280-alarm.png (image removed 2026-12-20)`
 
-![Chore save toast at 390](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-reminder-copy-390-toast.png)
+Chore save toast at 390 — `docs/agent/state/fix-reminder-copy-390-toast.png (image removed 2026-12-20)`
 
-![Chore save toast at 1280](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-reminder-copy-1280-toast.png)
+Chore save toast at 1280 — `docs/agent/state/fix-reminder-copy-1280-toast.png (image removed 2026-12-20)`
 
 The register row `copy-reminder-firing-promise` is removed because the queue is open-only and this
 row is finished.

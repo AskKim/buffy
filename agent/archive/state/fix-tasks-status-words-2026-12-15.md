@@ -27,13 +27,13 @@ line-through are now a second signal, never the only one.
 - **Narrow row.** The words wrap inside the row's existing flex line: at 390 px the row stayed
   inside the viewport with no sideways scroll (scrollWidth 380 = clientWidth 380).
 - **Screenshots.**
-  - [`fix-tasks-status-words-390-all.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-tasks-status-words-390-all.png) and
-    [`fix-tasks-status-words-1280-all.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-tasks-status-words-1280-all.png): the `All`
+  - `docs/agent/state/fix-tasks-status-words-390-all.png (image removed 2026-12-20)` and
+    `docs/agent/state/fix-tasks-status-words-1280-all.png (image removed 2026-12-20)`: the `All`
     filter at 390 × 844 and 1280 × 900, showing `Order feed` with `Overdue: Dec 10, 2026`,
     `Feed Briar` with `Today: Dec 15, 2026`, `Check first aid kit` with `No due date`, and
     `Groom Briar` with its `Completed` badge and line-through.
-  - [`fix-tasks-status-words-390-done.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-tasks-status-words-390-done.png) and
-    [`fix-tasks-status-words-1280-done.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/fix-tasks-status-words-1280-done.png): the `Done`
+  - `docs/agent/state/fix-tasks-status-words-390-done.png (image removed 2026-12-20)` and
+    `docs/agent/state/fix-tasks-status-words-1280-done.png (image removed 2026-12-20)`: the `Done`
     filter at both widths, showing `Groom Briar` with `Completed`.
 - **Register row.** `copy-tasks-status-words` is finished and deleted from
   `src/domain/humanAttentionRegister.ts` (the register is open-only).

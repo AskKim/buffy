@@ -21,8 +21,8 @@ workspace (Rabbit, empty start), one real rabbit added through the UI:
 - Name `Willow`, Doe, breed `New Zealand`, variety `Red`, DOB 2025-03-01, weight 10.5 lb.
 - Reload `/herd/` so no toast remains. The backup reminder is showing (no export yet).
 
-Screenshots: [`390x844-before-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-screen-crowding-2026-12-15/390x844-before-herd.png)
-and [`390x844-before-profile.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-screen-crowding-2026-12-15/390x844-before-profile.png).
+Screenshots: `docs/agent/state/first-screen-crowding-2026-12-15/390x844-before-herd.png (image removed 2026-12-20)`
+and `docs/agent/state/first-screen-crowding-2026-12-15/390x844-before-profile.png (image removed 2026-12-20)`.
 
 #### C1 — herd screen before, 390 × 844
 
@@ -98,8 +98,8 @@ same fresh workspace and same real rabbit:
 - Name `Willow`, Doe, breed `New Zealand`, variety `Red`, DOB 2025-03-01, weight 10.5 lb.
 - Reload `/herd/` so no toast remains; backup reminder showing.
 
-Screenshots: [`390x844-after-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-screen-crowding-2026-12-15/390x844-after-herd.png)
-and [`390x844-after-profile.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-screen-crowding-2026-12-15/390x844-after-profile.png).
+Screenshots: `docs/agent/state/first-screen-crowding-2026-12-15/390x844-after-herd.png (image removed 2026-12-20)`
+and `docs/agent/state/first-screen-crowding-2026-12-15/390x844-after-profile.png (image removed 2026-12-20)`.
 
 #### C1 — herd screen after, 390 × 844
 
@@ -147,8 +147,8 @@ overflow (`scrollWidth` 380 within inner width 390).
 ### Desktop 1280 × 900, after
 
 Screenshots:
-[`1280x900-after-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-screen-crowding-2026-12-15/1280x900-after-herd.png) and
-[`1280x900-after-profile.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-screen-crowding-2026-12-15/1280x900-after-profile.png);
+`docs/agent/state/first-screen-crowding-2026-12-15/1280x900-after-herd.png (image removed 2026-12-20)` and
+`docs/agent/state/first-screen-crowding-2026-12-15/1280x900-after-profile.png (image removed 2026-12-20)`;
 before captures are alongside as `1280x900-before-herd.png` and `1280x900-before-profile.png`.
 
 - Herd: banner 76–140 (64 px), species card 160–220 (60 px), search y240–282 with sort row

@@ -83,13 +83,13 @@ recovery-dialog words after clear: 0; exact clear sentence visible: true at both
 
 Screenshots under `docs/agent/state/first-run-holds-2026-12-15/`:
 
-- [`390x844-before-clear-breeding.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-run-holds-2026-12-15/390x844-before-clear-breeding.png)
+- `docs/agent/state/first-run-holds-2026-12-15/390x844-before-clear-breeding.png (image removed 2026-12-20)`
   — Breeding usable with the sample herd before the clear.
-- [`390x844-after-clear-getting-started.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-run-holds-2026-12-15/390x844-after-clear-getting-started.png)
+- `docs/agent/state/first-run-holds-2026-12-15/390x844-after-clear-getting-started.png (image removed 2026-12-20)`
   — Home with Getting Started step 1 and the one clear sentence.
-- [`1280x900-before-clear-breeding.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-run-holds-2026-12-15/1280x900-before-clear-breeding.png)
+- `docs/agent/state/first-run-holds-2026-12-15/1280x900-before-clear-breeding.png (image removed 2026-12-20)`
   — the same before state at desktop width.
-- [`1280x900-after-clear-getting-started.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/first-run-holds-2026-12-15/1280x900-after-clear-getting-started.png)
+- `docs/agent/state/first-run-holds-2026-12-15/1280x900-after-clear-getting-started.png (image removed 2026-12-20)`
   — the same after state at desktop width.
 
 ### Open question — real Chrome on Android

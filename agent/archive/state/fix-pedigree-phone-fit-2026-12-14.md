@@ -111,7 +111,7 @@ Pedigree (the path that auto-fits):
 At 390 px after the change the `Fit` button still fits the tree to `35%` — the fitted view remains an
 option. The zoom controls and the pan/zoom hint are on screen above the chart at every width.
 
-Screenshots in [`docs/screenshots/pedigree-phone-fit-2026-12-14/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/pedigree-phone-fit-2026-12-14/):
+Screenshots in `docs/screenshots/pedigree-phone-fit-2026-12-14/ (images removed 2026-12-20)`:
 
 - `390-before-chart.png` — before, 390 px, the chart at `35%`
 - `390-after-open.png` — after, 390 px, first screen on arrival
