@@ -25,7 +25,7 @@ checklist and release-signing commands are in
 
 ## PART 2 — FOR AI / DEVELOPERS
 
-- Chat: `freebuff/c63608c381c7956dc5be9118` (chat label `cc63608c`). No plan claim was made: the
+- Chat: `freebuff/c63608c381c7956dc5be9118` (chat label `cc63608`). No plan claim was made: the
   plan has no `claimed_by` and no claim file was created.
 - Basis: fresh `origin/main` `df9088489` (2026-12-18), merged into the chat branch. The earlier
   claim `c01fb0a` was released in `c21934578` on 2026-12-18, before this basis.
