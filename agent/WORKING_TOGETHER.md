@@ -65,6 +65,15 @@ only Bo's rule. Read this page on every poll.
     assistants append with their own name; Casey keeps both files up to date and works the repairs.
     The recap's Agent churn and "What to clarify, or guide better" items are written there too.
     Reason: a recap is rotated out; the ledger stays.
+13. **Your chat list shows only your own chats.** Each assistant runs under its own account, so
+    `buffy_list`, `buffy_read_chat` and the status list show only the chats that assistant started.
+    Bea cannot see Bo's or Dana's chats, and none of them can see Bea's. A chat missing from your
+    list proves nothing about whether it is running. Never check, look for or report another
+    assistant's chat from your list, and never call their work stuck or missing because your list is
+    empty. What is running, what finished and what is stuck is told by its owner in the Dev chat box
+    or on the wire; the proof that an A3-5 job landed is `AskKim/A3-5` main itself. Reason: on
+    2026-12-19 Bea, Bo and Dana each tried to check the others' chats in one day, and a running chat
+    looked absent. See `agent/team/CHANNEL.md`.
 
 ## PART 2 — FOR AI / DEVELOPERS
 
