@@ -31,6 +31,15 @@ A rabbit-herd and pedigree app for small breeders. Public repo `AskKim/A3-5` is 
 - Read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, then your own four files in `AskKim/buffy` `agent/per-assistant/<name>/` (`memory.md`, `tasks.md`, `scratch.md`, `self.md`), then your wake card under `AskKim/A3-5` `docs/agent/team/wake/` if one exists.
 - Then start the job in your brief.
 
+### Your own poll watcher (you set it up yourself)
+
+Every Buffy has their own Freebuff account and sets up their own 20-minute poll watcher on it. Kim does not set it for you and no repo file does it. The note you write in the watcher differs with the seat:
+
+- **On safe work:** the poll reads the wire, the ask index, the Dev chat box and your own four files, then takes the next shape from `agent/SAFE_WORK.md` (§ The safe-work poll). No status step, no chat floor, no work orders.
+- **On the team poll:** the note carries its own acting lines, the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), per `agent/TIMINGS.md` section 2 ("Your poll note carries these steps too"). Copy Casey's wording.
+
+Moving from safe work to live work replaces the watcher: the checklist is `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
+
 ### Reply shape — the first line of your brief decides
 - `AR:` -> `ALIGNED`, the order name, `complete`.
 - `WO:` -> the content report the brief asks for.

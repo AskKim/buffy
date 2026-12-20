@@ -62,8 +62,16 @@ These are Kim's to give; no file change does them.
 
 1. **The "Who is Kim — private team portrait" archive.** A private Freebuff document, not in any repo. Kim grants the new teammate access to it.
 2. **The Dev Chat Box archive** (the `Dev - Chat Box` document the team posts in). Kim grants access to it too.
-3. **Their Freebuff account and poll watcher.** The new teammate's poll note must carry its own acting lines (the status step, the finished-chat action and the floor line), per `agent/TIMINGS.md` step 11 and the note after it. Copy Casey's wording.
+3. **Their Freebuff account.** Kim opens it, as every Buffy has one. The poll watcher is the teammate's own to set up, on that account; Kim does not set it and no repo file does (see `agent/START_FAST.md` § Your own poll watcher).
 4. **Their email anchor**: one of Kim's real email addresses, as every teammate has.
+
+## F. The new teammate's first job: their own poll note
+
+A Buffy sets up their own 20-minute poll watcher, and the note differs with the seat. Written in `agent/START_FAST.md` § Your own poll watcher.
+
+- **On safe work:** the note reads the wire, the ask index, the Dev chat box and their own four files, then takes the next shape from `agent/SAFE_WORK.md` (§ The safe-work poll). No status step, no chat floor, no work orders.
+- **On the team poll:** the note carries its own acting lines, the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), per `agent/TIMINGS.md` section 2 ("Your poll note carries these steps too"). Copy Casey's wording.
+- **The move from one to the other** replaces the watcher and sets the four files to the team poll: `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
 
 ## Not needed any more
 
