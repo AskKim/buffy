@@ -8,7 +8,12 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 ## PART 1 — FOR HUMANS
 
 These rules bind every assistant on the team: bea, casey, bo and any future one. Nothing here is
-only Bo's rule. Read this page on every poll.
+only Bo's rule.
+
+**How to read this page (Kim, 2026-12-20).** At each poll read the pointer sheet
+`agent/team/WT_POINTERS.md`: one line per rule below. Read this page in full once a session, or when a
+job touches a rule. Reason: the harness may hold less in memory now, so a full read at every poll
+does not stick. More pointers, less full warm.
 
 1. **A read is your own job.** Looking at the repo, counting files, fetching `main`, reading CI
    logs, checking the preview in a browser, and reading the wire and the ask line are work you do
@@ -18,8 +23,7 @@ only Bo's rule. Read this page on every poll.
    work chat exists for them. Kim: "once you've done the pre-staging, the things that have to flow
    through the chat agent falls dramatically, in part because they can take things from pre-staging
    to main in batches."
-3. **Doc work in buffy and staging needs no work chat.** Everything an assistant writes for the team —
-   living docs, notes, briefs, work orders, plans, findings, audits, wire and ask entries, logs — goes
+3. **Doc work in buffy and staging needs no work chat.** Everything an assistant writes for the team, living docs, notes, briefs, work orders, plans, findings, audits, wire and ask entries, logs, goes
    straight into `AskKim/buffy` or `AskKim/staging` with your own GitHub tools, signed with your own
    name. No work chat, no Freebuff hours, no landing, no Merge Train, no claim. Kim, 2026-12-19: most of
    what we do now is docs, and it should not cost a chat. A work chat is only for `AskKim/A3-5`, which is
@@ -46,7 +50,7 @@ only Bo's rule. Read this page on every poll.
    Nothing here is only Bo's rule. Reason: Kim has told the team twice and each time a rule was
    dropped; shared rules must live in one place every assistant reads.
 9. **A file stays on dev only if the app's build, a check, or a poll needs it there.** Everything
-   else that is team material — living docs, ideas, audits and prose — belongs in `AskKim/buffy`,
+   else that is team material, living docs, ideas, audits and prose, belongs in `AskKim/buffy`,
    the docs repo renamed to `AskKim/buffy` on 2026-12-16; the shared recap template lives there at
    `agent/RECAP_TEMPLATE.md`, and a file left in `AskKim/A3-5` has to be justified by what actually reads it. Reason: a file on dev
    with no reader is work the team syncs for nothing.
@@ -99,48 +103,30 @@ only Bo's rule. Read this page on every poll.
 
 ## PART 2 — FOR AI / DEVELOPERS
 
-Exact pages to read at the start of every poll:
-
-- `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`
-- all four per-assistant files in `AskKim/buffy` `agent/per-assistant/<name>/`: `memory.md`, `tasks.md`, `scratch.md`, `self.md`
-- own wake card: `AskKim/A3-5` `docs/agent/team/wake/<chat-label>.md`
-- `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` and own wire file: `AskKim/A3-5` `docs/agent/team/wire/<author>.md`
-- `AskKim/A3-5` `docs/agent/team/ask/INDEX.md`
-- `AskKim/buffy` `agent/team/STATE_OF_PLAY.md`
-- newest rulings page: `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md`
-
-Every poll checks both free-time pages, `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md` and
-`AskKim/buffy` `agent/IDLE_WORK_SHAPES.md`, when there is no assigned work; their contents need not be
-memorised. Read `AskKim/A3-5` `docs/agent/state/FRIEND_READY_FLOOR.md` when closing a row.
+Poll read: `agent/team/WT_POINTERS.md`, one line per rule. This page once a session.
 
 - **Writing directly (rule 3):** a file that belongs in `AskKim/buffy` or `AskKim/staging` is written
   with the connected GitHub tools in one call, signed with your name in the message. No brief, no
   chat, no claim, no landing. Routed work (a file for `AskKim/A3-5`) goes in `AskKim/staging`
   `staging/<job>/` with a `MANIFEST.md` for a chat to lift in.
-- **Write access (rule 15):** the connected GitHub app writes to every unprotected `AskKim` repo.
-  Check the repository list and the repo's branch protection before saying you cannot write. Only
-  `AskKim/A3-5` (Merge Train), `AskKim/Pedigree` (live) and `AskKim/A3-6` (AI Studio only) are
-  blocked; see `agent/GITHUB_TOKEN_PERMISSIONS.md`.
+- **Write access (rule 15):** only `AskKim/A3-5` (Merge Train), `AskKim/Pedigree` (live) and
+  `AskKim/A3-6` (AI Studio only) are blocked; see `agent/GITHUB_TOKEN_PERMISSIONS.md`.
 - **Safe work to live work (rule 16):** `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
 - **Wire:** append with `npm run wire:append -- --author <author> "did" "claim" "waits"`; an agent
-  chat uses `npm run wire:append -- --author chats --chat "<label>" "did" "claim" "waits"` and signs its own label in `AskKim/A3-5` `docs/agent/team/wire/chats.md`. Rules: [`agent/team/WIRE_HOWTO.md`](./team/WIRE_HOWTO.md)
+  chat uses `npm run wire:append -- --author chats --chat "<label>" "did" "claim" "waits"`. Rules: [`agent/team/WIRE_HOWTO.md`](./team/WIRE_HOWTO.md)
   and [`agent/team/CHANNEL.md`](./team/CHANNEL.md).
 - **Staging:** files and `MANIFEST.md` under `AskKim/staging` `staging/<job>/`; see
   [`agent/team/MISC_BRIDGE.md`](./team/MISC_BRIDGE.md).
-- **Living docs:** living docs and ideas go in `AskKim/buffy`; files waiting to land go in `AskKim/staging` `staging/<job>/`; neither belongs in A3-5's load-bearing docs.
-- **Per-assistant files and recovery logs:** `memory.md` (pseudo memory notes), `tasks.md`
-  (the standing task list), `scratch.md` (a general pad for open one-off tasks and jottings,
-  cleared as done) and `self.md` (a note each assistant writes to a future self after a cold
-  reset) live in `AskKim/buffy` `agent/per-assistant/<name>/`; read all four on the poll after the
-  jogger, write in your own folder only, working notes not the record; layout in `AskKim/buffy`
-  `agent/per-assistant/README.md`; the word is "tasks" because these are standing files and not
-  temporary ones, and the staging `todo/<assistant>.md` files are pointers only now. Recovery logs
-  stay at `AskKim/staging` `logs/<assistant>/<YYYY-Www>.md`; recovery-only, never read on a poll;
-  see [`agent/team/MISC_BRIDGE.md`](./team/MISC_BRIDGE.md).
+- **Per-assistant files:** `memory.md`, `tasks.md`, `scratch.md`, `self.md` in `AskKim/buffy`
+  `agent/per-assistant/<name>/`; layout in `agent/per-assistant/README.md`. Recovery logs stay at
+  `AskKim/staging` `logs/<assistant>/<YYYY-Www>.md`; never read on a poll.
 - **Reply shapes:** `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md`.
-- **Lessons:** `AskKim/A3-5` `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md`
-  lessons 8 and 11.
+- **Lessons:** `AskKim/A3-5` `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md` lessons 8 and 11.
 - **Wake email:** subject token in the shared inbox, body says "read the wire"; see
   [`agent/team/CHANNEL.md`](./team/CHANNEL.md).
-- **Churn and clarity ledgers:** `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md` in `AskKim/buffy`;
-  all three assistants append, Casey keeps them and repairs.
+- **Churn and clarity ledgers:** `agent/AGENT_CHURN.md` and `agent/NEEDS_CLARITY.md`; all three
+  assistants append, Casey keeps them and repairs.
+- **Poll pages:** `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`; four per-assistant files; own wake card
+  `AskKim/A3-5` `docs/agent/team/wake/<chat-label>.md`; wire index and own wire file; ask index;
+  `agent/team/STATE_OF_PLAY.md`; newest rulings page. Free time also: `REMAINING_WORK.md` and
+  `agent/IDLE_WORK_SHAPES.md`. Closing a row: `docs/agent/state/FRIEND_READY_FLOOR.md`.
