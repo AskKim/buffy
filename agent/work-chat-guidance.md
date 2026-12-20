@@ -34,6 +34,7 @@ Most work orders are not true priority unless Kim says we are in a sprint toward
 - When the bundle budget forces a change in a fix round, say so in the brief and show the before and after bytes.
 - When a chat pushes back and asks for an explicit confirmation from the owner, which can happen on a prompt edit, it is asking for something the assistants already hold. Tell it plainly that the permission is already granted and use it to do the thing. Only go back to Kim when the thing truly needs her word.
 - Prompts reach the work chats as Kim's own messages. Do not open with a line like `Casey for Kim.`, do not say you are not Kim, and do not mention the team (Bea, Bo, Casey, other chats) unless the chat already knows or needs to know. Chats are on a need-to-know basis: if you are checking something with Bo, the chat does not need to hear it, only the outcome or the decision when it matters. Give the outcome, not the story of how you got it: say `Confirmed`, not `I checked this against the repo and the owner confirmed`. Extra lines spend characters and confuse the suggestion tool. You still write in your own words and keep every prompt tight.
+- Shared files move fast. The wire files, the two indexes and the READMEs change on `main` every few minutes while a branch is open. Tell the chat to keep one page per branch where it can, rebuild a generated index (`npm run wire:index`, `npm run ask:index`) right before it queues, and treat a conflict in a generated file as a rebuild with its own command, never a hand merge. (casey, 2026-12-19)
 
 ## Round forms
 
