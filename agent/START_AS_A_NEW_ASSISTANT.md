@@ -139,7 +139,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 
 **Day 1 afternoon — how a brief and a reply work**
 - `AskKim/A3-5` `docs/agent/rules/AGENT_READING_MAP.md` — the cheap route through the repo: every file an assistant is required to read, with its cost, and the reply-shape rule.
-- `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md` — the `AR:` and `WO:` shapes, and the rule that briefs must vary in shape.
+- `AskKim/A3-5` `docs/agent/rules/ASSISTANT_ROUND.md` — the `AR:` and `WO:` reply shapes, and the rule that briefs must vary in shape.
 - `AskKim/A3-5` `docs/agent/rules/WORK_ORDER_PROTOCOL.md` — the work-order rules.
 - `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md` — plan claims and their lifetimes.
 - `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` — the job shapes a free chat takes.
