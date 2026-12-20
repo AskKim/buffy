@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Moved from AskKim/A3-5
 
-**Last-Edited Timestamp:** 2026-12-19
+**Last-Edited Timestamp:** 2026-12-20
 
 Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER.md` rule 8. The old paths are in `AskKim/A3-5`; the new paths are in this repo.
 
@@ -655,5 +655,8 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 
 | `docs/agent/state/lessons-enforced-2026-12-19.md` | `agent/archive/state/lessons-enforced-2026-12-19.md` | Batch 23, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/parent-labels-b5-2026-12-19.md` | `agent/archive/state/parent-labels-b5-2026-12-19.md` | Batch 23, 2026-12-19 | Moved as-is; relative links adjusted for buffy. |
+
+| `docs/agent/findings/OFFLINE_AND_FULL_STORAGE_WALK_2026-12-19.md` | `agent/archive/findings/OFFLINE_AND_FULL_STORAGE_WALK_2026-12-19.md` | Batch 24, 2026-12-20 | Moved as-is; relative links adjusted for buffy. |
+| `docs/agent/findings/SETTINGS_KEEPER_WALK_2026-12-19.md` | `agent/archive/findings/SETTINGS_KEEPER_WALK_2026-12-19.md` | Batch 24, 2026-12-20 | Moved as-is; relative links adjusted for buffy. |
 
 Every pointer in `AskKim/A3-5` now names the buffy path.
