@@ -4,11 +4,22 @@
 
 **Kim's idea, 2026-12-20 11:34.** The Android seats have no free model to fall back on: when hours are out, they can only do token-free work. Dana's iPhone app offers Beam 1.0, which is unmetered and takes no hours from the pool (`agent/team/FREEBUFF_APP_ANDROID_VS_IPHONE.md`). So when Dana's hours are out and a fresh chat lands on Beam, she can still land simple things: docs, a branch already committed that only needs landing, and other small jobs. The work is essentially free.
 
+## Holding a Beam chat (Kim, 2026-12-20 11:55)
+
+Dana cannot pick Beam. It happens by itself the minute her hours are out, and she can run only one chat on a model at a time. So when a Beam chat appears, **keep it**:
+
+- Kim named the chat `Model: Beam (0x)` and told Dana to hold on to it and not archive it.
+- Dana compacts the chat between jobs, so it stays quick and available.
+- Each job is short and narrow, one per turn.
+
+First results, 2026-12-20: Beam landed a findings page 10 seconds after the push, and the merge was on main. It also checked 92 open work-order rows and found 19 with stale paths or retired commands.
+
 ## What Beam can do well
 
 - One small, fully written job per message: the exact branch or file, the exact steps, the exact check.
 - A landing that is already prepared: a branch whose commits are done and whose checks have run. The job is only "fetch, merge main, land, confirm".
 - Small doc fixes with the wording given.
+- A read-through with a fixed question, such as the stale-row count above.
 
 ## What Beam must not do
 
