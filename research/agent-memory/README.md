@@ -1,3 +1,6 @@
+SPDX-FileCopyrightText: 2024-2026 AskKim
+SPDX-License-Identifier: AGPL-3.0-or-later
+
 # Agent memory research
 
 One-off project from Kim, set 2026-12-19. Starts after the file move is wrapped up and checked, both my own work and the handoffs.
@@ -25,4 +28,4 @@ The goal: find anything extra we can use.
 
 ## Status
 
-Started 2026-12-19 evening. First pass done: overview and bookmarks in `01-overview-and-bookmarks.md`, memory-palace leads in `02-memory-palace-leads.md`. Next: persona and soft-content leads, then deep dives.
+Started 2026-12-19 evening. First pass done: overview and bookmarks in `01-overview-and-bookmarks.md`, memory-palace leads in `02-memory-palace-leads.md`. Persona and soft-content leads done 2026-12-20 in `09-persona-and-soft-content-leads.md`. Next: deep dives on `dsh-memory` scopes, `dsh-agentsoul` typed distillation, `agent-soul` budgets, then the revisit pass over 01 to 08.
