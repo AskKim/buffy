@@ -1,7 +1,7 @@
 # Timings every assistant shares
 
-**Last-Edited Timestamp:** 2026-12-19
-**Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels"). 2026-12-19 evening: the two idle-work pointers now name `AskKim/staging` `plans/`, because the plans queue leaves A3-5 (ruling `PLANS-RUN-DROP-1` in `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md`).
+**Last-Edited Timestamp:** 2026-12-20
+**Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels"). 2026-12-19 evening: the two idle-work pointers now name `AskKim/staging` `plans/`, because the plans queue leaves A3-5 (ruling `PLANS-RUN-DROP-1` in `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md`). 2026-12-20: section 2 names the handover check when a seat moves from safe work to live work (rule 16).
 
 **Home:** this page lives in `AskKim/buffy` because poll and timer rhythms belong to the Buffy team, not to the A3-5 repo. Paths without a repo name are in `AskKim/A3-5`.
 
@@ -48,6 +48,8 @@ Read at the start of each poll, in this order:
 13. say nothing when nothing moved
 
 **A safe-work seat's poll is smaller.** A teammate working from `agent/SAFE_WORK.md` (no merge keys yet) reads the wire, the ask index, the chat box and their own four files, then takes the next shape from that page. The status step (10), the chat floor (11) and work orders belong to the full-key seats. That page now says so in its own words (added 2026-12-19, Dana's question).
+
+**Moving from safe work to live work is a handover with its own check (rule 16).** The safe-work exit step is not enough on its own, because a seat pulled off safe work early never reaches it. The checklist is `AskKim/buffy` `agent/team/SAFE_TO_LIVE_HANDOVER.md`: the teammate reads the five operating pages, sets the four per-assistant files to the team poll with the chat floor and the recap anchor, replaces the safe-work watcher with the 20-minute team-poll watcher whose prompt names the floor line, and says so in the Dev Chat Box. Bo checks it on the floor poll by reading the first lines of every teammate's `tasks.md` (Kim, 2026-12-20).
 
 The indexes and the chat box are read on every poll (settled, Casey's point 6 and Bea's point 3). `AskKim/buffy` `agent/team/CHANNEL.md` and `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` both say the wire and the Dev chat box artifact are read at every poll. The cursor rule in `docs/agent/team/CHANNEL.md` "The cursor rule" is intended, not built yet; no cursor file or script exists in the tree.
 
