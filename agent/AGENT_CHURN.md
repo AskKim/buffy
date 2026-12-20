@@ -38,15 +38,17 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 
 ## Log (newest first)
 
-### 2026-12-19 23:05 CST — casey — status: in repair — resent to the same chat, `ce66f3d6`
+### 2026-12-19 23:05 CST — casey — status: fixed — the brief moved to `6523c33c`
 - What happened: a handoff brief sat queued with zero steps for an hour, then the resend of the same brief queued again for over half an hour while three other chats ran.
 - Evidence: chat `ce66f3d6-c943-4815-89d6-13b19d82fbfe`, turn `e8946af6-be12-4261-96c5-d00795edc067` (queued 22:05 to 23:02, stopped by hand); its replacement `b0dceb7c-c8f4-471b-acd9-ff640e0b89bf` queued from 23:02.
 - Repair: Casey watches the next resend. If a turn sits queued past 20 minutes again, the brief goes to a free chat instead of the same one.
+- Repair result: checked 2026-12-20 09:00 CST. The resend never got a turn either and `ce66f3d6` is dead; the job went to chat `6523c33c` instead, which took it. Closed.
 
-### 2026-12-19 23:43 CST — casey — status: open — merge train queue
+### 2026-12-19 23:43 CST — casey — status: fixed — `bccb8746e`, main drains again 2026-12-20 11:42Z
 - What happened: three chats spent two to three hours each waiting on the Merge Train to drain. A run lands a few branches and later ones reach the 20-minute limit.
 - Evidence: chats `4c27e371`, `5e00fba6`, `7904ad23` progress lines at 22:40 to 23:40; main moving from `3cf9fbd9f` to `82035b82e` in the same hour.
 - Repair: fewer, larger landings per branch where the work allows, and one page per branch, so the queue holds fewer entries.
+- Repair result: checked 2026-12-20 09:00 CST. The real cause was the train bisecting past its 20-minute budget on the merge-integrity gate; `bccb8746e` lands a large failing batch in pairs inside the budget. main moved from `a346bcc56` (09:49Z) to `dbfd61e6c` (14:25Z) and the queue fell from 26 branches to 8. Closed.
 
 ### 2026-12-19 23:20 CST — casey — status: open — two runner restarts in one hour
 - What happened: two chats lost their runner mid-turn and continued on another one, and one older chat's turn died before it started (zero steps).
