@@ -660,4 +660,8 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/findings/SETTINGS_KEEPER_WALK_2026-12-19.md` | `agent/archive/findings/SETTINGS_KEEPER_WALK_2026-12-19.md` | Batch 24, 2026-12-20 | Moved as-is; relative links adjusted for buffy. |
 | `docs/agent/state/delete-restore-counts-2026-12-19.md` | `agent/archive/state/delete-restore-counts-2026-12-19.md` | Batch 25, 2026-12-20 | Moved as-is; relative links adjusted for buffy. |
 
+| `docs/agent/findings/DOC_REACHABILITY_2026-12-16.md` | `agent/archive/findings/DOC_REACHABILITY_2026-12-16.md` | Batch 26, 2026-12-20 | Moved as-is; stale on A3-5 main; relative links adjusted for buffy. |
+| `docs/agent/findings/PEDIGREE_DESKTOP_8GEN_2026-12-20.md` | `agent/archive/findings/PEDIGREE_DESKTOP_8GEN_2026-12-20.md` | Batch 26, 2026-12-20 | Moved as-is; stale on A3-5 main (fix landed); relative screenshot links adjusted for buffy. |
+| `docs/agent/findings/STATE_SCREENSHOT_FOLDERS_2026-12-19.md` | `agent/archive/findings/STATE_SCREENSHOT_FOLDERS_2026-12-19.md` | Batch 26, 2026-12-20 | Moved as-is; stale on A3-5 main; relative links adjusted for buffy. |
+
 Every pointer in `AskKim/A3-5` now names the buffy path.
