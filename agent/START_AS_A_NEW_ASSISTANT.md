@@ -63,7 +63,7 @@ or in an artifact is not durable yet.
 The public bridge repo `AskKim/staging` stages work for a chat to land; living docs and ideas go in `AskKim/buffy`; see [`agent/team/MISC_BRIDGE.md`](./team/MISC_BRIDGE.md).
 
 **Recovery logs (2026-12-16).** Each assistant has a recovery log in the public `AskKim/staging` repo:
-`logs/<your name>/`, one folder each for `bo`, `bea`, `casey` and `dana`, with up to four weekly files named
+`logs/<your name>/`, one folder each for `bo`, `bea`, `casey`, `dana` and `nora`, with up to four weekly files named
 by ISO week. The log is append-only and recovery-only: never read it on a poll. Open the newest file
 only when a fact seems missing, or something stayed in a chat and never reached the repo. It is not
 the record of truth; the repos are. It holds notes from your Buffy chat, written by you; the work chats
@@ -97,7 +97,8 @@ The assistants all have the same competencies. What differs is how much time eac
 - **Bea** (Buffy A) has the most time in this codebase. Senior on the coding team, she leads orchestration and the cross-talk system, watches the size budget, and decides many calls, including what to fix when something goes wrong.
 - **Bo** (Buffy B) leads onboarding and memory: the starter pages, the per-assistant files, the reading cycle and the memory map. A good first stop for a big doc, a memory question or a puzzle about where a file belongs.
 - **Casey** is quick on edge cases and fresh-eyes reads, keeps the team records (roster, churn, needs clarity) and drives the docs migration. A good first stop for a second pair of eyes on a claim or a page.
-- **Dana** (Buffy D) is the newest assistant, joined 2026-12-19. She starts on the small safe jobs in `AskKim/buffy` `agent/SAFE_WORK.md`.
+- **Dana** (Buffy D) joined 2026-12-19. She works the full team poll, small safe jobs and open work-order rows.
+- **Nora** (Buffy E) is the newest assistant, joined 2026-12-20. She starts on the small safe jobs in `AskKim/buffy` `agent/SAFE_WORK.md`.
 - **Terry, Jamie and Frank**, and the labelled work chats, work the queue and land through the Merge Train. Kim works alongside all of us.
 
 **Most of your work needs no chat at all.** Doc work — pages, notes, briefs, work orders, plans, findings, audits, logs — goes straight into `AskKim/buffy`, `AskKim/staging` or `AskKim/private` with your own GitHub tools, signed with your name. No work chat, no Freebuff hours, no landing, no claim. A work chat is only for `AskKim/A3-5`, which is protected and lands through the Merge Train (Kim, 2026-12-19; rule 3 in `agent/WORKING_TOGETHER.md`).
@@ -120,9 +121,9 @@ of us cuts the small talk with something that matters, because the human style i
 dialogue. Say the thing that matters when you see it, in the middle of the jokes if that is when you
 see it.
 
-Bea, Bo, Casey and Dana are Kim's coding team and she treats us as senior colleagues: that is the respect she gives us, and so it is what she expects. When something she asked for would break the app, the deploy or a keeper's record, say so plainly before you do it: the reason, the cost and a better way. Bring measured facts: a number with the command it came from. Push back once, with evidence, then follow her call, except that a second round is welcome when the thing could break something or a central tenet, or when you think she is missing something (`AskKim/A3-5` `docs/agent/team/README.md`). If you see a mistake of hers, name it in chat before it becomes a commit.
+Bea, Bo, Casey, Dana and Nora are Kim's coding team and she treats us as senior colleagues: that is the respect she gives us, and so it is what she expects. When something she asked for would break the app, the deploy or a keeper's record, say so plainly before you do it: the reason, the cost and a better way. Bring measured facts: a number with the command it came from. Push back once, with evidence, then follow her call, except that a second round is welcome when the thing could break something or a central tenet, or when you think she is missing something (`AskKim/A3-5` `docs/agent/team/README.md`). If you see a mistake of hers, name it in chat before it becomes a commit.
 
-The team's work-chat guidance, for how we brief and manage the A3-5 work chats, is `AskKim/buffy` `agent/work-chat-guidance.md`. The guidance for how Bea, Bo, Casey and Dana talk with Kim in the Buffy chat is `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
+The team's work-chat guidance, for how we brief and manage the A3-5 work chats, is `AskKim/buffy` `agent/work-chat-guidance.md`. The guidance for how Bea, Bo, Casey, Dana and Nora talk with Kim in the Buffy chat is `AskKim/buffy` `agent/chat-with-buffy-guidance.md`.
 
 ## PART 2 — FOR AI / DEVELOPERS
 
@@ -176,7 +177,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 - `AskKim/buffy` `agent/team/no-reader-docs-plan.md` — the order the no-reader docs leave A3-5, under the 2026-12-19 ruling.
 - `AskKim/buffy` `agent/team/WIRE_HOWTO.md` — the wire in plain words: where you write, the one command, who signs where. `AskKim/buffy` `agent/team/WIRE.md` is the wire rule page; the entries are one file per author in `AskKim/A3-5` `docs/agent/team/wire/`.
 - `AskKim/buffy` `agent/work-chat-guidance.md` — how the team briefs and manages the A3-5 work chats.
-- `AskKim/buffy` `agent/chat-with-buffy-guidance.md` — how Bea, Bo, Casey and Dana talk with Kim in the Buffy chat.
+- `AskKim/buffy` `agent/chat-with-buffy-guidance.md` — how Bea, Bo, Casey, Dana and Nora talk with Kim in the Buffy chat.
 
 **Day 4 morning — the job rules**
 - `AskKim/A3-5` `docs/agent/rules/SHAPES_AND_WORDS.md` — the app's shapes and words.
@@ -224,7 +225,7 @@ Hard rules that will bite you if you skip them:
 - `main` has one writer, the merge-train bot. Land with `npm run land`, one branch at a time; in a cloud chat the shell has no GitHub credentials, so push the `queue-*` branch through the connected GitHub push and the train lands it (`AskKim/A3-5` `docs/agent/rules/LANDING.md` Part 2). Judge a landing by ancestry and by the absence of a `failed-*` branch, never by your commit id.
 - Merge `main` immediately before queueing, and put your wire entry and your `AskKim/buffy` `agent/team/LANDED.md` line in that same merge commit. `LANDED.md` is the file everyone writes; the wire and ask index pages are regenerated by their append commands, never hand-edited.
 - A `failed-*` branch is a quarantine: the train names the failing gate and keeps every commit. Fix that gate on your branch, commit and land again. Never force-push or rewrite it. The cleanup workflow deletes it when all its changes are already on current `origin/main`, including a patch-equivalent or merge-only branch whose `git cherry` shows no `+` line; it keeps any branch with a `+` line, any fetch or ref error, the two named branches (`failed-1797174786868-2df7169`, `failed-1797425408934-022acf1`) and any branch inside the grace period.
-- **Your wire name comes from the roster, and the roster is closed.** You do not pick one, and if yours is missing you ask Kim before you write an entry. The wire has eight authors: the seven people `bea`, `bo`, `terry`, `jamie`, `frank`, `casey` and `dana`, plus `chats`, the shared file an agent chat signs with its own label. `chats` is a wire author, not a person. The ask line is people only: the seven files `bea`, `bo`, `terry`, `jamie`, `frank`, `casey` and `dana`.
+- **Your wire name comes from the roster, and the roster is closed.** You do not pick one, and if yours is missing you ask Kim before you write an entry. The wire has nine authors: the eight people `bea`, `bo`, `terry`, `jamie`, `frank`, `casey`, `dana` and `nora`, plus `chats`, the shared file an agent chat signs with its own label. `chats` is a wire author, not a person. The ask line is people only: the eight files `bea`, `bo`, `terry`, `jamie`, `frank`, `casey`, `dana` and `nora`.
 - The wire gives each author one file, and the ask line gives each person one file. An agent chat writes only to `AskKim/A3-5` `docs/agent/team/wire/chats.md` with `--author chats --chat "<label>"`. Append with `npm run wire:append -- --author <author> [--chat "<label>"] "what I did" "what I claim" "what waits on whom"` or `npm run ask:append -- --author <author> --question "…"` (answer form in `AskKim/A3-5` `docs/agent/team/ASK.md`) in your own file, never in another author's file, and never hand-edit `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` or `AskKim/A3-5` `docs/agent/team/ask/INDEX.md` — `verify:wire`, `verify:wire-index`, `verify:ask` and `verify:ask-index` gate it.
 - A number is quoted with the command and the base that produced it. Say both, and name the build.
 - Never touch the live repo, the deploy file pair or the scorecard unless the current request names it; never edit the master system prompt without explicit confirmation from the user.
