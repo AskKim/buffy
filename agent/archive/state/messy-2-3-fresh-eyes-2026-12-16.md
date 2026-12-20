@@ -149,26 +149,26 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   the follow-up but not the original PART 1. All six VEVENTs are accounted for, but because the
   original fixing page differs from what I saw I do not call MESSY-3 fixed.
 - **Screenshots (390 × 844 and 1280 × 900):**
-  - [`m2-390-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-review.png),
-    [`m2-1280-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-review.png)
-  - [`m2-390-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-toast.png),
-    [`m2-1280-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-toast.png)
-  - [`m2-390-receipt.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-receipt.png),
-    [`m2-1280-receipt.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-receipt.png)
-  - [`m2-390-hub.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-hub.png),
-    [`m2-1280-hub.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-hub.png)
-  - [`m2-390-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-herd.png),
-    [`m2-1280-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-herd.png)
-  - [`m3-390-hub-before.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-hub-before.png),
-    [`m3-1280-hub-before.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-hub-before.png)
-  - [`m3-390-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-review.png),
-    [`m3-1280-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-review.png)
-  - [`m3-390-review-all.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-review-all.png),
-    [`m3-1280-review-all.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-review-all.png)
-  - [`m3-390-created.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-created.png),
-    [`m3-1280-created.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-created.png)
-  - [`m3-390-hub-after.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-hub-after.png),
-    [`m3-1280-hub-after.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-hub-after.png)
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-review.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-review.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-toast.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-toast.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-receipt.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-receipt.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-hub.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-hub.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-390-herd.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m2-1280-herd.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-hub-before.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-hub-before.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-review.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-review.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-review-all.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-review-all.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-created.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-created.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-390-hub-after.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-fresh-eyes-2026-12-16/m3-1280-hub-after.png (image removed 2026-12-20)`
 - **Checks:** `npm run verify:decisions`, `npm run audit:docs -- --check`,
   `npm run verify:agent-doc-links`, `npm run check:doc-claims`, `npm run verify:landing-tree`,
   `npm run verify:gates`, and `git diff --check` all passed.

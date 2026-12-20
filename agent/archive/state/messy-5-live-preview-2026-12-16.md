@@ -56,17 +56,17 @@ Fresh browser context per width, empty app storage, service workers blocked, liv
 
 ### Screenshots (live site)
 
-- [`live-390-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-live-2026-12-16/live-390-review.png) — review
+- `docs/screenshots/messy-5-live-2026-12-16/live-390-review.png (image removed 2026-12-20)` — review
   warning and `Merge 1 Animals Into This App` at 390 × 844.
-- [`live-1280-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-live-2026-12-16/live-1280-review.png) — review
+- `docs/screenshots/messy-5-live-2026-12-16/live-1280-review.png (image removed 2026-12-20)` — review
   warning and merge button at 1280 × 900.
-- [`live-390-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-live-2026-12-16/live-390-toast.png) — toast with
+- `docs/screenshots/messy-5-live-2026-12-16/live-390-toast.png (image removed 2026-12-20)` — toast with
   the warning sentence at 390 × 844.
-- [`live-1280-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-live-2026-12-16/live-1280-toast.png) — toast with
+- `docs/screenshots/messy-5-live-2026-12-16/live-1280-toast.png (image removed 2026-12-20)` — toast with
   the warning sentence at 1280 × 900.
-- [`live-390-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-live-2026-12-16/live-390-herd.png) — the kept
+- `docs/screenshots/messy-5-live-2026-12-16/live-390-herd.png (image removed 2026-12-20)` — the kept
   `Number Sex` row with `Unknown · New Zealand Red · Active` at 390 × 844.
-- [`live-1280-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-live-2026-12-16/live-1280-herd.png) — the kept
+- `docs/screenshots/messy-5-live-2026-12-16/live-1280-herd.png (image removed 2026-12-20)` — the kept
   row at 1280 × 900.
 
 ### Files touched and scope

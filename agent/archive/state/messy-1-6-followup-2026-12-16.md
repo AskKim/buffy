@@ -70,15 +70,15 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   `errs` was `[]` at both widths.
 - **Older-build figures, superseded:** this exact sentence was recorded on build `d2f73f963`; fresh main reads `The date window left out no entries.` with the 6-entry wording (`6 entries ... 3 skipped`) and the `2026-12-32` skipped row in [`messy-1-4-6-fresh-eyes-2026-12-16.md`](./messy-1-4-6-fresh-eyes-2026-12-16.md) and the MESSY-6 section in `MESSY_DATA_2026-12-16.md` — retired 2026-12-18; fixed in `93e65e2e6`; see docs/agent/state/findings-retirement-landed-2026-12-18.md.
 - **Screenshots (390 × 844 and 1280 × 900):**
-  - [`m1-review-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m1-review-390.png),
-    [`m1-review-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m1-review-1280.png)
-  - [`m1-review-merge-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m1-review-merge-390.png),
-    [`m1-review-merge-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m1-review-merge-1280.png)
-  - [`m1-receipt-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m1-receipt-390.png),
-    [`m1-receipt-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m1-receipt-1280.png)
-  - [`m1-herd-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m1-herd-390.png),
-    [`m1-herd-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m1-herd-1280.png)
-  - [`m6-review-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m6-review-390.png),
-    [`m6-review-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-1-6-followup-2026-12-16/m6-review-1280.png)
+  - `docs/screenshots/messy-1-6-followup-2026-12-16/m1-review-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-1-6-followup-2026-12-16/m1-review-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-1-6-followup-2026-12-16/m1-review-merge-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-1-6-followup-2026-12-16/m1-review-merge-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-1-6-followup-2026-12-16/m1-receipt-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-1-6-followup-2026-12-16/m1-receipt-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-1-6-followup-2026-12-16/m1-herd-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-1-6-followup-2026-12-16/m1-herd-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-1-6-followup-2026-12-16/m6-review-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-1-6-followup-2026-12-16/m6-review-1280.png (image removed 2026-12-20)`
 - **Checks:** docs checks recorded in the landing handoff for this branch. No prompt, scorecard,
   deploy file, budget, ceiling, keep-off list or `AskKim/Pedigree` file was touched.

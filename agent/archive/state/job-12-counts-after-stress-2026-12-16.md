@@ -11,7 +11,7 @@ Job 12 of `docs/agent/state/IDLE_WORK.md` (now `AskKim/buffy` `agent/IDLE_WORK_S
 whether Clear takes only its own rows. The job is done; the full side-by-side table, screen words,
 code reasons, before/after counts and the 20 screenshots are in
 `COUNTS_AFTER_STRESS_2026-12-16.md` — retired 2026-12-18; carried by docs/agent/state/job-12-counts-after-stress-2026-12-16.md, docs/agent/state/fix-reports-roster-active-only-2026-12-16.md and decision 2026-12-16-counts-name-what-they-leave-out
-and [`job-12-counts-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/job-12-counts-2026-12-16/).
+and `docs/agent/state/job-12-counts-2026-12-16/ (images removed 2026-12-20)`.
 
 **Build walked:** fresh `origin/main` at `6e5387107` (short `6e538710`), audit build
 `assets/index-Plo9lZ8K.js`, `0.1.0-alpha.3`, `builtAt 2026-12-16T08:46:53.895Z`, `dev: false`,

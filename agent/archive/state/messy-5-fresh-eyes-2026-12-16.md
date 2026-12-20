@@ -61,11 +61,11 @@ widths. No MESSY-5 behaviour difference was seen.
 
 | View | 390 × 844 | 1280 × 900 |
 | --- | --- | --- |
-| Review warning | [`390-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-review.png) | [`1280-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-review.png) |
-| Toast after Merge | [`390-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-toast.png) | [`1280-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-toast.png) |
-| Receipt | [`390-receipt.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-receipt.png) | [`1280-receipt.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-receipt.png) |
-| Herd row | [`390-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-herd.png) | [`1280-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-herd.png) |
-| Saved record | [`390-record.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-record.png) | [`1280-record.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-record.png) |
+| Review warning | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-review.png (image removed 2026-12-20)` | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-review.png (image removed 2026-12-20)` |
+| Toast after Merge | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-toast.png (image removed 2026-12-20)` | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-toast.png (image removed 2026-12-20)` |
+| Receipt | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-receipt.png (image removed 2026-12-20)` | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-receipt.png (image removed 2026-12-20)` |
+| Herd row | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-herd.png (image removed 2026-12-20)` | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-herd.png (image removed 2026-12-20)` |
+| Saved record | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/390-record.png (image removed 2026-12-20)` | `docs/screenshots/messy-5-fresh-eyes-2026-12-16/1280-record.png (image removed 2026-12-20)` |
 
 ### Files touched and scope
 

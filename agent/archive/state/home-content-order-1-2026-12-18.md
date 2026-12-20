@@ -34,7 +34,7 @@ After the fix, the same Back steps at `1280 × 900` and `1440 × 800` reopened H
 header 30–86, `Sample data` strip 106–160, Your Livestock 254–684, Add Species 636–684, hero
 708–980. Direct `/#main-content` load and hash navigation at `1280 × 900` put main top at 56 under
 header bottom 56 (`scrollY = 30` in the dev build with its 30 px dev banner). After-Back screenshot:
-[`after-back-1280x900.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/home-content-order-1-2026-12-18/after-back-1280x900.png).
+`docs/agent/state/home-content-order-1-2026-12-18/after-back-1280x900.png (image removed 2026-12-20)`.
 
 Top nav, banner wording, Home card contents, gates, ceilings, budgets and prompts are unchanged.
 Details and the full measurements are in

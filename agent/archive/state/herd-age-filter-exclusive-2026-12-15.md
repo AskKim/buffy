@@ -74,8 +74,8 @@ words `Sex`, `Age` and `Flags`.
 - `npm run verify:chunks` — PASS, entry chunk `index-*.js` 372 KiB, unchanged; the edit is in the
   lazy herd chunk, so the keeper entry ceiling was not raised and needed no room.
 - Seen in the dev build at 390 × 844 and 1280 × 900 (screenshots
-  [`shots-age-chips-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-age-chips-390.png),
-  [`shots-age-chips-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/shots-age-chips-1280.png)), console clear. Clicking `Adults (7)`
+  `docs/agent/state/shots-age-chips-390.png (image removed 2026-12-20)`,
+  `docs/agent/state/shots-age-chips-1280.png (image removed 2026-12-20)`), console clear. Clicking `Adults (7)`
   showed 7 rows, clicking it again showed 11, `Juniors (4)` showed 4.
 
 ### Not done, on purpose

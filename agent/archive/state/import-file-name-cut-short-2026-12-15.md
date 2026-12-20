@@ -8,7 +8,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Branch:** `fix/import-file-name-2026-12-15`
 **Base:** fresh `origin/main` at `79eaaa8bf` (fetched 2026-12-16 after the branch started on `10664298f`)
 **Page updated:** [`../TAG_READINESS_2026-12-14.md`](https://github.com/AskKim/A3-5/blob/main/docs/agent/TAG_READINESS_2026-12-14.md), row 2 only
-**Screenshots:** [`../../screenshots/import-file-name-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/import-file-name-2026-12-15/)
+**Screenshots:** `docs/screenshots/import-file-name-2026-12-15/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 
@@ -78,12 +78,12 @@ three lines. It stays above the 44 px tap target.
 ### Screenshots
 
 All four are under
-[`docs/screenshots/import-file-name-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/import-file-name-2026-12-15/):
+`docs/screenshots/import-file-name-2026-12-15/ (images removed 2026-12-20)`:
 
-- [`import-file-name-390-staged-rows.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/import-file-name-2026-12-15/import-file-name-390-staged-rows.png) — both wrapped names at 390 × 844.
-- [`import-file-name-390-merge-offered.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/import-file-name-2026-12-15/import-file-name-390-merge-offered.png) — Merge button still offered at 390 × 844.
-- [`import-file-name-1280-staged-rows.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/import-file-name-2026-12-15/import-file-name-1280-staged-rows.png) — both names on one line at 1280 × 900.
-- [`import-file-name-1280-merge-offered.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/import-file-name-2026-12-15/import-file-name-1280-merge-offered.png) — Merge button offered at 1280 × 900.
+- `docs/screenshots/import-file-name-2026-12-15/import-file-name-390-staged-rows.png (image removed 2026-12-20)` — both wrapped names at 390 × 844.
+- `docs/screenshots/import-file-name-2026-12-15/import-file-name-390-merge-offered.png (image removed 2026-12-20)` — Merge button still offered at 390 × 844.
+- `docs/screenshots/import-file-name-2026-12-15/import-file-name-1280-staged-rows.png (image removed 2026-12-20)` — both names on one line at 1280 × 900.
+- `docs/screenshots/import-file-name-2026-12-15/import-file-name-1280-merge-offered.png (image removed 2026-12-20)` — Merge button offered at 1280 × 900.
 
 ## PART 2 — FOR AI / DEVELOPERS
 

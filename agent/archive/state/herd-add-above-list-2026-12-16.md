@@ -31,13 +31,13 @@ SPDX-License-Identifier: AGPL-3.0-or-later
     371 px clear above the phone bottom bar at 788. List top 314; sort select stays at order 6,
     y 980.
   - `scrollWidth` 390, body 390; 0 console errors, 0 page errors.
-  - Screenshots: [`before-phone-390x844-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/herd-add-above-list-2026-12-16/before-phone-390x844-herd.png)
-    and [`after-phone-390x844-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/herd-add-above-list-2026-12-16/after-phone-390x844-herd.png).
+  - Screenshots: `docs/screenshots/herd-add-above-list-2026-12-16/before-phone-390x844-herd.png (image removed 2026-12-20)`
+    and `docs/screenshots/herd-add-above-list-2026-12-16/after-phone-390x844-herd.png (image removed 2026-12-20)`.
 - **Measured at 1280 × 900** (same build and sample herd): layout is pixel-identical before and
   after — Add Rabbit at x 1137, y 156, 119 × 42; sort select y 156; filter bar y 210; list top
   355; first row y 367; `scrollHeight` 940; `scrollWidth` 1280; 0 console and page errors.
-  Screenshots: [`before-desktop-1280x900-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/herd-add-above-list-2026-12-16/before-desktop-1280x900-herd.png)
-  and [`after-desktop-1280x900-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/herd-add-above-list-2026-12-16/after-desktop-1280x900-herd.png).
+  Screenshots: `docs/screenshots/herd-add-above-list-2026-12-16/before-desktop-1280x900-herd.png (image removed 2026-12-20)`
+  and `docs/screenshots/herd-add-above-list-2026-12-16/after-desktop-1280x900-herd.png (image removed 2026-12-20)`.
 - **Not checked.** No real phone or touch tap; measurement used headless Chromium at 390 × 844
   (touch emulation) and 1280 × 900 with the sample herd, not Kim's 25-animal herd.
 

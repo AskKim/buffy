@@ -50,7 +50,7 @@ and the formal 5G export downloads a real PDF; no 9-generation option is offered
   (`PW-004`, Buck), `Ivy` (`PW-005`, Doe); set Flint Sire Cedar / Dam Ivy and Willow Sire Flint /
   Dam Hazel through the animal editor's `Parents` section.
 - Screenshots (16 PNG files) under
-  [`docs/agent/state/keeper-walk-pedigree-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/keeper-walk-pedigree-2026-12-15/),
+  `docs/agent/state/keeper-walk-pedigree-2026-12-15/ (images removed 2026-12-20)`,
   named in the findings page.
 
 ### Source anchors

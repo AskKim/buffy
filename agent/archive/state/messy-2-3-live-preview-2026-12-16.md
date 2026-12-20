@@ -140,28 +140,28 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   `Created 3 breeding records. 2 entries skipped.`
 - **Superseded:** The older MESSY-3 figures in this PART 2 are kept as history; the Follow-up section below has the current figures.
 - **Screenshots (390 × 844 and 1280 × 900):**
-  - [`m2-review-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-review-390.png),
-    [`m2-review-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-review-1280.png)
-  - [`m2-review-merge-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-review-merge-390.png),
-    [`m2-review-merge-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-review-merge-1280.png)
-  - [`m2-receipt-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-receipt-390.png),
-    [`m2-receipt-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-receipt-1280.png)
-  - [`m2-hub-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-hub-390.png),
-    [`m2-hub-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-hub-1280.png)
-  - [`m2-herd-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-herd-390.png),
-    [`m2-herd-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m2-herd-1280.png)
-  - [`m3-review-top-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-review-top-390.png),
-    [`m3-review-top-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-review-top-1280.png)
-  - [`m3-review-untitled-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-review-untitled-390.png),
-    [`m3-review-untitled-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-review-untitled-1280.png)
-  - [`m3-review-recovered-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-review-recovered-390.png),
-    [`m3-review-recovered-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-review-recovered-1280.png)
-  - [`m3-created-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-created-390.png),
-    [`m3-created-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-created-1280.png)
-  - [`extra-mixed-dates-review-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/extra-mixed-dates-review-390.png),
-    [`extra-mixed-dates-review-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/extra-mixed-dates-review-1280.png)
-  - [`extra-mixed-dates-receipt-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/extra-mixed-dates-receipt-390.png),
-    [`extra-mixed-dates-receipt-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/extra-mixed-dates-receipt-1280.png)
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m2-review-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m2-review-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m2-review-merge-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m2-review-merge-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m2-receipt-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m2-receipt-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m2-hub-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m2-hub-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m2-herd-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m2-herd-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m3-review-top-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m3-review-top-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m3-review-untitled-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m3-review-untitled-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m3-review-recovered-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m3-review-recovered-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/m3-created-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/m3-created-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/extra-mixed-dates-review-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/extra-mixed-dates-review-1280.png (image removed 2026-12-20)`
+  - `docs/screenshots/messy-2-3-live-2026-12-16/extra-mixed-dates-receipt-390.png (image removed 2026-12-20)`,
+    `docs/screenshots/messy-2-3-live-2026-12-16/extra-mixed-dates-receipt-1280.png (image removed 2026-12-20)`
 - **Checks:** docs checks recorded in the landing handoff for this branch. No prompt, scorecard,
   deploy file, budget, ceiling, keep-off list or `AskKim/Pedigree` file was touched.
 
@@ -192,8 +192,8 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   the failed request URL, so I cannot name the request from that walk. Both re-walk network logs
   show no failed request.
 - **Screenshots:**
-  [`m3-recheck-run1-review-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-recheck-run1-review-390.png),
-  [`m3-recheck-run1-created-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-recheck-run1-created-390.png),
-  [`m3-recheck-run2-review-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-recheck-run2-review-390.png),
-  [`m3-recheck-run2-created-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/messy-2-3-live-2026-12-16/m3-recheck-run2-created-390.png).
+  `docs/screenshots/messy-2-3-live-2026-12-16/m3-recheck-run1-review-390.png (image removed 2026-12-20)`,
+  `docs/screenshots/messy-2-3-live-2026-12-16/m3-recheck-run1-created-390.png (image removed 2026-12-20)`,
+  `docs/screenshots/messy-2-3-live-2026-12-16/m3-recheck-run2-review-390.png (image removed 2026-12-20)`,
+  `docs/screenshots/messy-2-3-live-2026-12-16/m3-recheck-run2-created-390.png (image removed 2026-12-20)`.
 - **No edits:** no `TAG_READINESS` edit, no verdict change and no wire entry.

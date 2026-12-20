@@ -82,21 +82,21 @@ There were 0 console errors and 0 page errors in every run at both widths.
 
 ### Screenshots
 
-Six screenshots sit in [`import-receipt-wording-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/import-receipt-wording-2026-12-15/):
+Six screenshots sit in `docs/agent/state/import-receipt-wording-2026-12-15/ (images removed 2026-12-20)`:
 `390-mixed-receipt.png`, `1280-mixed-receipt.png`, `390-empty-receipt.png`,
 `1280-empty-receipt.png`, `390-starter-receipt.png`, `1280-starter-receipt.png`.
 
 Phone view of the starter-present case:
 
-![390 starter-present receipt](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/import-receipt-wording-2026-12-15/390-starter-receipt.png)
+390 starter-present receipt — `docs/agent/state/import-receipt-wording-2026-12-15/390-starter-receipt.png (image removed 2026-12-20)`
 
 Desktop starter-present case:
 
-![1280 starter-present receipt](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/import-receipt-wording-2026-12-15/1280-starter-receipt.png)
+1280 starter-present receipt — `docs/agent/state/import-receipt-wording-2026-12-15/1280-starter-receipt.png (image removed 2026-12-20)`
 
 Phone mixed known/unknown case:
 
-![390 mixed receipt](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/import-receipt-wording-2026-12-15/390-mixed-receipt.png)
+390 mixed receipt — `docs/agent/state/import-receipt-wording-2026-12-15/390-mixed-receipt.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 

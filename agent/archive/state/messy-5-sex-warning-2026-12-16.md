@@ -48,8 +48,8 @@ toast after import; the receipt does not change; add no new screen.
 
 | View | 390 × 844 | 1280 × 900 |
 | --- | --- | --- |
-| Review warning | [`390-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/messy-5-sex-warning-2026-12-16/390-review.png) | [`1280-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/messy-5-sex-warning-2026-12-16/1280-review.png) |
-| Toast after Merge | [`390-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/messy-5-sex-warning-2026-12-16/390-toast.png) | [`1280-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/messy-5-sex-warning-2026-12-16/1280-toast.png) |
+| Review warning | `docs/agent/state/messy-5-sex-warning-2026-12-16/390-review.png (image removed 2026-12-20)` | `docs/agent/state/messy-5-sex-warning-2026-12-16/1280-review.png (image removed 2026-12-20)` |
+| Toast after Merge | `docs/agent/state/messy-5-sex-warning-2026-12-16/390-toast.png (image removed 2026-12-20)` | `docs/agent/state/messy-5-sex-warning-2026-12-16/1280-toast.png (image removed 2026-12-20)` |
 
 No `TAG_READINESS` file, other verdict, decision row, budget, ceiling, deploy file or wire entry was
 changed.

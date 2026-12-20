@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Chat:** Freebuff (this chat)
 **Branch:** `docs/import-file-name-live-2026-12-16`
 **Base:** fresh `origin/main` at `7938bb84a` (fetched 2026-12-16)
-**Screenshots:** [`../../screenshots/import-file-name-live-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/import-file-name-live-2026-12-16/)
+**Screenshots:** `docs/screenshots/import-file-name-live-2026-12-16/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 
@@ -53,10 +53,10 @@ overflow at either width.
 
 ### Screenshots
 
-- [`live-390-staged-rows.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/import-file-name-live-2026-12-16/live-390-staged-rows.png) — both wrapped names and Remove buttons at 390 × 844.
-- [`live-390-merge-offered.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/import-file-name-live-2026-12-16/live-390-merge-offered.png) — `Merge 3 Animals Into This App` at 390 × 844.
-- [`live-1280-staged-rows.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/import-file-name-live-2026-12-16/live-1280-staged-rows.png) — both names on one line at 1280 × 900.
-- [`live-1280-merge-offered.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/import-file-name-live-2026-12-16/live-1280-merge-offered.png) — `Merge 3 Animals Into This App` at 1280 × 900.
+- `docs/screenshots/import-file-name-live-2026-12-16/live-390-staged-rows.png (image removed 2026-12-20)` — both wrapped names and Remove buttons at 390 × 844.
+- `docs/screenshots/import-file-name-live-2026-12-16/live-390-merge-offered.png (image removed 2026-12-20)` — `Merge 3 Animals Into This App` at 390 × 844.
+- `docs/screenshots/import-file-name-live-2026-12-16/live-1280-staged-rows.png (image removed 2026-12-20)` — both names on one line at 1280 × 900.
+- `docs/screenshots/import-file-name-live-2026-12-16/live-1280-merge-offered.png (image removed 2026-12-20)` — `Merge 3 Animals Into This App` at 1280 × 900.
 
 ## PART 2 — FOR AI / DEVELOPERS
 

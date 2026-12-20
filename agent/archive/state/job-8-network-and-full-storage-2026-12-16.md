@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Branch:** `job-8-network-and-full-storage`
 **Base:** fresh `origin/main` at `10664298f0367e1d92480b1fcd16d07f74de29af`, fetched 2026-12-16
 **Findings page:** `JOB_8_NETWORK_AND_FULL_STORAGE_2026-12-16.md` — retired 2026-12-18; carried by docs/agent/state/job-8-network-and-full-storage-2026-12-16.md
-**Screenshots:** [`./job-8-network-and-full-storage/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/job-8-network-and-full-storage/)
+**Screenshots:** `docs/agent/state/job-8-network-and-full-storage/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 

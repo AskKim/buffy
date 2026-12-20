@@ -9,7 +9,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Base:** fresh `origin/main` `8b7374e56`, merged into the branch 2026-12-17
 **Job:** idle-work Tier B fix from job 6 finding `R3-1` in
 `ADD_ANIMAL_TAB_ORDER_2026-12-15.md` — retired 2026-12-18; carried by docs/agent/state/add-animal-focus-2026-12-17.md, docs/agent/state/breed-list-tab-order-2026-12-17.md and docs/agent/state/keyboard-lower-field-2026-12-17.md
-**Images:** [`./keyboard-lower-field-2026-12-17/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/keyboard-lower-field-2026-12-17/)
+**Images:** `docs/agent/state/keyboard-lower-field-2026-12-17/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 
@@ -71,7 +71,7 @@ At 390 × 514 `--kb-inset` stayed `0px` and `data-kb-open` stayed absent, which 
 Rabbit form on this build; the hook tests cover both an `input` and a `select`.
 
 Screenshot:
-[`dam-visible-390x514.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/keyboard-lower-field-2026-12-17/dam-visible-390x514.png) — reviewed:
+`docs/agent/state/keyboard-lower-field-2026-12-17/dam-visible-390x514.png (image removed 2026-12-20)` — reviewed:
 `Dam (Doe)` shows its focus ring above the `Cancel` / `Save Rabbit` footer.
 
 ### Checks
