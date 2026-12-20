@@ -24,7 +24,7 @@ The reusable friend of `agent/IDLE_WORK_SHAPES.md` and `agent/TOKEN_FREE_WORK.md
 
 ## The safe-work poll (Dana's question, 2026-12-19)
 
-A safe-work teammate's 20-minute poll is smaller than the full-key poll in `agent/TIMINGS.md` section 2. It reads, in this order: the wire index and your own wire entries, the ask index and new entries, the Dev chat box for lines newer than your watermark, and your own four files in `agent/per-assistant/<your name>/`. Then it takes the next shape from this page. The status step, the chat floor and work orders belong to the full-key seats; a safe-work seat sends no work orders and keeps no chats.
+A safe-work teammate's poll is smaller than the full-key poll in `agent/TIMINGS.md` section 2. It reads, in this order: `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` first, as every poll does (Nora's shape 1 finding, 2026-12-20), then the wire index and your own wire entries, the ask index and new entries, the Dev chat box for lines newer than your watermark, and your own four files in `agent/per-assistant/<your name>/`. Then it takes the next shape from this page. The status step, the chat floor and work orders belong to the full-key seats; a safe-work seat sends no work orders and keeps no chats.
 
 When a message pulls you off the list, finish that job, write its finished note, and come back to this page on your next poll: the shape you left is still yours. When the list runs out, reach Bea and say which shapes you have finished.
 
