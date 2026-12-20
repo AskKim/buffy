@@ -20,7 +20,7 @@ branch `docs/webkit-select-viewport-2026-12-16`. No app code, test or `TAG_READI
 The CSS files cited here are unchanged from the walk's keeper build base `edfd16a38` (`git diff
 --stat edfd16a38..d72d4b8f9 -- src/index.css index.html ...` is empty). The evidence is the 18
 existing screenshots in
-[`docs/screenshots/browser-engines-firefox-webkit-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/)
+`docs/screenshots/browser-engines-firefox-webkit-2026-12-16/ (images removed 2026-12-20)`
 and the app stylesheet and markup; no new screenshots were taken.
 
 ### 1. The pale native selects in WebKit
@@ -38,19 +38,19 @@ ink, giving low contrast. This was read from screenshots and source, not from We
 
 | Screen pair (Firefox / WebKit) | Select visible | Firefox 159.0 | WebKit 27.2 |
 | --- | --- | --- | --- |
-| [`firefox-02-own-csv-review-top.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-02-own-csv-review-top.png) / [`webkit-02-own-csv-review-top.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-02-own-csv-review-top.png) | Source Platform | Dark fill, light text | Pale fill, very low-contrast light text |
-| [`firefox-04-own-csv-receipt.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-04-own-csv-receipt.png) / [`webkit-04-own-csv-receipt.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-04-own-csv-receipt.png) | Source Platform and Default Species (Firefox crop); Export Species Scope and Pedigree Depth (WebKit crop) | Dark fill, light text | Pale fill, low-contrast light text |
-| [`firefox-07-delete-stage-1.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-07-delete-stage-1.png) / [`webkit-07-delete-stage-1.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-07-delete-stage-1.png) | Edit Cedar: Herd Status; Weight unit | Dark fill, light text | Pale fill with faint white value (`Active`, `lbs / oz`) |
-| [`firefox-08-archived-profile-with-delete-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-08-archived-profile-with-delete-toast.png) / [`webkit-08-archived-profile-with-delete-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-08-archived-profile-with-delete-toast.png) | Profile Species | Dark fill, light text | Pale fill with faint light `Rabbit` |
-| [`firefox-09-restored-profile-with-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-09-restored-profile-with-toast.png) / [`webkit-09-restored-profile-with-toast.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-09-restored-profile-with-toast.png) | Species switcher | Dark fill, light text | Pale fill, very low-contrast light text |
+| `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-02-own-csv-review-top.png (image removed 2026-12-20)` / `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-02-own-csv-review-top.png (image removed 2026-12-20)` | Source Platform | Dark fill, light text | Pale fill, very low-contrast light text |
+| `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-04-own-csv-receipt.png (image removed 2026-12-20)` / `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-04-own-csv-receipt.png (image removed 2026-12-20)` | Source Platform and Default Species (Firefox crop); Export Species Scope and Pedigree Depth (WebKit crop) | Dark fill, light text | Pale fill, low-contrast light text |
+| `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-07-delete-stage-1.png (image removed 2026-12-20)` / `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-07-delete-stage-1.png (image removed 2026-12-20)` | Edit Cedar: Herd Status; Weight unit | Dark fill, light text | Pale fill with faint white value (`Active`, `lbs / oz`) |
+| `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-08-archived-profile-with-delete-toast.png (image removed 2026-12-20)` / `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-08-archived-profile-with-delete-toast.png (image removed 2026-12-20)` | Profile Species | Dark fill, light text | Pale fill with faint light `Rabbit` |
+| `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-09-restored-profile-with-toast.png (image removed 2026-12-20)` / `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-09-restored-profile-with-toast.png (image removed 2026-12-20)` | Species switcher | Dark fill, light text | Pale fill, very low-contrast light text |
 
 The same pale native boxes are visible behind the modal in
-[`webkit-05-calendar-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-05-calendar-review.png)
+`docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-05-calendar-review.png (image removed 2026-12-20)`
 (Export Species Scope and Pedigree Depth); the Firefox pair
-[`firefox-05-calendar-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-05-calendar-review.png)
+`docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-05-calendar-review.png (image removed 2026-12-20)`
 keeps them dark. Non-select screens such as
-[`webkit-01-empty-workspace-hub.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-01-empty-workspace-hub.png)
-and [`webkit-03-own-csv-review-button.png`](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-03-own-csv-review-button.png)
+`docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-01-empty-workspace-hub.png (image removed 2026-12-20)`
+and `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-03-own-csv-review-button.png (image removed 2026-12-20)`
 render the rest of the dark theme normally.
 
 **Evidence from the stylesheet (`src/index.css`).**

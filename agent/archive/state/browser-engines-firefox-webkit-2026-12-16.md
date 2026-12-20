@@ -6,7 +6,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Last-Edited Timestamp:** 2026-12-16
 **Branch:** `check/firefox-webkit-browser-walk-2026-12-16`
 **Base:** fresh `origin/main` at `edfd16a38783f6bc8bf05b7b9afdaa98df2ae7ae` (`edfd16a38`), fetched 2026-12-16
-**Screenshots:** [`../../screenshots/browser-engines-firefox-webkit-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/)
+**Screenshots:** `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/ (images removed 2026-12-20)`
 **Scope:** first look in desktop Firefox and desktop WebKit at 1280 × 900 only. This is a new piece
 of evidence, not a fix. No app code, test, wording, `TAG_READINESS`, other people's screenshots or
 verdict was changed.
@@ -187,19 +187,19 @@ Safari on macOS. That line and every readiness row are left unchanged.
 
 ### Screenshots
 
-All under [`docs/screenshots/browser-engines-firefox-webkit-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/), 1280 × 900 viewport captures (18 files, 9 per engine):
+All under `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/ (images removed 2026-12-20)`, 1280 × 900 viewport captures (18 files, 9 per engine):
 
 | Step | Firefox | WebKit |
 | --- | --- | --- |
-| Empty workspace Hub | [firefox-01-empty-workspace-hub.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-01-empty-workspace-hub.png) | [webkit-01-empty-workspace-hub.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-01-empty-workspace-hub.png) |
-| Own CSV review heading/badge/warning | [firefox-02-own-csv-review-top.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-02-own-csv-review-top.png) | [webkit-02-own-csv-review-top.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-02-own-csv-review-top.png) |
-| Own CSV review commit button | [firefox-03-own-csv-review-button.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-03-own-csv-review-button.png) | [webkit-03-own-csv-review-button.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-03-own-csv-review-button.png) |
-| Own CSV receipt | [firefox-04-own-csv-receipt.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-04-own-csv-receipt.png) | [webkit-04-own-csv-receipt.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-04-own-csv-receipt.png) |
-| Calendar review counts/date window | [firefox-05-calendar-review.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-05-calendar-review.png) | [webkit-05-calendar-review.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-05-calendar-review.png) |
-| Calendar show every entry / skipped rows | [firefox-06-calendar-show-all-skipped.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-06-calendar-show-all-skipped.png) | [webkit-06-calendar-show-all-skipped.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-06-calendar-show-all-skipped.png) |
-| Delete stage 1 | [firefox-07-delete-stage-1.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-07-delete-stage-1.png) | [webkit-07-delete-stage-1.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-07-delete-stage-1.png) |
-| Archived profile with delete toast | [firefox-08-archived-profile-with-delete-toast.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-08-archived-profile-with-delete-toast.png) | [webkit-08-archived-profile-with-delete-toast.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-08-archived-profile-with-delete-toast.png) |
-| Restored profile with restore toast | [firefox-09-restored-profile-with-toast.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-09-restored-profile-with-toast.png) | [webkit-09-restored-profile-with-toast.png](https://github.com/AskKim/A3-5/blob/main/docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-09-restored-profile-with-toast.png) |
+| Empty workspace Hub | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-01-empty-workspace-hub.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-01-empty-workspace-hub.png (image removed 2026-12-20)` |
+| Own CSV review heading/badge/warning | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-02-own-csv-review-top.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-02-own-csv-review-top.png (image removed 2026-12-20)` |
+| Own CSV review commit button | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-03-own-csv-review-button.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-03-own-csv-review-button.png (image removed 2026-12-20)` |
+| Own CSV receipt | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-04-own-csv-receipt.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-04-own-csv-receipt.png (image removed 2026-12-20)` |
+| Calendar review counts/date window | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-05-calendar-review.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-05-calendar-review.png (image removed 2026-12-20)` |
+| Calendar show every entry / skipped rows | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-06-calendar-show-all-skipped.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-06-calendar-show-all-skipped.png (image removed 2026-12-20)` |
+| Delete stage 1 | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-07-delete-stage-1.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-07-delete-stage-1.png (image removed 2026-12-20)` |
+| Archived profile with delete toast | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-08-archived-profile-with-delete-toast.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-08-archived-profile-with-delete-toast.png (image removed 2026-12-20)` |
+| Restored profile with restore toast | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/firefox-09-restored-profile-with-toast.png (image removed 2026-12-20)` | `docs/screenshots/browser-engines-firefox-webkit-2026-12-16/webkit-09-restored-profile-with-toast.png (image removed 2026-12-20)` |
 
 ## PART 2 — FOR AI / DEVELOPERS
 

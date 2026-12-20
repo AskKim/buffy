@@ -66,22 +66,22 @@ No backup behaviour, no button, and no button placement changed. `src/App.tsx` a
 Screenshots under `docs/agent/state/backup-banner-direction-2026-12-15/` (390 × 844 and 1280 × 900;
 `before-*` on fresh `981c54ea1`, `after-*` on `c64429509`):
 
-- Before: [`before-390-herd-banner.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/before-390-herd-banner.png),
-  [`before-390-settings-banner.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/before-390-settings-banner.png),
-  [`before-390-settings-alert.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/before-390-settings-alert.png),
-  [`before-390-hub.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/before-390-hub.png),
-  [`before-1280-herd-banner.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/before-1280-herd-banner.png),
-  [`before-1280-settings-banner.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/before-1280-settings-banner.png),
-  [`before-1280-settings-alert.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/before-1280-settings-alert.png),
-  [`before-1280-hub.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/before-1280-hub.png).
-- After: [`after-390-herd-banner.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/after-390-herd-banner.png),
-  [`after-390-settings-banner.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/after-390-settings-banner.png),
-  [`after-390-settings-alert.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/after-390-settings-alert.png),
-  [`after-390-hub.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/after-390-hub.png),
-  [`after-1280-herd-banner.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/after-1280-herd-banner.png),
-  [`after-1280-settings-banner.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/after-1280-settings-banner.png),
-  [`after-1280-settings-alert.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/after-1280-settings-alert.png),
-  [`after-1280-hub.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/backup-banner-direction-2026-12-15/after-1280-hub.png).
+- Before: `docs/agent/state/backup-banner-direction-2026-12-15/before-390-herd-banner.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/before-390-settings-banner.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/before-390-settings-alert.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/before-390-hub.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/before-1280-herd-banner.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/before-1280-settings-banner.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/before-1280-settings-alert.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/before-1280-hub.png (image removed 2026-12-20)`.
+- After: `docs/agent/state/backup-banner-direction-2026-12-15/after-390-herd-banner.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/after-390-settings-banner.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/after-390-settings-alert.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/after-390-hub.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/after-1280-herd-banner.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/after-1280-settings-banner.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/after-1280-settings-alert.png (image removed 2026-12-20)`,
+  `docs/agent/state/backup-banner-direction-2026-12-15/after-1280-hub.png (image removed 2026-12-20)`.
 
 After the edit, pressing `Open Backups` on Herd and `Open Backup Hub` on Settings both still land at
 `/import-export/` with the selected tab `01 · System Backup` and `<h1>` `Import / Export Hub`. The

@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Chat:** Freebuff (this chat, branch `freebuff/62b95ee801bb95bfab93042d`)
 **Base:** fresh `origin/main` at `60e098cf1`, merged into the branch
 **Job:** Kim's pre-tag checklist — the CSV tool can be set to not pull in more than a specified range (past to future for now)
-**Images:** [`./csv-date-window-2026-12-17/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/csv-date-window-2026-12-17/)
+**Images:** `docs/agent/state/csv-date-window-2026-12-17/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 
@@ -65,9 +65,9 @@ through the real file input:
 
 Screenshots:
 
-- [`390-date-window-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/csv-date-window-2026-12-17/390-date-window-review.png) — the
+- `docs/agent/state/csv-date-window-2026-12-17/390-date-window-review.png (image removed 2026-12-20)` — the
   Date window card and review summary at 390 × 844 with Recent selected.
-- [`1280-date-window-review.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/csv-date-window-2026-12-17/1280-date-window-review.png) — the
+- `docs/agent/state/csv-date-window-2026-12-17/1280-date-window-review.png (image removed 2026-12-20)` — the
   same review at 1280 × 900.
 
 ### Left open

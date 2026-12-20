@@ -8,7 +8,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Branch:** `fix/birth-date-select-all-1`
 **Base:** fresh `origin/main` `04bee84e3`, fetched 2026-12-17
 **Job:** fix Kim's defect `BIRTH-DATE-SELECT-ALL-1` on the Add Rabbit Record form
-**Images:** [`./birth-date-select-all-2026-12-17/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/birth-date-select-all-2026-12-17/)
+**Images:** `docs/agent/state/birth-date-select-all-2026-12-17/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 
@@ -74,9 +74,9 @@ workspace, opened `Register First Rabbit` → `Add Rabbit Record`, and entered `
   the existing `02/15/2024` date.
 - Console errors: 0. Page errors: 0.
 - Screenshots reviewed:
-  [`birth-date-focused-390x844.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/birth-date-select-all-2026-12-17/birth-date-focused-390x844.png)
+  `docs/agent/state/birth-date-select-all-2026-12-17/birth-date-focused-390x844.png (image removed 2026-12-20)`
   shows `12` highlighted inside `12 / 31 / 2026` at phone width, and
-  [`birth-date-focused-1280x900.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/birth-date-select-all-2026-12-17/birth-date-focused-1280x900.png)
+  `docs/agent/state/birth-date-select-all-2026-12-17/birth-date-focused-1280x900.png (image removed 2026-12-20)`
   shows `02` highlighted inside `02 / 15 / 2024` at desktop width. The field remains three text
   parts, so the tapped part is highlighted as a whole and typing advances through the next parts;
   the calendar button is unchanged.

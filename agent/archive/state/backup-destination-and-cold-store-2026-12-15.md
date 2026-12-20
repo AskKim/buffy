@@ -29,7 +29,7 @@ are fixed on branch commit `31ab4995c`:
 I looked at each changed screen on the dev build in the chat browser at 390 × 844 and 1280 × 900.
 No sideways scroll appeared (`scrollWidth` equal to `clientWidth` at both widths), and the copy
 wrapped on word boundaries. Screenshots are in
-[`backup-destination-and-cold-store-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/backup-destination-and-cold-store-2026-12-15/):
+`docs/agent/state/backup-destination-and-cold-store-2026-12-15/ (images removed 2026-12-20)`:
 
 - `01-backup-destination-before-export-390.png` — phone width: System Backup section with the new
   `Downloadable System Archives` heading and the plain Downloads/Files note above the export

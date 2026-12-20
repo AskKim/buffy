@@ -9,7 +9,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 **Base:** fresh `origin/main` `8af736459`, fetched 2026-12-17
 **Job:** idle-work Tier B fix from job 6 Row 1 defect (`R3-3`) in
 `ADD_ANIMAL_TAB_ORDER_2026-12-15.md` — retired 2026-12-18; carried by docs/agent/state/add-animal-focus-2026-12-17.md, docs/agent/state/breed-list-tab-order-2026-12-17.md and docs/agent/state/keyboard-lower-field-2026-12-17.md
-**Images:** [`./breed-list-tab-order-2026-12-17/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/breed-list-tab-order-2026-12-17/)
+**Images:** `docs/agent/state/breed-list-tab-order-2026-12-17/ (images removed 2026-12-20)`
 
 ## PART 1 — FOR HUMANS
 
@@ -56,8 +56,8 @@ and 390 × 844 after an empty Rabbit workspace setup, then `Register First Rabbi
   closed the list.
 - Console errors: 0.
 - Screenshots:
-  [`breed-list-390.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breed-list-tab-order-2026-12-17/breed-list-390.png) and
-  [`breed-list-1280.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breed-list-tab-order-2026-12-17/breed-list-1280.png) show the open
+  `docs/agent/state/breed-list-tab-order-2026-12-17/breed-list-390.png (image removed 2026-12-20)` and
+  `docs/agent/state/breed-list-tab-order-2026-12-17/breed-list-1280.png (image removed 2026-12-20)` show the open
   list with a keyboard-highlighted option.
 
 ### Checks

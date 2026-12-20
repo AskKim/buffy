@@ -40,7 +40,7 @@ widths. A real phone keyboard, touch, screen reader, another browser and other s
 checked.
 
 **Screenshots:** 34 PNG files under
-[`docs/agent/state/animal-record-walk-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/animal-record-walk-2026-12-15/), named in
+`docs/agent/state/animal-record-walk-2026-12-15/ (images removed 2026-12-20)`, named in
 the findings page.
 
 **Checks** (re-run on the merged tree `a280a06cb`): focused test red first exit 1 (1 failed /

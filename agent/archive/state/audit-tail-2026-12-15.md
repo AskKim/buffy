@@ -39,23 +39,23 @@ Screenshots are under `docs/agent/state/audit-tail-2026-12-15/`:
 - C20 Bench body condition: `c20-bench-bcs-390.png`, `c20-bench-bcs-1280.png`
 - C21 top bar: `c21-top-bar-390.png`, `c21-top-bar-1280.png`
 
-![Herd filters at 390: compact status, sex and age selects, with Sample rabbits beside the age select](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c3-herd-filters-390.png)
+Herd filters at 390: compact status, sex and age selects, with Sample rabbits beside the age select — `docs/agent/state/audit-tail-2026-12-15/c3-herd-filters-390.png (image removed 2026-12-20)`
 
-![Herd filters at 1280: all filter controls on one row](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c3-herd-filters-1280.png)
+Herd filters at 1280: all filter controls on one row — `docs/agent/state/audit-tail-2026-12-15/c3-herd-filters-1280.png (image removed 2026-12-20)`
 
-![Animal profile at 390: no wool panel on the New Zealand Red](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c9-animal-profile-390.png)
+Animal profile at 390: no wool panel on the New Zealand Red — `docs/agent/state/audit-tail-2026-12-15/c9-animal-profile-390.png (image removed 2026-12-20)`
 
-![Settings Quick Launchers at 390: Import / Export & Backup, Developer and About](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c14-settings-launchers-390.png)
+Settings Quick Launchers at 390: Import / Export & Backup, Developer and About — `docs/agent/state/audit-tail-2026-12-15/c14-settings-launchers-390.png (image removed 2026-12-20)`
 
-![Development after one press at 390: the Development console is open](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c14-development-after-click-390.png)
+Development after one press at 390: the Development console is open — `docs/agent/state/audit-tail-2026-12-15/c14-development-after-click-390.png (image removed 2026-12-20)`
 
-![Bench body condition at 390: one 1–9 scale with nine presets](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c20-bench-bcs-390.png)
+Bench body condition at 390: one 1–9 scale with nine presets — `docs/agent/state/audit-tail-2026-12-15/c20-bench-bcs-390.png (image removed 2026-12-20)`
 
-![Bench body condition at 1280: nine presets on one row, preset 7 pressed](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c20-bench-bcs-1280.png)
+Bench body condition at 1280: nine presets on one row, preset 7 pressed — `docs/agent/state/audit-tail-2026-12-15/c20-bench-bcs-1280.png (image removed 2026-12-20)`
 
-![Top bar at 1280: All Species, Dashboard, Herd, Bench, Breeding, Pedigree, Memo](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c21-top-bar-1280.png)
+Top bar at 1280: All Species, Dashboard, Herd, Bench, Breeding, Pedigree, Memo — `docs/agent/state/audit-tail-2026-12-15/c21-top-bar-1280.png (image removed 2026-12-20)`
 
-![Phone bar at 390: unchanged five-button bottom navigation](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/audit-tail-2026-12-15/c21-top-bar-390.png)
+Phone bar at 390: unchanged five-button bottom navigation — `docs/agent/state/audit-tail-2026-12-15/c21-top-bar-390.png (image removed 2026-12-20)`
 
 ## PART 2 — FOR AI / DEVELOPERS
 

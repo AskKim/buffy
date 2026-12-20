@@ -44,21 +44,21 @@ with a failing test, then the fix. No keeper ceiling, gate, budget or allowlist 
 
 ### Screenshots (390 × 844)
 
-- [Doe record with Breeding section and Start a breeding](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/390-01-doe-record-breeding-door.png)
-- [Breeding screen with Briar preselected as dam](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/390-02-breeding-dam-preselected.png)
-- [Future kindling date refused](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/390-03-future-date-refused.png)
-- [Empty kindling date sentence printed once](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/390-04-empty-date-once.png)
-- [Reopened already-kindled litter prefilled](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/390-05-reopened-kindled-litter.png)
-- [Herd still Active (6) after re-saving outcome](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/390-06-herd-after-resave.png)
-- [Doe record showing due date and kindling](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/390-07-doe-record-due-kindling.png)
+- Doe record with Breeding section and Start a breeding — `docs/agent/state/breeding-kindling-fixes-2026-12-15/390-01-doe-record-breeding-door.png (image removed 2026-12-20)`
+- Breeding screen with Briar preselected as dam — `docs/agent/state/breeding-kindling-fixes-2026-12-15/390-02-breeding-dam-preselected.png (image removed 2026-12-20)`
+- Future kindling date refused — `docs/agent/state/breeding-kindling-fixes-2026-12-15/390-03-future-date-refused.png (image removed 2026-12-20)`
+- Empty kindling date sentence printed once — `docs/agent/state/breeding-kindling-fixes-2026-12-15/390-04-empty-date-once.png (image removed 2026-12-20)`
+- Reopened already-kindled litter prefilled — `docs/agent/state/breeding-kindling-fixes-2026-12-15/390-05-reopened-kindled-litter.png (image removed 2026-12-20)`
+- Herd still Active (6) after re-saving outcome — `docs/agent/state/breeding-kindling-fixes-2026-12-15/390-06-herd-after-resave.png (image removed 2026-12-20)`
+- Doe record showing due date and kindling — `docs/agent/state/breeding-kindling-fixes-2026-12-15/390-07-doe-record-due-kindling.png (image removed 2026-12-20)`
 
 ### Screenshots (1280 × 900)
 
-- [Doe record showing breeding, due date and kindling](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-01-doe-record-due-kindling.png)
-- [Reopened already-kindled litter prefilled](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-02-reopened-kindled-litter.png)
-- [Future kindling date refused](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-03-future-date-refused.png)
-- [Empty kindling date sentence printed once](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-04-empty-date-once.png)
-- [Herd still Active (6) after re-saving outcome](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-05-herd-after-resave.png)
+- Doe record showing breeding, due date and kindling — `docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-01-doe-record-due-kindling.png (image removed 2026-12-20)`
+- Reopened already-kindled litter prefilled — `docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-02-reopened-kindled-litter.png (image removed 2026-12-20)`
+- Future kindling date refused — `docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-03-future-date-refused.png (image removed 2026-12-20)`
+- Empty kindling date sentence printed once — `docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-04-empty-date-once.png (image removed 2026-12-20)`
+- Herd still Active (6) after re-saving outcome — `docs/agent/state/breeding-kindling-fixes-2026-12-15/1280-05-herd-after-resave.png (image removed 2026-12-20)`
 
 ### What this does not prove
 

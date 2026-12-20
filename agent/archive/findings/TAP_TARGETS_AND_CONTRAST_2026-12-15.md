@@ -16,7 +16,7 @@ The earlier phone-width findings measured tap targets on the Pedigree screen onl
 - **Build:** the production keeper build from `npm run build` on `HEAD` `c58a74f3b` (base `/`, 128 precache entries), copied to a fresh folder and served on `http://127.0.0.1:3011`.
 - **Browser:** real headless Chromium 159 through Playwright, window **390 × 844**, `hasTouch: true`, `isMobile: true`. The touch flag matters: it makes `(pointer: coarse)` true, so the app’s 44 px touch floor applies to buttons, links, tabs, options, menu items and summaries. Without touch, a 40 px button stays 40 px; on a phone it becomes 44 px. Inputs and selects are not covered by that floor and still measured short.
 - **Workspace:** a fresh Rabbit workspace with the sample herd: 293 sample animals, 327 records, 11 active rabbits on the Herd list, 7 chores. The same workspace was used for every screen; no animal or record was edited.
-- **Screens:** 22 screen states across 19 screens: Getting Started steps 1–3, Home, Dashboard, Herd, the animal record, the animal editor with More details open, the sample-before-add dialog, Bench, Breeding, the Log Kindling dialog, Growth & Survival Lab, Pedigree, the Blank Template dialog, Memo Pad, Tasks, the Tasks add form, Settings with all sections open, Import / Export Hub, Development, and the About dialog. One screenshot per state is in [`docs/agent/state/tap-and-contrast-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/tap-and-contrast-2026-12-15/).
+- **Screens:** 22 screen states across 19 screens: Getting Started steps 1–3, Home, Dashboard, Herd, the animal record, the animal editor with More details open, the sample-before-add dialog, Bench, Breeding, the Log Kindling dialog, Growth & Survival Lab, Pedigree, the Blank Template dialog, Memo Pad, Tasks, the Tasks add form, Settings with all sections open, Import / Export Hub, Development, and the About dialog. One screenshot per state is in `docs/agent/state/tap-and-contrast-2026-12-15/ (images removed 2026-12-20)`.
 - **Tap target:** every visible, enabled control matching `button, a[href], input (not hidden/file), select, textarea, summary, [role=button|link|tab|switch|checkbox|radio|menuitem|option], [contenteditable=true]` or a focusable custom control. A checkbox or radio is measured by its wrapping label when the label is the larger clickable box. A control fails when its rendered width **or** height is below 44 px. The visually hidden skip link (`1 × 44 px` until focused) is excluded because a thumb cannot tap it. Disabled controls are excluded from the count because they cannot be tapped (WCAG inactive-control exemption); the 8 disabled text items that would otherwise fail are named at the end.
 - **Contrast:** each visible text node and each icon inside a control was measured from the rendered colours: computed foreground colour and the background colours of its ancestor chain, with alpha and opacity groups composited over white, then the WCAG relative-luminance ratio. Normal text floor 4.5:1; large text (24 px or more, or 18.66 px or more at weight 700+) floor 3:1; icons floor 3:1 (non-text graphics). No measured text sat on a gradient or image. Placeholder text is measured against the same 4.5:1 text floor. No axe or other accessibility library was used, and no dependency was added.
 - **Not proved:** a real phone, a real thumb, a screen reader, colour-blind simulation, focus/hover/active colours, the hidden modules omitted from the keeper build, the photo viewer (the sample animal had no photo), the keyboard-shortcuts dialog (its header door is hidden at phone width), the delete-animal confirmation, and the Import / Export restore inspector and other hub dialogs.
@@ -66,7 +66,7 @@ The earlier phone-width findings measured tap targets on the Pedigree screen onl
 - Visible text nodes measured: **2303**; visible icons measured: **384**; visible placeholder inputs measured: **31**.
 - Distinct controls under 44 px: **246**; occurrences: **269**.
 - Distinct contrast failures: **17**; occurrences: **18** (6 text, 11 placeholder, 0 icon).
-- Screenshots: **22** files under [`docs/agent/state/tap-and-contrast-2026-12-15/`](https://github.com/AskKim/A3-5/tree/main/docs/agent/state/tap-and-contrast-2026-12-15/).
+- Screenshots: **22** files under `docs/agent/state/tap-and-contrast-2026-12-15/ (images removed 2026-12-20)`.
 
 ### Tap targets under 44 px, by screen
 
@@ -74,13 +74,13 @@ Sizes are rendered CSS pixels at 390 × 844 with touch emulation. A control is l
 
 #### Home — All Species — 1 controls under 44 px
 
-Screenshot: [`01-home.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/01-home.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/01-home.png (image removed 2026-12-20)`
 
 - **28 × 44 px** — button: `Close Rabbit memo reminder`
 
 #### Dashboard — Species Workspace Hub — 78 controls under 44 px
 
-Screenshot: [`02-dashboard.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/02-dashboard.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/02-dashboard.png (image removed 2026-12-20)`
 
 - **211 × 33 px** — select: `Filter by facility section`
 - **291 × 33 px** — select: `Assign animal to Hutch R-06`; `Assign animal to Hutch R-07`; `Assign animal to Hutch R-11`; `Assign animal to Hutch R-12`; `Assign animal to Hutch R-01`; `Assign animal to Hutch R-02`; `Assign animal to Hutch R-04`; `Assign animal to Hutch R-05`; `Assign animal to Hutch R-08`; `Assign animal to Hutch R-13`; `Assign animal to Hutch R-14`; `Assign animal to Hutch R-09`; `Assign animal to Hutch R-10`
@@ -93,7 +93,7 @@ Screenshot: [`02-dashboard.png`](https://github.com/AskKim/A3-5/blob/main/docs/a
 
 #### Herd — list — 17 controls under 44 px
 
-Screenshot: [`03-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/03-herd.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/03-herd.png (image removed 2026-12-20)`
 
 - **40 × 24 px** — checkbox: `Select Cinnamon Hollow Ember`; `Select Copper Creek Blaze`; `Select Copper Creek Crimson Clover`; `Select Copper Creek Firestorm`; `Select Copper Creek Rabbitry Cinder Cross`; `Select Copper Creek Rabbitry Ember Cross`; `Select Copper Creek Rabbitry Ivy`; `Select Copper Creek Rabbitry Onyx`; `Select Copper Creek Rabbitry Regent`; `Select Copper Creek Rabbitry Tansy`; `Select Copper Creek Ruby Rose`
 - **141 × 24 px** — checkbox: `Select All Shown (11)`
@@ -105,14 +105,14 @@ Screenshot: [`03-herd.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/
 
 #### Animal record — Copper Creek Firestorm — 2 controls under 44 px
 
-Screenshot: [`04-animal-record.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/04-animal-record.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/04-animal-record.png (image removed 2026-12-20)`
 
 - **271 × 38 px** — select: `Species:`
 - **34 × 44 px** — button: `Delete Weight Check entry from Nov 26, 2026`
 
 #### Animal editor — all fields open — 19 controls under 44 px
 
-Screenshot: [`05-animal-editor.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/05-animal-editor.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/05-animal-editor.png (image removed 2026-12-20)`
 
 - **145 × 24 px** — checkbox: `Include Archived (282)`
 - **91 × 42 px** — select: `Weight unit`
@@ -128,7 +128,7 @@ Screenshot: [`05-animal-editor.png`](https://github.com/AskKim/A3-5/blob/main/do
 
 #### Bench — quick updates — 7 controls under 44 px
 
-Screenshot: [`08-bench.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/08-bench.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/08-bench.png (image removed 2026-12-20)`
 
 - **238 × 24 px** — checkbox: `Auto-advance to next unlogged cage`
 - **112 × 36 px** — text input: `Custom (e.g. 1–9):`
@@ -139,7 +139,7 @@ Screenshot: [`08-bench.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent
 
 #### Breeding — pairings and records — 10 controls under 44 px
 
-Screenshot: [`09-breeding.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/09-breeding.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/09-breeding.png (image removed 2026-12-20)`
 
 - **145 × 24 px** — checkbox: `Include Archived (282)`
 - **316 × 36.7 px** — checkbox: `Auto-cascade Master Task List choresTo preview the chores, pick a Buck and a Doe.`
@@ -152,7 +152,7 @@ Screenshot: [`09-breeding.png`](https://github.com/AskKim/A3-5/blob/main/docs/ag
 
 #### Breeding — Log Kindling dialog — 11 controls under 44 px
 
-Screenshot: [`10-kindling-dialog.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/10-kindling-dialog.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/10-kindling-dialog.png (image removed 2026-12-20)`
 
 - **324 × 24 px** — checkbox: `Add these kits to the herd as animals`
 - **157 × 38 px** — select: `Stud / Service Fee`
@@ -165,7 +165,7 @@ Screenshot: [`10-kindling-dialog.png`](https://github.com/AskKim/A3-5/blob/main/
 
 #### Growth & Survival Lab — 14 controls under 44 px
 
-Screenshot: [`11-growth.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/11-growth.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/11-growth.png (image removed 2026-12-20)`
 
 - **3.2 × 3.2 px** — chart point (role=button): `Copper Creek Ruby Rose at 42 days: 4 lb 1 oz`; `Copper Creek Ruby Rose at 70 days: 5 lb 7 oz`; `Copper Creek Ruby Rose at 92 days: 6 lb 8 oz`; `Copper Creek Blaze at 35 days: 3 lb 12 oz`; `Copper Creek Blaze at 87 days: 6 lb 6 oz`; `Copper Creek Rabbitry Onyx at 80 days: 6 lb 4 oz`; `Copper Creek Rabbitry Cinder Cross at 88 days: 6 lb 10 oz`
 - **205 × 24 px** — checkbox: `Include Archived / Sold / Past Stock`
@@ -178,7 +178,7 @@ Screenshot: [`11-growth.png`](https://github.com/AskKim/A3-5/blob/main/docs/agen
 
 #### Pedigree — tree and controls — 5 controls under 44 px
 
-Screenshot: [`12-pedigree.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/12-pedigree.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/12-pedigree.png (image removed 2026-12-20)`
 
 - **271 × 38 px** — select: `Species:`
 - **332 × 42 px** — select: `Select Rabbit Subject`
@@ -187,7 +187,7 @@ Screenshot: [`12-pedigree.png`](https://github.com/AskKim/A3-5/blob/main/docs/ag
 
 #### Pedigree — Blank Template dialog — 8 controls under 44 px
 
-Screenshot: [`13-blank-template.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/13-blank-template.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/13-blank-template.png (image removed 2026-12-20)`
 
 - **186 × 24 px** — checkbox: `Include farm / breeder header`
 - **33 × 44 px** — button: `3G`; `5G`; `6G`
@@ -196,7 +196,7 @@ Screenshot: [`13-blank-template.png`](https://github.com/AskKim/A3-5/blob/main/d
 
 #### Memo Pad — 23 controls under 44 px
 
-Screenshot: [`14-memo.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/14-memo.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/14-memo.png (image removed 2026-12-20)`
 
 - **271 × 38 px** — select: `Species:`
 - **32 × 44 px** — button: `Insert Rabbit emoji`; `Insert Goat emoji`; `Insert Sheep emoji`; `Insert Pig emoji`; `Insert Cattle emoji`; `Insert Livestock emoji`; `Insert Feed / Hay emoji`; `Insert Workspace emoji`; `Insert Health Check emoji`; `Insert Care / Meds emoji`; `Insert Weight emoji`; `Insert Notes emoji`; `Insert Done emoji`; `Insert Attention emoji`; `Insert Favorite emoji`; `Insert Star emoji`
@@ -204,7 +204,7 @@ Screenshot: [`14-memo.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/
 
 #### Tasks — list — 13 controls under 44 px
 
-Screenshot: [`15-tasks.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/15-tasks.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/15-tasks.png (image removed 2026-12-20)`
 
 - **81 × 30 px** — select: `Last35 days60 days`
 - **271 × 38 px** — select: `Species:`
@@ -213,7 +213,7 @@ Screenshot: [`15-tasks.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent
 
 #### Tasks — add form open — 18 controls under 44 px
 
-Screenshot: [`16-tasks-add-form.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/16-tasks-add-form.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/16-tasks-add-form.png (image removed 2026-12-20)`
 
 - **81 × 30 px** — select: `Last35 days60 days`
 - **271 × 38 px** — select: `Species:`
@@ -225,7 +225,7 @@ Screenshot: [`16-tasks-add-form.png`](https://github.com/AskKim/A3-5/blob/main/d
 
 #### Settings — all sections open — 35 controls under 44 px
 
-Screenshot: [`17-settings.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/17-settings.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/17-settings.png (image removed 2026-12-20)`
 
 - **268 × 24 px** — checkbox: `Include manually created chores`; `Include configured species / herd prefix`
 - **294 × 24 px** — checkbox: `Calendar event with an alarm`
@@ -246,7 +246,7 @@ Screenshot: [`17-settings.png`](https://github.com/AskKim/A3-5/blob/main/docs/ag
 
 #### Import / Export Hub — 7 controls under 44 px
 
-Screenshot: [`18-import-export.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/18-import-export.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/18-import-export.png (image removed 2026-12-20)`
 
 - **290 × 38 px** — select: `Subject Animal`
 - **294 × 40 px** — select: `Export Species Scope`; `Pedigree Depth`
@@ -257,7 +257,7 @@ Screenshot: [`18-import-export.png`](https://github.com/AskKim/A3-5/blob/main/do
 
 #### Settings — About dialog — 1 controls under 44 px
 
-Screenshot: [`20-about.png`](https://github.com/AskKim/A3-5/blob/main/docs/agent/state/tap-and-contrast-2026-12-15/20-about.png)
+Screenshot: `docs/agent/state/tap-and-contrast-2026-12-15/20-about.png (image removed 2026-12-20)`
 
 - **36 × 44 px** — button: `Close About dialog`
 

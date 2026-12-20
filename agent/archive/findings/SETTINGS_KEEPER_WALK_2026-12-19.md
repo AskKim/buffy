@@ -16,7 +16,7 @@ I used the app's own screens only and did not read the source to decide what a s
 
 **Answer to the first question:** Settings is **one tap** from a cold Home screen at both widths (the "Settings" button at the top right on the phone; the Settings link in the top bar on the desktop). On the Settings screen itself, very little is plainly named for a keeper. The screen opens with "App Configuration & Master Preferences", "100% Offline-First", "QUICK LAUNCHERS & SYSTEM TOOLS", "JUMP TO SETTINGS SECTION", "Open All (6 closed)" and "Hide Top Panel". The six cards are named better ("Farm & Breeder Identity", "Appearance & Custom Color Studio", "Backup, Install & Shortcuts"), but their one-line summaries are not ("Storage Model SQLite + local files", "Rabbit · kilograms · USD · 5 Gen", "0.1% quota · 0 photos · 1280px · Crisp & Lean", "TWO-WAY").
 
-Screens: [01-home-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/01-home-390.png), [02-settings-top-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/02-settings-top-390.png), [30-settings-top-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/30-settings-top-1280.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/01-home-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/02-settings-top-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/30-settings-top-1280.png (image removed 2026-12-20)`.
 
 ### The housekeeping hour at a glance
 
@@ -43,7 +43,7 @@ So is my herd 26 KB, 9.7 MB or 12.2 MB? The big number includes the app's own co
 
 **Did it stop me?** No, but it failed the first job of the hour. I still cannot answer "how much room is my herd using, and how much is left".
 
-Screens: [03-storage-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/03-storage-390.png), [31-storage-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/31-storage-1280.png), [21-developer-resets-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/21-developer-resets-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/03-storage-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/31-storage-1280.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/21-developer-resets-390.png (image removed 2026-12-20)`.
 
 #### 2. "Where does my data sit?" is answered in browser-storage words; the plain answer is hidden at the very bottom of Settings — **Discoverability / Wording**
 
@@ -55,7 +55,7 @@ The plain, good answer exists in two places, both hard to reach. First, the smal
 
 **Did it stop me?** It did not stop me from using the app, but it stopped me from understanding the answer without hunting. One contradiction to note: the privacy page says "Backups you download — Where you save the file. The app keeps no copy", while Import/Export says "Local Backups 4 snapshots · 1 saved locally · 3 rolling". The app does keep copies in this browser.
 
-Screens: [23-privacy-data-map-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/23-privacy-data-map-390.png), [19-about-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/19-about-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/23-privacy-data-map-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/19-about-390.png (image removed 2026-12-20)`.
 
 #### 3. The device/setup panel prints machine numbers that help a keeper decide nothing — **Wording**
 
@@ -67,7 +67,7 @@ It does not help me decide anything: "4 processor threads" and "4192 MB memory l
 
 **Did it stop me?** No. I skipped the card once I saw processor threads.
 
-Screens: [05-device-panel-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/05-device-panel-390.png), [32-device-panel-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/32-device-panel-1280.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/05-device-panel-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/32-device-panel-1280.png (image removed 2026-12-20)`.
 
 #### 4. "Developer" and "Admin" sit one tap from Settings, in the same row and style as "About", with no warning — **Discoverability / risk**
 
@@ -83,7 +83,7 @@ Note for the preview: the Admin room is a dev-preview module and a normal keeper
 
 **Did it stop me?** No; I closed it with "Back to Settings". It is the riskiest thing I found by accident.
 
-Screens: [20-developer-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/20-developer-390.png), [21-developer-resets-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/21-developer-resets-390.png), [22-admin-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/22-admin-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/20-developer-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/21-developer-resets-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/22-admin-390.png (image removed 2026-12-20)`.
 
 #### 5. Calendar & alarms: the badge says "TWO-WAY" and the text talks about Google Calendar, while the chosen mode is "Offline .ICS File Download Only" — **Wording / contradiction**
 
@@ -95,7 +95,7 @@ The rest of the section is a manual for Google and for developers: "Pairing titl
 
 **Did it stop me?** Yes, for the calendar part of housekeeping. I could not tell what turning it on would do without reading the whole Google export manual, so I changed it back and left it.
 
-Screens: [13-calendar-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/13-calendar-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/13-calendar-390.png (image removed 2026-12-20)`.
 
 #### 6. There is no backup reminder setting, and "Snooze 24h" turns the reminder off in silence — **Discoverability**
 
@@ -107,7 +107,7 @@ The phrase "Snooze 24h" is also not a keeper's word, and "Save to Vault" is anot
 
 **Did it stop me?** Yes, the "change the backup reminder" job cannot be done: there is nothing to change.
 
-Screens: [14-backup-shortcuts-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/14-backup-shortcuts-390.png), [15-herd-banner-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/15-herd-banner-390.png), [16-after-snooze-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/16-after-snooze-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/14-backup-shortcuts-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/15-herd-banner-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/16-after-snooze-390.png (image removed 2026-12-20)`.
 
 #### 7. Storage & Photos promises "quotas" but offers no control; it is mostly warnings and one switch, and the phone cuts off the photo size text — **Wording / layout**
 
@@ -117,7 +117,7 @@ Screens: [14-backup-shortcuts-390.png](https://github.com/AskKim/A3-5/blob/main/
 
 **Did it stop me?** No. I left the photo preset and the switch alone because I have no photos and no sold or deceased rabbits yet.
 
-Screens: [04-storage-warning-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/04-storage-warning-390.png), [03-storage-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/03-storage-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/04-storage-warning-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/03-storage-390.png (image removed 2026-12-20)`.
 
 #### 8. Changing a setting counts as "new records" and tells me to back up my herd again — **Wording / behaviour**
 
@@ -127,7 +127,7 @@ Screens: [04-storage-warning-390.png](https://github.com/AskKim/A3-5/blob/main/d
 
 **Did it stop me?** No, but it made me think my rabbit data was unsaved, and it will make me back up more often than needed.
 
-Screens: [18-settings-overview-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/18-settings-overview-390.png), [07-units-kg-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/07-units-kg-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/18-settings-overview-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/07-units-kg-390.png (image removed 2026-12-20)`.
 
 #### 9. Species: a keeper cannot pick a second species without filling in a builder form; the start-page choice uses developer words — **Wording**
 
@@ -139,7 +139,7 @@ I changed the start page to "Open Directly Inside Rabbit Hub" and checked: a col
 
 **Did it stop me?** Not from using rabbits. It stopped me from adding a second species, which I would have done only for interest.
 
-Screens: [06-species-units-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/06-species-units-390.png), [17-add-livestock-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/17-add-livestock-390.png), [07-units-kg-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/07-units-kg-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/06-species-units-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/17-add-livestock-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/07-units-kg-390.png (image removed 2026-12-20)`.
 
 #### 10. Appearance: the theme switch works, but the colour studio is for a designer — **Wording / layout**
 
@@ -149,7 +149,7 @@ Screens: [06-species-units-390.png](https://github.com/AskKim/A3-5/blob/main/doc
 
 **Did it stop me?** No. Light mode worked in one tap. I did not touch the hex boxes.
 
-Screens: [11-appearance-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/11-appearance-390.png), [12-appearance-light-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/12-appearance-light-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/11-appearance-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/12-appearance-light-390.png (image removed 2026-12-20)`.
 
 #### 11. The About dialog and the privacy page hold the best keeper words in the app, but they are the hardest to find — **Discoverability**
 
@@ -159,7 +159,7 @@ Screens: [11-appearance-390.png](https://github.com/AskKim/A3-5/blob/main/docs/a
 
 **Did it stop me?** No. It was a pleasant surprise at the end of the hour, not where I needed it.
 
-Screens: [19-about-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/19-about-390.png), [23-privacy-data-map-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/23-privacy-data-map-390.png).
+Screens: `docs/agent/findings/settings-keeper-walk-2026-12-19/19-about-390.png (image removed 2026-12-20)`, `docs/agent/findings/settings-keeper-walk-2026-12-19/23-privacy-data-map-390.png (image removed 2026-12-20)`.
 
 #### 12. Import/Export is the only keeper-useful door but its name is not "backup" — **Wording**
 
@@ -210,32 +210,32 @@ All screenshots are in `docs/agent/findings/settings-keeper-walk-2026-12-19/`. P
 
 | File | Where it was taken |
 | --- | --- |
-| [01-home-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/01-home-390.png) | Cold Home at 390 × 844: `Settings` button top right, bottom nav. |
-| [02-settings-top-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/02-settings-top-390.png) | Top of Settings at 390: build stamp, quick launchers, jump links. |
-| [03-storage-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/03-storage-390.png) | Storage & Photos open at 390: "On-Device Storage Quota / Protected / 9.71 MB / 10249.71 MB (0.1%)". |
-| [04-storage-warning-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/04-storage-warning-390.png) | Storage & Photos at 390: low-power warning and the auto-offload switch. |
-| [05-device-panel-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/05-device-panel-390.png) | Device panel inside Storage & Photos at 390: "Measured here: about 16 GB browser memory · 4 processor threads · 4192 MB memory limit for this app…". |
-| [06-species-units-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/06-species-units-390.png) | Species & Units open at 390. |
-| [07-units-kg-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/07-units-kg-390.png) | After choosing "Kilograms (Metric)": card now reads "Rabbit · kilograms · USD · 5 Gen". |
-| [08-herd-after-kg-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/08-herd-after-kg-390.png) | Herd at 390 after the unit change (rows unweighed at that moment). |
-| [09-addrabbit-weight-kg-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/09-addrabbit-weight-kg-390.png) | Add Rabbit weight box after the unit change: `e.g. 1.2 or 1.2 kg`, unit `kg`. |
-| [10-edit-weight-lb-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/10-edit-weight-lb-390.png) | Edit Maple at 390 with pounds set back: weight `4.5`, unit `lb/oz`. |
-| [11-appearance-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/11-appearance-390.png) | Appearance section at 390: display mode, presets, colour hex controls. |
-| [12-appearance-light-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/12-appearance-light-390.png) | Appearance after "Warm Parchment Light": page is light; card reads "Light · Warm Parchment Light". |
-| [13-calendar-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/13-calendar-390.png) | Calendar & Alarms at 390: "TWO-WAY" badge beside radio "Offline .ICS File Download Only" checked. |
-| [14-backup-shortcuts-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/14-backup-shortcuts-390.png) | Backup, Install & Shortcuts at 390: no reminder control. |
-| [15-herd-banner-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/15-herd-banner-390.png) | Maple's page at 390 with the "New changes since your last backup … Snooze 24h" banner. |
-| [16-after-snooze-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/16-after-snooze-390.png) | The same page after "Snooze 24h": banner gone, no message, no un-snooze. |
-| [17-add-livestock-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/17-add-livestock-390.png) | Add Livestock Species dialog at 390: presets, "Master Task List rules", "Calendar code". |
-| [18-settings-overview-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/18-settings-overview-390.png) | Settings overview at 390 after reverting the start page, with the backup banner. |
-| [19-about-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/19-about-390.png) | About dialog at 390: plain storage and backup words. |
-| [20-developer-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/20-developer-390.png) | Developer & Troubleshooting Console at 390 (opened from the Settings quick launcher). |
-| [21-developer-resets-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/21-developer-resets-390.png) | Developer console at 390: reset/repair headings and "Used: 12.18 MB / 10252.18 MB". |
-| [22-admin-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/22-admin-390.png) | Admin room at 390 (preview build): project state, agent rules, owner rows. |
-| [23-privacy-data-map-390.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/23-privacy-data-map-390.png) | `/A3-5/privacy.html` from the bottom Settings link: "Where your records go" and the data map table. |
-| [30-settings-top-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/30-settings-top-1280.png) | Top of Settings at 1280 × 900. |
-| [31-storage-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/31-storage-1280.png) | Storage & Photos at 1280: quota line, photo presets, warning. |
-| [32-device-panel-1280.png](https://github.com/AskKim/A3-5/blob/main/docs/agent/findings/settings-keeper-walk-2026-12-19/32-device-panel-1280.png) | Device panel at 1280 with the memory numbers and browser line. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/01-home-390.png (image removed 2026-12-20)` | Cold Home at 390 × 844: `Settings` button top right, bottom nav. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/02-settings-top-390.png (image removed 2026-12-20)` | Top of Settings at 390: build stamp, quick launchers, jump links. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/03-storage-390.png (image removed 2026-12-20)` | Storage & Photos open at 390: "On-Device Storage Quota / Protected / 9.71 MB / 10249.71 MB (0.1%)". |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/04-storage-warning-390.png (image removed 2026-12-20)` | Storage & Photos at 390: low-power warning and the auto-offload switch. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/05-device-panel-390.png (image removed 2026-12-20)` | Device panel inside Storage & Photos at 390: "Measured here: about 16 GB browser memory · 4 processor threads · 4192 MB memory limit for this app…". |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/06-species-units-390.png (image removed 2026-12-20)` | Species & Units open at 390. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/07-units-kg-390.png (image removed 2026-12-20)` | After choosing "Kilograms (Metric)": card now reads "Rabbit · kilograms · USD · 5 Gen". |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/08-herd-after-kg-390.png (image removed 2026-12-20)` | Herd at 390 after the unit change (rows unweighed at that moment). |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/09-addrabbit-weight-kg-390.png (image removed 2026-12-20)` | Add Rabbit weight box after the unit change: `e.g. 1.2 or 1.2 kg`, unit `kg`. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/10-edit-weight-lb-390.png (image removed 2026-12-20)` | Edit Maple at 390 with pounds set back: weight `4.5`, unit `lb/oz`. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/11-appearance-390.png (image removed 2026-12-20)` | Appearance section at 390: display mode, presets, colour hex controls. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/12-appearance-light-390.png (image removed 2026-12-20)` | Appearance after "Warm Parchment Light": page is light; card reads "Light · Warm Parchment Light". |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/13-calendar-390.png (image removed 2026-12-20)` | Calendar & Alarms at 390: "TWO-WAY" badge beside radio "Offline .ICS File Download Only" checked. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/14-backup-shortcuts-390.png (image removed 2026-12-20)` | Backup, Install & Shortcuts at 390: no reminder control. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/15-herd-banner-390.png (image removed 2026-12-20)` | Maple's page at 390 with the "New changes since your last backup … Snooze 24h" banner. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/16-after-snooze-390.png (image removed 2026-12-20)` | The same page after "Snooze 24h": banner gone, no message, no un-snooze. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/17-add-livestock-390.png (image removed 2026-12-20)` | Add Livestock Species dialog at 390: presets, "Master Task List rules", "Calendar code". |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/18-settings-overview-390.png (image removed 2026-12-20)` | Settings overview at 390 after reverting the start page, with the backup banner. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/19-about-390.png (image removed 2026-12-20)` | About dialog at 390: plain storage and backup words. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/20-developer-390.png (image removed 2026-12-20)` | Developer & Troubleshooting Console at 390 (opened from the Settings quick launcher). |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/21-developer-resets-390.png (image removed 2026-12-20)` | Developer console at 390: reset/repair headings and "Used: 12.18 MB / 10252.18 MB". |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/22-admin-390.png (image removed 2026-12-20)` | Admin room at 390 (preview build): project state, agent rules, owner rows. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/23-privacy-data-map-390.png (image removed 2026-12-20)` | `/A3-5/privacy.html` from the bottom Settings link: "Where your records go" and the data map table. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/30-settings-top-1280.png (image removed 2026-12-20)` | Top of Settings at 1280 × 900. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/31-storage-1280.png (image removed 2026-12-20)` | Storage & Photos at 1280: quota line, photo presets, warning. |
+| `docs/agent/findings/settings-keeper-walk-2026-12-19/32-device-panel-1280.png (image removed 2026-12-20)` | Device panel at 1280 with the memory numbers and browser line. |
 
 ## PART 2 — FOR AI / DEVELOPERS
 

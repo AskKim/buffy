@@ -50,7 +50,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
   `manifest.webmanifest` 403 and a blocked Cloudflare beacon CSP message; every app asset returned
   200.
 - **Screenshots.** 24 PNGs under
-  [`docs/screenshots/csv-review-one-button-2026-12-16/`](https://github.com/AskKim/A3-5/tree/main/docs/screenshots/csv-review-one-button-2026-12-16/),
+  `docs/screenshots/csv-review-one-button-2026-12-16/ (images removed 2026-12-20)`,
   one pair (top and review/button) per state per width.
 - **TAG_READINESS.** Updated only rows 1 and 3 of
   [`TAG_READINESS_2026-12-14.md`](https://github.com/AskKim/A3-5/blob/main/docs/agent/TAG_READINESS_2026-12-14.md) with a dated pointer to this fix
