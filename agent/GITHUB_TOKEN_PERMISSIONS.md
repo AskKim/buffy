@@ -2,7 +2,23 @@
 
 **Written 2026-12-19 from Kim's setup of Dana's token.** Use this page when a new token is made or an old one comes due. The goal is one shared set that lets an assistant do the full team job on `AskKim/A3-5`, `AskKim/buffy` and `AskKim/staging`.
 
+## Write access (read this first)
+
+Your GitHub tools can write to every `AskKim` repo that is not protected. Only these are blocked:
+
+- `AskKim/A3-5`: protected; writes reach `main` only through the Merge Train queue.
+- `AskKim/Pedigree`: the live repo, never touched by an assistant.
+- `AskKim/A3-6`: AI Studio only, off limits.
+
+Any other repo is yours to commit to directly, including a repo created the same day for a one-off
+project, such as a model test repo. Before you send work away, say you cannot build something, or open
+a work chat, look at the repository list and check that repo's protection. This is shared rule 15 in
+`agent/WORKING_TOGETHER.md`. (Kim, 2026-12-20)
+
 ## Repos on the token
+
+This list is what a new token is set up for; it is not the edge of what the connected GitHub app can
+write. See "Write access" above.
 
 - `AskKim/A3-5` (protected; the token reaches branches only through the Merge Train queue)
 - `AskKim/buffy`
