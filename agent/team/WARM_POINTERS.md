@@ -11,7 +11,7 @@
 | `docs/agent/MEMORY_JOGGER.md` | A3-5 memory jogger: the shared memory index |
 | `AskKim/buffy` `agent/START_FAST.md` | First five minutes: the load-bearing rules and the pointers |
 | `AskKim/buffy` `agent/START_AS_A_NEW_ASSISTANT.md` | Start here if you are a new assistant |
-| `AskKim/buffy` `agent/WORKING_TOGETHER.md` | Working together: the shared rules every assistant reads |
+| `AskKim/buffy` `agent/team/WT_POINTERS.md` | Working together: the shared rules, one line each; the full page once a session |
 
 ## Day 1 afternoon — how a brief and a reply work
 
