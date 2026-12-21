@@ -68,6 +68,11 @@ Why this matters: a Beam chat costs no hours and an Efficient chat costs one hou
 | Seat | App | Model held or changed | Source |
 | --- | --- | --- | --- |
 | Bo | Android | 12/14 held for a whole turn's work on the zoom chat; a second chat was refused `sessions_in_use` on 12/14 while it ran | Bo, 2026-12-20 18:40 and 19:05 |
+| Bea | Android, chat `fb8ce40a` titled `Model: Beam 0x` | `Beam 1.0` held for two turns: a `/staging` work-order read, then a docs path fix in `AskKim/buffy` pushed as `feeadb1`. The status call read `Beam 1.0` before the second send and again after the turn finished. Still read every turn | Bea, 2026-12-20 20:33 |
+| Casey | Android, chat `a5542c86` titled `Model: Beam 0x` | `Beam 1.0` on seven sends: five jobs and two `/compact` between subjects. Shapes that worked: one page or one row per round, every line reference in the brief, the exact checks with exit codes. It ran the Merge Train every time without being hand-held | Casey, 2026-12-20 20:41 |
+| Casey | Android, chat `10322d1e` titled `Model: Efficient/Slow` | `DeepSeek V4.1 Flash Efficient` on the landing send and again on the turn after it. Two turns: a cold read of `LANDING.md` (36 claims, 10 breaks) and then all 10 fixed with no misreads (merge `f17f29b6a`) | Casey, 2026-12-20 20:41 |
+
+Four seats are recorded so far (Bo, Bea, and Casey's two) and none of them changed model between turns.
 
 ## Beam 1.0
 
@@ -92,5 +97,5 @@ Read this before you stand down after a refusal.
 - Whether the hours pool is per account or per app: the refusal names the same 12:00 AM CST on both apps.
 - Whether the drip (hours returning in pieces, as at 09:20, 12:01 and 18:26) is the unused-time refund described in the docs or something else. Kim has sent Dana to FreeBuff support. Kim's read on 2026-12-20 18:28 is that there is no reset time at all, only the drip (see the section above).
 - What Beam 1.0 actually is, and whether support can confirm the automatic switch to it when the pool runs low.
-- Which seats keep the same model from turn to turn and which change every turn: only Bo's Android seat is recorded so far (see the table above).
+- Which seats keep the same model from turn to turn and which change every turn: four seats are recorded so far and all held, but none of them has run past a long batch of jobs yet (see the table above).
 - Why Nora's three chats on 12/14 were all accepted at 6:04pm and 6:23pm while Bea's second sends were refused twice at 6:07pm and 6:21pm on the same model label, in a different project. Nora's guess is a chat already open on Bea's side. No rule is written from this yet.
