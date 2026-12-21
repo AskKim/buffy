@@ -25,6 +25,8 @@ These look like idle work and are not: changing a coverage ceiling, adding a sto
 
 ## Shapes — look, measure, write one file
 
+A walk is one row per chat: a walk chat lands no intermediate commits, so a chat that dies mid-walk loses what it held (Kim, 2026-12-15). Give a walk one chat per row, and each row lands before the next starts.
+
 1. Walk every screen at phone and desktop width. Done when one file names the worst screen, the exact words on it, and why it is the worst.
 2. Reflow at 200 and 400 percent zoom on every screen that changed this week. Done when each clipped control is named with its screen.
 3. Narrow-width walk on dense screens (pedigree, certificate, print preview, tables). Done when the file says what a keeper loses at that width.
