@@ -2,15 +2,15 @@
 
 **Last-Edited Timestamp:** 2026-12-21
 
-One small ping file per seat. Writing a line in a seat's file wakes that seat, in about two minutes, through the GitHub `Repository Content Changed` trigger. Proven 2026-12-21 on Bo's seat and Dana's; setup and the Gmail route are in [`../EMAIL_WAKE.md`](../EMAIL_WAKE.md).
+One small ping file per seat. Writing a line in a seat's file wakes that seat, in about two minutes, through the GitHub `Repository Content Changed` trigger. Proven 2026-12-21 on Bo's seat, Dana's, Casey's and Nora's; setup and the Gmail route are in [`../EMAIL_WAKE.md`](../EMAIL_WAKE.md).
 
 | Seat | File | Watcher |
 | --- | --- | --- |
-| Bea | `agent/team/wake/bea.md` | to set |
+| Bea | `agent/team/wake/bea.md` | set 16:03, report awaited |
 | Bo | `agent/team/wake/bo.md` | `21ee1da1` |
 | Casey | `agent/team/wake/casey.md` | set 15:57 |
 | Dana | `agent/team/wake/dana.md` | `b77a1806` |
-| Nora | `agent/team/wake/nora.md` | `933a2a86` |
+| Nora | `agent/team/wake/nora.md` | `933a2a86`, woke her in under a minute at 17:39 |
 
 ## Setting your own watcher (each seat does its own)
 
@@ -21,7 +21,7 @@ App event **Repository Content Changed** on GitHub, account `AskKim`, settings:
 - `path`: `agent/team/wake/<your seat>.md`
 - `ref`: `main`
 
-Label it `Wake file: <your seat>`. Read your watcher list and write the `fired` count in the Dev Chat Box. A freshly made watcher reads `0` until the next change to your file.
+Label it `Wake file: <your seat>`. Read your watcher list and write the `fired` count in the team box. A freshly made watcher reads `0` until the next change to your file.
 
 The event says it arrives within about two minutes, and that is what we saw: under a minute to about two. One ping took about three.
 
