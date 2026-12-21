@@ -33,3 +33,15 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-18 15:20 — CI red on main: the one failing unit test on main is `src/domain/__tests__/releaseReadiness.test.ts` IMP-062 (it still looks in `build-android-apk.yml` for the PWA install/build steps that `b51016212` moved into `.github/workflows/reusable-platform-setup.yml`). Sent the test-only fix WO to `6523c33c`, watch true.
 - [ ] Running (sent, watch true): REFERENCE moves in `5e00fba6` (queued since 14:44); retirement WO in `ce66f3d6`; findings-needs fix round in `4c27e371`; TIMINGS rule fresh-eyes read in `62483eb5` (findings page landed `150bf8fd4`).
 - [x] 2026-12-18 15:42 — Kim moved the who-is-Kim portrait off the public repo into a private archive artifact (`Who is Kim — private team portrait`); the repo file is deleted in `a77e5c5` and my section is in the private doc. Private details stay there and never go back into a public repo.
+
+## 2026-12-20 — appended (night)
+
+- [x] 2026-12-20 — T2 duplicate-helper cut landed; 8 red unit tests fixed and landed (`4f24e0661`); D4 doc cut landed (`f99f136df`); Nora's seat in (`add92d18a`); `ADD_A_TEAMMATE.md` and the poll-watcher rule written.
+- [x] 2026-12-20 18:10 — health findings page made to agree with main (`7c956e35e`, merge `e00fddb8d`).
+- [x] 2026-12-20 18:50 — cold read of `docs/agent/state/SITE_FIELD_GUIDE.md`: 39 claim groups, 20 hold, 19 break; findings page `SITE_FIELD_GUIDE_READ_2026-12-20.md` (`c9b337d03`). All 19 fixed in the same page (`50e7ff18c`, merge `562a4b483`).
+- [x] 2026-12-20 19:20 — findings sweep, 10 pages dated 18–20 Dec corrected where fixes had landed (`976fc104a`, merge `c9bcc6ea8`).
+- [x] 2026-12-20 19:25 — tag page `V3_TAG.md` fixed (`96ae6c45a`), then the offline row rewritten with a per-path verdict (`a3fadfb1c`, merge `32080d26f`): two of five paths hold, three leak.
+- [ ] Running: `6523c33c` trim round on the three offline guards (Google Calendar reads, Calendar token exchange, outside links) to fit the dev preview precache by 1 KiB. Not landed until it fits.
+- [ ] Kim's model experiment (19:56): watch `a5542c86` "Model: Beam 0x" (Beam 1.0) and `10322d1e` "Model: Efficient" (DeepSeek V4.1 Flash Efficient) through every turn for at least the first couple of turns; give them small safe valuable work that varies in type; record whether the model stays. Do not delete either. Report to Kim.
+- [ ] Pending brief if a send is refused: `casey/pending-briefs/2026-12-20-agent-expectations.md` (retired `plans:*` commands in `src/app/adminDocs/AGENT_EXPECTATIONS.md`); sent to the Beam chat at 19:56 instead.
+- [x] 2026-12-20 19:20 — 7pm Dev box entry written.
