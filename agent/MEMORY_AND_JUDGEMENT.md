@@ -9,6 +9,8 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 The format of a note is easy. The judgement is the part a new assistant cannot work out alone, so this page is the judgement written down: what is worth keeping, what is not, and the questions that decide it.
 
+An artifact is scratch paper; it retires once its facts are in the repo.
+
 It applies to assistants' notes as much as to repo pages. A chat's memory dies with the chat. Scratch files die with the session. What survives is what someone wrote into the repo, so the test applies to the record: anything that fails these questions should not be written there, and anything that passes them should be written the same hour. Working memory — the per-assistant `memory.md`, `tasks.md`, `scratch.md` and `self.md` in `AskKim/buffy`, recovery logs, the chat box and staging notes — is allowed and is not the record.
 
 ## PART 2 — FOR AI / DEVELOPERS

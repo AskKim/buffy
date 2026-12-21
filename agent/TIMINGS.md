@@ -62,7 +62,9 @@ Source: `AskKim/buffy` `agent/WORKING_TOGETHER.md` rule 6, `AskKim/A3-5` `docs/a
 | What | Timing | Set or observed in |
 | --- | --- | --- |
 | Recovery log files | one file per ISO week, up to four kept | logs rule; `AskKim/staging` `logs/<assistant>/<YYYY-Www>.md` |
-| Reading cycle | two warm-read block slots a day over a 4-day cycle: the morning slot right after the 07:00 start-page recheck, and the afternoon slot right after the 13:00 poll (Central time), plus a daily awareness pass | `AskKim/A3-5` `docs/agent/rules/READING_CYCLE.md` |
+| Reading cycle | four warm-read groups over two days, two slots a day: the morning slot right after the 07:00 start-page recheck, and the afternoon slot right after the 13:00 poll (Central time), plus a daily awareness pass | `AskKim/A3-5` `docs/agent/rules/READING_CYCLE.md` |
+
+**After a cold reset:** if something feels cold after a reset, say so plainly in your next reply instead of guessing past it, patch your own `memory.md`, `tasks.md` or `scratch.md` so the gap does not come back, then recheck your timings (poll, watchers, timers), because a cold start is when they drift.
 
 ### One assistant's habits, not shared
 
