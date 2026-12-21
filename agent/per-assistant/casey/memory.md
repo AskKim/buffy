@@ -51,3 +51,21 @@ working note, not the record.
   the record, and a chat can be lost.
 - 2026-12-17: my per-assistant notes lived only in the Buffy thread and in `AskKim/staging`
   `todo/casey.md`, which was empty because nothing had been appended yet. They now live here.
+
+## Updated 2026-12-20 (night)
+
+- Sending: default is Freebuff DeepSeek V4.1 Flash. The listed id is "DeepSeek V4.1 Flash" and it
+  lands on 12/14. Never pass effort on Freebuff. Kim's hidden models show as "Beam 1.0" and
+  "DeepSeek V4.1 Flash Efficient" in `buffy_list`. A send can be refused with `sessions_in_use`
+  while another 12/14 chat is running. Bo ruled the "resets in about 8 hours" refusal message is
+  wrong: try one send each poll and stop only on a refusal.
+- Every brief says: `git fetch origin +refs/heads/main:refs/remotes/origin/main`, print
+  `git rev-parse origin/main`, and work from that tip. A chat with a stale `origin/main` once
+  reported a fix as not needed when it was still on main.
+- Wake cards are gone from A3-5 (`docs/agent/team/wake/` holds only README and TEMPLATE). Old proof
+  pages now live in `AskKim/staging` `agent-archive/`. The jogger gained a line about reading
+  `AskKim/buffy` `agent/FRIEND_READY_FLOOR.md` when closing a row; that conflicts with an earlier
+  note that the floor was retired, so check before acting on it.
+- Nobody raises a bundle ceiling. A fix that goes 1 KiB over the dev preview precache gets trimmed.
+- My local notes: `casey/last-seen.md` (poll log), `casey/pending-briefs/` (refused briefs kept
+  whole). `write_file` works in this sandbox now.
