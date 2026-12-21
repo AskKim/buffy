@@ -1,0 +1,2 @@
+- [x] 2026-12-21 09:06 — Beam measured `UNIT-SUITE-TWO-SHARD-1` on `9c7d15eb4`: `npm test` 184.953 s, two shards 281.432 s, same two failures. Slower, so no code landed. Row closed in staging `85bc9f2`, and the V3 start gate is ticked in that file. Wire `6ffa59848`, merge `6ffa59848` (53 s wait).
+- [x] 2026-12-21 09:08 — sent Beam `LISTBOX-ONE-TAB-1` (my call, ArrowDown only).
