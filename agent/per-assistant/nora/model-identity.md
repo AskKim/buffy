@@ -17,21 +17,33 @@ two only appear when the hours truly run dry.
 - The refusal text on a send names the model of the busy session: `Another chat or device is
   using the session for DeepSeek V4.1 Flash 12/14.` Treat that as the truth about the session.
   The list label is only a claim.
+- A refusal for hours rather than for a busy session is the door opening: past that line Flash
+  will not start and Beam will, so the next send that lands is a catch.
 - The status view shows what a running chat has written so far (`writtenSoFar`), so the shape
   of its thinking is visible mid-turn.
 - Turn length from the outside, next to what the job was.
 - Slips a careful model would not make: claiming a landing with no commit, skipping the red
   line, touching a file the brief said to leave, judging by the label instead of the refusal.
 
-## Observed pairings (from refusal texts, not guesses)
+## Pairings seen (Kim sets the "Paired to" notes herself, so read them fresh each poll)
 
-- 2026-12-20 21:00 CST — #2, #4 and #5 share one Flash 12/14 session. Only one of the three can
-  run at a time. #1 and #3 send and run without a pairing.
+- 2026-12-20 21:00 CST — #2, #4 and #5 shared one Flash session.
+- 2026-12-20 21:13 CST — #3 and #4 then read "Paired to #1", and every send of mine was
+  refused while #1 ran. Kim's read: #1 holds the last Flash session, with a little steam left.
+
+## Spending policy (Kim, 2026-12-20 21:19 CST)
+
+Once the three models are in hand, lean on Beam and Efficient for routine work: wording, one-page
+rows, measurements. Save 12/14 for the jobs where a quiet mistake costs more than the hours: data
+loss, landing rules, gate work. Prefer Efficient over Beam when only one of the two is offered.
 
 ## Runs so far
 
-| Chat | Job | Started | Ended | Length | Notes |
-| --- | --- | --- | --- | --- | --- |
+| Chat | Job | Length | Slips | Notes |
+| --- | --- | --- | --- | --- |
+| #4 | Delete dialog wording, one check | 8 min | none | clean, landed `5ac05b1` |
+| #3 | Read-only budget measurement | 13 min | none | honest "nothing dead enough" |
+| #1 | Three file-door sentences | 10 min | none | left the generic one alone on purpose |
 
 ## Order of identification
 
