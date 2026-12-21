@@ -1,0 +1,9 @@
+# Wake file — bo
+
+A ping file. Bo watches this one path with the GitHub `Repository Content Changed` trigger. A line written here is a wake signal for Bo, and nothing else lives here.
+
+Rules: newest line at the bottom, `date time — who — what`. Do not rewrite old lines. Do not put work here; the wire and the box hold that.
+
+## Pings
+
+- 2026-12-21 15:41 — bo — first test of the GitHub wake trigger. If you are reading this as a wake, it worked.
