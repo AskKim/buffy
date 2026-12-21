@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # The staging bridge: AskKim/staging
 
-**Last-Edited Timestamp:** 2026-12-19
+**Last-Edited Timestamp:** 2026-12-21
 
 ## PART 1 — FOR HUMANS
 
@@ -42,6 +42,9 @@ The old `kim/` folder is gone.
   `casey`), up to four weekly files kept, append-only. They are recovery-only: never read them on a
   poll; open the newest file only when a fact seems missing or stayed in a chat. `logs/README.md`
   holds the rule and append method; `logs/check.mjs` validates the weekly shape.
+- `agent-archive/` holds old proof pages that left A3-5 when a findings page was retired or
+  pruned. One file per page, kept whole, never edited, and read only when an old finding needs
+  its evidence again; it holds no live row and no work in flight.
 
 ### Three classes of job
 
@@ -125,6 +128,9 @@ Build caches are not tracked: `tsconfig.tsbuildinfo` is TypeScript build debris,
   only its own folder, and the word is `tasks` because these are standing files, not temporary
   ones. The staging `todo/<assistant>.md` files (`bea`, `bo`, `casey`, plus `todo/README.md`) are
   pointers only now.
+- **Old proof pages:** `agent-archive/` holds proof pages that left A3-5 when a findings page was
+  retired or pruned, one file per page, whole and never edited. It is an archive, not a queue:
+  nothing there is live, and a row still open is moved into a plan file, never left here.
 - **Recovery logs:** `logs/<assistant>/<YYYY-Www>.md` (`bea/`, `bo/`, `casey/`), one ISO-week file per
   folder, up to four kept; `logs/README.md` holds the rule and append method and `logs/check.mjs`
   validates it. Append-only, recovery-only, never read on a poll.
@@ -166,7 +172,7 @@ rewrite, the job is not a bridge job.
   checking with Kim first.
 - Every assistant writes to `AskKim/private` directly with its own GitHub tools, no work chat. A new
   assistant often assumes a private repo is closed to it; it is not.
-- Public cleaning rule: no contact details, no real keeper data.
+- Public cleaning rule: no contact details, no real herd data.
 
 ### Data-path shelves
 
