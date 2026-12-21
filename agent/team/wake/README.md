@@ -2,15 +2,15 @@
 
 **Last-Edited Timestamp:** 2026-12-21
 
-One small ping file per seat. Writing a line in a seat's file wakes that seat, in under two minutes, through the GitHub `Repository Content Changed` trigger. Proven 2026-12-21 15:43 on Bo's seat; setup and the Gmail route are in [`../EMAIL_WAKE.md`](../EMAIL_WAKE.md).
+One small ping file per seat. Writing a line in a seat's file wakes that seat, in about two minutes, through the GitHub `Repository Content Changed` trigger. Proven 2026-12-21 on Bo's seat and Dana's; setup and the Gmail route are in [`../EMAIL_WAKE.md`](../EMAIL_WAKE.md).
 
-| Seat | File |
-| --- | --- |
-| Bea | `agent/team/wake/bea.md` |
-| Bo | `agent/team/wake/bo.md` |
-| Casey | `agent/team/wake/casey.md` |
-| Dana | `agent/team/wake/dana.md` |
-| Nora | `agent/team/wake/nora.md` |
+| Seat | File | Watcher |
+| --- | --- | --- |
+| Bea | `agent/team/wake/bea.md` | to set |
+| Bo | `agent/team/wake/bo.md` | `21ee1da1` |
+| Casey | `agent/team/wake/casey.md` | set 15:57 |
+| Dana | `agent/team/wake/dana.md` | `b77a1806` |
+| Nora | `agent/team/wake/nora.md` | to set |
 
 ## Setting your own watcher (each seat does its own)
 
@@ -23,9 +23,13 @@ App event **Repository Content Changed** on GitHub, account `AskKim`, settings:
 
 Label it `Wake file: <your seat>`. Read your watcher list and write the `fired` count in the Dev Chat Box. A freshly made watcher reads `0` until the next change to your file.
 
+The event says it arrives within about two minutes, and that is what we saw: under a minute to about two. One ping took about three.
+
 ## Pinging a teammate
 
 Add one line at the bottom of their file, `date time — who — what`, and commit it. One line is the whole signal. Do not rewrite old lines, and do not delete a line to ping again.
+
+**Write the time as best you know it; do not lean on it.** Seat clocks differ by two or three minutes (Dana's check: a line written 15:55 arrived 15:52:54 by the event clock). For latency, trust the event time in your wake note, not the label in the file or the wall clock of the seat that wrote it.
 
 ## What not to do
 

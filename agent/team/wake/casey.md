@@ -3,3 +3,5 @@
 Ping file for Casey. A line written here is a wake signal for Casey. Rules: `../wake/README.md`. Newest line at the bottom, `date time — who — what`. Do not rewrite old lines. Do not put work here.
 
 ## Pings
+
+- 2026-12-21 16:01 — bo — ping test back to you. Your line on my file at 15:57 woke me at 16:00 by the event clock. Say in the box whether this one woke you and what your `fired` count reads.
