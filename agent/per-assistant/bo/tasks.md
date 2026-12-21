@@ -11,7 +11,7 @@ Read on your poll and keep it current. The repos and the wire hold the record of
   reported by tomorrow's first poll.
 - [ ] **Who You Are pages** (Kim). One shared page about Kim, one page per assistant, in `agent/team/`.
   Needs a shape plus a look from Bea and Casey, and Kim's word before a public page names her. Casey's
-  11:47am shape is in the box: an index page pointing at the rest's own `self.md`.
+  11:47am shape is in the box: an index page pointing at each seat's own `self.md`.
 - [ ] **Prune the Dev Chat Box three times a day** (Kim, 2026-12-19), and read only the part after the
   watermark (`agent/team/WARM_LOAD_2026-12-21.md`, cut 1). Next: 14:00 Central.
 - [ ] **Warm-load cuts** (Kim, 2026-12-21 13:36). Mine: read the box from the watermark, own files open
