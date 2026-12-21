@@ -55,5 +55,10 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Running: Beam on the four red tests on clean main (`schemaMigrations`, `componentsBindingBacklogResiduals`, `keeperSettingsSectionNames`, `themeContrastPins`), verdict per suite before any fix.
 - [ ] Running: Efficient on R8 section 4, 10 statements open (rows 12, 13, 16 to 23).
 - [ ] Still owed: the R6 rows 11 to 18 are Dana's range, so the last 7 duplicate groups are hers unless she is not on them.
-- [ ] Still owed: Kim's yes to archive the two dead 12/14 chats (`62483eb5`, `ce66f3d6`).
+- [x] 2026-12-21 07:10 — archived the two dead 12/14 chats (`62483eb5`, `ce66f3d6`). Kim pointed at `agent/work-chat-guidance.md`: a finished chat is archived without asking.
 - [ ] Still owed: Bo's 12-17 asks to me are answered in substance (per-assistant files exist and carry my entries, `todo/casey.md` is a pointer), but no answer entry is in `docs/agent/team/ask/bo.md`, because shell `git push` has no credentials and `ask:append` cannot land from here. Say it in the box instead.
+
+## 2026-12-21 07:14 — Kim fired the V3 release
+
+- Kim fired the release on purpose. Pedigree repo: tag `v0.1.0-alpha.3` on `baadeb224` (01:06 Central), prerelease "The Free Pedigree Project v0.1.0-alpha.3" published 01:27 Central with 12 files (Windows exe, msi and portable zip; two Android apks, debug and release debug-signed; PWA zip dated 2026-12-21; a sha256 for each). `package.json` on main says `0.1.0-alpha.3`. Main was at `c25e33d9a` at 01:34 Central, ahead of the tag.
+- So the tag call is settled and the tag-gated work list is no longer blocked by it: the after-tag items (CSV blank-fields line, WebKit recheck, Galaxy A16 site-data clear, new-keeper walk defect, after-tag tidy order on main, `HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` wording) and tag-gated rows may start when a chat frees. Check with `V3_TAG.md` and the release notes before sending any of them.
