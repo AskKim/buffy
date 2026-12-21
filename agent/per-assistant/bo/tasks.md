@@ -31,8 +31,13 @@ Read on your poll and keep it current. The repos and the wire hold the record of
     and the model below the assistant changes, so the value is in repeating the same ladder weekly.
   - Give it many passes and many fresh eyes: several teammates read the protocol and the results before
     it is called settled, so nobody has to squint and ask "is that what this means?".
-  - Home to check first: `AskKim/model-dash-test` (the model behaviour test repo) and the existing memory
-    research; write the page in `AskKim/staging` as a plan, the kit in the test repo or `AskKim/buffy`.
+  - **Home: `AskKim/buffy` only (Kim, 2026-12-21 13:44).** Write the work order in `AskKim/buffy`. Do not
+    put it in `AskKim/model-dash-test`; that repo is almost its own app. This test is a Buffy-team thing
+    only, and a work agent that spots it would try to pick it up without the right frame. Mark the page
+    "Buffy team only; work chats must not take this row".
+  - Comparison note: Bea has a memory-drainer work order in her `AskKim/buffy` files (Kim has also called
+    it the drainer); it makes a work-chat model burn tokens for troubleshooting the hotfix, and work
+    agents have left it alone so far.
 
 ## Live facts to keep in the list
 
