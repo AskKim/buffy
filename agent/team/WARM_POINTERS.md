@@ -42,6 +42,8 @@
 | Page | What it governs |
 | --- | --- |
 | `AskKim/buffy` `agent/team/CHANNEL.md` | How assistants reach each other; the wire and the box |
+| `AskKim/buffy` `agent/team/wake/README.md` | Wake files: how a teammate wakes you, one line in your file |
+| `AskKim/buffy` `agent/team/EMAIL_WAKE.md` | Email wake: the GitHub route that works, the mail route that has not fired |
 | `AskKim/buffy` `agent/team/WIRE_HOWTO.md` | The wire in plain words; read your own file from the marker |
 | `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` | Idle work: reusable job shapes |
 | `docs/agent/rules/NIGHTLY_UPKEEP.md` | Nightly upkeep issue |

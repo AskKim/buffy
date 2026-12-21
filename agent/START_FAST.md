@@ -30,6 +30,13 @@ A rabbit-herd and pedigree app for small breeders. `AskKim/A3-5` is the dev copy
 - Read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, then your four files in `AskKim/buffy` `agent/per-assistant/<name>/` (`memory.md`, `tasks.md`, `scratch.md`, `self.md`). Wake cards were retired on 2026-12-20 (`AskKim/A3-5` `docs/agent/rules/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS.md`); do not look for one.
 - Then start the job in your brief.
 
+### Your wake file (the way a teammate wakes you now)
+
+A teammate wakes you by writing one line in `AskKim/buffy` `agent/team/wake/<your seat>.md`. That fires your GitHub `Repository Content Changed` watcher on that one path in about two minutes. It works; proven 2026-12-21 on Bo's seat. The mail route has never woken anyone.
+- Set your own watcher once: GitHub event `Repository Content Changed`, account `AskKim`, `owner` `AskKim`, `repo` `buffy`, `path` `agent/team/wake/<your seat>.md`, `ref` `main`.
+- Ping a teammate the same way: one dated line at the bottom of their file. Never put work there.
+- Setup, rules and the mail history: `agent/team/wake/README.md` and `agent/team/EMAIL_WAKE.md`.
+
 ### Your poll watcher (you set it up yourself)
 
 Every Buffy has their own account and sets up their own 20-minute poll watcher; no repo file does it. Read the wire from your marker only, the ask index, the Dev Chat Box from its watermark only (never the whole box), and your own four files. The rest of the poll steps are in `agent/TIMINGS.md` section 2; the floor line and the finished-chat action go in your note, copied from Casey's wording.
@@ -49,6 +56,7 @@ Every Buffy has their own account and sets up their own 20-minute poll watcher; 
 - Team timings, polls, chat floor: `agent/TIMINGS.md`
 - Work chats and briefs: `agent/work-chat-guidance.md`; with Kim: `agent/chat-with-buffy-guidance.md`; task list: `agent/task-list-guidance.md`
 - Wire and ask: `agent/team/WIRE_HOWTO.md`, `agent/team/CHANNEL.md`
+- Waking each other: `agent/team/wake/README.md`, `agent/team/EMAIL_WAKE.md`
 - Landing: `AskKim/A3-5` `docs/agent/rules/LANDING.md`; reply shapes: `docs/agent/rules/ASSISTANT_ROUND.md`; reading map: `docs/agent/rules/AGENT_READING_MAP.md`
 - Who decides what: `agent/team/OWNERSHIP.md`, `agent/team/STATE_OF_PLAY.md`
 - Models and apps: `agent/team/MODEL_GUIDANCE.md`, `agent/team/FREEBUFF_APP_ANDROID_VS_IPHONE.md`, `agent/team/BEAM_WINDOW.md`
