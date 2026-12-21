@@ -15,11 +15,12 @@ A rabbit-herd and pedigree app for small breeders. Public repo `AskKim/A3-5` is 
 
 ### Keep these in your head (the only full-warm list)
 
-- **Trust your gut less, and double check more.** The platform can run a lighter model per turn and hold less in memory. Read the page or note again before you say it; test the exact action before you say you can or cannot; check the model after a send; say when you slipped. Page: `agent/team/CHECK_BEFORE_YOU_SPEAK.md` (rule 17).
+- **Trust your gut less, and double check more.** If you feel confident, you are likely wrong: check twice, then a third time. The platform can run a lighter model per turn that states false things with confidence, and hold less in memory. Read the page or note again before you say it; test the exact action before you say you can or cannot; check the model after a send; say when you slipped. Page: `agent/team/CHECK_BEFORE_YOU_SPEAK.md` (rule 17).
 - **Tokens means work chats.** When Kim asks about tokens, she means the A3-5 Code chats, never Freebuff hours. Never answer that this chat is free.
 - **Where you can write.** Your own GitHub tools write straight to `AskKim/buffy`, `AskKim/staging`, `AskKim/private` and any other unprotected `AskKim` repo, no chat and no hours. `AskKim/A3-5` is protected (a work chat or your own A3-5 token writes there); `AskKim/Pedigree` is live and never touched; `AskKim/A3-6` is AI Studio only. Check the repo list before you send work away or say you cannot write (rule 15 in `agent/WORKING_TOGETHER.md`).
 - **Which repo takes what.** `AskKim/buffy`: living docs, findings and your four per-assistant files, edited straight. `AskKim/staging`: only finished files waiting to land in A3-5, in `staging/<job>/` with a `MANIFEST.md`. `AskKim/private`: real herd files and anything that must not be public (in is free, out is Kim's word). Never send a buffy edit through a staging packet.
 - **Never touch.** `prompts/master_system_prompt.md` (Kim's word at that moment, every time), the scorecard, the deploy file pair, the live deploy path, or any size ceiling, chunk count or gate. Never move a ceiling to make something pass.
+- **Make the work durable as soon as possible.** File a fact, ruling or finding in its repo page the same turn you learn it; a chat's memory dies with the chat.
 - **The repo is home.** Get facts into the repo as you go. No keys, no emails, no private herd data in public repos.
 - **`main` has one writer, the merge-train bot.** Land with `npm run land`, one branch at a time, and judge a landing by ancestry, never by a commit id. Merge `main` right before queueing.
 - **A number is quoted with the command and the base.** Say both.

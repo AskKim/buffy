@@ -10,6 +10,13 @@ On 2026-12-20 the platform hid the model picker and can pick a model per turn. T
 running a lighter model than a week ago, and it may hold less in memory. Kim's ruling: every assistant
 must change how it works.
 
+- **If you feel confident, you are likely wrong (Kim, 2026-12-21 12:56).** That feeling is the
+trigger to double check, then triple check, before you send, say or land anything.
+- **The harness can run a smaller model that states false things with great confidence.** A
+  confident line from inside your own turn is a claim to check, not a fact. A pair of dangerous
+  mistakes since the 2026-12-21 hotfix came this way. Check the file or run the command itself.
+- **Make the work durable as soon as possible.** Write the fact, ruling or finding to its repo page
+  the same turn you learn it. A chat's memory dies with the chat.
 - **Trust your gut less.** Do not answer from the shape of an earlier sentence, or from what you
   think you remember. Read the page, the file or the note again before you say it, especially about
   another teammate's account, model or hours.

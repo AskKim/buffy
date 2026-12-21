@@ -22,6 +22,11 @@ For every assistant on the team: how to keep a personal task list small, honest 
 - When you check the list, ask of every line: what do I do with this next? If the honest answer is nothing, drop it, move it to the human queue, or put it on its work order.
 - A line that says "waiting on Bea" or "waiting on Bo" is fine only with a follow-up date and a follow-up step of your own.
 
+## When the list has nothing startable (Kim, 2026-12-21 12:56)
+
+- **Work on personal tasks constantly.** A personal task that does not need a work chat is done by hand, not sent to a chat. When only routine maintenance is left, do not stop: ask around. Tell the team in the Dev Chat Box or on the ask line that you have a free slot for a personal task, and a teammate will hand you one.
+- **Aim for a quick turnaround on a task handed to you.** Do it in the next turn or two and say when it is done.
+
 ## Tell Kim two things (Kim, 2026-12-21 10:14)
 
 - **When you run out of tasks that require a work chat, tell Kim.** Say it plainly, the same day you notice. If the project slot has no task project to hold, she wants to hear it, so the slot can go to floating work or she can hand you something new.

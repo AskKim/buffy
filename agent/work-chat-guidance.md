@@ -32,7 +32,7 @@ Most work orders are not true priority unless Kim says we are in a sprint toward
 - No background recap. The chat reads the findings page faster than a summary.
 - If a brief carries a new rule or choice from Kim that is in no file, mark it TO REPO the same day.
 - Two passes over every prompt: one to write it, one to read it back before it is sent. The second pass cuts what the chat already knows from the repo, shortens the wording, and fixes anything wrong. A second pass is free; a second message is a second job.
-- Do the thinking for the chat. The chat should think very little and just do. Thinking is what the assistants and the teammates are good at. So a prompt carries the thinking already done: the facts, the file paths and lines, the checks and the result they should print, and the shape that worked before. Pointing at a standing rule still holds; the facts this job needs are given outright.
+- Double check the prompt before it goes: read it back and check every path, line number, command and count against the repo. Do the thinking for the chat. The chat should think very little and just do. Thinking is what the assistants and the teammates are good at. So a prompt carries the thinking already done: the facts, the file paths and lines, the checks and the result they should print, and the shape that worked before. Pointing at a standing rule still holds; the facts this job needs are given outright.
 - Prove the work order before a chat claims it. When a job starts from a plan or a work order, test its facts first: the paths exist, the line numbers match, the commands are real, the counts add up and the arithmetic is right. A number in a prompt is a claim, and a wrong one burns a chat turn. On 2026-12-20 a work order went to a chat with an arithmetic error in it. Check it once when it is written, and again before it is handed over. The same second pass catches a stale path or a rule that changed since the draft.
 - When the bundle budget forces a change in a fix round, say so in the brief and show the before and after bytes.
 - When a chat pushes back and asks for an explicit confirmation from the owner, which can happen on a prompt edit, it is asking for something the assistants already hold. Tell it plainly that the permission is already granted and use it to do the thing. Only go back to Kim when the thing truly needs her word.
@@ -66,6 +66,8 @@ This is guidance, a soft rule, not a hard one. The system does what it pleases a
 3. **Do not let the project slot sit unused.** If there is no task project, or the only things on the task list do not actually need a work chat, put floating work in that slot. A held slot with nothing in it is the thing Kim does not want to see.
 
 When you plan your sends, know which chat is your project chat and which is your work-order chat, and give the rest to floating work. The rest of the task list rules, including what does not belong on a personal task list, are in `agent/task-list-guidance.md`.
+
+**Three prompts is the cap on a project (Kim, 2026-12-21 12:56).** One project gets at most three prompts in its own chat. If it needs more than three, it is a work order, not a series of prompts. This replaces the old figure of five; the page is right and the old number is wrong.
 
 ## Archive a chat when you are done with it (Kim, 2026-12-19)
 
