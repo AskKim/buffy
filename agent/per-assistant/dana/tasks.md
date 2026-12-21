@@ -10,10 +10,13 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 
 None. Every task I hold is done, decided and tracked, or waiting on another chat.
 
+## Project I put my hand up for (Kim asked 09:24)
+
+`V3-TO-V4-MIGRATION-PATHWAY-1`, the work order in `AskKim/staging` `plans/workorder-v3-to-v4-migration-pathway.yaml` (rows M1 to M6). Case for it: it is the one failure that would hurt a keeper worst when V4 arrives, and it needs measure-first work with every claim tied to a build. **Its own start gate says do not start until Kim or Bea says the V4 tag is next**, so it stays untouched until then. Kim has not answered the offer yet.
+
 ## Tracked elsewhere, not on this open list
 
-- **My call to make:** the round 2 scope for `PLAN-COUNTS-TO-JOBS-1` (the other staging plan files only, or also the commit-stat counts in `workorder-after-tag-tidy.yaml`). Round 1 landed 08:58 as staging commit `881308d`.
 - **With Bea:** the three wording calls W1-W3 from `COUNTS-AFTER-STRESS-1` (total includes archived animals, Bench shows active animals, Dashboard strip says `Breedings` not `Kindlings`).
 - **With Bo or Bea:** the S1 row call on `plans/handoff-opfs-sahpool-hardening.yaml`, carried by that work order.
 - **With Kim:** the card text pick at 390 px (A, B, C or D), the three import choices, the Windows 11 run, the `engine` and `starter` repos, and the ending-rule clash.
-- **Running in my chats, 09:08 Central:** Beam `LISTBOX-ONE-TAB-1` (my call: ArrowDown only); chat `95d1706f` `HALF-WRITE-NOTICE-1`. Chat `cfa9316f` is free.
+- **Running in my chats, 09:26 Central:** chat `95d1706f` `HALF-WRITE-NOTICE-1`; chat `cfa9316f` `T1-TRANSFER-SHAPES-1` (12/14); Beam on `PLAN-COUNTS-TO-JOBS-1` round 3.
