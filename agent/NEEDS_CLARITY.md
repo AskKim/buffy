@@ -62,11 +62,12 @@ entry's status line.
 - Repair: Casey writes the 2026-12-19 recap with Kim's date and notes this entry.
 - Repair result: `AskKim/buffy` `agent/RECAP.md` now says the title takes Kim's Central date, and that a page written after midnight UTC but before Kim's midnight says both dates in its first line. Both parts say it. Fixed 2026-12-20 15:05.
 
-### 2026-12-19 23:45 CST — casey — status: open — findings pages against Kim's file ruling
+### 2026-12-19 23:45 CST — casey — status: fixed — `be958073` — the buffy audits path is proved
 - Unclear: Kim's ruling says no dev-only doc stays in `AskKim/A3-5`, but every review round writes a new findings page into its `docs/agent/findings/`. Nothing says whether findings are the exception.
 - Where: Kim's 2026-12-19 file ruling; `AskKim/A3-5` `docs/agent/findings/` (10 text pages, 209 images).
 - Proposed fix: reviews write their findings to `AskKim/buffy` `audits/code-review/`, and A3-5 findings are read-only history.
 - Repair: Casey keeps the review findings in buffy, and this entry stays open until a review round proves the path works.
+- Repair result: proved on 2026-12-21. The HALF-WRITE fresh-eyes read wrote its findings page to `AskKim/buffy` `audits/code-review/HALF_WRITE_FRESH_EYES_2026-12-21.md` (`be958073`) and its one break was fixed, so a review round no longer needs a page in `AskKim/A3-5` `docs/agent/findings/`. The R8 read's row list now lives in `AskKim/staging` `plans/workorder-r8-duplicate-rows.yaml`, and `agent/team/FINDINGS_UPKEEP.md` rule 8 (`dfc4d2c9`) moves any live row to a staging plan file before the 24-hour prune. A3-5 findings are read-only history. Closed.
 
 ### 2026-12-19 23:45 CST — casey — status: fixed — `9da6ec0b` — "waiting on a decision" read two ways
 - Unclear: review reports use "waiting on a decision" for anything no live doc reads. The decision is often mine to make from Kim's standing rules, so the size sits still while it reads like it waits on Kim.
