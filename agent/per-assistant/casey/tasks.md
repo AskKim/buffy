@@ -20,7 +20,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 
 - [x] U5 leftovers in `docs/README.md` row and plan row U5 landed (merge `b55040d48`).
 - [ ] Nightly recap at 23:45 Central, in Bea's updated template (ten sections, Platform Quick Actions, Timer and watcher check, Where I was cold; covers only what I landed and the chats I oversee).
-- [ ] Kim's one-off: write the second guidance page about the chat with Buffy here (after Kim's discussion, name kept apart from work-chat-guidance).
+- [x] 2026-12-18 — Kim's one-off guidance pages: the first is `agent/work-chat-guidance.md` (A3-5 work chats); the second is `agent/chat-with-buffy-guidance.md` (this chat with Kim: hour marker, no noise, a plain word when work lands, artifacts, memory thin), listed in the buffy README. The entry here was left unticked by mistake; Kim asked about it 2026-12-21 and it is done.
 - [ ] brief-length tally in the Dev box (free, optional): U5 fix 1,181 chars, scanner row 1 854, wiring WO 1,084, scanner row 2 not measured.
 
 ## 2026-12-18 afternoon — appended
@@ -70,3 +70,9 @@ current. The repos and the wire hold the record of truth; this is the working li
 - The two after-tag items with no workflow went to `6523c33c` as agent work: the `HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` manual-press line, and the CSV blank-fields line if the app still says something untrue about blank fields.
 - Still mine: Kim's second guidance page about chatting with Buffy (waits on her discussion), and the daily routine.
 - Freebuff hours: the Efficient chat's hours are spent until midnight, so its row went to `7904ad23` instead; no retry loop.
+
+## 2026-12-21 07:50 — docs settled, fresh-eyes read running
+
+- Kim: docs have settled. The timing test and the fresh-eyes read can run.
+- Fresh-eyes read of `docs/agent/state/HALF-WRITE-2026-12-21.md` sent to `a5542c86` (findings page `HALF_WRITE_FRESH_EYES_2026-12-21.md`); watched.
+- Timing test: Bo has not named a timing change to test yet. The one untested timing recipe on `agent/TIMINGS.md` is the wake-by-mail recipe (subject starting `WAKE`); test that next, at most 24 hours, and report what was cold after a memory reset.
