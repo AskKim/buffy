@@ -76,6 +76,7 @@ Archive every chat you are finished with. When its job is landed and you need no
 - Stay warm when the next job is small on the same pages, or the chat is already loaded on that exact ground. A new chat pays rule reading and setup first; weigh that against the job.
 - Start fresh when the chat has drifted: repeated failures, a wrong assumption, ignoring the reply shape, or a long history that no longer matches its work.
 - Split one work order when its pieces do not touch. Connected rows stay in one chat; a disconnected piece gets its own.
+- A walk is one row per chat (Kim, 2026-12-15). A walk chat lands no intermediate commits, so a chat that dies mid-walk loses every row it held. Send a walk one chat per row, and tell the walk chat to land and commit each row before it starts the next. Split the walk again into fresh chats when a walk chat dies.
 - When a chat moves to a new job, rename it to match.
 
 ## A chat that stops to ask
