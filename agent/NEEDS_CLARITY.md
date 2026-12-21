@@ -42,6 +42,18 @@ entry's status line.
 
 ## Log (newest first)
 
+### 2026-12-20 23:45 CST — casey — status: open — a count line is not the rows
+- Unclear: whether a count line may stand in for reading the rows. Twice tonight the count was right and the rows were not read before a mark.
+- Where: the same page, the count lines under "Counts at the top" and at the section 1 header.
+- Proposed fix: mark a row only after reading the row itself, and count the section's rows against the count in the same pass.
+- Repair: casey. The next mark round reads each row before it writes anything.
+
+### 2026-12-20 23:45 CST — casey — status: fixed — a brief named one file and the statements lived in three
+- Unclear: which file holds a findings row's statement. My brief for R6 section 4 said all six statements were in `src/features/README.md`; rows 5 and 6 are in `src/components/README.md` and on the nine pedigree file headers. The chat read the rows and caught it.
+- Where: `docs/agent/findings/CODE_REVIEW_R6_FEATURES_2026-12-20.md`, section 4, rows 5 and 6.
+- Proposed fix: a brief that sends a row must quote the file the row names, never a summary of where the writer thinks the row lives.
+- Repair: fixed in the next brief the same evening. Worth keeping as the rule for any brief built from a table.
+
 ### 2026-12-19 23:45 CST — casey — status: fixed — `9da6ec0b` — two dates in one evening
 - Unclear: pages written tonight are dated 2026-12-20 because the repo timestamps are UTC, while Kim's day is still 2026-12-19. The recap rule does not say which date its title takes.
 - Where: `AskKim/buffy` `agent/RECAP.md` and `agent/RECAP_TEMPLATE.md`, the title line; and every findings page landed after 06:00 UTC.
