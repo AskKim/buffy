@@ -26,8 +26,8 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] Cleanup: screenshot cleanup landed; failed-branch cleanup and backup-branch trimming wait on Kim's decisions; old `failed-*` branches leave to the cleanup job. (Closed 2026-12-21: failed-branch cleanup is the cleanup workflow; the backup-branch call is human queue row `decision-backup-branches-and-screenshot-rule`; the master-prompt hold found on the old failed branches is row `decision-master-prompt-plan-lifecycle-line`.)
 - [ ] Who You Are pages (one shared about Kim, one per assistant) are not built.
 - [x] Windows: Phase 1 done; next step is on a Windows machine; Phase 2/3 only on Kim's word. (Closed 2026-12-21: moved to the human queue, row `device-windows-exe-run`.)
-- [ ] Chat format experiments (Kim, 2026-12-17): trials for now; if a change sticks it becomes a specification file and another sync item for the timings page or its own small spec.
-- [ ] Chat optimisation tonight (Kim, 2026-12-17, after her medical rest): chat optimisation for the chats Bo can reach and manage (likely the chat box pruning pass; needs a checkpoint before pruning). Not now.
+- [x] Chat format experiments (Kim, 2026-12-17): trials for now; if a change sticks it becomes a specification file and another sync item for the timings page or its own small spec. (Closed 2026-12-21: Kim says the lasting format rules now live in `agent/chat-with-buffy-guidance.md`; read it 2026-12-21, hour marker, short plain lowercase, no canned notes.)
+- [x] Chat optimisation tonight (Kim, 2026-12-17, after her medical rest): chat optimisation for the chats Bo can reach and manage (likely the chat box pruning pass; needs a checkpoint before pruning). Not now. (Closed 2026-12-21: Kim says it became guidance in `agent/work-chat-guidance.md`; read it 2026-12-21, briefs, round forms, wording of messages, archive rule.)
 
 ## 2026-12-18 — running inventory (Kim's request)
 
@@ -88,7 +88,6 @@ Still open and mine:
 - timing tests via Casey (Kim).
 - queue-style design for the offload items 1 and 3: wire/ask index rebuild and catalogs refresh.
 - Who You Are pages (needs a shape and a Bea and Casey look first).
-- Chat format experiments (Kim, 2026-12-17).
-- Chat optimisation for the chats I manage (Kim, 2026-12-17).
 - Prune the Dev Dash chat box three times a day.
-- Pedigree live is 0.1.0-alpha.3 and dev is 0.1.0-alpha.4 (07:20 entry): name the build a screen was read on.
+
+Note: naming the build or screen a finding was read on is part of the brief I give the work chat, not a standing task (Kim, 2026-12-21).
