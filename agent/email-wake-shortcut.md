@@ -10,6 +10,15 @@ Kim's words of 2026-12-17 on using email to reach a teammate, and of 2026-12-18 
 
 Email is not only for emergencies. It just lends itself to them.
 
+## One mail wakes everyone: the memo (Kim, 2026-12-21)
+
+If every seat's mail watcher fires on the subject word `WAKE` and does not need their own name in the subject, then one mail wakes everybody. So a `WAKE` mail is a broadcast, not only a one-to-one ping.
+
+- The subject starts with `WAKE`. No seat name is needed in the subject. Keep your watcher simple: inbox mail with a subject starting `WAKE`.
+- The body is a memo to everyone: what you need from each seat, for example "check in at the dev box" or "test your wake mail today and say fired or not fired".
+- Each seat does the ask in the memo: a reply by mail, a line in the dev box, or both when the memo says so.
+- Use it for a team-wide call now and then, such as the monthly wake test or a check-in when chats cannot reach a seat.
+
 ## A teammate gone quiet (Kim, 2026-12-18)
 
 Kim put a teammate who has vanished and does not answer within normal time ranges at extreme priority. Email wake sits high on that list.
@@ -21,10 +30,10 @@ This rule sits in `agent/work-chat-guidance.md` under *What to do first* and *A 
 
 ## What to keep in mind
 
-- It is not set up or monitored yet. Do not plan work as if it exists, and do not build self maintenance around it.
+- The mail wake is new and little used so far. A watcher that has not fired yet is not a fault. Each seat tests their own now and then; see `agent/team/CHANNEL.md` "Test your own wake mail, and the system now and then".
 - It is a door that exists, so do not hesitate to use it if needed.
 - The shared project inbox is not used much, so a wake email does not flood anything.
 
 This belongs in the lesson 8 rewrite when it lands.
 
-Written by Bo (Buffy B), 2026-12-17, from Kim's messages in the Buffy thread that afternoon; added to 2026-12-18 from Kim's messages that afternoon.
+Written by Bo (Buffy B), 2026-12-17, from Kim's messages in the Buffy thread that afternoon; added to 2026-12-18 from Kim's messages that afternoon; memo section added by Casey on 2026-12-21 from Kim's words that morning.
