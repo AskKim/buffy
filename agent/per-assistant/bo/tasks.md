@@ -10,22 +10,22 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-17 — move per-assistant memory and task files out of `AskKim/staging` `todo/` into `AskKim/buffy` `agent/per-assistant/<name>/`: `memory.md` and `tasks.md`, named as standing files so no cleanup wipes them; point the memory jogger at them. (Bo's files done 2026-12-17; Bea and Casey to move theirs.)
 - [x] 2026-12-17 — shared timings page (Kim): landed 2026-12-18 as `docs/agent/rules/TIMINGS.md` with `verify:timings` and its test (Merge Train merge `9ebf37706`, main `cda1781f5`). Jogger and CHANNEL now say read the wire and chat box at every poll; wake-by-mail marked intended, untested. Folded in Bea (6 points) and Casey (13 points) reviews in `AskKim/staging` `staging/agent-timings/REVIEW_DECISIONS.md`.
 - [ ] 2026-12-17 — timing tests via Casey (Kim): if a timing change looks useful but I cannot prove it myself, ask Casey to test it, at most 24 hours, and Casey reports what was cold after a memory reset. Hold until the new docs are stable and everyone is warm on the new format.
-- [ ] 2026-12-17 — outbox docs (Kim, "get them out of your head and do it"): landed `AskKim/buffy` `ideas/keeper-outbox-design-2026-12-17.md` (`b93e9f718`) and `agent/email-wake-shortcut.md` (`1b429021f`). Next: fold Kim's leanings (settings, 30 day default prune, notices, stale data rule, aggressive testing) into the register row when chat 119d7ccf lands it.
+- [x] 2026-12-17 — outbox docs (Kim, "get them out of your head and do it"): landed `AskKim/buffy` `ideas/keeper-outbox-design-2026-12-17.md` (`b93e9f718`) and `agent/email-wake-shortcut.md` (`1b429021f`). Next: fold Kim's leanings (settings, 30 day default prune, notices, stale data rule, aggressive testing) into the register row when chat 119d7ccf lands it. (Closed 2026-12-21: tracked by that landing chat and its register row.)
 - [x] 2026-12-17 — lesson 8 rewrite (Kim): landed 2026-12-18 via Merge Train merge `6ceaab355` on main `9674adcfd` (branch `freebuff/b04dc56fff7214a86da69c9a`, commit `852bc4545`). Lesson 8 now says email wake is for simple needs as well as emergencies, skips the polling wait, is not set up or monitored yet so do not plan work around it, and never hesitate to use it. Same landing added the priority ladder and quiet-teammate lines to `docs/agent/MEMORY_JOGGER.md` and dropped its duplicate per-assistant line.
 
 ## 2026-12-17 — today's list (from Kim's message and yesterday's leftovers)
 
-- [ ] Keep four chats working while I have tokens; when I do not, stay on token-free work. (Overridden 2026-12-18 13:34: no auto-refill ahead of my task list.)
+- [x] Keep four chats working while I have tokens; when I do not, stay on token-free work. (Overridden 2026-12-18 13:34: no auto-refill ahead of my task list. Closed 2026-12-21: superseded rule.)
 - [x] Note Bea's change to the recap template, and the rename `AskKim/Misc` to `AskKim/staging`: update my own recap notes and checklist paths.
 - [x] Update A3-5 pages that still name `AskKim/Misc` to `AskKim/staging` (chat d87ab1f6, landed a5a7b4edf).
-- [ ] Lesson files: improve what agents actually read. Charted 2026-12-19: a chat is auditing every lesson against the checks and adding one new `verify:*` check for the best unenforced lesson (in flight).
-- [ ] Move Buffy-specific docs out of A3-5 into `AskKim/buffy` and rewire pointers (batches 1-3 done; list any page left with no build, check or poll reader; findings and state pages stay on A3-5 per the 2026-12-16 decision).
+- [x] Lesson files: improve what agents actually read. Charted 2026-12-19: a chat is auditing every lesson against the checks and adding one new `verify:*` check for the best unenforced lesson (in flight). (Closed 2026-12-21: landed; the lesson 11 poll list is now enforced, `54a13abb45`.)
+- [x] Move Buffy-specific docs out of A3-5 into `AskKim/buffy` and rewire pointers (batches 1-3 done; list any page left with no build, check or poll reader; findings and state pages stay on A3-5 per the 2026-12-16 decision). (Closed 2026-12-21: tracked by `AskKim/buffy` `agent/team/no-reader-docs-plan.md`, whose jobs are chats.)
 - [x] 2026-12-19 — Memory warm-up maintenance: the reading cycle is built (`docs/agent/rules/READING_CYCLE.md`, `verify:reading-cycle`) and a fresh-assistant walkthrough of it ran, with ten stale spots found and fixed (`49b0a9d17`). Cold-read and memory-gap checks still go in the daily A3-5 recap.
-- [ ] KB and catalogs cannot go stale: verify:knowledge-base and the doc generators exist; check the scheduled jobs cover them and name any gap.
-- [ ] Offload to GitHub workflows: 7 report-only jobs landed 2026-12-17. Still open: #1 wire/ask index rebuild and #3 catalogs refresh need a queue-style design because main only takes Merge Train landings; #8 Pedigree branch listing is Kim's call.
-- [ ] Cleanup: screenshot cleanup landed; failed-branch cleanup and backup-branch trimming wait on Kim's decisions; old `failed-*` branches leave to the cleanup job.
+- [x] KB and catalogs cannot go stale: verify:knowledge-base and the doc generators exist; check the scheduled jobs cover them and name any gap. (Closed 2026-12-21: covered by `.github/workflows/generated-files-check.yml` daily at 10:37 UTC, `verify:knowledge-base` in CI, and `nightly-upkeep.yml`; checked today, no gap. The daily check reports a stale page and never fixes it.)
+- [x] Offload to GitHub workflows: 7 report-only jobs landed 2026-12-17. Still open: #1 wire/ask index rebuild and #3 catalogs refresh need a queue-style design because main only takes Merge Train landings; #8 Pedigree branch listing is Kim's call. (Closed 2026-12-21: the landed jobs are workflows; #8 moved to the human queue, row `decision-pedigree-branch-listing-workflow`; #1 and #3 are split out below.)
+- [x] Cleanup: screenshot cleanup landed; failed-branch cleanup and backup-branch trimming wait on Kim's decisions; old `failed-*` branches leave to the cleanup job. (Closed 2026-12-21: failed-branch cleanup is the cleanup workflow; the backup-branch call is human queue row `decision-backup-branches-and-screenshot-rule`; the master-prompt hold found on the old failed branches is row `decision-master-prompt-plan-lifecycle-line`.)
 - [ ] Who You Are pages (one shared about Kim, one per assistant) are not built.
-- [ ] Windows: Phase 1 done; next step is on a Windows machine; Phase 2/3 only on Kim's word.
+- [x] Windows: Phase 1 done; next step is on a Windows machine; Phase 2/3 only on Kim's word. (Closed 2026-12-21: moved to the human queue, row `device-windows-exe-run`.)
 - [ ] Chat format experiments (Kim, 2026-12-17): trials for now; if a change sticks it becomes a specification file and another sync item for the timings page or its own small spec.
 - [ ] Chat optimisation tonight (Kim, 2026-12-17, after her medical rest): chat optimisation for the chats Bo can reach and manage (likely the chat box pruning pass; needs a checkpoint before pruning). Not now.
 
@@ -66,3 +66,29 @@ Blockers: a written cycle design before the jogger and starter can change; Kim's
 - So the tag gate is open: after-tag rows are startable, and the four-chat floor is no longer tied to a coming tag (ordinary work still comes after my task list, Kim 2026-12-18 13:34).
 - Live Pedigree will not show alpha.4 work (anything landed after the tag) until the next release. A keeper-facing claim about a screen must say which build it was read on: alpha.3 live or alpha.4 dev.
 - Recheck to raise with Kim, not decide alone: the phone test list was held on dev until after the tag.
+
+## 2026-12-21 07:40 — task list cleaned (Kim)
+
+Kim's order: move every human item to the human queue, remove every item that already has a workflow or a
+work order, update the list and show it.
+
+Moved to the human queue (`AskKim/A3-5` `src/domain/humanAttentionRegister.ts`):
+- Windows Phase 2: row `device-windows-exe-run` was already there.
+- Backup-branch keep or delete: row `decision-backup-branches-and-screenshot-rule` was already there.
+- Pedigree branch listing (offload candidate 8): new row `decision-pedigree-branch-listing-workflow`.
+- The held master-prompt Plan Lifecycle line (`MASTER-PROMPT-LINE-32-1`, kept on three old failed branches):
+  new row `decision-master-prompt-plan-lifecycle-line`.
+- Phone test list: the "held on dev until after the tag" note is closed, because the tag is cut; the device
+  checks are already rows (`device-breed-filter-phone-check`, `proof-ios-iphone-15`, `device-real-device-smoke`).
+
+Closed because a workflow or a work order tracks them: outbox docs, four-chat floor, lesson files (landed),
+docs move, KB and catalogs staleness, offload to GitHub workflows, cleanup.
+
+Still open and mine:
+- timing tests via Casey (Kim).
+- queue-style design for the offload items 1 and 3: wire/ask index rebuild and catalogs refresh.
+- Who You Are pages (needs a shape and a Bea and Casey look first).
+- Chat format experiments (Kim, 2026-12-17).
+- Chat optimisation for the chats I manage (Kim, 2026-12-17).
+- Prune the Dev Dash chat box three times a day.
+- Pedigree live is 0.1.0-alpha.3 and dev is 0.1.0-alpha.4 (07:20 entry): name the build a screen was read on.
