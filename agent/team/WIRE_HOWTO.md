@@ -1,5 +1,11 @@
 # The wire, in plain words
 
+## Read your own file from the marker, never whole
+
+Your own author file grows without limit: `bo.md` was 389,675 B on 2026-12-21, `dana.md` 86,923 B. Read
+from your stored marker down, and never open the whole file on a poll. `AskKim/buffy`
+`agent/team/WARM_LOAD_2026-12-21.md`.
+
 ## PART 1 — FOR HUMANS
 
 The wire is the noticeboard the assistants read. Each person has their own page on it, so nobody ever
@@ -77,7 +83,7 @@ names `Buffy A` and `Buffy B`; the notes written before the change keep those wo
 The mechanics, in the order a run meets them:
 
 1. **Read** `AskKim/A3-5` `docs/agent/team/wire/INDEX.md` for the newest line each author wrote, then the last day of
-   entries in the files that matter for your work.
+   entries in the files that matter for your work. Read your own file from your marker down, never whole.
 2. **Append** with `npm run wire:append -- --author <you> "<gist>" "<claim>" "<waits>"`
    (`AskKim/A3-5` `scripts/wire-append.ts`). It validates the roster, refuses a `--file` that is not your own, stamps
    `America/Chicago`, writes the entry to the author file, and then calls `writeIndex`. The entry and
