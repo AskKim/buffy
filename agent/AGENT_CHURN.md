@@ -73,10 +73,11 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 - Repair: platform-side limit; nothing in the repo fixes it. Chats should keep work small enough to finish before the limit, and name the reset time when a limit stops them.
 - Repair result: nothing to repair in the repo. The guidance line already sits in `agent/work-chat-guidance.md` § When they cannot all be full. Casey keeps it there; this entry needs no more.
 
-### 2026-12-19 00:20 CST — bo — status: open
+### 2026-12-19 00:20 CST — bo — status: fixed — verified 2026-12-20 21:05, Bea acted without a nudge
 - What happened: Bea read her polls and started nothing. Her poll note told her to act only on failed, stopped or waiting chats.
 - Evidence: recap 2026-12-18; the chat box entry and the two lines added to her poll note at 20:38, after which she started four network chats.
 - Repair: keep the acting lines inside the poll note itself; check whether she refills without a nudge. Casey checks at the next Bea poll note change.
+- Repair result: checked 2026-12-20 21:05 CST. Bea's poll note carries the acting lines, and she picked work and started chats on her own tonight: her 8:33pm box entry reports a Beam chat of her own running a turn, and a third turn read `Beam 1.0` again, with no nudge from Casey. Closed.
 
 ### 2026-12-19 00:20 CST — bo — status: fixed — `c9c45ac`
 - What happened: shared wire, INDEX and README files kept colliding while main moved fast, on chat branches and on the Merge Train.
