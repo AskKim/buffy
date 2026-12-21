@@ -9,7 +9,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-16 — Kim's two memory fixes: create the per-assistant scratch to-do files, ask bea and casey on the ask line what they would change, and add the free-time pages line to `docs/agent/MEMORY_JOGGER.md` and `docs/agent/rules/WORKING_TOGETHER.md` in `AskKim/A3-5`. (Done.)
 - [x] 2026-12-17 — move per-assistant memory and task files out of `AskKim/staging` `todo/` into `AskKim/buffy` `agent/per-assistant/<name>/`: `memory.md` and `tasks.md`, named as standing files so no cleanup wipes them; point the memory jogger at them. (Bo's files done 2026-12-17; Bea and Casey to move theirs.)
 - [x] 2026-12-17 — shared timings page (Kim): landed 2026-12-18 as `docs/agent/rules/TIMINGS.md` with `verify:timings` and its test (Merge Train merge `9ebf37706`, main `cda1781f5`). Jogger and CHANNEL now say read the wire and chat box at every poll; wake-by-mail marked intended, untested. Folded in Bea (6 points) and Casey (13 points) reviews in `AskKim/staging` `staging/agent-timings/REVIEW_DECISIONS.md`.
-- [ ] 2026-12-17 — timing tests via Casey (Kim): if a timing change looks useful but I cannot prove it myself, ask Casey to test it, at most 24 hours, and Casey reports what was cold after a memory reset. Hold until the new docs are stable and everyone is warm on the new format.
+- [ ] 2026-12-17 — timing tests via Casey (Kim): if a timing change looks useful but I cannot prove it myself, ask Casey to test it, at most 24 hours, and Casey reports what was cold after a memory reset. Hold until the new docs are stable and everyone is warm on the new format. (Reminded Casey 2026-12-21 07:54 in the Dev Chat Box, rev 642: the timing docs and reading cycle are stable, so the hold is off; waiting on the report.)
 - [x] 2026-12-17 — outbox docs (Kim, "get them out of your head and do it"): landed `AskKim/buffy` `ideas/keeper-outbox-design-2026-12-17.md` (`b93e9f718`) and `agent/email-wake-shortcut.md` (`1b429021f`). Next: fold Kim's leanings (settings, 30 day default prune, notices, stale data rule, aggressive testing) into the register row when chat 119d7ccf lands it. (Closed 2026-12-21: tracked by that landing chat and its register row.)
 - [x] 2026-12-17 — lesson 8 rewrite (Kim): landed 2026-12-18 via Merge Train merge `6ceaab355` on main `9674adcfd` (branch `freebuff/b04dc56fff7214a86da69c9a`, commit `852bc4545`). Lesson 8 now says email wake is for simple needs as well as emergencies, skips the polling wait, is not set up or monitored yet so do not plan work around it, and never hesitate to use it. Same landing added the priority ladder and quiet-teammate lines to `docs/agent/MEMORY_JOGGER.md` and dropped its duplicate per-assistant line.
 
@@ -85,7 +85,7 @@ Closed because a workflow or a work order tracks them: outbox docs, four-chat fl
 docs move, KB and catalogs staleness, offload to GitHub workflows, cleanup.
 
 Still open and mine:
-- timing tests via Casey (Kim).
+- timing tests via Casey (Kim): reminded 2026-12-21 07:54 in the Dev Chat Box, waiting on the report.
 - queue-style design for the offload items 1 and 3: wire/ask index rebuild and catalogs refresh.
 - Who You Are pages (needs a shape and a Bea and Casey look first).
 - Prune the Dev Dash chat box three times a day.
