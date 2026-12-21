@@ -14,7 +14,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Fresh-eyes round on rules and state pages: reads land findings pages, fixes land after. Next: state pages under `docs/agent/state/` (1,475 files), starting with the most-read ones.
 - [ ] Open pointers for Kim or Bea: stale cleanup time in `.github/workflows/weekly-doc-sweep.yml:12-13` and the orphan workflow header comment plus its state page (agents never edit workflow files alone); repo and package names for the engine repo are the owner's choice.
 - [ ] Timing tests via Casey (Kim, 2026-12-17, via Bo's list): if a timing change looks useful but Bo cannot prove it, test it, at most 24 hours; report what was cold after a memory reset. Hold until the new docs are stable.
-- [ ] After-tag work waiting on Kim's or Bea's word: CSV blank-fields line after tag; WebKit recheck on real Safari or iPhone; Galaxy A16 site-data clear survival; new-keeper walk defect; after-tag tidy order on main; `docs/HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` still says manual press for live.
+- [x] 2026-12-21 07:30 — after-tag list trimmed by Kim's rule (drop any item that already has a workflow). Removed as already tracked in `AskKim/staging` `plans/workorder-after-tag-tidy.yaml`: the WebKit real-device recheck (row `WEBKIT_SELECT_AND_VIEWPORT_2026-12-16`, TODO), the new-keeper walk defects (row `NEW-KEEPER-WALK-12-17-1`, DONE), and the after-tag tidy order on main itself. The Galaxy A16 site-data clear survival is a device proof and goes to the owner queue with the human items. Still on my after-tag list, with no workflow: the CSV blank-fields line, and the `docs/HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` line that still says manual press for live.
 
 ## 2026-12-18 — today's list
 
@@ -61,4 +61,4 @@ current. The repos and the wire hold the record of truth; this is the working li
 ## 2026-12-21 07:14 — Kim fired the V3 release
 
 - Kim fired the release on purpose. Pedigree repo: tag `v0.1.0-alpha.3` on `baadeb224` (01:06 Central), prerelease "The Free Pedigree Project v0.1.0-alpha.3" published 01:27 Central with 12 files (Windows exe, msi and portable zip; two Android apks, debug and release debug-signed; PWA zip dated 2026-12-21; a sha256 for each). `package.json` on main says `0.1.0-alpha.3`. Main was at `c25e33d9a` at 01:34 Central, ahead of the tag.
-- So the tag call is settled and the tag-gated work list is no longer blocked by it: the after-tag items (CSV blank-fields line, WebKit recheck, Galaxy A16 site-data clear, new-keeper walk defect, after-tag tidy order on main, `HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` wording) and tag-gated rows may start when a chat frees. Check with `V3_TAG.md` and the release notes before sending any of them.
+- So the tag call is settled and the tag-gated work list is no longer blocked by it: the after-tag items and tag-gated rows may start when a chat frees. Check with `V3_TAG.md` and the release notes before sending any of them.
