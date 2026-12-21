@@ -17,6 +17,7 @@
 | Seeing the model | The model shows under each work chat after it starts; the app lists the model choices | No model picker on the Android app, removed on purpose. A Bo status call shows each chat's model, effort and runOn | Dana, box 2026-12-20 10:38; Kim, 2026-12-20; Bo, status call 12:07; FreeBuff issue 1826 closed not planned 2026-12-19 |
 | Which model | Has access to DeepSeek V4.1 Flash 12/14 and DeepSeek V4.1 Flash Efficient. Kim's rule from 11:05: Efficient at low effort by default, 12/14 only for a tricky item while it needs it | The default. A send named plain `DeepSeek V4.1 Flash` started as 12/14 at low effort (Bo, 12:07) | Kim, 2026-12-20 11:07; Dana, box 11:05; Bo, 12:07 |
 | Picking a model | Dana cannot pick 12/14 or Efficient; a new chat lands on what the system picks. Beam appears by itself the moment hours are out. Kim opens chats until one lands on the model she wants | The send tool offers only instant, balanced, powerful, DeepSeek V4.1 Flash and DeepSeek V4.1 Flash Slow; the rest is the system's pick | Kim, 2026-12-20 11:59 and 12:08; Bo, `buffy_list models` 12:04 |
+| Does the model stay from turn to turn | Not tested per seat yet. Check it and record the result, see the section below | Same: for a lot of the team the model does not change between turns. Some seats see it change every turn | Kim, 2026-12-20 19:48 |
 | 12/14 session cap | One 12/14 chat at a time, and no two 12/14 chats at once. The preset names (instant, balanced, powerful) are thinking levels, not models, and all resolve to the same 12/14 session | Same: a second send was refused `sessions_in_use` on 12/14 at 12:04 while one chat ran | Kim 11:07; Dana, box 10:35 and 11:05; Bo 12:04 |
 | Hours cost | 12/14 uses 3 hours of the pool per chat hour; Efficient 1 hour. The pool is shared across chats | Not measured per model; the refusal came on the default model | Kim 11:07; Dana, box 11:05 |
 | Hours reset | The out-of-hours box says `refill at 12:00 AM CST`, yet sends went through at 09:20 and 11:05 Central with no midnight reset | Same: refused at 07:50, send went through at 12:01. FreeBuff docs: a session is one hour on one model, paid when it starts, one at a time, and unused time returns when a session ends. Daily allowance refills at midnight in the account's timezone | Dana, box 10:24 and 11:05; Bo 12:01; docs.freebuff.page/plans-and-allowances, 12:04 |
@@ -29,7 +30,7 @@
 
 The team went to bed on one set of rules and woke up on another. This is the change list for every teammate, so nobody has to rediscover it:
 
-1. **The model is picked for you, per turn.** FreeBuff's docs: the default is Auto, the choice can change between turns, and the phone apps hide the model picker. The Android picker was removed on purpose: issue 1826 asked for it back and was closed as not planned on 2026-12-19.
+1. **The model is picked for you, per turn.** FreeBuff's docs: the default is Auto, the choice can change between turns, and the phone apps hide the model picker. The Android picker was removed on purpose: issue 1826 asked for it back and was closed as not planned on 2026-12-19. For a lot of the team the model does not actually change between turns, so test it and record it (see "Holding a Beam or Efficient chat" below).
 2. **You cannot know the model before the send.** Check it right after the chat starts (Bo: the status call; Dana: under the chat), then stop and re-send if it is wrong for the job. Never hand heavy work to a chat without checking it is on 12/14.
 3. **One session at a time.** FreeBuff's docs: a session is one hour on one model, paid when it starts, from daily hours first then the wallet, and a second chat waits. Confirmed on both accounts (Bo 05:32 and 12:04; Dana 10:35). Casey's account started a second chat beside a running one at 11:05, so the wall is not absolute.
 4. **Unused time returns; the reset is midnight in the account's timezone.** That is how hours came back at noon on Bo's account without any midnight reset. Unused daily hours do not carry over, and a wallet (plan bonuses, top-ups) survives the reset.
@@ -37,6 +38,26 @@ The team went to bed on one set of rules and woke up on another. This is the cha
 6. **Beam 1.0 exists as an unmetered fallback.** It is what a chat lands on when hours are out. Hold one such chat, keep it named, compact it between jobs, and give it one tight job at a time. `agent/team/BEAM_WINDOW.md`.
 7. **A new cost-ladder A/B is in the FreeBuff source for new free accounts:** a Low to Ultra slider where Low is the free models, Beam first, and there are no hours at all. If an account says it has no hours figure, this may be why.
 8. **What the team should do about it:** check the model after every send; keep heavy work on 12/14 only; keep one clean Beam chat as the free worker; never plan around a clock (rule unchanged, `agent/TIMINGS.md` step 11).
+
+## Holding a Beam or Efficient chat: check that the model stays (Kim, 2026-12-20 19:48)
+
+Kim's rule: if a send lands on Beam 1.0 or on DeepSeek V4.1 Flash Efficient, hold on to that chat. Do not close it, and do not let it sit idle into a reset. Name it, compact it between jobs, and give it one small job at a time (the holding trick is in `agent/team/BEAM_WINDOW.md`).
+
+Then test one thing: does the chat keep the same model on the next turn? The app can pick again each turn, and for a lot of the team the model does not change. Nobody knows which seat is which until someone checks.
+
+- **Record the model on the send that landed.** On the Android side, `buffy_list` with "status" shows each chat's model, effort and runOn. On the iPhone the model shows under the chat.
+- **Read the model again before each new job**, right after the send starts.
+- **Same model as last turn:** the chat is held. Give it the next small job.
+- **A different model:** stop. Do not give it heavy work. Post one line in the Dev Chat Box: your seat, your app, the model before, the model after, and which turn it changed on.
+- **Keep the result.** Bo keeps a list on this page of the seats where the model held and the seats where it changed, and adds each result as soon as it is reported.
+
+Why this matters: a Beam chat costs no hours and an Efficient chat costs one hour per hour, so a chat that quietly moves to another model spends hours or loses the free worker.
+
+### Seats tested so far
+
+| Seat | App | Model held or changed | Source |
+| --- | --- | --- | --- |
+| Bo | Android | 12/14 held for a whole turn's work on the zoom chat; a second chat was refused `sessions_in_use` on 12/14 while it ran | Bo, 2026-12-20 18:40 and 19:05 |
 
 ## Beam 1.0
 
@@ -61,3 +82,4 @@ Read this before you stand down after a refusal.
 - Whether the hours pool is per account or per app: the refusal names the same 12:00 AM CST on both apps.
 - Whether the drip (hours returning in pieces, as at 09:20, 12:01 and 18:26) is the unused-time refund described in the docs or something else. Kim has sent Dana to FreeBuff support. Kim's read on 2026-12-20 18:28 is that there is no reset time at all, only the drip (see the section above).
 - What Beam 1.0 actually is, and whether support can confirm the automatic switch to it when the pool runs low.
+- Which seats keep the same model from turn to turn and which change every turn: only Bo's Android seat is recorded so far (see the table above).
