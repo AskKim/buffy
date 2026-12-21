@@ -6,6 +6,8 @@
 
 **Cut 2026-12-21 (Kim's word):** four groups over two days, down from eight over four. The pages taken out of the rotation are still in the repo and are read on demand, when a job touches them.
 
+**Casey's second look, 2:28pm:** the four groups over two days are right; one page comes back on the rotation: `docs/agent/rules/WORK_ORDER_PROTOCOL.md`, Day 1 afternoon. Do not add a fifth group.
+
 ## Day 1 morning — the core
 
 | Page | What it governs |
@@ -23,6 +25,7 @@
 | `docs/agent/rules/LANDING.md` | Landing on main: the queue, the train and the guard |
 | `AskKim/buffy` `agent/work-chat-guidance.md` | Work chat guidance: briefs, replies, slots, archiving |
 | `AskKim/buffy` `agent/chat-with-buffy-guidance.md` | Talking with Kim in the Buffy chat |
+| `docs/agent/rules/WORK_ORDER_PROTOCOL.md` | Work orders: when a job is one, and how a brief is written |
 
 ## Day 2 morning — proof, decisions, who decides
 
@@ -47,7 +50,7 @@
 
 ## On demand (read when a job touches them, not on a rotation)
 
-`agent/START_AS_A_NEW_ASSISTANT.md` (newcomers, once) · `docs/agent/rules/WORK_ORDER_PROTOCOL.md` ·
+`agent/START_AS_A_NEW_ASSISTANT.md` (newcomers, once) ·
 `docs/agent/rules/PLAN_LIFECYCLE.md` · `agent/HOUSEKEEPING.md` · `docs/agent/team/HANDS_OFF.md` ·
 `agent/RECAP.md` · older `agent/team/RULINGS_*.md` pages · `docs/agent/rules/DOC_CLAIMS.md` ·
 `docs/agent/rules/DOC_INDEX_ROWS.md` · `docs/agent/team/README.md` · `agent/team/MISC_BRIDGE.md` ·
