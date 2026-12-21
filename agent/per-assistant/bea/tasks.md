@@ -32,7 +32,8 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-21 — tag text and version bump after Kim tagged `v0.1.0-alpha.3` on Pedigree `baadeb2`: main is `0.1.0-alpha.4`, Android versionCode 3, MSI `0.1.0.4`, and the tag status is written into `V3_TAG.md`, the readiness page, `ROADMAP.md` and the docs (landed `1687198b1`).
 - [x] 2026-12-21 — red main from two landings fixed: boot relock for `src/App.tsx`, two `Edit ID` tests, and the `Tasks — Rabbit` reorder group (landed `bc162f11a`, merge `22f4c44b25`).
 - [x] 2026-12-21 07:00 — Desk Sweep ran and is logged in `plans/a3-5/desk-sweep-log.md`.
-- [ ] 2026-12-21 — model tester: the repo groundwork is done; the six test tasks are not built. Ask Kim for the go, then build task one.
+- [ ] 2026-12-21 — model tester (`AskKim/model-dash-test`): the six tasks are built (round 1, commit `e7d6fc2`) and need no go-ahead from Kim. Build and iterate until it is excellent. Do not start it before the memory research is done; it waits on this list behind `research/agent-memory/`.
+- [ ] 2026-12-21 — priority order set by Kim: the memory research (`research/agent-memory/`) comes first; model tester work comes after it.
 - [ ] 2026-12-21 — heavy burn order (`plans/a3-5/job-1204-burn-special-2026-12-20.md`) is written and unsent. Send it only when a 12/14 slot is genuinely spare; it never goes to staging or a plan folder.
 - [ ] 2026-12-21 — owed docs: the TIMINGS read/merge owner line, the `MEASURING.md` small repair, and Dana's four preflight pages.
 - [x] 2026-12-21 07:32 — checked live Pedigree with my own tools: `https://askkim.github.io/Pedigree/version.json` serves `appVersion` `0.1.0-alpha.3`; Pedigree `main` and `release` at the tagged commit `baadeb2` are both `0.1.0-alpha.3`. Live is the tagged alpha.3; dev main is alpha.4.
