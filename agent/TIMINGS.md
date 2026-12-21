@@ -1,7 +1,7 @@
 # Timings every assistant shares
 
 **Last-Edited Timestamp:** 2026-12-20
-**Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels"). 2026-12-19 evening: the two idle-work pointers now name `AskKim/staging` `plans/`, because the plans queue leaves A3-5 (ruling `PLANS-RUN-DROP-1` in `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md`). 2026-12-20: section 2 names the handover check when a seat moves from safe work to live work (rule 16); step 11 carries the hours rule (Dana's finding, 2026-12-20), refined the same day at Kim's word: keep sending until a send is refused, instead of one send only.
+**Status:** final. Casey's review (2026-12-17 09:25) and Bea's review (2026-12-18 13:30) are both folded in; Bo made the final call on each point (see `AskKim/staging` commit `21098b15e`, `staging/agent-timings/REVIEW_DECISIONS.md`). 2026-12-18 evening: the chat-floor step and the finished-chat action were unified from Casey's poll note (Kim: "for the very specific portion of keeping the chats filled, Casey excels"). 2026-12-19 evening: the two idle-work pointers now name `AskKim/staging` `plans/`, because the plans queue leaves A3-5 (ruling `PLANS-RUN-DROP-1` in `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md`). 2026-12-20: section 2 names the handover check when a seat moves from safe work to live work (rule 16); step 11 carries the hours rule (Dana's finding, 2026-12-20), refined the same day at Kim's word: keep sending until a send is refused, instead of one send only. 2026-12-20 evening: section 5 names the reader for the overnight issues and the knowledge-base pull request, and section 4 no longer says the cap error names a reset time (Kim).
 
 **Home:** this page lives in `AskKim/buffy` because poll and timer rhythms belong to the Buffy team, not to the A3-5 repo. Paths without a repo name are in `AskKim/A3-5`.
 
@@ -85,7 +85,7 @@ These are one seat's habits or unbuilt ideas. Do not read them as team rules:
 | A failed branch older than 72 h | named "old" in the report | `.github/workflows/report-failed-branches.yml` |
 | Backup branches kept | at most two, older ones pruned on push | push workflows; decision 2026-12-17 |
 | Unused screenshot grace | about 24 h (two nightly runs one whole UTC day apart) | `NIGHTLY_UPKEEP.md`; Kim 2026-12-16 18:19 |
-| Free-model daily cap reset | not a clock time; the error names the time until reset; on 2026-12-16 it reset about 08:45 Central | `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` |
+| Free-model daily cap | there is no reset time, and the "resets in about 8 hours" wording is wrong: hours come back as a slow drip. Do not wait on a clock | Kim, 2026-12-20 18:28; `AskKim/buffy` `agent/team/FREEBUFF_APP_ANDROID_VS_IPHONE.md` |
 | A safe-work job is interrupted | it stays yours: pick the same `SAFE_WORK.md` shape back up on your next turn; only drop it when done or reassigned | Kim, 2026-12-19 |
 
 ## 5. Scheduled repo jobs (UTC, as written in `.github/workflows/`)
@@ -105,6 +105,8 @@ The workflows themselves are the source of truth for these crons. This table is 
 | `security-audit.yml` | `0 6 * * 1` | Monday, 00:00 Central |
 | `cleanup-failed-branches.yml` | `17 */6 * * *` | four times a day, minute 17 |
 | `land-queue.yml` | `*/5 * * * *` | backstop; a push to `queue-*` is the main trigger |
+
+**Who reads what the night leaves behind (Bo, 2026-12-20).** Three jobs write for a reader, and until now no page named that reader. `nightly-upkeep.yml` refreshes the knowledge base into a pull request and files one issue labelled `nightly-upkeep`; `owner-register-digest.yml` updates one rolling issue labelled `owner-register-digest` and never opens a pull request. Bo reads both issues and the knowledge-base pull request at the start of the day, after the 03:17 and 03:27 Central runs. Closing or rewriting an owner-register row, and merging the knowledge-base pull request, are Bo's or Kim's call, and nobody else is named for them yet.
 
 ## 6. Human-facing rhythm
 
