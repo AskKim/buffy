@@ -12,9 +12,8 @@ None. Every task I hold is done, decided and tracked, or waiting on another chat
 
 ## Tracked elsewhere, not on this open list
 
-- **My decisions, tracked on a work order:** the Sire/Dam listbox Tab stops are decided, ArrowDown only. Work order `AskKim/staging` `plans/workorder-siredam-listbox-1.yaml` (LISTBOX-ONE-TAB-1, commit `4d8f81c`) waits for the next free chat.
-- **My call still to make:** the round 2 scope for `PLAN-COUNTS-TO-JOBS-1` (other staging plan files only, or also the commit-stat counts in `workorder-after-tag-tidy.yaml`). Round 1 landed 08:58 as staging commit `881308d`.
+- **My call to make:** the round 2 scope for `PLAN-COUNTS-TO-JOBS-1` (the other staging plan files only, or also the commit-stat counts in `workorder-after-tag-tidy.yaml`). Round 1 landed 08:58 as staging commit `881308d`.
 - **With Bea:** the three wording calls W1-W3 from `COUNTS-AFTER-STRESS-1` (total includes archived animals, Bench shows active animals, Dashboard strip says `Breedings` not `Kindlings`).
-- **With Bo or Bea:** the S1 row call on `plans/handoff-opfs-sahpool-hardening.yaml` (re-open as real OPFS work, or correct the row), carried by that work order.
+- **With Bo or Bea:** the S1 row call on `plans/handoff-opfs-sahpool-hardening.yaml`, carried by that work order.
 - **With Kim:** the card text pick at 390 px (A, B, C or D), the three import choices, the Windows 11 run, the `engine` and `starter` repos, and the ending-rule clash.
-- **Running in my chats, 08:58 Central:** Beam `UNIT-SUITE-TWO-SHARD-1`; chat `95d1706f` `HALF-WRITE-NOTICE-1`; chat `cfa9316f` done with `PLAN-COUNTS-TO-JOBS-1` round 1 and free.
+- **Running in my chats, 09:08 Central:** Beam `LISTBOX-ONE-TAB-1` (my call: ArrowDown only); chat `95d1706f` `HALF-WRITE-NOTICE-1`. Chat `cfa9316f` is free.
