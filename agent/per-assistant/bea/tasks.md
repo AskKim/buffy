@@ -34,7 +34,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-21 07:00 — Desk Sweep ran and is logged in `plans/a3-5/desk-sweep-log.md`.
 - [ ] 2026-12-21 — model tester: the repo groundwork is done; the six test tasks are not built. Ask Kim for the go, then build task one.
 - [ ] 2026-12-21 — heavy burn order (`plans/a3-5/job-1204-burn-special-2026-12-20.md`) is written and unsent. Send it only when a 12/14 slot is genuinely spare; it never goes to staging or a plan folder.
-- [ ] 2026-12-21 — Evans importer: tell Kim the day the reader can import her own 111 pedigree exports.
 - [ ] 2026-12-21 — owed docs: the TIMINGS read/merge owner line, the `MEASURING.md` small repair, and Dana's four preflight pages.
-- [ ] 2026-12-21 — Kim's calls still open, waiting on her: the Bench date label (`Entry date` proposed), the Zoom leftovers (Add Rabbit Weight hint at 1280/400, 390 px clips), and the three owner decision rows on main.
-- [ ] 2026-12-21 — running in chat `745ef682`: fix `HANDOFF-9` and `HANDOFF-10` (a stale tab save must be refused after another tab offloads or restores).
+- [x] 2026-12-21 07:32 — checked live Pedigree with my own tools: `https://askkim.github.io/Pedigree/version.json` serves `appVersion` `0.1.0-alpha.3`; Pedigree `main` is `0.1.0-alpha.3` and its `release` branch is `0.1.0-alpha.2`. Live is the tagged alpha.3; dev main is alpha.4.
+- [x] 2026-12-21 07:32 — Kim's human calls moved off this list into the owner queue (`src/domain/humanAttentionRegister.ts`): the Bench date label and the Zoom leftovers as two new soft rows, plus the three owner decision rows that were already there. Send to 013b562b for the two new rows was refused (`sessions_in_use`); retry at the next poll.
+- [x] 2026-12-21 07:32 — dropped tasks that have a current work order: the Evans importer (row T2, `AskKim/staging` `plans/workorder-mvp-transfer-importers-and-photos.yaml`) and the HANDOFF-9/10 fix running in chat `745ef682`.
