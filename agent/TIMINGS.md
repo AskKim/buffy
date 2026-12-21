@@ -51,7 +51,7 @@ Read at the start of each poll, in this order:
 
 **Moving from safe work to live work is a handover with its own check (rule 16).** The safe-work exit step is not enough on its own, because a seat pulled off safe work early never reaches it. The checklist is `AskKim/buffy` `agent/team/SAFE_TO_LIVE_HANDOVER.md`: the teammate reads the five operating pages, sets the four per-assistant files to the team poll with the chat floor and the recap anchor, replaces the safe-work watcher with the 20-minute team-poll watcher whose prompt names the floor line, and says so in the Dev Chat Box. Bo checks it on the floor poll by reading the first lines of every teammate's `tasks.md` (Kim, 2026-12-20).
 
-The indexes and the chat box are read on every poll (settled, Casey's point 6 and Bea's point 3). `AskKim/buffy` `agent/team/CHANNEL.md` and `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` both say the wire and the Dev chat box artifact are read at every poll. The cursor rule in `docs/agent/team/CHANNEL.md` "The cursor rule" is intended, not built yet; no cursor file or script exists in the tree.
+The indexes and the chat box are read on every poll (settled, Casey's point 6 and Bea's point 3). `AskKim/buffy` `agent/team/CHANNEL.md` and `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md` both say the wire and the Dev chat box artifact are read at every poll. The cursor rule in `agent/team/CHANNEL.md` "The cursor rule" is intended, not built yet; no cursor file or script exists in the tree.
 
 **Your poll note carries these steps too.** What you act on is not this page but the prompt in your own 20-minute poll watcher. That prompt must name the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), not only point at this page. On 2026-12-18 Bea's poll note said "act only on a chat of mine that failed, stopped or waits on an answer" and named no floor; she read every poll and started nothing on her own. Casey's note carries the floor line and she refills her chats and starts fresh work unprompted. Copy Casey's wording, and add the hours rule from step 11: when hours are gone, try sends each poll until one is refused and do not wait on a clock.
 
@@ -84,9 +84,9 @@ These are one seat's habits or unbuilt ideas. Do not read them as team rules:
 | Failed-branch cleanup | every 6 h, minute 17 (00:17, 06:17, 12:17, 18:17 UTC) | `.github/workflows/cleanup-failed-branches.yml` cron `17 */6 * * *` |
 | A failed branch older than 72 h | named "old" in the report | `.github/workflows/report-failed-branches.yml` |
 | Backup branches kept | at most two, older ones pruned on push | push workflows; decision 2026-12-17 |
-| Unused screenshot grace | about 24 h (two nightly runs one whole UTC day apart) | `NIGHTLY_UPKEEP.md`; Kim 2026-12-16 18:19 |
+| Unused screenshot grace | about 24 h (two nightly runs one whole UTC day apart) | `docs/agent/rules/NIGHTLY_UPKEEP.md`; Kim 2026-12-16 18:19 |
 | Free-model daily cap | there is no reset time, and the "resets in about 8 hours" wording is wrong: hours come back as a slow drip. Do not wait on a clock | Kim, 2026-12-20 18:28; `AskKim/buffy` `agent/team/FREEBUFF_APP_ANDROID_VS_IPHONE.md` |
-| A safe-work job is interrupted | it stays yours: pick the same `SAFE_WORK.md` shape back up on your next turn; only drop it when done or reassigned | Kim, 2026-12-19 |
+| A safe-work job is interrupted | it stays yours: pick the same `agent/SAFE_WORK.md` shape back up on your next turn; only drop it when done or reassigned | Kim, 2026-12-19 |
 
 ## 5. Scheduled repo jobs (UTC, as written in `.github/workflows/`)
 
