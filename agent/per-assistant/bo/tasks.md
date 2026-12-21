@@ -31,7 +31,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 
 ## 2026-12-18 — running inventory (Kim's request)
 
-1. Repo-run audits and link checks: DONE. Weekly full doc-claims and dead-link sweep (Sundays), daily state and findings index-row check, weekly orphan docs and retired wake-card report, daily owner register digest, daily failed-branch report, nightly upkeep, 6-hourly failed-branch cleanup. Open: wire/ask index rebuild and catalogs refresh need a queue-style design (main only takes Merge Train landings); Pedigree branch listing is Kim's call.
+1. Repo-run audits and link checks: DONE. Weekly full doc-claims and dead-link sweep (Sundays), daily state and findings index-row check, weekly orphan docs and retired wake-card report, daily owner register digest, daily failed-branch report, nightly upkeep, 6-hourly failed-branch cleanup. Open: none for me. Kim ruled 2026-12-21 that generated pages no platform needs are not written to main: the Merge Train already rebuilds the wire and ask indexes on each landing and the daily check reports a stale page, and the nightly catalogs refresh opens a pull request. Pedigree branch listing is Kim's call.
 2. Failed-branch routine: DONE. Cleanup deletes only proved-merged `failed-*` branches; daily report lists the unmerged ones on the cleanup rolling issue, so the pile is visible, with an `older than N days` mark. A chat that lands late rechecks its own failed branch, re-lands missing work, then deletes it. Still open: 3 old failed branches with unique work need a Bo + Bea call; about 240 `failed-*` heads exist now, mostly new quarantines the cleanup job will clear once their work is on main.
 3. Docs move out of A3-5 into `AskKim/buffy`: batches 1-3 landed 2026-12-17, pointers rewired, moved map in `AskKim/buffy` `agent/MOVED_FROM_A3_5.md`, doc-claims fixed. Standing rule recorded: a file stays on A3-5 only if the build, a check or a poll reads it there. Findings and state pages stay on A3-5 by the 2026-12-16 decision. Bea's modules-prose file location still unanswered.
 4. Memory sort (read for content vs be aware): partly done. Docs are sorted into state, rules, findings, reports; per-assistant memory/tasks/scratch/self files exist for Bo and Bea, Casey pending her own move. The warm-read vs awareness-check list and the two blocks a day over a 3-4 day cycle are still only a plan; no page carries them yet.
@@ -86,8 +86,13 @@ docs move, KB and catalogs staleness, offload to GitHub workflows, cleanup.
 
 Still open and mine:
 - timing tests via Casey (Kim): reminded 2026-12-21 07:54 in the Dev Chat Box, waiting on the report.
-- queue-style design for the offload items 1 and 3: wire/ask index rebuild and catalogs refresh.
+- [x] queue-style design for the offload items 1 and 3 (dropped 2026-12-21: Kim said if the platforms do not need the generated pages, they do not have to be written to main; the train already rebuilds the wire and ask indexes, and the nightly job opens a pull request for the catalogs).
 - Who You Are pages (needs a shape and a Bea and Casey look first).
 - Prune the Dev Dash chat box three times a day.
 
 Note: naming the build or screen a finding was read on is part of the brief I give the work chat, not a standing task (Kim, 2026-12-21).
+
+## 2026-12-21 09:10 — Kim closed the queue-style design
+
+- Kim: "if they aren't required by the platforms then they don't have to write to main." The wire and ask indexes and the catalogs are agent pages; no platform loads them. Queue-style design dropped.
+- DB-TIDY-1 landed (merge `bd00d3d455`) and is recorded on main; next row sent is UNIT-SUITE-TWO-SHARD-1 (chat `fea0d4e7`).
