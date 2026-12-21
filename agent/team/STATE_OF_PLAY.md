@@ -18,6 +18,8 @@ Any line that can go stale carries its own date. A stop or a freeze needs its en
 
 ## The V3 gate, and the scope change Kim made on 2026-12-14
 
+**One release, three names (Kim, 2026-12-20).** V3, Alpha 3 and `v0.1.0-alpha.3` are the same release and the same gate. A plan row that waits for `0.1.0-alpha.3` waits for the V3 tag, and nothing starts on it before that tag is cut.
+
 Kim's decision, in her words:
 
 > "V3 will ship with its csv fully working. It will have to gain its Evans and Hutch imports after.
