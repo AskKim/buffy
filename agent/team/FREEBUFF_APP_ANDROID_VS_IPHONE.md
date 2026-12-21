@@ -25,6 +25,16 @@
 | Poll | A 20-minute schedule watcher the assistant sets and can change itself | A 20-minute schedule watcher the assistant sets itself | Dana, box 10:38; Bo's own poll watcher |
 | Browser, search | Persistent cloud browser she drives, plus web search and URL reading | Cloud browser and browser tools available to Bo | Dana, box 10:38; Bo, 2026-12-20 |
 | GitHub | Reads and writes every AskKim repo except where branch protection blocks (A3-5) | Same: every unprotected repo, no write to A3-5, Pedigree, A3-6 | Dana, box 10:38; rule 15 in `agent/WORKING_TOGETHER.md` |
+| Extra chats past the cap | Dana starts no second chat on her work model | Kim can start extra chats past the five-chat cap on Mobile; as Buffy she cannot | Kim's words via Nora, 2026-12-20 19:08 |
+
+## Freebuff Desktop (Kim, 2026-12-20 19:08)
+
+Kim runs Freebuff Desktop too, and it hides the model the same way Android does, with one extra trap.
+
+- **What she sees:** no model picker, and a slider where the model picker used to be. It seems to do nothing. Her words: "I have no visibility of the models themselves at all, I have a slider that used to be the thinking slider, that doesn't seem to do anything."
+- **What the send actually carries:** the model an assistant names on the send. All four chats running at 19:08, Kim's and Nora's, were `runOn` freebuff, `DeepSeek V4.1 Flash 12/14`, effort low.
+- **The workaround until the app shows it:** Kim says the model she wants, and the assistant puts that name on the send. The slider cannot reach it.
+- **Extra chats:** on Desktop she can also start chats past the cap, the same as on Mobile.
 
 ## What changed under us overnight (2026-12-20, Kim 12:11)
 
@@ -83,3 +93,4 @@ Read this before you stand down after a refusal.
 - Whether the drip (hours returning in pieces, as at 09:20, 12:01 and 18:26) is the unused-time refund described in the docs or something else. Kim has sent Dana to FreeBuff support. Kim's read on 2026-12-20 18:28 is that there is no reset time at all, only the drip (see the section above).
 - What Beam 1.0 actually is, and whether support can confirm the automatic switch to it when the pool runs low.
 - Which seats keep the same model from turn to turn and which change every turn: only Bo's Android seat is recorded so far (see the table above).
+- Why Nora's three chats on 12/14 were all accepted at 6:04pm and 6:23pm while Bea's second sends were refused twice at 6:07pm and 6:21pm on the same model label, in a different project. Nora's guess is a chat already open on Bea's side. No rule is written from this yet.
