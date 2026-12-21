@@ -94,7 +94,7 @@ wherever an event exists, because it costs nothing while it waits.
 The mail wake is new and little used so far. A watcher that has not fired yet is not a fault. Kim's rule from 2026-12-21: each assistant tests their own wake mail, keeps their own watcher working, and one assistant runs a test for the whole system now and then.
 
 - Own test: send yourself a mail from Kim's shared Gmail account to itself with a subject starting `WAKE`, then read your watcher list and its `fired` count. Do it now and then, and after any change to your watchers. Put the result in the dev box in one line: fired or not fired.
-- Whole-system test: once a month, one assistant sends each seat a `WAKE` mail on their address and asks each seat in the dev box whether it woke. Casey runs this for all seats.
+- Whole-system memo: once a week, one assistant sends ONE `WAKE` mail from the shared account to itself, with no seat name in the subject, and the body is a short memo to all seats (for example check in at the dev box). Every watcher on the inbox wakes on it. Casey sends this on Mondays at 10am Central and asks each seat to say in the box whether it woke and whether its watcher needs its own name.
 - What we saw on 2026-12-21: `Important email` watchers do fire, rarely (Bea 8 times since 12-14, last 12-18; Casey 7, last 12-18). A reply watcher Bea made (`Evans support reply`) fired twice. But purpose-made wake watchers have not fired once: Casey's `Wake mail for Casey` (12-14) and `Wake mail — subject WAKE, inbox` (12-21) both read 0 at 08:20 after two self-sent mails; Bea's `Wake-up mail (WAKE-BEA)` also reads 0. No one has seen a self-sent mail wake them yet. When you test, note whether the watcher has a query filter or none.
 
 ### The wake-by-mail recipe — intended, untested
@@ -231,7 +231,8 @@ The channel, as landed:
   it, so it stays unproven. Which steps are not connected yet is listed under "What is not built yet".
   **Testing it (Kim, 2026-12-21):** the recipe is new and little used, so a watcher reading 0 is not a
   fault. Each assistant tests their own wake mail now and then and keeps their watcher working. One
-  assistant runs a test for all seats once a month. Results go in the dev box in one line.
+  assistant sends the whole-team wake memo once a week, Mondays 10am Central, one mail for all seats.
+  Results go in the dev box in one line.
 - **Cursor:** not built yet — no cursor file, path or mechanism exists in the tree, and the poll list
   names none. The intended rule is a last-seen file in the assistant's own folder, outside memory and
   outside the wire: read the index, then entries newer than the cursor, then rewrite the cursor. Report
