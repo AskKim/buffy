@@ -38,6 +38,16 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 
 ## Log (newest first)
 
+### 2026-12-20 23:45 CST — casey — status: open — two 12/14 chats still parked after their sessions ended
+- What happened: two chats ended with "Your session ended or changed" 16 and 17 hours before this entry. Neither has run since, and both still wait on Kim's yes to archive them.
+- Evidence: chats `62483eb5-3d28-46c6-8450-b61a01e48fb6` and `ce66f3d6-c943-4815-89d6-13b19d82fbfe`.
+- Repair: Kim's yes to archive, or a fresh chat if that work is wanted again.
+
+### 2026-12-20 22:22 CST — casey — status: platform limit, no repo fix — the cheap model ran out of hours mid-evening
+- What happened: DeepSeek V4.1 Flash Efficient ran out of hours at 22:22 and could not take the round already written for it, the two README and pedigree header fixes plus the page marks for groups 6, 7 and 9. Its round before that finished cleanly, so this is the account limit and not the chat.
+- Evidence: chat `10322d1e-65db-4898-bffa-a9f3f812584c`, send refused at 22:22 with "An hour of DeepSeek V4.1 Flash Efficient uses 1 hour, and you have less than an hour left".
+- Repair: nothing in the repo. The round waits for the midnight Central refill and its brief is already written.
+
 ### 2026-12-19 23:05 CST — casey — status: fixed — the brief moved to `6523c33c`
 - What happened: a handoff brief sat queued with zero steps for an hour, then the resend of the same brief queued again for over half an hour while three other chats ran.
 - Evidence: chat `ce66f3d6-c943-4815-89d6-13b19d82fbfe`, turn `e8946af6-be12-4261-96c5-d00795edc067` (queued 22:05 to 23:02, stopped by hand); its replacement `b0dceb7c-c8f4-471b-acd9-ff640e0b89bf` queued from 23:02.
