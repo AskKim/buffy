@@ -15,6 +15,8 @@ Nothing below can start until the new teammate has these, and Kim settles them:
 
 If a list below does not have the new name in it, the checks refuse their first entry. The roster is closed on purpose.
 
+**Access Kim grants on day one:** the private team portrait archive ("Who is Kim — private team portrait", section E item 1) and the Dev Chat Box (section E item 2). Neither is in a repo and no file change gives them. A new teammate is not expected to know they exist, so Kim grants them when someone joins; the new teammate's first pages name the portrait (`agent/START_FAST.md`, `agent/START_AS_A_NEW_ASSISTANT.md`).
+
 ## A. In `AskKim/A3-5` (protected: one work chat, through the Merge Train)
 
 1. **`scripts/lib/teamWire.ts`** line 39: add the name to `PERSON_AUTHORS`. One list feeds all three: the wire, the ask line (`ASK_AUTHORS` in `teamAsk.ts` is the same list) and the wake-card check (a chat label may not be a person's name).
@@ -39,7 +41,7 @@ Wake cards take no change: a wake card is named by its chat label, never a perso
 2. **`agent/per-assistant/README.md`**: add the folder to the line `Folders: bo/, bea/, casey/, dana/.`
 3. **`agent/team/WHO_IS_WHO.md`**: one line for the new teammate, in the same shape as the others.
 4. **`agent/START_AS_A_NEW_ASSISTANT.md`**: the team list in §The team, the names in the respect paragraph, the guidance line near the end, and the `logs/<your name>/` line.
-5. **`agent/START_FAST.md`** line 27: the sign list `bo`, `bea`, `casey`, `dana`, `chats` (plus `terry`, `jamie`, `frank`).
+5. **`agent/START_FAST.md`** the sign list `bo`, `bea`, `casey`, `dana`, `chats` (plus `terry`, `jamie`, `frank`). No new line is needed for the private team portrait: its bullet in "Keep these in your head" names no seat.
 6. **Optional wording**: `agent/WORKING_TOGETHER.md` uses `bea, casey, bo` as its example of who the rules bind. A new reader can add the new name; no check needs it.
 
 ## C. In `AskKim/staging` (unprotected: direct commit)
