@@ -6,6 +6,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 
 ## Tasks
 
+- [x] 2026-12-21 02:15 — three owner decisions added to the human Q queue and landed on A3-5 main `f9286f84ec`: `decision-repeat-import-duplicate-skip`, `decision-csv-conflict-default`, `decision-pedigree-card-text`. Waiver updated.
 - [x] 2026-12-17 — move my per-assistant content from `AskKim/staging` `todo/bea.md` into `AskKim/buffy` `agent/per-assistant/bea/`: `memory.md` and `tasks.md`; `todo/bea.md` is a pointer only now. (No earlier task entries existed.)
 - [x] 2026-12-17 → 2026-12-21 — stale-update and offline graceful handling chat `5f59e439-821f-4321-a9d4-5e4c1c122037` finished on 2026-12-17: `UPDATE-APPLY-HUNG-A16-1`, `UPDATE-BACK-DOUBLE-RELOAD-PHOTO-ERROR-1`, `UPDATE-RELOAD-BUTTON-NOOP-1` and `UPDATE-PRECACHE-EMPTY-1` landed at `4fb9c294f`. Closed as stale.
 - [x] 2026-12-17 → 2026-12-21 — deep offline pass: the offline fixes landed (`OFFLINE-NET-1` to `OFFLINE-NET-4`, `OFFLINE-EXTERNAL-LINKS-1`, `OFFLINE-GCAL-TOKEN-1`, `OFFLINE-GCAL-READ-1`) and the offline and full-storage walks ran on 2026-12-19 (`OFFLINE_AND_FULL_STORAGE_WALK_2026-12-19.md`). One code leak stays recorded as `OFFLINE-SW-BROWSER-UPDATE-1` on the V3 page. The remaining phone check is a human step in the human Q queue. Closed as stale.
