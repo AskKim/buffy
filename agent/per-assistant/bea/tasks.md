@@ -21,10 +21,20 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-18 — dedupe repeated CI tests in `deploy-pages.yml`; landed `e25bb38e7`, `fcf3e2c4f`, state page `docs/agent/state/ci-deploy-dedup-2026-12-18.md`.
 - [x] 2026-12-18 — unify Windows and Android build workflows; landed `b51016212`/`e16e93333`, state page `docs/agent/state/windows-installer-rebuild-2026-12-18.md`.
 - [x] 2026-12-18 — scope coverage to changed source files; landed `ccddf0598`/`ade94f24d`.
-- [x] 2026-12-18 — dev Pages behind main after deploy failed on a checkout flake; dispatched `deploy-pages.yml` run 1156 on green main `ec14bb317`; Pages now serves it.
-- [x] 2026-12-18 — Windows shell defects from audit (chat `49b98553-4312-47b3-8323-8b627ddcdb26`): audit items 5–9, service-worker registration, update-offer honesty; land through Merge Train. Landed `58d7053e2` (2026-12-18).
+- [x] 2026-12-18 — dev Pages behind main after deploy failed on a checkout flake; dispatched `deploy-pages.yml` run 1156 on green main ec14bb317`; Pages now serves it.
+- [x] 2026-12-18 — Windows shell defects from audit (chat `49b98553-4312-47b3-8323-8b627ddcdb26`): audit items 5–9, service-worker registration, update-offer honesty; land through Merge Train. Landed a58d7053e2` (2026-12-18).
 - [x] 2026-12-18 — WIN-SHELL-UPDATER-1 queued (Phase 3, Kim's word): signed update metadata, launch check, visible waiting line, keeper applies only while idle with no save in flight, one proven update from an older build on real Windows; start in next free slot. Landed `89e3574d2` (2026-12-18).
-- [x] 2026-12-18 — installed app display names to "Free Pedigree Project" (chat `a5c5ab92-26a8-46ac-ae8e-3c6888fb8505`) for Windows, Android and PWA; in-app top bar and page title stay. Landed `93aac205a` (2026-12-18).
+- [x] 2026-12-18 — installed app display names to "Free Pedigree Project" (chat aa5c5ab92-26a8-46ac-ae8e-3c6888fb8505`) for Windows, Android and PWA; in-app top bar and page title stay. Landed `93aac205a` (2026-12-18).
 - [x] 2026-12-18 → 2026-12-21 — Kim's own steps moved to the human Q queue in A3-5 (`src/domain/humanAttentionRegister.ts`): `account-sign-in-redirect-uris`, `account-oauth-two-device-proofs`, `device-apk-upgrade`, `device-windows-exe-run`, `device-real-device-smoke`, `device-calendar-final-check` and the rest. Dropped from my list; Kim will say when she is ready. (Kim, 2026-12-21)
-- [ ] 2026-12-21 — two held calls sit in no work order now: the growth-chart decision and the storage-stress wording. Both are Kim's call, held from the 2026-12-18 list; ask when she is ready.
+- [x] 2026-12-21 — two held calls sit in no work order now: the growth-chart decision and the storage-stress wording. Both are Lim's call, held from the 2026-12-18 list; ask when she is ready. (Called by Bea on Kim's word, see below.)
 - [ ] 2026-12-19 — one-off research project: artificial memory structures for AI agents, including personality and soft content. Folder `research/agent-memory/`; done: overview and bookmarks, memory palace leads; next: persona and soft-content leads, then deep dives and a revisit pass. Work it between polls until done.
+- [x] 2026-12-21 06:45 — Kim said "Make those two calls yourself". Called both: the weight trend chart belongs to the growth module and hides with it (landed `2a9d10e78`); the Storage Stress page says `your own records` and `an id like stress-a-1` (landed `c2017ce25`).
+- [x] 2026-12-21 — tag text and version bump after Kim tagged `v0.1.0-alpha.3` on Pedigree `baadeb2`: main is `0.1.0-alpha.4`, Android versionCode 3, MSI `0.1.0.4`, and the tag status is written into `V3_TAG.md`, the readiness page, `ROADMAP.md` and the docs (landed `1687198b1`).
+- [x] 2026-12-21 — red main from two landings fixed: boot relock for `src/App.tsx`, two `Edit ID` tests, and the `Tasks — Rabbit` reorder group (landed `bc162f11a`, merge `22f4c44b25`).
+- [x] 2026-12-21 07:00 — Desk Sweep ran and is logged in `plans/a3-5/desk-sweep-log.md`.
+- [ ] 2026-12-21 — model tester: the repo groundwork is done; the six test tasks are not built. Ask Kim for the go, then build task one.
+- [ ] 2026-12-21 — heavy burn order (`plans/a3-5/job-1204-burn-special-2026-12-20.md`) is written and unsent. Send it only when a 12/14 slot is genuinely spare; it never goes to staging or a plan folder.
+- [ ] 2026-12-21 — Evans importer: tell Kim the day the reader can import her own 111 pedigree exports.
+- [ ] 2026-12-21 — owed docs: the TIMINGS read/merge owner line, the `MEASURING.md` small repair, and Dana's four preflight pages.
+- [ ] 2026-12-21 — Kim's calls still open, waiting on her: the Bench date label (`Entry date` proposed), the Zoom leftovers (Add Rabbit Weight hint at 1280/400, 390 px clips), and the three owner decision rows on main.
+- [ ] 2026-12-21 — running in chat `745ef682`: fix `HANDOFF-9` and `HANDOFF-10` (a stale tab save must be refused after another tab offloads or restores).
