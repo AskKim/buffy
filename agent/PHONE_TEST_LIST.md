@@ -997,7 +997,7 @@ step is written as a keeper step at all.
   read two numbers. It is the only honest way to time a screen that exists before the Admin page does.
 - **Printing.** `window.print()` is a no-op in the headless browser the gates use, so a printed page is
   unproven even to us.
-- **Two real windows.** Step 8 drives two tabs on one phone. `TWO_TABS.md` says the same: no real
+- **Two real windows.** Step 8 drives two tabs on one phone. `agent/archive/findings/TWO_TABS.md` says the same: no real
   windows, no OPFS lane, no open editor form.
 - **Apple's native storage route.** On an iPhone inside a wrapper the app must route through the native
   bridge (`AskKim/A3-5` `docs/agent/rules/IOS_STORAGE_ROUTING.md`). This list drives the browser or the installed PWA.

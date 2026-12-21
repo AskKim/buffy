@@ -20,7 +20,7 @@ Keep each item in four lines: `What broke`, `Reproduce`, `Cost`, `What we did`. 
 
 ### 2026-12-13 09:45 — two landings in the same minute
 
-- What broke: two chats each added a wire entry at the same moment, so `npm run land` quarantined twice on a conflict in the wire (`AskKim/A3-5` `docs/agent/team/wire/`) (the second attempt also in `LANDED.md`). Two `failed-*` branches, no work lost.
+- What broke: two chats each added a wire entry at the same moment, so `npm run land` quarantined twice on a conflict in the wire (`AskKim/A3-5` `docs/agent/team/wire/`) (the second attempt also in `agent/team/LANDED.md`). Two `failed-*` branches, no work lost.
 - Reproduce: have two chats on separate branches, each with a new top wire entry, and queue both within the same minute.
 - Cost: two quarantined landings and a re-merge per attempt; the branch owner has to stop and redo.
 - What we did: merge `main` immediately before queueing, add the wire entry in that same final merge commit, and sequence landings so only one chat of ours is in the train at a time. Not yet enforced by a tool.
@@ -34,7 +34,7 @@ Keep each item in four lines: `What broke`, `Reproduce`, `Cost`, `What we did`. 
 
 ### 2026-12-13 09:50 — the shared files are the collision point
 
-- What broke: the only shared files are the ones we all write to — `WIRE.md`, `LANDED.md`, `docs/README.md` — so every landing touches them.
+- What broke: the only shared files are the ones we all write to — `agent/team/WIRE.md`, `agent/team/LANDED.md`, `docs/README.md` — so every landing touches them.
 - Reproduce: any two landings in the same window.
 - Cost: the train's most common failure today.
 - What we did: nothing structural. This is the item that most needs the real cross-talk system: one append-only file per author would end the class of conflict entirely.
@@ -48,7 +48,7 @@ Keep each item in four lines: `What broke`, `Reproduce`, `Cost`, `What we did`. 
 
 ### 2026-12-13 09:20 — ownership is prose
 
-- What broke: to find out which files another assistant owns, a chat has to read `OWNERSHIP.md` and the wire's `Do not repeat:` lines and hope it noticed. Two chats nearly edited the same files.
+- What broke: to find out which files another assistant owns, a chat has to read `agent/team/OWNERSHIP.md` and the wire's `Do not repeat:` lines and hope it noticed. Two chats nearly edited the same files.
 - Reproduce: give two chats overlapping work orders and no machine-readable ownership.
 - Cost: reading time per chat, and a near miss on `scripts/merge-train.ts` and the chunk budget.
 - What we did: every brief now names the files a chat must not touch, copied from the other side's last entry. This is a workaround, not a fix.

@@ -136,4 +136,4 @@ Poll read: `agent/team/WT_POINTERS.md`, one line per rule. This page once a sess
 - **Poll pages:** `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`; four per-assistant files; own wake card
   `AskKim/A3-5` `docs/agent/team/wake/<chat-label>.md`; wire index and own wire file; ask index;
   `agent/team/STATE_OF_PLAY.md`; newest rulings page. Free time also: `REMAINING_WORK.md` and
-  `agent/IDLE_WORK_SHAPES.md`. Closing a row: `docs/agent/state/FRIEND_READY_FLOOR.md`.
+  `agent/IDLE_WORK_SHAPES.md`. Closing a row: `agent/FRIEND_READY_FLOOR.md`.

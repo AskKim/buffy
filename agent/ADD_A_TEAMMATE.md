@@ -21,7 +21,7 @@ If a list below does not have the new name in it, the checks refuse their first 
 2. **Roster tests**: `src/domain/__tests__/teamWirePerAuthor.test.ts` line 54 and `src/domain/__tests__/teamAskPerAuthor.test.ts` line 60 assert the exact list. Add the name in both, in the same order.
 3. **New wire file**: `docs/agent/team/wire/<name>.md`, one entry in the wire shape. Then rebuild the index with `npm run wire:index`.
 4. **New ask file**: `docs/agent/team/ask/<name>.md`, same idea. Then rebuild with `npm run ask:index`. (The ask line still exists as of 2026-12-20.)
-5. **Pages that count or list the people**: `docs/agent/team/WIRE.md`, `docs/agent/team/ASK.md`, `docs/agent/team/README.md`, `docs/agent/team/wake/README.md` (the line "one of the seven people's names").
+5. **Pages that count or list the people**: `agent/team/WIRE.md`, `docs/agent/team/ASK.md`, `docs/agent/team/README.md`, `docs/agent/team/wake/README.md` (the line "one of the seven people's names").
 6. **`docs/README.md`** rows 101 and 107 list every wire and ask author file: add the new one.
 7. **Comment headers only**, no code: `scripts/lib/teamWire.ts` line 13 and `scripts/lib/teamAsk.ts` line 13 name the author files; `scripts/lib/teamWake.ts` line 21 says "the seven people's names".
 

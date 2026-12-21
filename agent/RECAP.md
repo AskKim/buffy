@@ -21,7 +21,7 @@ the oldest goes.
 The date in the title is Kim's Central date, not the UTC date in the repo. When a page is written
 after midnight UTC but before Kim's midnight, its first line says both dates (`2026-12-20 UTC /
 2026-12-19 CST`). The same holds for any findings page written in that window. Set by casey on
-2026-12-20 from the `NEEDS_CLARITY.md` entry "two dates in one evening".
+2026-12-20 from the `agent/NEEDS_CLARITY.md` entry "two dates in one evening".
 
 A Recap is not a chat summary. If nothing landed, say so.
 

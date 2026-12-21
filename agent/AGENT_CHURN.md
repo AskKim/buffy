@@ -57,7 +57,7 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 - Repair result: none needed in the repo; the runner restart is the platform's. The checkpoint habit already sits in `agent/work-chat-guidance.md`. Set to platform limit by casey on 2026-12-20 so the item stops reading as open.
 
 ### 2026-12-19 17:22 CST — casey — status: fixed — path corrected below, not in Bo's words
-- What happened: the no-reader docs move took `reading-cycle-walkthrough-2026-12-19.md` out of `AskKim/A3-5` `docs/agent/state/` into `AskKim/buffy` `agent/archive/state/`, so the evidence path in Bo's 08:10 entry points at a page that is not in A3-5 any more. Dana reported it at 5:23pm in the box.
+- What happened: the no-reader docs move took `agent/archive/state/reading-cycle-walkthrough-2026-12-19.md` out of `AskKim/A3-5` `docs/agent/state/` into `AskKim/buffy` `agent/archive/state/`, so the evidence path in Bo's 08:10 entry points at a page that is not in A3-5 any more. Dana reported it at 5:23pm in the box.
 - Evidence: page present at `AskKim/buffy` `agent/archive/state/reading-cycle-walkthrough-2026-12-19.md`; no `reading-cycle*` page left in `AskKim/A3-5` `docs/agent/state/`.
 - Repair: Bo's entry is kept as written. Read its evidence path as `AskKim/buffy` `agent/archive/state/reading-cycle-walkthrough-2026-12-19.md`. The stale backticked paths of the same kind are Dana's packet `AskKim/staging` `staging/dana-stale-doc-paths-2026-12-19/`.
 
@@ -65,7 +65,7 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 - What happened: contradictory rule pages — pedigree floor five vs three, and Legs as a module vs a field with the retired `leg-entry` stub — sent the 2026-12-19 reading-cycle walkthrough and its fix pass to git history to find the current fact.
 - Evidence: `AskKim/A3-5` `docs/agent/state/reading-cycle-walkthrough-2026-12-19.md`; fixed in `AskKim/buffy` `agent/team/RULINGS_2026-12-13.md` and `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` with the conflicts logged in `AskKim/buffy` `agent/NEEDS_CLARITY.md`.
 - Repair: rule pages updated to the current fact from git history; Casey keeps them aligned.
-- Repair result: checked 2026-12-19 09:06. `RULINGS_2026-12-13.md` § Pedigree drawing depth now says eight target, three screen floor, four document floor. `MODULE_FIELD_HOMES.md` lines 24 to 26 now say legs stay a field on the animal and `e-legs` owns the screen, with `leg-entry` retired in `56b6e153e`. No conflict left.
+- Repair result: checked 2026-12-19 09:06. `agent/team/RULINGS_2026-12-13.md` § Pedigree drawing depth now says eight target, three screen floor, four document floor. `MODULE_FIELD_HOMES.md` lines 24 to 26 now say legs stay a field on the animal and `e-legs` owns the screen, with `leg-entry` retired in `56b6e153e`. No conflict left.
 
 ### 2026-12-19 00:20 CST — bo — status: platform limit, no repo fix
 - What happened: the daily free-model limit hit at about 17:11 on 2026-12-18. Every chat stopped and no agent chat worked from then until the reset.

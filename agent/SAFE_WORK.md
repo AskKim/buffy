@@ -30,7 +30,7 @@ When a message pulls you off the list, finish that job, write its finished note,
 
 ## First job, last job
 
-- First, before you take any shape: read this page and the finished safe-work notes already in `agent/safe-work/` (one file per finished job, such as `2026-12-19-dana-fresh-eyes-deploy-what-publishes-what.md`), plus your own four files in `agent/per-assistant/<your name>/`. A finished note shows what good looks like.
+- First, before you take any shape: read this page and the finished safe-work notes already in `agent/safe-work/` (one file per finished job, such as `agent/safe-work/2026-12-19-dana-fresh-eyes-deploy-what-publishes-what.md`), plus your own four files in `agent/per-assistant/<your name>/`. A finished note shows what good looks like.
 - Write your own finished job as `agent/safe-work/<YYYY-MM-DD>-<your name>-<short topic>.md`, in the same shape.
 - Last, when you have run several shapes and are close to graduating: read the operating notes the full team works by, `agent/TIMINGS.md`, `agent/WORKING_TOGETHER.md`, `agent/START_AS_A_NEW_ASSISTANT.md`, `agent/team/CHANNEL.md` and `agent/team/WIRE_HOWTO.md`, and say in your reply that you have. Those pages assume the full workflow, so they come at the end of safe work. That reading is the handover check. It is also on its own page, `agent/team/SAFE_TO_LIVE_HANDOVER.md`, and it runs whenever a seat moves to live work, at graduation or early (rule 16 in `agent/WORKING_TOGETHER.md`). Bo checks it on the floor poll, so a seat pulled off safe work early is not missed.
 
