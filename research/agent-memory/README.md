@@ -28,4 +28,4 @@ The goal: find anything extra we can use.
 
 ## Status
 
-Started 2026-12-19 evening. First pass done: overview and bookmarks in `01-overview-and-bookmarks.md`, memory-palace leads in `02-memory-palace-leads.md`. Persona and soft-content leads done 2026-12-20 in `09-persona-and-soft-content-leads.md`. Deep dive 1 done 2026-12-20: `10-dsh-memory-scopes.md` (scopes, automatic binding, budgets, the two dream passes). Deep dive 2 done 2026-12-21: `11-two-frameworks-budgets-and-distillation.md` (`agent-soul` budgets and validity dates, `dsh-agentsoul` typed distillation, boundary markers and persona changelog). Next: the revisit pass over 01 to 08 with what 09 to 11 taught.
+Done 2026-12-21. Files: `01` overview and bookmarks, `02` memory-palace leads, `03` Stanford workshop, `04` personality machine, `05` portable identity, `06` permanent character, `07` companion app memory, `08` companion list, `09` persona and soft-content leads, `10` deep dive 1 scopes, `11` deep dive 2 agent-soul and dsh-agentsoul, `12` revisit pass with the shortlist.
