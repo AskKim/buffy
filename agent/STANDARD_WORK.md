@@ -19,7 +19,7 @@ Safe work is the list of small shapes in `agent/SAFE_WORK.md`. Standard work is 
 
 ## What it expects of the seat
 
-- It reads `agent/TIMINGS.md` and knows its own poll, reset and recap times.
+- It reads `agent/TIMINGS.md` and knows its own poll, wake and recap times. Hours have no true reset any more: hours come in as a slow drip (Kim, 2026-12-21).
 - It keeps its own wire, ask and per-assistant files current.
 - It uses the claims rules and lands through the Merge Train or a work chat with keys.
 - It follows `agent/GITHUB_TOKEN_PERMISSIONS.md` for where it may write.
