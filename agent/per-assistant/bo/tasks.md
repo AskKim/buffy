@@ -13,10 +13,25 @@ Read on your poll and keep it current. The repos and the wire hold the record of
   Needs a shape plus a look from Bea and Casey, and Kim's word before a public page names her. Casey's
   11:47am shape is in the box: an index page pointing at each seat's own `self.md`.
 - [ ] **Prune the Dev Chat Box three times a day** (Kim, 2026-12-19), and read only the part after the
-  watermark (`agent/team/WARM_LOAD_2026-12-21.md`, cut 1). Next: 14:00 Central.
-- [ ] **Warm-load cuts** (Kim, 2026-12-21 13:36). Mine: read the box from the watermark, own files open
-  work only, wire read as a delta. Waiting on her word: the jogger cut, the reading-cycle cut, the
-  `AGENTS.md` and master-prompt overlap. Page: `agent/team/WARM_LOAD_2026-12-21.md`.
+  watermark (`agent/team/WARM_LOAD_2026-12-21.md`, cut 1). Next: 18:00 Central.
+- [ ] **Warm-load cuts** (Kim, 2026-12-21 13:36). Done 2026-12-21: jogger cut (landed `12b6afbd6`),
+  reading-cycle cut, `START_FAST.md` and `WARM_POINTERS.md` trimmed, box read from the watermark, wire read
+  as a delta. Casey's second look came back 2:28pm: two misses, both fixed on the buffy side and the
+  A3-5 doc lines queued as a small docs job. Waiting with Kim for this evening: the `AGENTS.md` and
+  master-prompt overlap (`agent/team/AGENTS_MASTER_OVERLAP_2026-12-21.md`). Page: `agent/team/WARM_LOAD_2026-12-21.md`.
+- [ ] **Wake trigger on GitHub instead of mail** (Kim, 2026-12-21 15:37). Start only after the memory
+  lean-out above is fully through. Then implement it and test it without going to Kim for anything.
+  - Idea: the Gmail trigger fires on this account (the auto `Important email` watcher reads 8 on Bea's
+    seat, 7 on Casey's) but no purpose-made wake watcher has ever fired, on any seat, at `fired: 0`.
+    So try another app we already have connected: GitHub.
+  - Use `GITHUB_REPOSITORY_CONTENT_CHANGED_TRIGGER` on one small file path per seat, for example
+    `AskKim/buffy` `agent/team/wake/bo.md`. A line written into that file should fire the watcher.
+    `GITHUB_COMMIT_EVENT` says it arrives as it happens, so compare the two. Google Drive file-created
+    is the third option if GitHub fails.
+  - First test: set it on one file for my seat, have a teammate or Kim write a line, read `fired`
+    before and five minutes after. Then write the result in `agent/team/EMAIL_WAKE.md` and the box.
+  - The page `agent/team/EMAIL_WAKE.md` holds the current setup, the seven questions and the open
+    questions. Nothing here is proven yet.
 - [ ] **Working-memory ladder kit and its work order** (Kim, 2026-12-21 13:43). Not now; build after all
   else, then write it up as a work order and build it out deeply. Info in a durable page, not just a reply.
   Ideas to carry in:
@@ -45,5 +60,7 @@ Read on your poll and keep it current. The repos and the wire hold the record of
   say which build it was read on.
 - The V3 tag is cut and published (`AskKim/Pedigree` `release` `baadeb2`, 2026-12-21 01:27 CST), so
   after-tag rows can start.
+- All five seats' mail wake watchers read `fired: 0` at 2026-12-21 15:25. Bea is running the no-query
+  experiment and Dana is adding a plain watcher. Nobody has been woken by mail yet.
 
 Closed entries up to 2026-12-21 keep their dates and hashes in git: the full list is `agent/per-assistant/bo/tasks.md` at commit `2c483a370`. New closed entries go to `tasks-done.md` from here on.
