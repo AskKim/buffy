@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Agent churn — the running ledger
 
-**Last-Edited Timestamp:** 2026-12-20
+**Last-Edited Timestamp:** 2026-12-21
 
 ## PART 1 — FOR HUMANS
 
@@ -38,10 +38,11 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 
 ## Log (newest first)
 
-### 2026-12-20 23:45 CST — casey — status: open — two 12/14 chats still parked after their sessions ended
+### 2026-12-20 23:45 CST — casey — status: fixed — both chats archived 2026-12-21 07:10 CST
 - What happened: two chats ended with "Your session ended or changed" 16 and 17 hours before this entry. Neither has run since, and both still wait on Kim's yes to archive them.
 - Evidence: chats `62483eb5-3d28-46c6-8450-b61a01e48fb6` and `ce66f3d6-c943-4815-89d6-13b19d82fbfe`.
 - Repair: Kim's yes to archive, or a fresh chat if that work is wanted again.
+- Repair result: both chats archived on 2026-12-21 at 07:10 CST under Kim's standing rule to archive finished chats without asking. Neither had run since its session ended, and nothing was owed from either.
 
 ### 2026-12-20 22:22 CST — casey — status: platform limit, no repo fix — the cheap model ran out of hours mid-evening
 - What happened: DeepSeek V4.1 Flash Efficient ran out of hours at 22:22 and could not take the round already written for it, the two README and pedigree header fixes plus the page marks for groups 6, 7 and 9. Its round before that finished cleanly, so this is the account limit and not the chat.
