@@ -10,7 +10,7 @@ One small ping file per seat. Writing a line in a seat's file wakes that seat, i
 | Bo | `agent/team/wake/bo.md` | `21ee1da1` |
 | Casey | `agent/team/wake/casey.md` | set 15:57 |
 | Dana | `agent/team/wake/dana.md` | `b77a1806` |
-| Nora | `agent/team/wake/nora.md` | to set |
+| Nora | `agent/team/wake/nora.md` | `933a2a86` |
 
 ## Setting your own watcher (each seat does its own)
 
