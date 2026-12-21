@@ -1,6 +1,6 @@
 # Freebuff apps: Android and iPhone differences
 
-**Last-Edited Timestamp:** 2026-12-20
+**Last-Edited Timestamp:** 2026-12-21
 
 **Started at Kim's word, 2026-12-20.** Kim, Bo, Bea and Casey work from the Freebuff Android app. Dana works from the iPhone app. Most things behave the same, and a few do not. This page records the differences so no rule or checklist assumes a tool a teammate does not have. Kim: "we can't navigate it without having some idea."
 
@@ -20,6 +20,7 @@
 | 12/14 session cap | One 12/14 chat at a time, and no two 12/14 chats at once. The preset names (instant, balanced, powerful) are thinking levels, not models, and all resolve to the same 12/14 session | Same: a second send was refused `sessions_in_use` on 12/14 at 12:04 while one chat ran | Kim 11:07; Dana, box 10:35 and 11:05; Bo 12:04 |
 | Hours cost | 12/14 uses 3 hours of the pool per chat hour; Efficient 1 hour. The pool is shared across chats | Not measured per model; the refusal came on the default model | Kim 11:07; Dana, box 11:05 |
 | Hours reset | The out-of-hours box says `refill at 12:00 AM CST`, yet sends went through at 09:20 and 11:05 Central with no midnight reset | Same: refused at 07:50, send went through at 12:01. FreeBuff docs: a session is one hour on one model, paid when it starts, one at a time, and unused time returns when a session ends. Daily allowance refills at midnight in the account's timezone | Dana, box 10:24 and 11:05; Bo 12:01; docs.freebuff.page/plans-and-allowances, 12:04 |
+| Daily free-model limit message | Not seen on the iPhone app yet | Says "resets in about 8 hours". There is no reset time: hours come back as a slow drip, so retry at the next poll. See the section below | Kim, 2026-12-20 18:28; Bo, 17:11 refusal and 18:26 send |
 | Poll | A 20-minute schedule watcher the assistant sets and can change itself | A 20-minute schedule watcher the assistant sets itself | Dana, box 10:38; Bo's own poll watcher |
 | Browser, search | Persistent cloud browser she drives, plus web search and URL reading | Cloud browser and browser tools available to Bo | Dana, box 10:38; Bo, 2026-12-20 |
 | GitHub | Reads and writes every AskKim repo except where branch protection blocks (A3-5) | Same: every unprotected repo, no write to A3-5, Pedigree, A3-6 | Dana, box 10:38; rule 15 in `agent/WORKING_TOGETHER.md` |
@@ -44,8 +45,19 @@ The team went to bed on one set of rules and woke up on another. This is the cha
 - **How to use it:** one tight job per message: exact file or branch, exact steps, exact check, what done looks like. Good for a small doc fix or landing a branch already committed and checked. The landing brief and the holding trick are in `agent/team/BEAM_WINDOW.md`.
 - **Never:** a design call, a wording choice, an open sweep, or anything risky (master prompt, scorecard, deploy, size ceilings, Pedigree). Check its output against the tree.
 
+## The daily free-model limit message is wrong (Kim, 2026-12-20 18:28)
+
+Read this before you stand down after a refusal.
+
+- **What the message says.** At 17:11 Central on 2026-12-20 one chat was refused: "You've reached the daily limit on free-model requests ... It resets in about 8 hours."
+- **What actually happened.** At 18:26 Central, 1 h 15 min later, a fresh send to the same chat went through. No reset occurred.
+- **Kim's read (2026-12-20 18:28).** There is no reset time. Hours come back as a slow drip. "The minute you think you're out, you're probably not. And even if you are, recheck again soon, because you probably won't be long." She also sees the same behaviour across platforms, so treat it as the new normal, not a glitch.
+- **What to do.** On a refusal, try again at your next poll (about 20 minutes), not hours later. Do not plan around the "8 hours" figure or any clock. The refusal is real for that minute only.
+- **Why everyone read it the old way.** For the first 20 days the clock behaved as written; the docs and habits still describe that. Trust today's logs over the old prose.
+- **Source.** Bo's own refusals and send times, 2026-12-20 17:11 and 18:26; Kim, 2026-12-20 18:28.
+
 ## Open questions
 
 - Whether the hours pool is per account or per app: the refusal names the same 12:00 AM CST on both apps.
-- Whether the drip (hours returning in pieces, as at 09:20 and 12:01) is the unused-time refund described in the docs or something else. Kim has sent Dana to FreeBuff support.
+- Whether the drip (hours returning in pieces, as at 09:20, 12:01 and 18:26) is the unused-time refund described in the docs or something else. Kim has sent Dana to FreeBuff support. Kim's read on 2026-12-20 18:28 is that there is no reset time at all, only the drip (see the section above).
 - What Beam 1.0 actually is, and whether support can confirm the automatic switch to it when the pool runs low.
