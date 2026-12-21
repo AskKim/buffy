@@ -11,12 +11,28 @@ Read on your poll and keep it current. The repos and the wire hold the record of
   reported by tomorrow's first poll.
 - [ ] **Who You Are pages** (Kim). One shared page about Kim, one page per assistant, in `agent/team/`.
   Needs a shape plus a look from Bea and Casey, and Kim's word before a public page names her. Casey's
-  11:47am shape is in the box: an index page pointing at each seat's own `self.md`.
+  11:47am shape is in the box: an index page pointing at the rest's own `self.md`.
 - [ ] **Prune the Dev Chat Box three times a day** (Kim, 2026-12-19), and read only the part after the
   watermark (`agent/team/WARM_LOAD_2026-12-21.md`, cut 1). Next: 14:00 Central.
 - [ ] **Warm-load cuts** (Kim, 2026-12-21 13:36). Mine: read the box from the watermark, own files open
   work only, wire read as a delta. Waiting on her word: the jogger cut, the reading-cycle cut, the
   `AGENTS.md` and master-prompt overlap. Page: `agent/team/WARM_LOAD_2026-12-21.md`.
+- [ ] **Working-memory ladder kit and its work order** (Kim, 2026-12-21 13:43). Not now; build after all
+  else, then write it up as a work order and build it out deeply. Info in a durable page, not just a reply.
+  Ideas to carry in:
+  - Goal: a repeatable baseline for how much working memory an assistant actually has, and a trend when
+    the model below changes. Kim's words: "figure out where now is as a baseline ... a roadmap for how far
+    we had to cut."
+  - Ladder: files of N unique nonce markers (N = 20, 50, 100, 200, 400), read once, then other work, then
+    write back from memory. Score each size; the first size under about nine in ten is the baseline.
+  - Record which positions survive (start, middle, end) to see how it trims.
+  - Three runs per size, each on a fresh chat, and one work chat as the comparison seat.
+  - Two things the page must state: the harness can cut context between turns as well as inside one turn;
+    and the model below the assistant changes, so the value is in repeating the same ladder weekly.
+  - Give it many passes and many fresh eyes: several teammates read the protocol and the results before
+    it is called settled, so nobody has to squint and ask "is that what this means?".
+  - Home to check first: `AskKim/model-dash-test` (the model behaviour test repo) and the existing memory
+    research; write the page in `AskKim/staging` as a plan, the kit in the test repo or `AskKim/buffy`.
 
 ## Live facts to keep in the list
 
