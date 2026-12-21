@@ -89,14 +89,24 @@ current. The repos and the wire hold the record of truth; this is the working li
 Open items, in plain words:
 1. Keep four A3-5 chats working and one slot free for Kim.
 2. Fresh-eyes rounds on rules and state pages; the first state-page read (HALF-WRITE) is running in `a5542c86`.
-3. Timing tests via Casey. Wake-by-mail test mail is sent and waits to see the wake. Also open: Bo's cold-after-reset block.
+3. Timing tests via Casey. Wake-by-mail: first watcher never fired (0 since 12-14); a new watcher looking for subject WAKE in the inbox was set at 08:01 and a second test mail sent at 08:01. Not proved until a wake arrives. Also open: Bo's cold-after-reset block.
 4. Nightly recap at 11:45pm Central, plus the daily routine.
 5. Brief-length tally (optional).
-6. 12-18: soft rows for the owner decisions from the 17 KEEP files in `humanAttentionRegister.ts`, after the tag.
-7. (closed 08:05) Model experiment: Kim ended the monitoring.
-8. Still owed: answer entry in `ask/bo.md` (said in the box instead, 1am entry).
-Closed since the last read: guidance pages (both), after-tag list (empty), R6 (no row with me), 2026-12-18 "Running" lines (those chats were archived or finished).
+6. Soft rows for the owner decisions from the 17 KEEP files in `humanAttentionRegister.ts`, after the tag.
+7. Still owed: answer entry in `ask/bo.md` (said in the box instead, 1am entry).
+Closed since the last read: guidance pages (both), after-tag list (empty), R6 (no row with me), 2026-12-18 "Running" lines, the model experiment (Kim ended the monitoring 08:05).
 
 ## 2026-12-21 08:05 — Kim closed the model monitoring
 
 - Kim: remove the model monitoring from the task list; the three are what we live with. Done above. No label checks on my polls any more.
+
+## 2026-12-21 08:10 — V4 migration work order and the owner queue
+
+- Wrote `AskKim/staging` `plans/workorder-v3-to-v4-migration-pathway.yaml` (commit `d0512664`) from Kim's ruling: V3 to V4 only, built and tested right before the V4 tag, held until Kim or Bea opens the gate. Not started.
+- Kim first said the V4 ruling counts as a decision row. Then she corrected it: a decision already made is not a task and does not go in the human queue. The brief for that row was deleted and was never sent.
+- New job from Kim: tidy the owner queue, deduplicate it, drop what is no longer needed, and sort it into categories. Wrote `AskKim/staging` `plans/workorder-human-queue-tidy-1.yaml` (`527d8ee2`). Queue on 2026-12-21: 78 rows in 5 groups, 43 of them in "Decisions only you can make". The work order rows: H1 drop done rows (sample: `decision-v3-tag-start-gate`, `decision-v4-start`), H2 merge overlapping rows (release-day rows, search-engine setup rows, branch and folder cleanup calls, reports and shows families), H3 split the decisions group into topic groups, H4 update counts and docs. Not sent to a chat yet: both free chats refused `sessions_in_use` this morning. Send as soon as a slot is free.
+
+## 2026-12-21 08:12 — wake-mail test status
+
+- Second test mail sent at 08:01 Central (message id `1a298e82a93d5944`) after setting watcher `9629c8ef` (Gmail, inbox, query `subject:WAKE`). Both the old watcher `236fa3d5` and the new one read `fired: 0` at 08:04.
+- Kim noted the 12-14 self-send did reach the thread, so self-sent mail is not ruled out. A one-off check is set for 08:08 to read the watcher again and tell Kim.
