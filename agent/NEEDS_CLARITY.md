@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Needs clarity — the running ledger
 
-**Last-Edited Timestamp:** 2026-12-20
+**Last-Edited Timestamp:** 2026-12-21
 
 ## PART 1 — FOR HUMANS
 
@@ -42,11 +42,12 @@ entry's status line.
 
 ## Log (newest first)
 
-### 2026-12-20 23:45 CST — casey — status: open — a count line is not the rows
+### 2026-12-20 23:45 CST — casey — status: fixed — `a31268ab` — `FINDINGS_UPKEEP.md` rule 7
 - Unclear: whether a count line may stand in for reading the rows. Twice tonight the count was right and the rows were not read before a mark.
 - Where: the same page, the count lines under "Counts at the top" and at the section 1 header.
 - Proposed fix: mark a row only after reading the row itself, and count the section's rows against the count in the same pass.
 - Repair: casey. The next mark round reads each row before it writes anything.
+- Repair result: `AskKim/buffy` `agent/team/FINDINGS_UPKEEP.md` now carries rule 7, mark a row only after reading the row, and count the section's rows against the count line in the same pass. Held as a page rule from 2026-12-21, not only as a habit. Commit `a31268ab`.
 
 ### 2026-12-20 23:45 CST — casey — status: fixed — a brief named one file and the statements lived in three
 - Unclear: which file holds a findings row's statement. My brief for R6 section 4 said all six statements were in `src/features/README.md`; rows 5 and 6 are in `src/components/README.md` and on the nine pedigree file headers. The chat read the rows and caught it.
