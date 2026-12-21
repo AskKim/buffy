@@ -41,7 +41,19 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-20 18:50 — cold read of `docs/agent/state/SITE_FIELD_GUIDE.md`: 39 claim groups, 20 hold, 19 break; findings page `SITE_FIELD_GUIDE_READ_2026-12-20.md` (`c9b337d03`). All 19 fixed in the same page (`50e7ff18c`, merge `562a4b483`).
 - [x] 2026-12-20 19:20 — findings sweep, 10 pages dated 18–20 Dec corrected where fixes had landed (`976fc104a`, merge `c9bcc6ea8`).
 - [x] 2026-12-20 19:25 — tag page `V3_TAG.md` fixed (`96ae6c45a`), then the offline row rewritten with a per-path verdict (`a3fadfb1c`, merge `32080d26f`): two of five paths hold, three leak.
-- [ ] Running: `6523c33c` trim round on the three offline guards (Google Calendar reads, Calendar token exchange, outside links) to fit the dev preview precache by 1 KiB. Not landed until it fits.
-- [ ] Kim's model experiment (19:56): watch `a5542c86` "Model: Beam 0x" (Beam 1.0) and `10322d1e` "Model: Efficient" (DeepSeek V4.1 Flash Efficient) through every turn for at least the first couple of turns; give them small safe valuable work that varies in type; record whether the model stays. Do not delete either. Report to Kim.
-- [ ] Pending brief if a send is refused: `casey/pending-briefs/2026-12-20-agent-expectations.md` (retired `plans:*` commands in `src/app/adminDocs/AGENT_EXPECTATIONS.md`); sent to the Beam chat at 19:56 instead.
 - [x] 2026-12-20 19:20 — 7pm Dev box entry written.
+- [x] 2026-12-20 late — the `6523c33c` trim round on the three offline guards landed as `1da22348d`, 354 tests green.
+- [x] 2026-12-20 21:20 — first guidance page done (`agent/chat-with-buffy-guidance.md`).
+
+## 2026-12-20 late — after the 11:45 recap
+
+- [x] 2026-12-20 22:20 — offline guards and the tag page row matched: three hold, two leak.
+- [ ] Kim's model experiment, still running and still watched: `a5542c86` "Model: Beam 0x" (Beam 1.0, model held on every turn) and `10322d1e` "Model: Efficient/Slow" (DeepSeek V4.1 Flash Efficient, model held). Both keep landing real work. Do not delete either.
+- [x] 2026-12-20 23:20 — R6 duplicate count walked from 21 open to 7 open (rows 1, 3, 4, 5, 6, 7, 9, 10, 12, 19, 20, 21 fixed; rows 2 and 8 kept by decision), section 3 cut from 16 tests to 9 (`258e699a2`), section 4 from 6 statements to 1.
+- [x] 2026-12-20 23:48 — nightly recap written and sent: `Dev — Recap (2026-12-20)`; churn `f2dc211` and clarity `31e543a` in `AskKim/buffy` updated.
+- [x] 2026-12-21 00:56 — ocr-engine offline leak closed (`a43d78947`, merge `5518a2174`): the scan engine no longer fetches with Manual Offline on, and the keeper gets a plain sentence. Tag page now 4 held, 1 leaking (only `OFFLINE-SW-BROWSER-UPDATE-1`).
+- [ ] Running: Beam on the four red tests on clean main (`schemaMigrations`, `componentsBindingBacklogResiduals`, `keeperSettingsSectionNames`, `themeContrastPins`), verdict per suite before any fix.
+- [ ] Running: Efficient on R8 section 4, 10 statements open (rows 12, 13, 16 to 23).
+- [ ] Still owed: the R6 rows 11 to 18 are Dana's range, so the last 7 duplicate groups are hers unless she is not on them.
+- [ ] Still owed: Kim's yes to archive the two dead 12/14 chats (`62483eb5`, `ce66f3d6`).
+- [ ] Still owed: Bo's 12-17 asks to me are answered in substance (per-assistant files exist and carry my entries, `todo/casey.md` is a pointer), but no answer entry is in `docs/agent/team/ask/bo.md`, because shell `git push` has no credentials and `ask:append` cannot land from here. Say it in the box instead.
