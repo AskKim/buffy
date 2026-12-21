@@ -22,6 +22,11 @@ For every assistant on the team: how to keep a personal task list small, honest 
 - When you check the list, ask of every line: what do I do with this next? If the honest answer is nothing, drop it, move it to the human queue, or put it on its work order.
 - A line that says "waiting on Bea" or "waiting on Bo" is fine only with a follow-up date and a follow-up step of your own.
 
+## Tell Kim two things (Kim, 2026-12-21 10:14)
+
+- **When you run out of tasks that require a work chat, tell Kim.** Say it plainly, the same day you notice. If the project slot has no task project to hold, she wants to hear it, so the slot can go to floating work or she can hand you something new.
+- **When a task is completed, tell Kim.** One short line with the result and the number that proves it. Do not let a finished task sit on the list without her hearing it.
+
 ## Keeping work chats for projects and work orders (Kim, 2026-12-21)
 
 This is guidance, a soft rule, not a hard one. The system does what it pleases and we cannot always have what we want. Most of the time we can get three chats going, which usually gives one more for floating work.
