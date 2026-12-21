@@ -12,7 +12,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-17 — Bea's small WO from the box (12:34): `OLDDEVICE-RANDOMUUID-1` row added via `docs/plans/workorder-olddevice-randomuuid.yaml` and regenerated `REMAINING_WORK.md` (merge `b5fff1454`).
 - [ ] Keep four A3-5 work chats busy with valid work while tokens last, one chat slot open for Kim; when out of tokens, stay on token-free work (Kim, 2026-12-17).
 - [ ] Fresh-eyes round on rules and state pages: reads land findings pages, fixes land after. Next: state pages under `docs/agent/state/` (1,475 files), starting with the most-read ones.
-- [ ] Open pointers for Kim or Bea: stale cleanup time in `.github/workflows/weekly-doc-sweep.yml:12-13` and the orphan workflow header comment plus its state page (agents never edit workflow files alone); repo and package names for the engine repo are the owner's choice.
+- [x] 2026-12-21 07:35 — open pointers closed. The cleanup time is already true in both workflow headers and their state page (`17 */6 * * *`), so no fix was needed. The engine package name is now owner row `decision-engine-package-name` in the human queue (`cb9298ad3`, merge `71dc21c95`). Nothing left for me here.
 - [ ] Timing tests via Casey (Kim, 2026-12-17, via Bo's list): if a timing change looks useful but Bo cannot prove it, test it, at most 24 hours; report what was cold after a memory reset. Hold until the new docs are stable.
 - [x] 2026-12-21 07:30 — after-tag list trimmed by Kim's rule (drop any item that already has a workflow). Removed as already tracked in `AskKim/staging` `plans/workorder-after-tag-tidy.yaml`: the WebKit real-device recheck (row `WEBKIT_SELECT_AND_VIEWPORT_2026-12-16`, TODO), the new-keeper walk defects (row `NEW-KEEPER-WALK-12-17-1`, DONE), and the after-tag tidy order on main itself. The Galaxy A16 site-data clear survival is a device proof and goes to the owner queue with the human items. Still on my after-tag list, with no workflow: the CSV blank-fields line, and the `docs/HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` line that still says manual press for live.
 
@@ -60,5 +60,13 @@ current. The repos and the wire hold the record of truth; this is the working li
 
 ## 2026-12-21 07:14 — Kim fired the V3 release
 
-- Kim fired the release on purpose. Pedigree repo: tag `v0.1.0-alpha.3` on `baadeb224` (01:06 Central), prerelease "The Free Pedigree Project v0.1.0-alpha.3" published 01:27 Central with 12 files (Windows exe, msi and portable zip; two Android apks, debug and release debug-signed; PWA zip dated 2026-12-21; a sha256 for each). `package.json` on main says `0.1.0-alpha.3`. Main was at `c25e33d9a` at 01:34 Central, ahead of the tag.
+- Kim fired the release on purpose. Pedigree repo: tag `v0.1.0-alpha.3` on `baadeb224` (01:06 Central), prerelease "The Free Pedigree Project v0.1.0-alpha.3" published 01:27 Central with 12 files (Windows exe, msi and portable zip; two Android apks, debug and release debug-signed; PWA zip dated 2026-12-21; a sha256 for each). `package.json` on main says `0.1.0-alpha.4` now, after the version bump. Main was at `c25e33d9a` at 01:34 Central, ahead of the tag.
 - So the tag call is settled and the tag-gated work list is no longer blocked by it: the after-tag items and tag-gated rows may start when a chat frees. Check with `V3_TAG.md` and the release notes before sending any of them.
+
+## 2026-12-21 07:41 — human items are in the owner queue
+
+- Kim's rule: human items go to the human queue, then after-tag items that already have a workflow come off my list.
+- The queue now carries the WebKit recheck (`device-webkit-select-keyboard-recheck`), the Galaxy A16 site-data clear (`device-galaxy-site-data-clear`) and the engine package name (`decision-engine-package-name`); 73 rows total, `verify:human-register` PASS.
+- The two after-tag items with no workflow went to `6523c33c` as agent work: the `HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` manual-press line, and the CSV blank-fields line if the app still says something untrue about blank fields.
+- Still mine: Kim's second guidance page about chatting with Buffy (waits on her discussion), and the daily routine.
+- Freebuff hours: the Efficient chat's hours are spent until midnight, so its row went to `7904ad23` instead; no retry loop.
