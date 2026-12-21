@@ -57,6 +57,16 @@ Most work orders are not true priority unless Kim says we are in a sprint toward
 2. Keep the work chats full from the queue, aiming for four running. A free chat takes a job shape from `agent/IDLE_WORK_SHAPES.md` and an open row from `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md`, and starts.
 3. Four is a target and short gaps are fine. A quick refill or a one-off job needs no explanation and no apology. Report the count only when work chats sit empty while open rows wait, or when the count drops and stays down.
 
+## Slots for projects and work orders (Kim, 2026-12-21)
+
+This is guidance, a soft rule, not a hard one. The system does what it pleases and we cannot always have what we want. Most of the time we can get three chats going, which usually gives one more for floating work.
+
+1. **Keep one work chat for task-list-style product projects that need a work chat.** Some tasks do not need one; that is fine. As long as there is a project that needs it, that chat holds the project.
+2. **Keep one work chat running work orders.** One chat stays on the work orders so they keep moving.
+3. **Do not let the project slot sit unused.** If there is no task project, or the only things on the task list do not actually need a work chat, put floating work in that slot. A held slot with nothing in it is the thing Kim does not want to see.
+
+When you plan your sends, know which chat is your project chat and which is your work-order chat, and give the rest to floating work. The rest of the task list rules, including what does not belong on a personal task list, are in `agent/task-list-guidance.md`.
+
 ## Archive a chat when you are done with it (Kim, 2026-12-19)
 
 Archive every chat you are finished with. When its job is landed and you need nothing more from it, archive it, even if you think you may come back to that screen later.
@@ -71,6 +81,7 @@ Archive every chat you are finished with. When its job is landed and you need no
 - Hours gone: say which work orders did not land, stay on token-free work (`agent/TOKEN_FREE_WORK.md`), resend when the limit lifts. Never go by a clock; the reset time moves.
 - A chat fails or stops with no work done: resend the work order to it or a free chat in fresh words, and say plainly what happened.
 - Never invent work: no shape that changes the app without Kim's recorded decision, no redoing landed work, no second chat on a work order already running. Duplicates only when Kim or Bea asks, and then say which chat owns it.
+- The account-wide request cap cuts every running chat at once when it trips (seen 2026-12-21 09:26 to 09:31). Space sends a few minutes apart so one send does not trip the cap for the others.
 
 ## Fresh chat or warm chat
 
