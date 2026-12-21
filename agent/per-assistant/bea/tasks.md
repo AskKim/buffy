@@ -15,7 +15,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] 2026-12-17 — crosstalk watch: check status lights, wire, ask index and chat box tail on the two schedules; answer Bo or Casey in the box within the hour when a question names me; append the new mark to `plans/a3-5/wire-last-seen.md`.
 - [ ] 2026-12-17 — keep the human queue accurate: 64 open owner-register rows (10 hard, 54 soft); report only rows and landings that need Kim.
 - [ ] 2026-12-17 — chat logger and Recap tool still wanted, not built.
-- [ ] 2026-12-17 — after the tag: growth-chart decision, iPhone rechecks, WebKit ruling, storage-stress wording, V3 tag, Phase 2/3 wait.
+- [ ] 2026-12-17 — after the tag: growth-chart decision, WebKit ruling, storage-stress wording, V3 tag, Phase 2/3 wait. (iPhone rechecks are a human step in the human Q queue, moved 2026-12-21; do not bring them up until Kim says so.)
 - [x] 2026-12-18 — docs-only pushes skip heavy CI; landed, state page `docs/agent/state/docs-only-ci-skip-2026-12-18.md`.
 - [x] 2026-12-18 — dedupe repeated CI tests in `deploy-pages.yml`; landed `e25bb38e7`, `fcf3e2c4f`, state page `docs/agent/state/ci-deploy-dedup-2026-12-18.md`.
 - [x] 2026-12-18 — unify Windows and Android build workflows; landed `b51016212`/`e16e93333`, state page `docs/agent/state/windows-installer-rebuild-2026-12-18.md`.
