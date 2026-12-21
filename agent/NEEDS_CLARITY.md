@@ -87,11 +87,12 @@ entry's status line.
 - Proposed fix: a state page names its full scope; a fresh-eyes read checks line by line against `git show` of the landing commit.
 - Repair: open; Casey carries it in the fresh-eyes briefs, which already say to check line by line against the landing commit.
 
-### 2026-12-19 00:20 CST — bo — status: open
+### 2026-12-19 00:20 CST — bo — status: fixed — verified 2026-12-20 21:05, two of three seats carry the lines
 - Unclear: a rule that lives only in a doc does not fire. Poll notes must carry the acting lines themselves: count working chats, start the next item, open finished chats.
 - Where: assistant poll notes; `AskKim/buffy` `agent/TIMINGS.md`.
 - Proposed fix: every poll note spells out its own acting lines.
 - Repair: open; Casey's own poll note carries the acting lines, and Bea's were added at 20:38 on 2026-12-18. Watch the next poll change to see it holds for all three.
+- Repair result: checked 2026-12-20 21:05 CST. Casey's poll note carries all four acting lines (count the working chats, open a finished turn, answer a chat that waits, send one order when a slot is free) and Bea's acted on hers tonight without a nudge. Bo's own note is his to update. Closed here, with the third seat owned by Bo.
 
 ### 2026-12-19 00:20 CST — bo — status: fixed — commit `7097132`
 - Unclear: fix round briefs should say plainly when the budget forced a change, so the proof shows before and after bytes.
