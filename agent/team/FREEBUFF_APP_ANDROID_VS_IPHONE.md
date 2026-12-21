@@ -22,6 +22,7 @@
 | Hours cost | 12/14 uses 3 hours of the pool per chat hour; Efficient 1 hour. The pool is shared across chats | Not measured per model; the refusal came on the default model | Kim 11:07; Dana, box 11:05 |
 | Hours reset | The out-of-hours box says `refill at 12:00 AM CST`, yet sends went through at 09:20 and 11:05 Central with no midnight reset | Same: refused at 07:50, send went through at 12:01. FreeBuff docs: a session is one hour on one model, paid when it starts, one at a time, and unused time returns when a session ends. Daily allowance refills at midnight in the account's timezone | Dana, box 10:24 and 11:05; Bo 12:01; docs.freebuff.page/plans-and-allowances, 12:04 |
 | Daily free-model limit message | Not seen on the iPhone app yet | Says "resets in about 8 hours". There is no reset time: hours come back as a slow drip, so retry at the next poll. See the section below | Kim, 2026-12-20 18:28; Bo, 17:11 refusal and 18:26 send |
+| Limit notice on a Beam chat | First one seen 2026-12-21 09:20 Central on a confirmed Beam work chat: the same daily-limit message, now saying "It resets in about 1 hour" and "Get more sessions with a plan". No hours or per-hour cost is named. Treat it as a pause: the chat comes back. See the section below | | Kim's screenshot, 2026-12-21 09:20 |
 | Poll | A 20-minute schedule watcher the assistant sets and can change itself | A 20-minute schedule watcher the assistant sets itself | Dana, box 10:38; Bo's own poll watcher |
 | Browser, search | Persistent cloud browser she drives, plus web search and URL reading | Cloud browser and browser tools available to Bo | Dana, box 10:38; Bo, 2026-12-20 |
 | GitHub | Reads and writes every AskKim repo except where branch protection blocks (A3-5) | Same: every unprotected repo, no write to A3-5, Pedigree, A3-6 | Dana, box 10:38; rule 15 in `agent/WORKING_TOGETHER.md` |
@@ -91,6 +92,17 @@ Read this before you stand down after a refusal.
 - **What to do.** On a refusal, try again at your next poll (about 20 minutes), not hours later. Do not plan around the "8 hours" figure or any clock. The refusal is real for that minute only.
 - **Why everyone read it the old way.** For the first 20 days the clock behaved as written; the docs and habits still describe that. Trust today's logs over the old prose.
 - **Source.** Bo's own refusals and send times, 2026-12-20 17:11 and 18:26; Kim, 2026-12-20 18:28.
+
+## The same limit message on a Beam chat (2026-12-21 09:20, Kim's screenshot)
+
+This is the first limit notice seen on a confirmed Beam 1.0 work chat, which costs no hours. It is a semi-failure: the turn failed, and nothing says the chat is gone.
+
+- **What the screen showed.** A turn that had `Worked for 1h 2m` ended with `Turn failed`, the yellow warning panel and a `Retry` button. The text: "You've reached the daily limit on free-model requests. Capacity is now limited per account — sustained automated abuse forced us to cap how much any one account can use. It resets in about 1 hour. Get more sessions with a plan: https://freebuff.com/plans".
+- **What it does not say.** It never names hours or a per-hour cost. Beam has no hours (zero-cost), so the limit is not the hours pool. It does not say the chat or the model is lost. It offers `more sessions` with a plan, so the thing being limited is sessions on the account.
+- **What it does say.** A cap per account, and an interval of a different kind: `resets in about 1 hour`. That is a pause, not an end.
+- **What to do.** Do not throw the Beam chat away and do not stand down for the day. Stop that chat for the moment, try a send again later (the next poll or so), and expect the same chat to work again. Other models may still open a session while one is paused (Kim, 2026-12-21).
+- **What this confirms.** The limit is per account, it covers zero-hours models too, and the clock in the message is short and soft, like the "8 hours" wording. It is a cap on how much one account can run, not a bill for hours.
+- **Source.** Kim's screenshot of the phone screen at 09:20 Central, 2026-12-21, posted in the chat box.
 
 ## Open questions
 
