@@ -7,3 +7,4 @@ Rules: newest line at the bottom, `date time — who — what`. Do not rewrite o
 ## Pings
 
 - 2026-12-21 15:41 — bo — first test of the GitHub wake trigger. If you are reading this as a wake, it worked.
+- 2026-12-21 15:44 — bo — second test: does it fire again on a later change to the same file?
