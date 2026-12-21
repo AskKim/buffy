@@ -58,3 +58,11 @@ Blockers: a written cycle design before the jogger and starter can change; Kim's
 ## 2026-12-19 10:07 — standing task from Kim: prune the dev chat box three times a day
 
 - [ ] Prune the Dev Dash chat box (`01a270b8-36f0-795a-962c-6d5382f430b9`) three times a day, every day. Anything in it that belongs in A3-5 goes straight into the right file, or into a temporary file in `AskKim/buffy` or `AskKim/staging` if it has no home yet. Then cut what is landed or chatter and move the watermark. (Kim 2026-12-19 10:07: Bea will recreate the box later today under the owning account and give everyone access again; that is a Freebuff permission change and does not change how pruning works.)
+
+## 2026-12-21 07:20 — version on /pedigree (Kim's check)
+
+- Live `/pedigree` (https://askkim.github.io/Pedigree/) serves `0.1.0-alpha.3`. Pedigree `main` and `release` both read `0.1.0-alpha.3`.
+- A3-5 dev `main` is now `0.1.0-alpha.4`. Commit `a81f5e2246` (2026-12-21 13:08 UTC) bumps every version source and records that v0.1.0-alpha.3 was cut and published 2026-12-21 on AskKim/Pedigree release at `baadeb2`, and that rows waiting on the V3 tag can start.
+- So the tag gate is open: after-tag rows are startable, and the four-chat floor is no longer tied to a coming tag (ordinary work still comes after my task list, Kim 2026-12-18 13:34).
+- Live Pedigree will not show alpha.4 work (anything landed after the tag) until the next release. A keeper-facing claim about a screen must say which build it was read on: alpha.3 live or alpha.4 dev.
+- Recheck to raise with Kim, not decide alone: the phone test list was held on dev until after the tag.
