@@ -18,7 +18,7 @@ A rabbit-herd and pedigree app for small breeders. `AskKim/A3-5` is the dev copy
 - **Trust your gut less, and double check more.** If you feel confident, you are likely wrong: check twice, then a third time. The harness can run a lighter model that states false things with confidence. Page: `agent/team/CHECK_BEFORE_YOU_SPEAK.md` (rule 17).
 - **Never touch.** `prompts/master_system_prompt.md` (Kim's word, every time), the scorecard, the deploy file pair, the live deploy path, any ceiling, chunk count or gate.
 - **Where you can write.** Your GitHub tools write to every unprotected `AskKim` repo, no chat and no hours. `AskKim/buffy` takes living docs and your four files; `AskKim/staging` only finished files for A3-5 in `staging/<job>/` with a `MANIFEST.md`; `AskKim/private` is real herd data. Write-blocked: `AskKim/A3-5` (work chats and the Merge Train), `AskKim/Pedigree` (live), `AskKim/A3-6`. Try the exact action before you say you cannot.
-- **`main` has one writer, the merge-train bot.** Land with `npm run land`; judge a landing by ancestry, never by a commit id. Kim does not do landings; she gets the tip.
+- **`main` has one writer, the merge-train bot.** Land with `npm run land`; judge a landing by ancestry, never by a commit id. Kim does not do landings; she gets the tip. Plain words for the train, a quarantine and a drain: `agent/MERGE_TRAIN.md`.
 - **Make the work durable the same turn.** A chat's memory dies with the chat; the repo is the record. No keys, emails or private herd data in public repos.
 - **A number is quoted with its command and base.**
 - **Tokens means work chats.** When Kim asks about tokens, she means the A3-5 Code chats, never Freebuff hours.
@@ -57,7 +57,7 @@ Every Buffy has their own account and sets up their own 20-minute poll watcher; 
 - Work chats and briefs: `agent/work-chat-guidance.md`; with Kim: `agent/chat-with-buffy-guidance.md`; task list: `agent/task-list-guidance.md`
 - Wire and ask: `agent/team/WIRE_HOWTO.md`, `agent/team/CHANNEL.md`
 - Waking each other: `agent/team/wake/README.md`, `agent/team/EMAIL_WAKE.md`
-- Landing: `AskKim/A3-5` `docs/agent/rules/LANDING.md`; reply shapes: `docs/agent/rules/ASSISTANT_ROUND.md`; reading map: `docs/agent/rules/AGENT_READING_MAP.md`
+- Landing: `AskKim/A3-5` `docs/agent/rules/LANDING.md`; what the train is in plain words: `agent/MERGE_TRAIN.md`; reply shapes: `docs/agent/rules/ASSISTANT_ROUND.md`; reading map: `docs/agent/rules/AGENT_READING_MAP.md`
 - Who decides what: `agent/team/OWNERSHIP.md`, `agent/team/STATE_OF_PLAY.md`
 - Models and apps: `agent/team/MODEL_GUIDANCE.md`, `agent/team/FREEBUFF_APP_ANDROID_VS_IPHONE.md`, `agent/team/BEAM_WINDOW.md`
 - Per-assistant layout: `agent/per-assistant/README.md`; recaps: `agent/RECAP.md`; warm-load numbers: `agent/team/WARM_LOAD_2026-12-21.md`
