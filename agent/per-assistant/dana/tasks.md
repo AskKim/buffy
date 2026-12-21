@@ -11,12 +11,19 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 - [ ] 2026-12-21 09:52 — **Test-weight project (first task).** Goal: cut the weight of the A3-5 test suite without losing coverage. Suite: 873 files, 9,756 tests, 210.88 s.
   - Report to Bea done 09:54 and 09:58 (`AskKim/staging` `staging/test-weight-audit-2026-12-21/REPORT.md`, commits `9d70228`, `36a54e1`).
   - **By 24 hours, 2026-12-22 09:52:** Bea's ruling on the cuts delivered. Bea rules; Kim only if a cut is really risky. Follow up in the box a couple of times if she is silent.
-  - Beam is preparing the ten duplicate cuts on a branch (`TEST-WEIGHT-CUT-PREP-1`, started 10:07), not landed until Bea rules.
+  - Bea ruled at 10:22: ten duplicate arms drop one landing each; the two residual binding files stay; a dated arm is cut only when no rule, gate or plan row cites its file.
+  - Cuts landed 11:04: `43715503e` (merge `758b40ad9`, 51 s) and pair 6 `d1feae44d` (merge `8e4a6877b`, 50 s). Verified on main at 11:22: all ten arms absent, run 201.32 s, no new failure.
+  - Slow-file analysis (report section 9, staging `91facd7`): 9.32 s in `routeTable.test.tsx` from one test loading 27 lazy routes, 4.73 s in `mergeTrain.test.ts` from a locked proof fetch. Shared setup would win about 15 s. **Waiting on Bea's word before any change.**
+  - Flake fixed 11:31: `FLAKE-SCROLL-STUB-1` (`acf2231`, merge `2d9a163f4`, 66 s), three test files stopped deleting the shared `scrollIntoView` stub.
+  - Dated-arm citation pass running on Beam (`TEST-WEIGHT-DATED-ARMS-1`) under Bea's rule.
   - **By 2026-12-24 (2 to 3 days):** project complete if possible: cuts ruled, small landings one group at a time, suite green each time, notes on what coverage stays. If not complete, tell Kim on that day where it stands. Do not let it stall.
   - One chat on this project (Beam is the project chat). If Beam drops, the next free chat picks it up.
 
 - [ ] 2026-12-21 10:12 — **Accessibility project (second task, Kim's expansion of the picker walk).** Goal: the app as accessible as possible, dug deep across keyboard, screen reader, contrast and zoom, targets and motion, and forms.
   - **Report within a day or so (by 2026-12-22 10:12):** read-only deep audit, `AskKim/staging` `staging/a11y-audit-2026-12-21/REPORT.md`, findings worst first with priority P1 to P3, what is quick and what is a long build, and what needs a real screen reader by a person. Started 10:12 in chat `cfa9316f` (12/14).
+  - Audit landed 10:35 (staging `c55f0be`): P1 0, P2 3, P3 4. Report to Kim at 10:39.
+  - P2 fix plan is report section 10 (staging `d2b4095`): 7 kinds of control under 24 px, the date ring is one CSS fix in `src/index.css`, Pedigree waits for Kim's card text pick. **Bea has the fix order; each P2 is a one-shot when she answers.**
+  - P3 fixes landed: arrow keys in the sample-data menu 11:01 (`a6a2760`, merge `bfb0c25`, 47 s) and two more P3 rows 11:27 (`6643cf3` report; 56 s wait).
   - **After Bea's ruling:** if the fix set is quick, results back within about two days. A longer build can take longer; the audit says which it is. Bea rules; bring Kim only a really risky call.
 
 ## Waiting for a start gate
@@ -25,7 +32,9 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 
 ## Tracked elsewhere, not on this open list
 
-- **With Bea:** the three wording calls W1-W3 from `COUNTS-AFTER-STRESS-1`; the T1 new keeper sentence (`Animal Transfer File: ...`, code `2e7016c`); the test-weight cuts.
-- **With Bo or Bea:** the S1 row call on `plans/handoff-opfs-sahpool-hardening.yaml`, carried by that work order.
-- **With Kim:** the card text pick at 390 px (A, B, C or D), the three import choices, the Windows 11 run, the `engine` and `starter` repos, and the ending-rule clash.
-- **Running in my chats, 10:12 Central:** Beam `TEST-WEIGHT-CUT-PREP-1`; chat `95d1706f` `HALF-WRITE-NOTICE-1`; chat `cfa9316f` `A11Y-DEEP-AUDIT-1`. Next T1 slice for the 12/14 chat after the audit or a free chat: HANDOFF-7.
+- **With Bea:** the three wording calls W1-W3 from `COUNTS-AFTER-STRESS-1`; the T1 new keeper sentence (`Animal Transfer File: ...`, code `2e7016c`); the two HANDOFF-7 sentences (`The file named a sire that was not in the file ...`, code `146a81338`); the test-weight cuts and the slow-file shared setup.
+- **With Bo or Bea:** the S1 row call on `plans/handoff-opfs-sahpool-hardening.yaml`, carried by that work order; the HANDOFF-8 memo question (should the species memo land in a buyer's workspace at all).
+- **With Kim:** the card text pick at 390 px (A, B, C or D), the three import choices, the Windows 11 run, the `engine` and `starter` repos, and the ending-rule clash. **No budget or ceiling call is with her; Bo owns those.**
+- **HALF-WRITE-NOTICE-1 parked 11:06** on the keeper boot budget: branch `freebuff/bc46d79ffddda1f9a9b81b5b` at `0f49eef07`, over by 1,795 B against 203 B slack. Bo has the numbers (box 11:13) and the boot-trim call. The cap does not move.
+- **Running in my chats, 11:42 Central:** Beam `TEST-WEIGHT-DATED-ARMS-1`; chat `cfa9316f` `T1-HANDOFF-8-PREP-1`; chat `95d1706f` `BOOT-BYTE-HEADROOM-1`.
+- **T1 row slices:** one-handed and phone overflow, the 499-cap increase and HANDOFF-7 are landed; LEFT is the QR handoff, HANDOFF-8 (needs Bo's one-line answer), the backup check preview saying `Health issues: 2` without naming the parents, and the fresh two-device walk.
