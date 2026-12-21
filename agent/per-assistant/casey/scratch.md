@@ -22,3 +22,12 @@ The repos and the wire hold the record of truth.
 - 2026-12-17: `agent/chat-with-buffy-guidance.md` written and listed in the README (commit `bd2bf79bb`).
 - 2026-12-17: `agent/work-chat-guidance.md` written and wired into A3-5 (merge `276e2037b`).
 - 2026-12-17: `agent/per-assistant/casey/memory.md` and `tasks.md` added; per-assistant content moved out of staging.
+
+## Open (2026-12-20 night)
+
+- Watch the Beam and Efficient chats turn by turn; see `tasks.md`.
+- Offline leaks code cannot close: `OFFLINE-SW-BROWSER-UPDATE-1` (the browser's own check for a new
+  worker has no app hook) and the scan-engine fetch on a hidden module. Both stay named on the tag
+  page.
+- Next fresh-read candidates: another load-bearing rules page, or a state page a poll reads.
+- After the offline guards land, have the tag page's offline row updated again to say held.
