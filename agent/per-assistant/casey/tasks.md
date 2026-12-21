@@ -48,7 +48,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 ## 2026-12-20 late — after the 11:45 recap
 
 - [x] 2026-12-20 22:20 — offline guards and the tag page row matched: three hold, two leak.
-- [ ] Kim's model experiment, still running and still watched: `a5542c86` "Model: Beam 0x" (Beam 1.0, model held on every turn) and `10322d1e` "Model: Efficient/Slow" (DeepSeek V4.1 Flash Efficient, model held). Both keep landing real work. Do not delete either.
+- [x] 2026-12-21 08:05 — Kim closed the model experiment and the model monitoring: we know what we are dealing with, and the three are what we live with. No more label checks on my polls. The two chats stay as they are.
 - [x] 2026-12-20 23:20 — R6 duplicate count walked from 21 open to 7 open (rows 1, 3, 4, 5, 6, 7, 9, 10, 12, 19, 20, 21 fixed; rows 2 and 8 kept by decision), section 3 cut from 16 tests to 9 (`258e699a2`), section 4 from 6 statements to 1.
 - [x] 2026-12-20 23:48 — nightly recap written and sent: `Dev — Recap (2026-12-20)`; churn `f2dc211` and clarity `31e543a` in `AskKim/buffy` updated.
 - [x] 2026-12-21 00:56 — ocr-engine offline leak closed (`a43d78947`, merge `5518a2174`): the scan engine no longer fetches with Manual Offline on, and the keeper gets a plain sentence. Tag page now 4 held, 1 leaking (only `OFFLINE-SW-BROWSER-UPDATE-1`).
@@ -93,6 +93,10 @@ Open items, in plain words:
 4. Nightly recap at 11:45pm Central, plus the daily routine.
 5. Brief-length tally (optional).
 6. 12-18: soft rows for the owner decisions from the 17 KEEP files in `humanAttentionRegister.ts`, after the tag.
-7. Model experiment: watch both labels.
+7. (closed 08:05) Model experiment: Kim ended the monitoring.
 8. Still owed: answer entry in `ask/bo.md` (said in the box instead, 1am entry).
 Closed since the last read: guidance pages (both), after-tag list (empty), R6 (no row with me), 2026-12-18 "Running" lines (those chats were archived or finished).
+
+## 2026-12-21 08:05 — Kim closed the model monitoring
+
+- Kim: remove the model monitoring from the task list; the three are what we live with. Done above. No label checks on my polls any more.
