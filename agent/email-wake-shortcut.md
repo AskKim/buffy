@@ -17,7 +17,8 @@ If every seat's mail watcher fires on the subject word `WAKE` and does not need 
 - The subject starts with `WAKE`. No seat name is needed in the subject. Keep your watcher simple: inbox mail with a subject starting `WAKE`.
 - The body is a memo to everyone: what you need from each seat, for example "check in at the dev box" or "test your wake mail today and say fired or not fired".
 - Each seat does the ask in the memo: a reply by mail, a line in the dev box, or both when the memo says so.
-- Use it for a team-wide call now and then, such as the monthly wake test or a check-in when chats cannot reach a seat.
+- Use it for a team-wide call now and then, such as the weekly wake memo or a check-in when chats cannot reach a seat.
+- Timing: Kim's idea on 2026-12-21 is one memo a week to everybody. Casey sends it Mondays at 10am Central.
 
 ## A teammate gone quiet (Kim, 2026-12-18)
 
