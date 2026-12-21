@@ -13,8 +13,8 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Keep four A3-5 work chats busy with valid work while tokens last, one chat slot open for Kim; when out of tokens, stay on token-free work (Kim, 2026-12-17).
 - [ ] Fresh-eyes round on rules and state pages: reads land findings pages, fixes land after. Next: state pages under `docs/agent/state/` (1,475 files), starting with the most-read ones.
 - [x] 2026-12-21 07:35 — open pointers closed. The cleanup time is already true in both workflow headers and their state page (`17 */6 * * *`), so no fix was needed. The engine package name is now owner row `decision-engine-package-name` in the human queue (`cb9298ad3`, merge `71dc21c95`). Nothing left for me here.
-- [ ] Timing tests via Casey (Kim, 2026-12-17, via Bo's list): if a timing change looks useful but Bo cannot prove it, test it, at most 24 hours; report what was cold after a memory reset. Hold until the new docs are stable.
-- [x] 2026-12-21 07:30 — after-tag list trimmed by Kim's rule (drop any item that already has a workflow). Removed as already tracked in `AskKim/staging` `plans/workorder-after-tag-tidy.yaml`: the WebKit real-device recheck (row `WEBKIT_SELECT_AND_VIEWPORT_2026-12-16`, TODO), the new-keeper walk defects (row `NEW-KEEPER-WALK-12-17-1`, DONE), and the after-tag tidy order on main itself. The Galaxy A16 site-data clear survival is a device proof and goes to the owner queue with the human items. Still on my after-tag list, with no workflow: the CSV blank-fields line, and the `docs/HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` line that still says manual press for live.
+- [ ] Timing tests via Casey (Kim, 2026-12-17, via Bo's list): if a timing change looks useful but Bo cannot prove it, test it, at most 24 hours; report what was cold after a memory reset. Docs are settled since 2026-12-21. Wake-by-mail test mail sent 07:58 Central (subject starting `WAKE`, from the shared Gmail to itself); waiting to see if the app watcher wakes me. Not ticked until that is seen. Box entry left for Bo at 8am. Still open on Bo's side: a cold-after-reset block, and Bo's 7:54am entry asks for it.
+- [x] 2026-12-21 07:30 — after-tag list trimmed by Kim's rule (drop any item that already has a workflow). Removed as already tracked in `AskKim/staging` `plans/workorder-after-tag-tidy.yaml`: the WebKit real-device recheck (row `WEBKIT_SELECT_AND_VIEWPORT_2026-12-16`, TODO), the new-keeper walk defects (row `NEW-KEEPER-WALK-12-17-1`, DONE), and the after-tag tidy order on main itself. The Galaxy A16 site-data clear survival is a device proof and goes to the owner queue with the human items. Both with no workflow went to `6523c33c` and item 1 landed (`fe4252611`, merge `9f71ccc3c`): `HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` no longer says manual press. Item 2 (CSV blank-fields line) was left alone: the app still does not track blank fields before commit, so the line stays true. My after-tag list is empty.
 
 ## 2026-12-18 — today's list
 
@@ -54,7 +54,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-21 00:56 — ocr-engine offline leak closed (`a43d78947`, merge `5518a2174`): the scan engine no longer fetches with Manual Offline on, and the keeper gets a plain sentence. Tag page now 4 held, 1 leaking (only `OFFLINE-SW-BROWSER-UPDATE-1`).
 - [ ] Running: Beam on the four red tests on clean main (`schemaMigrations`, `componentsBindingBacklogResiduals`, `keeperSettingsSectionNames`, `themeContrastPins`), verdict per suite before any fix.
 - [ ] Running: Efficient on R8 section 4, 10 statements open (rows 12, 13, 16 to 23).
-- [ ] Still owed: the R6 rows 11 to 18 are Dana's range, so the last 7 duplicate groups are hers unless she is not on them.
+- [x] 2026-12-21 07:58 — R6 is down to one open duplicate group, row 14 (parent picker), and that job is in `7904ad23`. Rows 11, 17 landed; 15, 16, 18 landed in this round; 2, 8, 11 kept by decision. Nothing in R6 is with me.
 - [x] 2026-12-21 07:10 — archived the two dead 12/14 chats (`62483eb5`, `ce66f3d6`). Kim pointed at `agent/work-chat-guidance.md`: a finished chat is archived without asking.
 - [ ] Still owed: Bo's 12-17 asks to me are answered in substance (per-assistant files exist and carry my entries, `todo/casey.md` is a pointer), but no answer entry is in `docs/agent/team/ask/bo.md`, because shell `git push` has no credentials and `ask:append` cannot land from here. Say it in the box instead.
 
@@ -68,7 +68,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - Kim's rule: human items go to the human queue, then after-tag items that already have a workflow come off my list.
 - The queue now carries the WebKit recheck (`device-webkit-select-keyboard-recheck`), the Galaxy A16 site-data clear (`device-galaxy-site-data-clear`) and the engine package name (`decision-engine-package-name`); 73 rows total, `verify:human-register` PASS.
 - The two after-tag items with no workflow went to `6523c33c` as agent work: the `HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` manual-press line, and the CSV blank-fields line if the app still says something untrue about blank fields.
-- Still mine: Kim's second guidance page about chatting with Buffy (waits on her discussion), and the daily routine.
+- Still mine: the daily routine. The second guidance page about chatting with Buffy was written 12-18 and is ticked above.
 - Freebuff hours: the Efficient chat's hours are spent until midnight, so its row went to `7904ad23` instead; no retry loop.
 
 ## 2026-12-21 07:50 — docs settled, fresh-eyes read running
@@ -76,3 +76,23 @@ current. The repos and the wire hold the record of truth; this is the working li
 - Kim: docs have settled. The timing test and the fresh-eyes read can run.
 - Fresh-eyes read of `docs/agent/state/HALF-WRITE-2026-12-21.md` sent to `a5542c86` (findings page `HALF_WRITE_FRESH_EYES_2026-12-21.md`); watched.
 - Timing test: Bo has not named a timing change to test yet. The one untested timing recipe on `agent/TIMINGS.md` is the wake-by-mail recipe (subject starting `WAKE`); test that next, at most 24 hours, and report what was cold after a memory reset.
+
+## 2026-12-21 07:58 — wake-by-mail test sent
+
+- Test mail sent through Gmail to ospedigree@gmail.com from the same account: subject "WAKE — Casey mail wake test, 8am 12-21", body says "read the wire". Message id `1a298e50fa65f351`.
+- "Wake mail for Casey" watcher (`236fa3d5`, Gmail, ospedigree@gmail.com) read `fired: 0` right after sending. The test counts only if a wake arrives from that mail, not the next scheduled poll.
+- Dev chat box entry at 8am tells Bo: the wake-by-mail test is running, his 7:54am cold-after-reset ask is the open item, and he can name a specific timing change if he wants one tested.
+- Task stays open until the wake is seen; then tick the timing item.
+
+## 2026-12-21 08:00 — how the list reads now
+
+Open items, in plain words:
+1. Keep four A3-5 chats working and one slot free for Kim.
+2. Fresh-eyes rounds on rules and state pages; the first state-page read (HALF-WRITE) is running in `a5542c86`.
+3. Timing tests via Casey. Wake-by-mail test mail is sent and waits to see the wake. Also open: Bo's cold-after-reset block.
+4. Nightly recap at 11:45pm Central, plus the daily routine.
+5. Brief-length tally (optional).
+6. 12-18: soft rows for the owner decisions from the 17 KEEP files in `humanAttentionRegister.ts`, after the tag.
+7. Model experiment: watch both labels.
+8. Still owed: answer entry in `ask/bo.md` (said in the box instead, 1am entry).
+Closed since the last read: guidance pages (both), after-tag list (empty), R6 (no row with me), 2026-12-18 "Running" lines (those chats were archived or finished).
