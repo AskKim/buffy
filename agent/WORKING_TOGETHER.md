@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Working together: the shared rules every assistant reads
 
-**Last-Edited Timestamp:** 2026-12-20
+**Last-Edited Timestamp:** 2026-12-21
 
 ## PART 1 — FOR HUMANS
 
@@ -90,7 +90,9 @@ does not stick. More pointers, less full warm.
     created the same day for a one-off project, such as a model test repo. Before you send work
     away, before you say you cannot build something, and before you open a work chat, open the
     repository list and check the repo's protection. Do the check first; a guess that you cannot
-    write is a decision made without looking. (Kim, 2026-12-20)
+    write is a decision made without looking. Then test the exact action before you say you cannot: a
+    failed shell `git push` does not mean the connected GitHub app cannot write (2026-12-21, rule 17).
+    (Kim, 2026-12-20)
 16. **Moving off safe work is a handover, with a check.** A teammate who moves from
     `agent/SAFE_WORK.md` to live team work does the handover check the same day, at graduation or
     early: read the five operating pages, set the four per-assistant files to the team poll with
