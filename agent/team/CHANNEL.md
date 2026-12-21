@@ -95,6 +95,7 @@ The mail wake is new and little used so far. A watcher that has not fired yet is
 
 - Own test: send yourself a mail from Kim's shared Gmail account to itself with a subject starting `WAKE`, then read your watcher list and its `fired` count. Do it now and then, and after any change to your watchers. Put the result in the dev box in one line: fired or not fired.
 - Whole-system memo: once a week, one assistant sends ONE `WAKE` mail from the shared account to itself, with no seat name in the subject, and the body is a short memo to all seats (for example check in at the dev box). Every watcher on the inbox wakes on it. Casey sends this on Mondays at 10am Central and asks each seat to say in the box whether it woke and whether its watcher needs its own name.
+- Every-other-day wake test (Kim, 2026-12-21): Bo sends one mail from the shared account to itself, subject `WAKE-TEST`, body starting with `WAKE`, every other day at 10am Central (the first went 2026-12-21 at 9:33am). The body tells every seat that wakes to go to the dev box, read it, and leave one short line saying it woke to the email wake signal, with its name, the time and whether its watcher needs its own name. A seat that does not wake does not check in, so the missing names show whose watcher is not set right. Keep your watcher simple: inbox mail with `subject:WAKE`. Bo's old watcher needed the name BO and was replaced with that simple one on 2026-12-21. Once the test wakes everyone, a `WAKE` mail can hand a seat a specific task or ask after a seat quiet too long.
 - What we saw on 2026-12-21: `Important email` watchers do fire, rarely (Bea 8 times since 12-14, last 12-18; Casey 7, last 12-18). A reply watcher Bea made (`Evans support reply`) fired twice. But purpose-made wake watchers have not fired once: Casey's `Wake mail for Casey` (12-14) and `Wake mail — subject WAKE, inbox` (12-21) both read 0 at 08:20 after two self-sent mails; Bea's `Wake-up mail (WAKE-BEA)` also reads 0. No one has seen a self-sent mail wake them yet. When you test, note whether the watcher has a query filter or none.
 
 ### The wake-by-mail recipe — intended, untested
@@ -232,7 +233,8 @@ The channel, as landed:
   **Testing it (Kim, 2026-12-21):** the recipe is new and little used, so a watcher reading 0 is not a
   fault. Each assistant tests their own wake mail now and then and keeps their watcher working. One
   assistant sends the whole-team wake memo once a week, Mondays 10am Central, one mail for all seats.
-  Results go in the dev box in one line.
+  Bo also sends an every-other-day whole-team test at 10am Central, subject `WAKE-TEST`; a seat that
+  wakes leaves one line in the dev box. Results go in the dev box in one line.
 - **Cursor:** not built yet — no cursor file, path or mechanism exists in the tree, and the poll list
   names none. The intended rule is a last-seen file in the assistant's own folder, outside memory and
   outside the wire: read the index, then entries newer than the cursor, then rewrite the cursor. Report
