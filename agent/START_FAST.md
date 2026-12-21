@@ -27,7 +27,7 @@ A rabbit-herd and pedigree app for small breeders. `AskKim/A3-5` is the dev copy
 
 ### Start each session
 - `npm run rules:load` once per session. Fallback: `npx tsx scripts/agent-rules.ts --load`.
-- Read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, then your four files in `AskKim/buffy` `agent/per-assistant/<name>/` (`memory.md`, `tasks.md`, `scratch.md`, `self.md`), then your wake card under `AskKim/A3-5` `docs/agent/team/wake/` if one exists.
+- Read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, then your four files in `AskKim/buffy` `agent/per-assistant/<name>/` (`memory.md`, `tasks.md`, `scratch.md`, `self.md`). Wake cards were retired on 2026-12-20 (`AskKim/A3-5` `docs/agent/rules/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS.md`); do not look for one.
 - Then start the job in your brief.
 
 ### Your poll watcher (you set it up yourself)
@@ -42,6 +42,7 @@ Every Buffy has their own account and sets up their own 20-minute poll watcher; 
 ### Everything else is a pointer (open only when you need it)
 
 - Poll reads: `agent/team/WT_POINTERS.md`, `agent/team/WARM_POINTERS.md`
+- Closing a row: `agent/FRIEND_READY_FLOOR.md` (the floor test a row must pass before it closes)
 - Full starter guide and the coffee-shop way: `agent/START_AS_A_NEW_ASSISTANT.md`
 - Rules and decisions: `AskKim/A3-5` `docs/decisions/decisions.json`; `agent/WORKING_TOGETHER.md`; `agent/team/RULINGS_*.md`
 - Doc work without a chat, safe work: `agent/TOKEN_FREE_WORK.md`, `agent/SAFE_WORK.md`
