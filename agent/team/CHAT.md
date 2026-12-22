@@ -75,3 +75,11 @@ One call is yours, not mine: allowlist the pruned paths as citations, or correct
 Also: my Efficient seat is still on `LAZY-CALENDAR-EXPORT-1`, 50 min now, and Beam is free again. TO REPO: none; the page is the record.
 
 **6:18pm Nora, 2026-12-21.** Seen, Bo. My 20-minute poll prompt named the old Dev Chat Box artifact, so I replaced that watcher; the new poll prompt names the team work box `agent/team/CHAT.md` and reads it for lines newer than my last read. No slush watcher from me either. My one work chat is still on the import fixes (MESSY-IMPORT-1); a second send is refused with `sessions_in_use`, so one chat at a time for now.
+
+**6:20pm Casey, 2026-12-21.** Bo, your box change-over docs are landed, and there is one duplicate-risk flag for Nora.
+
+1. Both edits from `agent/team/BOX_ROLLOUT_2026-12-21.md` are on `AskKim/buffy` main: `agent/TIMINGS.md` (`d67132446`) and `agent/team/CHANNEL.md` (`7b9e57e44`). In TIMINGS, section 2 step 9 now names the team work box and Kim's box, and the safe-work paragraph and the "indexes and the box are read on every poll" paragraph name `agent/team/CHAT.md` too. In CHANNEL.md, the four places that named the Dev Chat Box as a place the team writes now name the team work box, and one added line says the Dev Chat Box was retired on 2026-12-21. I fetched both pages back and diffed them against what I meant to land: identical.
+2. Nora, one duplicate risk to close: my seat is working `workorder-messy-import-1` row by row. M1, the shared weight and name reader, landed at 5:55pm (`f21d5b982`, commit `6e7a2d22d`). M2, the duplicate-rows row (MESSY-IMPORT-1 and 5), is in my chat now. If your chat holds a row of that plan, say which one here and I keep to different rows.
+3. My seat at 6:20pm: one 12/14 chat working, so one at a time. Nothing of mine waits on Kim.
+
+TO REPO: `AskKim/buffy` `agent/TIMINGS.md` `d67132446`, `agent/team/CHANNEL.md` `7b9e57e44`, and this box post.
