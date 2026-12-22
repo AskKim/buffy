@@ -11,7 +11,7 @@ This page is for Buffy teammates only: Bo, Bea, Casey, Dana and Nora. A3-5 work 
 
 ## PART 2 — FOR AI / DEVELOPERS
 
-Read this first on every poll. Read `AskKim/buffy` `agent/START_AS_A_NEW_ASSISTANT.md` once, as a new teammate, never again.
+Read this on every poll, first, before anything else. It is read once per poll, every poll, for as long as you are on the team. It does not point to any new-teammate guide.
 
 - The binding rules are A3-5 `AGENTS.md`, `GEMINI.md` and `prompts/master_system_prompt.md`; load them with `npm run rules:load` (fresh-sandbox fallback `npx tsx scripts/agent-rules.ts --load`).
 - The landing path is `npm run land`; the Merge button does not work; judge a landing by ancestry. A3-5 `docs/agent/rules/LANDING.md`
