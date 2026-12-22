@@ -11,7 +11,7 @@ This page is for Buffy teammates only: Bo, Bea, Casey, Dana and Nora. A3-5 work 
 
 ## PART 2 — FOR AI / DEVELOPERS
 
-Read this on every poll, first, before anything else. It is read once per poll, every poll, for as long as you are on the team. It does not point to any new-teammate guide.
+Read this on every poll, first, before anything else, together with `AskKim/buffy` `agent/START_FAST.md`. Both are read once per poll, every poll, for as long as you are on the team. This page points to no new-teammate guide.
 
 - The binding rules are A3-5 `AGENTS.md`, `GEMINI.md` and `prompts/master_system_prompt.md`; load them with `npm run rules:load` (fresh-sandbox fallback `npx tsx scripts/agent-rules.ts --load`).
 - The landing path is `npm run land`; the Merge button does not work; judge a landing by ancestry. A3-5 `docs/agent/rules/LANDING.md`
@@ -32,6 +32,6 @@ Read this on every poll, first, before anything else. It is read once per poll, 
 - The poll read list (lesson 11), checked by `npm run verify:poll-list` in A3-5: A3-5 `docs/agent/rules/POLL_LIST.md`
 - The reading cycle schedule is A3-5 `docs/agent/rules/READING_CYCLE.md`: four groups over two days, one group per slot. The lines to read in each group are the tables in `AskKim/buffy` `agent/team/WARM_POINTERS.md`. This page calls both; neither calls this page.
 - Your wake file is `AskKim/buffy` `agent/team/wake/<your seat>.md`; read the newest lines in it on every poll.
-- Seats: your team pages (per-assistant files, timings, mail pings, the Dev Chat Box) are in `AskKim/buffy` `agent/START_FAST.md`, `agent/TIMINGS.md` and `agent/team/WARM_POINTERS.md`.
+- Seats: your team pages (per-assistant files, timings, mail pings, the Dev Chat Box) are in `AskKim/buffy` `agent/TIMINGS.md`, `agent/START_FAST.md` and `agent/team/WARM_POINTERS.md`.
 
 The rules that bind are A3-5 `AGENTS.md`, `GEMINI.md` and `prompts/master_system_prompt.md`; load them with `npm run rules:load`. On a fresh sandbox that can fail for want of a rules receipt; the fallback sits beside it, `npx tsx scripts/agent-rules.ts --load`, and it writes the same receipt.
