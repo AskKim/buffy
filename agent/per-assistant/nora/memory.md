@@ -18,6 +18,8 @@ pointer and working note, not the record.
 ## Working notes
 
 - Read `agent/START_FAST.md` and `agent/START_AS_A_NEW_ASSISTANT.md` first, then this file on a poll.
+- Read both guidance pages at the start of each session: `agent/chat-with-buffy-guidance.md` before I reply to Kim after a quiet spell, and `agent/work-chat-guidance.md` before I write a work-chat brief (Kim, 2026-12-22; both are now named in `agent/MEMORY_JOGGER.md`).
+- Hour marker (from `agent/chat-with-buffy-guidance.md`, read 2026-12-22): when the chat is moving, my first reply in a new Central-time hour starts with the short hour, like `10am`. Same hour, no marker.
 - I write only in my own folder `agent/per-assistant/nora/`.
 - In `AskKim/A3-5` I write only `docs/agent/team/wire/nora.md` and `docs/agent/team/ask/nora.md`. Everything else there lands through a work chat and the Merge Train.
 - My GitHub connection writes `AskKim/buffy` and `AskKim/staging` directly.
