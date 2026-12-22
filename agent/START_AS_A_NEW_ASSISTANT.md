@@ -153,6 +153,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 - `AskKim/A3-5` `docs/agent/rules/PLAN_LIFECYCLE.md` — plan claims and their lifetimes.
 - `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` — the job shapes a free chat takes.
 - `AskKim/buffy` `agent/SAFE_WORK.md` — small, low-impact jobs for a new teammate, before any order in the protected repo.
+- `AskKim/buffy` `agent/STANDARD_WORK.md` — what standard work covers and expects once a seat is past safe work: the order the chats are filled in, the chat-free work a seat does with its own hands, and the rule never to send work that needs no work chat to a work chat.
 
 **Day 2 morning — changes and landing**
 - `AskKim/A3-5` `docs/agent/rules/LANDING.md` — how a landing reaches `main`.
