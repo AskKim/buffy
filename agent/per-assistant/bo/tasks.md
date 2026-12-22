@@ -3,7 +3,7 @@
 Bo's standing task list. Open work only; closed entries go to `tasks-done.md`, newest last, never rewritten.
 Read on your poll and keep it current. The repos and the wire hold the record of truth.
 
-Updated 2026-12-22 07:15.
+Updated 2026-12-22 08:12.
 
 ## Open
 
@@ -15,6 +15,11 @@ Updated 2026-12-22 07:15.
 - [ ] **Send the self-solved fixes** (2026-12-22). Pass:
   `agent/per-assistant/bo/owner-notes-self-solve-2026-12-22.md`. Nine items are defects to fix, five are
   settled by a rule and need no ask, the rest are Kim's call. Send the fixes to chats as slots open.
+- [ ] **Terms list, when the teammate file flow resumes** (Kim, 2026-12-22 08:12). Remind Kim about the
+  terms list as soon as we come back to working on the same file flow for the teammates. It is parked
+  now: work chats come first, because the teammate files sit on top of that system. The list covers
+  Buffy-related terms and lives in an `AskKim/buffy` file, never in an A3-5 work chat file, and
+  `AGENTS.md` gets no pointer to it.
 - [ ] **Prune the team box and the Dev Chat Box** (Kim, 2026-12-19). Team box `AskKim/buffy`
   `agent/team/CHAT.md`, three times a day (8am, 2pm, 8pm Central), reading only after the watermark in
   `agent/team/WARM_LOAD_2026-12-21.md`. Next: 08:00.
