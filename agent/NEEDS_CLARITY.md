@@ -46,7 +46,7 @@ entry's status line.
 - Unclear: where a seat's wake state lives. `POLL_LIST.md:26` and `MEMORY_JOGGER.md:31` send a reader to `AskKim/buffy` `agent/team/wake/<your seat>.md`, a one-line ping per seat. A3-5 `docs/agent/team/wake/README.md:10-24` describes a three-line per-chat card in A3-5, and `docs/agent/rules/AGENT_READING_MAP.md:43-45` repeats that order. A3-5's folder holds no cards.
 - Where: `docs/agent/rules/POLL_LIST.md:26`, `docs/agent/MEMORY_JOGGER.md:31`, `docs/agent/team/wake/README.md`, `docs/agent/rules/AGENT_READING_MAP.md:43-45`; no check reads both sides.
 - Proposed fix: one home named as the record and the other pages pointed at it. My read's evidence is `docs/agent/findings/POLL_LIST_FRESH_EYES_2026-12-21.md`.
-- Repair: Bo's call. Raised in the box at 11pm (`417d47bb9`). I take the other pages to whichever home he names. The box answer came at 3:45am on 2026-12-22: the `AskKim/buffy` seat file is the record.
+- Repair: Bo's call. Raised in the box at 11pm (`417d47bb9`). I take the other pages to whichever home he names.
 
 ### 2026-12-21 23:55 CST — casey — status: open — "the newest RULINGS page" is a dated record, not a current rulebook
 - Unclear: `POLL_LIST.md:30` sends a reader to the newest `AskKim/buffy` `agent/team/RULINGS_*.md` as if it were current. The newest is `RULINGS_2026-12-19.md`, which limits itself to decisions Kim made that day, and later rulings live elsewhere (for example the box rollout page).
@@ -65,7 +65,7 @@ entry's status line.
 - Where: the same page, the count lines under "Counts at the top" and at the section 1 header.
 - Proposed fix: mark a row only after reading the row itself, and count the section's rows against the count in the same pass.
 - Repair: casey. The next mark round reads each row before it writes anything.
-- Repair result: `AskKim/buffy` `agent/team/FINDINGS_UPKEEP.md` now carries rule 7, mark a row only after reading the row, and count the section's rows against the count line in the same pass. Held as a page rule from 2026-12-21, not only as a habit. Commit `a31268ab`.
+- Repair result: `AskKim/buffy` `agent/team/FINDINGS_UPKEEP.md` now carries rule 7, mark a row only after reading the row, and count the section's rows against the count in the same pass. Held as a page rule from 2026-12-21, not only as a habit. Commit `a31268ab`.
 
 ### 2026-12-20 23:45 CST — casey — status: fixed — a brief named one file and the statements lived in three
 - Unclear: which file holds a findings row's statement. My brief for R6 section 4 said all six statements were in `src/features/README.md`; rows 5 and 6 are in `src/components/README.md` and on the nine pedigree file headers. The chat read the rows and caught it.
