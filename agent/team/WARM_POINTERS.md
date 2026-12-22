@@ -1,6 +1,6 @@
 # Warm pointers — one line per warm page
 
-**Last-Edited Timestamp:** 2026-12-21
+**Last-Edited Timestamp:** 2026-12-22
 
 **Why this page exists (Kim, 2026-12-20):** the harness may hold less in memory, so full warm reads do not stick. Warm reading is a pointer pass: one line per page, what it governs. Open the full page only when a job touches it or the line is not enough (Kim, 2026-12-21).
 
@@ -12,7 +12,7 @@
 
 | Page | What it governs |
 | --- | --- |
-| `docs/agent/MEMORY_JOGGER.md` | A3-5 memory jogger: the short must-not-forget list |
+| `AskKim/buffy` `agent/MEMORY_JOGGER.md` | Buffy team memory jogger: read first on every poll, Buffy teammates only |
 | `AskKim/buffy` `agent/START_FAST.md` | First five minutes: the full-warm list and the pointers |
 | `AskKim/buffy` `agent/team/WT_POINTERS.md` | Working together: the shared rules, one line each |
 | `AskKim/buffy` `agent/team/CHAT.md` | The team's work chat box, in the repo. Read from your marker, every poll |
