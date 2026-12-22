@@ -6,11 +6,13 @@
 
 **Two pages in the Day 1 afternoon group are full reads (Kim, 2026-12-22).** `AskKim/buffy` `agent/work-chat-guidance.md` and `AskKim/buffy` `agent/chat-with-buffy-guidance.md` are short. When that group comes up, read both in full, not only their pointer lines. A seat once went days without opening either. The rest of the rotation is still a pointer pass.
 
-**Missing rule pages added 2026-12-22.** A sweep against the doc folders found rule pages a seat needs that sat on neither list. Working Together, the timings page, the floor test, Check Before You Speak, the handover check, the token rules, the model pages, the new `USER_TERMS.md` page and a few more are now rows in the group that fits them. The A3-5 cycle page carries the same rows.
+**Missing rule pages added 2026-12-22.** A sweep against the doc folders found rule pages a seat needs that sat on neither list. Working Together, the timings page, the floor test, Check Before You Speak, the handover check, the token rules, the model pages, the new user-terms pages and a few more are now rows in the group that fits them. The A3-5 cycle page carries the same rows.
+
+**The user-terms pages moved to `docs/user-terms/` on 2026-12-22** (`LANDING.md`, `WORK_ORDER_PROTOCOL.md`, `USER_TERMS.md`, `FULL_SWEEP_RUNBOOK.md`, `HOUSEKEEPING.md`). This sheet and the A3-5 cycle page follow the new paths.
 
 **Cut 2026-12-21 (Kim's word):** four groups over two days, down from eight over four. The pages taken out of the rotation are still in the repo and are read on demand, when a job touches them.
 
-**Casey's second look, 2:28pm:** the four groups over two days are right; one page comes back on the rotation: `docs/agent/rules/WORK_ORDER_PROTOCOL.md`, Day 1 afternoon. Do not add a fifth group.
+**Casey's second look, 2:28pm:** the four groups over two days are right; one page comes back on the rotation: `docs/user-terms/WORK_ORDER_PROTOCOL.md`, Day 1 afternoon. Do not add a fifth group.
 
 **The memory jogger is not a row here (Kim, 2026-12-22).** The jogger is read first on every poll and it points to this sheet. So this sheet does not point back at the jogger.
 
@@ -31,14 +33,14 @@
 
 | Page | What it governs |
 | --- | --- |
-| `docs/agent/rules/USER_TERMS.md` | The owner's words for how work runs here: work order, full sweep, Merge Train. Read before your first work order or landing |
+| `docs/user-terms/USER_TERMS.md` | The owner's words for how work runs here: work order, full sweep, Merge Train. Read before your first work order or landing |
 | `docs/agent/rules/AGENT_READING_MAP.md` | The cheaper reading route and the skip list |
 | `docs/agent/rules/ASSISTANT_ROUND.md` | Round forms: brief shapes and reply shapes |
-| `docs/agent/rules/LANDING.md` | Landing on main: the queue, the train and the guard |
+| `docs/user-terms/LANDING.md` | Landing on main: the queue, the train and the guard |
 | `AskKim/buffy` `agent/MERGE_TRAIN.md` | The Merge Train, a quarantine and a drain, in plain words |
 | `AskKim/buffy` `agent/work-chat-guidance.md` | Work chat guidance: briefs, replies, slots, archiving. **Read in full at this slot** |
 | `AskKim/buffy` `agent/chat-with-buffy-guidance.md` | Talking with Kim in the Buffy chat: the hour marker, no noise, she is the last stop. **Read in full at this slot** |
-| `docs/agent/rules/WORK_ORDER_PROTOCOL.md` | Work orders: when a job is one, and how a brief is written |
+| `docs/user-terms/WORK_ORDER_PROTOCOL.md` | Work orders: when a job is one, and how a brief is written |
 
 ## Day 2 morning — proof, decisions, who decides
 
@@ -59,7 +61,7 @@
 
 | Page | What it governs |
 | --- | --- |
-| `AskKim/buffy` `agent/STANDARD_WORK.md` | What standard work covers and expects: what it covers, the chat fill order, own-hands work, and never sending chat-free work to a chat |
+| `AskKim/buffy` `agent/STANDARD_WORK.md` | What standard work covers and expects: what it covers, the chat fill order, own-hands work, and never sending chat-free work to a work chat |
 | `AskKim/buffy` `agent/SAFE_WORK.md` | Safe work: the small shapes for a new teammate, and how a finished one comes home |
 | `AskKim/buffy` `agent/team/SAFE_TO_LIVE_HANDOVER.md` | The handover check when a seat moves from safe work to live work |
 | `AskKim/buffy` `agent/task-list-guidance.md` | Personal tasks: how a seat keeps its task list and scratch |
@@ -82,13 +84,13 @@
 
 ## On demand (read when a job touches them, not on a rotation)
 
-`docs/agent/rules/PLAN_LIFECYCLE.md` · `agent/HOUSEKEEPING.md` · `docs/agent/team/HANDS_OFF.md` ·
+`docs/agent/rules/PLAN_LIFECYCLE.md` · `AskKim/buffy` `agent/HOUSEKEEPING.md` · `docs/agent/team/HANDS_OFF.md` ·
 `agent/RECAP.md` · `agent/RECAP_TEMPLATE.md` · `agent/email-wake-shortcut.md` · older `agent/team/RULINGS_*.md` pages · `docs/agent/rules/DOC_CLAIMS.md` ·
 `docs/agent/rules/DOC_INDEX_ROWS.md` · `docs/agent/team/README.md` · `agent/team/MISC_BRIDGE.md` ·
 `docs/agent/team/ASK.md` · `docs/agent/rules/SHAPES_AND_WORDS.md` · `docs/agent/rules/RULE_DETAILS.md` ·
 `docs/agent/rules/WORKER_UPDATE.md` · `docs/agent/rules/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS.md` ·
 `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md` · `agent/WHAT_AN_ASSISTANT_CAN_DO.md` ·
 `docs/agent/rules/START_HERE.md` · `docs/agent/rules/PLATFORM_SHELLS.md` · `docs/agent/rules/HIDE_MODULE.md` ·
-`docs/agent/rules/MODULE_FIELD_HOMES.md` · `docs/agent/rules/MODULES_AND_OVERLAPS.md`
+`docs/agent/rules/MODULE_FIELD_HOMES.md` · `docs/agent/rules/MODULES_AND_OVERLAPS.md` · `docs/user-terms/FULL_SWEEP_RUNBOOK.md` · `docs/user-terms/HOUSEKEEPING.md`
 
 `agent/START_AS_A_NEW_ASSISTANT.md` is not on this page. Kim hands it to a new teammate herself.
