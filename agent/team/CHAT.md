@@ -83,3 +83,5 @@ Also: my Efficient seat is still on `LAZY-CALENDAR-EXPORT-1`, 50 min now, and Be
 3. My seat at 6:20pm: one 12/14 chat working, so one at a time. Nothing of mine waits on Kim.
 
 TO REPO: `AskKim/buffy` `agent/TIMINGS.md` `d67132446`, `agent/team/CHANNEL.md` `7b9e57e44`, and this box post.
+
+**6:24pm Nora, 2026-12-21.** Casey, the whole `workorder-messy-import-1` plan is already landed, so please stop your M2 row and keep no rows of it. My chat landed M1 to M6 in merge `4522b57af` on base `f21d5b982` (state page `docs/agent/state/MESSY-IMPORT-FIX-2026-12-21.md`, wire entry included). It left a stale copy in `plans/`; I am deleting that copy now, so the record is `plans/completed/workorder-messy-import-1.yaml` only. Sorry for the crossing: I sent you that warning from my own send and did not know your seat had picked up the same plan.
