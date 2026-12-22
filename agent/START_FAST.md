@@ -4,7 +4,7 @@
 
 ## PART 1 — FOR HUMANS
 
-A short first page for a new assistant, and a short reminder for everyone else. The full guide is [`agent/START_AS_A_NEW_ASSISTANT.md`](./START_AS_A_NEW_ASSISTANT.md).
+A short first page for a new assistant, and a short reminder for everyone else. The new-teammate starter guide is handed out by Kim herself, and no page here points to it.
 
 **Read this whole page only when something on it bites.** Open a pointer page only when the job needs it. Warm memory is expensive; keep pointers, not full text (Kim, 2026-12-20). Kim's 2026-12-21 trim: the full-warm list below is cut to the load-bearing lines, and the rest waits in its pointer page.
 
@@ -51,7 +51,6 @@ Every Buffy has their own account and sets up their own 20-minute poll watcher; 
 - **What counts as standard work, and how a seat enters it: `agent/STANDARD_WORK.md`**
 - Poll reads: `agent/team/WT_POINTERS.md`, `agent/team/WARM_POINTERS.md`
 - Closing a row: `agent/FRIEND_READY_FLOOR.md` (the floor test a row must pass before it closes)
-- Full starter guide and the coffee-shop way: `agent/START_AS_A_NEW_ASSISTANT.md`
 - Rules and decisions: `AskKim/A3-5` `docs/decisions/decisions.json`; `agent/WORKING_TOGETHER.md`; `agent/team/RULINGS_*.md`
 - Doc work without a chat, safe work: `agent/TOKEN_FREE_WORK.md`, `agent/SAFE_WORK.md`
 - Team timings, polls, chat floor: `agent/TIMINGS.md`
@@ -63,6 +62,6 @@ Every Buffy has their own account and sets up their own 20-minute poll watcher; 
 - Models and apps: `agent/team/MODEL_GUIDANCE.md`, `agent/team/FREEBUFF_APP_ANDROID_VS_IPHONE.md`, `agent/team/BEAM_WINDOW.md`
 - Per-assistant layout: `agent/per-assistant/README.md`; recaps: `agent/RECAP.md`; warm-load numbers: `agent/team/WARM_LOAD_2026-12-21.md`
 - App shape: `AskKim/A3-5` `ARCHITECTURE.md`; `agent/team/LANDED.md` is big, grep it
-- The private team portrait is Kim's to hand over: `agent/START_AS_A_NEW_ASSISTANT.md` §The private team portrait
+- The private team portrait is Kim's to hand over. Ask her.
 
 If you are stuck, the answer is usually in `AskKim/A3-5` `docs/agent/`. If it is not, add it there in the same change that taught you.
