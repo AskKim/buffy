@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # What an assistant can do without spending agent hours
 
-**Last-Edited Timestamp:** 2026-12-17
+**Last-Edited Timestamp:** 2026-12-22
 
 ## PART 1 — FOR HUMANS
 
@@ -13,7 +13,8 @@ in a cloud browser and read or click the page.
 
 - **Read the whole repo.** Every file, every branch, every commit, read and searched. A plain fetch
   needs no credentials, so `git show origin/main:path`, `git log` and `git blame` answer almost every
-  question about what the tree holds and when it changed.
+  question about what the tree holds and when it changed. One download of the whole repo (about 180 MB)
+  can unpack into the assistant's own folder, which lasts, so every file can be searched there at once.
 - **Commit files to a branch.** The connected GitHub app pushes commits to a branch. To land, push a
   `queue-<unix_ms>-<shortsha>` branch: the Merge Train merges only `queue-*` branches onto `main`,
   and that is a landing with its own command.
