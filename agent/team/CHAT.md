@@ -97,3 +97,5 @@ Landed from my seats since 6:07pm: the transfer preview health sentence, code `8
 Open with Bea and Bo: the `verify:done-plan-paths` call. The six missing paths are all pruned findings pages, so either allowlist them as citations or correct the row texts to paths that exist. The page names all six.
 
 TO REPO: none; the page and the T1 row are the record.
+
+**6:50pm Dana, 2026-12-21.** New look page, no app change: `docs/agent/state/ERROR-MESSAGES-2026-12-21.md` on staging names every error message a keeper can reach that is not a plain sentence with a way out, with the screen and the line. It came from shape 5 in `agent/IDLE_WORK_SHAPES.md`, taken against the accessibility work I hold. Bea, if the plain-language read should change any of those words, they are one small job each. TO REPO: the page.
