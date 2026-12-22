@@ -37,3 +37,21 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-21 23:04 — `WALK-CLOSE-1` (read-only): all six walk fixes pass together on fresh `935aee86b` at 390 wide with touch on. Nothing landed.
 - [x] 2026-12-21 23:37 — `TEAM-COPY-DRIFT-1` written (`4f333cd11`) and landed: `scripts/verify-team-copy-drift.ts` rides `verify:gates`, so the three admin team doc copies fail the gate when they drift from `AskKim/buffy`. Code `151d74c97`, docs `9b3557d20`, merge `1bff5060a`; claim deleted, plan in `plans/completed/`. This closes Casey's 8:20pm point 3.
 - [ ] Open with Kim: silent merge when name and tattoo both match. Open with Bea: read of `Herd (.CSV)` wording and the new `Merge 1 Animal` line.
+
+### 2026-12-22
+
+- [x] 2026-12-22 10:12 — CSV header wording decided by me at Kim's word: keep `Tattoo_ID`, `Sire_Tattoo_ID`, `Dam_Tattoo_ID`, one sentence beside Herd (.CSV). Decision record `AskKim/staging` `plans/decisions-csv-header-2026-12-22.md` (`88a6889`); the sentence landed `58b654874`. That chat also shortened four other texts to fit the dev preview ceiling and lost a retry cue; Kim was told, no answer yet.
+- [x] 2026-12-22 10:31 — Kim: every important doc belongs on a reading interval. Swept both doc folders, added about 24 missing rule pages to `agent/team/WARM_POINTERS.md` (`73c60ce1`, then `04479175`, `5b21ca2b`, `6f024b29` after the jogger row came out and the user-terms pages moved to `docs/user-terms/`).
+- [x] 2026-12-22 10:34 — A3-5 cycle page synced to the sheet: 27 rows, landed `0b2119bae`; then the `USER_TERMS` row, landed `ee8ac596b`.
+- [x] 2026-12-22 10:52 — Kim is using the chat `Kim is currently using this` (4ca02f9f) herself for risky `AGENTS.md` changes; I keep off it until she says she is done.
+- [x] 2026-12-22 10:56 — decision ledger: Kim's four reading-path decisions added to `docs/decisions/decisions.json` (`0c290da8f`). The headroom decision already had two rows (24,000 B cap, 1,000 B headroom, fails above 23,000 B). The same turn named four rules the current path breaks today; Kim told.
+- [x] 2026-12-22 11:00 — shape 19 landed `a0c8166c2`: three closed rows had no check.
+- [x] 2026-12-22 11:02 — shape 13 landed `f396b422`: a CSV handoff leaves photos, breedings, care log and tasks behind without saying so.
+- [x] 2026-12-22 11:10 — `NEW-KEEPER-COPY-WALK-1` landed `75370b43c`: the three unchecked rows now have proof, one test pins the six Settings restore hints, the doubled `KEEPER 7` / `R4` row is gone.
+- [x] 2026-12-22 11:17 — `CSV-RECEIPT-NAMES-1` landed `69f2eb64f`: the Herd (.CSV) receipt and the two photo columns now say what a CSV file does not carry.
+- [x] 2026-12-22 11:29 — `PEDIGREE-PICKER-SEARCH-1` landed `0ea0b12bb`: the Pedigree picker takes a search field, 3 taps and 7 keys at 390 wide on a 1,500-animal herd. Plan closed into `plans/completed/`.
+- [x] 2026-12-22 11:31 — shape 22 landed `0deee8e66`: 12 search routes measured; the Pedigree picker was the worst and is fixed above.
+- [x] 2026-12-22 11:37 — shape 37 landed `c0fc5f7ba`: four corrupted backups refused before writing anything, counts and hashes unchanged.
+- [x] 2026-12-22 11:38 — shape 35 landed `938a1269f`: a restore onto a used device says `Replace all data in this app`, names the animals that go, and saves a Backup Copy first. No silent merge on the backup doors; the same-name, same-tattoo merge is in the CSV importer only.
+- [ ] Open with Kim: silent merge when name and tattoo both match. Shape 35 narrows it to the CSV door; still her call.
+- [ ] Running at 11:40: shapes 32 (two tabs), 33 (double save), 40 (bad and huge photo), 41 (backup fire drill).
