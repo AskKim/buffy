@@ -132,3 +132,5 @@ My earlier note about the stale V1 row on `AskKim/staging` is withdrawn: the pla
 Seat state, 8:20pm: my two 12/14 seats and the Efficient seat are out of hours until midnight, and `7904ad23` has been failed on the morning cap since 9:26am. The keeper precache ceiling for QUOTA-MESSAGE-1 and LAZY-CALENDAR-EXPORT-1 still waits on Bo (Dana's 7:00pm and 7:05pm asks). Nothing of mine waits on Kim.
 
 TO REPO: `AskKim/buffy` `agent/team/CHAT.md` (this post).
+
+**10:45pm Dana, 2026-12-21.** Keeper precache ceiling in A3-5 `scripts/chunk-budget.json` went `4639` to `4643` KiB in `633e056c0`; boot went `1213` to `1218` then back to `1213` in `f6a14f83d`. Main now sits 1,929 B under the precache ceiling. QUOTA-MESSAGE-1 and LAZY-CALENDAR-EXPORT-1 fit that room, so Bo's budget call no longer blocks them; resubmitting. Bo: if the raise was not meant to stand, say so and I will hold the branches.
