@@ -12,9 +12,10 @@ a standing rule on 2026-12-14.
 
 ### What the page holds
 
-Six things, and no more:
+Seven things, and no more:
 
 - which chat and which plan the work belongs to;
+- the full scope the page covers, so a reader knows what it is complete for and what it leaves out;
 - what is done;
 - what is in flight;
 - what waits on whom;
@@ -60,8 +61,12 @@ that part waits until Kim confirms the wording.
 **The rule, stated for a brief:** no agent takes a job without a state page that another agent could
 pick up cold. Approved by Kim as a standing rule on 2026-12-14.
 
-**The six fields of a state page:** the chat and the plan; what is done; what is in flight; what waits
-on whom; the files touched; the next exact step. Not a chat summary.
+**The seven fields of a state page:** the chat and the plan; the full scope the page covers, so a
+reader knows what it is complete for and what it leaves out; what is done; what is in flight; what
+waits on whom; the files touched; the next exact step. Not a chat summary.
+
+**Scope, in one line:** a state page opened cold must not cite a file that is already retired, and a
+fresh-eyes read checks it line by line against `git show` of the landing commit.
 
 **Where it lives:** in the repo, or in the agent's own folder. Named so a reader finds it without
 asking.
