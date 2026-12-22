@@ -56,7 +56,6 @@
 
 ## On demand (read when a job touches them, not on a rotation)
 
-`agent/START_AS_A_NEW_ASSISTANT.md` (newcomers, once) ·
 `docs/agent/rules/PLAN_LIFECYCLE.md` · `agent/HOUSEKEEPING.md` · `docs/agent/team/HANDS_OFF.md` ·
 `agent/RECAP.md` · older `agent/team/RULINGS_*.md` pages · `docs/agent/rules/DOC_CLAIMS.md` ·
 `docs/agent/rules/DOC_INDEX_ROWS.md` · `docs/agent/team/README.md` · `agent/team/MISC_BRIDGE.md` ·
@@ -65,3 +64,5 @@
 `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md` · `agent/WHAT_AN_ASSISTANT_CAN_DO.md` ·
 `docs/agent/rules/START_HERE.md` · `docs/agent/rules/PLATFORM_SHELLS.md` · `docs/agent/rules/HIDE_MODULE.md` ·
 `docs/agent/rules/MODULE_FIELD_HOMES.md` · `docs/agent/rules/MODULES_AND_OVERLAPS.md`
+
+`agent/START_AS_A_NEW_ASSISTANT.md` is not on this page. Kim hands it to a new teammate herself.
