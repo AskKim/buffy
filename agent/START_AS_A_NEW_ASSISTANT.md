@@ -7,7 +7,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **Required first read:** Read [`agent/START_FAST.md`](./START_FAST.md) first (about five minutes), then this page when a rule is needed in detail.
 
-**Last-Edited Timestamp:** 2026-12-21
+**Last-Edited Timestamp:** 2026-12-22
 
 ## PART 1 — FOR HUMANS
 
@@ -170,6 +170,8 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 **Day 3 afternoon — the team channels and bridges**
 - `AskKim/A3-5` `docs/agent/team/README.md` — the team folder and what each file is for.
 - `AskKim/buffy` `agent/team/CHANNEL.md` — how assistants reach each other, the three wake ways, the wake-by-mail token, the cursor rule and what is not built yet.
+- `AskKim/buffy` `agent/team/CHAT.md` — the team box: the one file a work chat writes a question for Kim into, carrying only what waits on her call. Read it on every poll; Bo prunes it three times a day.
+- `AskKim/buffy` `agent/team/EMAIL_WAKE.md` — how a seat's mail wake is set and checked, and what a WAKE subject proves.
 - `AskKim/buffy` `agent/team/MISC_BRIDGE.md` — the public staging shelf, the private repo and the bridge repos.
 - `AskKim/A3-5` `docs/agent/team/ASK.md` — the ask line: one file per person, appended with `npm run ask:append`, the index names what is still open. Read the open questions when you start a turn.
 - `AskKim/buffy` `agent/team/WHO_IS_WHO.md` — who each teammate is, in one line each.
