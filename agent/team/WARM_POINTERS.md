@@ -8,11 +8,12 @@
 
 **Casey's second look, 2:28pm:** the four groups over two days are right; one page comes back on the rotation: `docs/agent/rules/WORK_ORDER_PROTOCOL.md`, Day 1 afternoon. Do not add a fifth group.
 
+**The memory jogger is not a row here (Kim, 2026-12-22).** The jogger is read first on every poll and it points to this sheet. So this sheet does not point back at the jogger.
+
 ## Day 1 morning — the core
 
 | Page | What it governs |
 | --- | --- |
-| `AskKim/buffy` `agent/MEMORY_JOGGER.md` | Buffy team memory jogger: read first on every poll, Buffy teammates only |
 | `AskKim/buffy` `agent/START_FAST.md` | First five minutes: the full-warm list and the pointers |
 | `AskKim/buffy` `agent/team/WT_POINTERS.md` | Working together: the shared rules, one line each |
 | `AskKim/buffy` `agent/team/CHAT.md` | The team's work chat box, in the repo. Read from your marker, every poll |
