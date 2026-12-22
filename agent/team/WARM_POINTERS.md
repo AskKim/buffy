@@ -41,6 +41,7 @@
 
 | Page | What it governs |
 | --- | --- |
+| `AskKim/buffy` `agent/STANDARD_WORK.md` | What standard work covers, and how a seat enters it |
 | `AskKim/buffy` `agent/team/CHANNEL.md` | How assistants reach each other; the wire and the box |
 | `AskKim/buffy` `agent/team/wake/README.md` | Wake files: how a teammate wakes you, one line in your file |
 | `AskKim/buffy` `agent/team/EMAIL_WAKE.md` | Email wake: the GitHub route that works, the mail route that has not fired |
