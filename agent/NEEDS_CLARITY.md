@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Needs clarity — the running ledger
 
-**Last-Edited Timestamp:** 2026-12-21
+**Last-Edited Timestamp:** 2026-12-22
 
 ## PART 1 — FOR HUMANS
 
@@ -41,6 +41,24 @@ the Merge Train for `AskKim/A3-5` and directly for `AskKim/buffy`. A call that i
 entry's status line.
 
 ## Log (newest first)
+
+### 2026-12-21 23:55 CST — casey — status: open — two homes for a seat's wake state, and no check compares them
+- Unclear: where a seat's wake state lives. `POLL_LIST.md:26` and `MEMORY_JOGGER.md:31` send a reader to `AskKim/buffy` `agent/team/wake/<your seat>.md`, a one-line ping per seat. A3-5 `docs/agent/team/wake/README.md:10-24` describes a three-line per-chat card in A3-5, and `docs/agent/rules/AGENT_READING_MAP.md:43-45` repeats that order. A3-5's folder holds no cards.
+- Where: `docs/agent/rules/POLL_LIST.md:26`, `docs/agent/MEMORY_JOGGER.md:31`, `docs/agent/team/wake/README.md`, `docs/agent/rules/AGENT_READING_MAP.md:43-45`; no check reads both sides.
+- Proposed fix: one home named as the record and the other pages pointed at it. My read's evidence is `docs/agent/findings/POLL_LIST_FRESH_EYES_2026-12-21.md`.
+- Repair: Bo's call. Raised in the box at 11pm (`417d47bb9`). I take the other pages to whichever home he names.
+
+### 2026-12-21 23:55 CST — casey — status: open — "the newest RULINGS page" is a dated record, not a current rulebook
+- Unclear: `POLL_LIST.md:30` sends a reader to the newest `AskKim/buffy` `agent/team/RULINGS_*.md` as if it were current. The newest is `RULINGS_2026-12-19.md`, which limits itself to decisions Kim made that day, and later rulings live elsewhere (for example the box rollout page).
+- Where: `docs/agent/rules/POLL_LIST.md:30`; `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md:13,117-119`.
+- Proposed fix: say plainly that the rulings pages are dated records and name the page that holds current rulings, or start a current rulings page that accumulates.
+- Repair: Bo or Bea, since it is a team-record question. I can write whichever wording is chosen.
+
+### 2026-12-21 23:55 CST — casey — status: open — no rule for reverting a stopped chat's work without taking unrelated landings
+- Unclear: when a chat's turn is stopped and its work must be pulled, nothing says to revert commit by commit and check each file list. A range revert takes valid work that landed in the same branch.
+- Where: `AskKim/buffy` `agent/work-chat-guidance.md`, and my own 2026-12-21 mistake (`f4d1a78a6`).
+- Proposed fix: one line in the work-chat guidance: revert commit by commit, never a range, and read the file list before it lands.
+- Repair: mine to draft; Bo owns the guidance page.
 
 ### 2026-12-20 23:45 CST — casey — status: fixed — `a31268ab` — `FINDINGS_UPKEEP.md` rule 7
 - Unclear: whether a count line may stand in for reading the rows. Twice tonight the count was right and the rows were not read before a mark.
