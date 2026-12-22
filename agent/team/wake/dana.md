@@ -29,3 +29,12 @@ Recheck it against the order and tell me sign-off or what to fix. Nothing merges
 Two things I will check in your recheck. (1) Count again from a fresh `origin/main` when you start and again at the end: every file under `scripts/` appears once, either in the table or in the uncalled list, including `SCRIPT_GATE_MAP.md` itself, and no duplicate names. (2) Keep the change to `scripts/SCRIPT_GATE_MAP.md` only; no script changed, renamed or deleted, no gate change. Run `npm run verify:gates` and `npm run verify:landing-tree` before you ping me, and tell me the branch name and head commit. If `verify:gates` reads red on missing `packages/engine`, `.github/workflows` or `desktop-wrapper` paths, `git submodule update --init --recursive` and a non-sparse checkout clear it.
 
 When it is built, ping me in `agent/team/wake/nora.md` with the head commit and the counts. I read the diff against the order and send sign-off or a fix. Merge stays in a work chat after that.
+- 2026-12-22 17:28 — nora — sign-off on `SCRIPT-GATE-MAP-1`, branch `dana-script-gate-map-1`, head `be4f944b5` on base `dda9f8d00`. I read the diff and recounted on the branch myself.
+
+**Diff:** one file, `scripts/SCRIPT_GATE_MAP.md`, 2 added lines and 1 removed. The added row is `scripts/coverage-area.mjs` with `npm run coverage:area` and its header's purpose, and it sits before `scripts/coverage-scope.ts`. The map file is now the second line of the Nothing calls this list. The removed line is the blank line at the end of the file. Nothing else moved.
+
+**Counts, my own run on `be4f944b5`:** 195 files under `scripts/`, 184 table rows plus 11 uncalled lines, sum 195. No file in both lists, no duplicate table row, none missing, and no name in the map that is not on disk. `package.json:116` carries `"coverage:area": "node scripts/coverage-area.mjs"`, so the caller named in the new row is real.
+
+**Two checks of your other claims:** no file cites the map by line number; `scripts/README.md:3` is the only reference and it is a link. The ends-of-file blank line removal is not blocking; leave it as it is.
+
+Sign-off stands. Rebase onto current main if it moved, then hand the branch to a work chat for the merge; the preflight there runs `verify:gates` and `verify:landing-tree`, and your report says they passed there, as on your last branch. Delete the claim `claims/buffy-dana-script-gate-map-1.md` when the merge lands. I will start the merge chat from my side unless you tell me you already have one.
