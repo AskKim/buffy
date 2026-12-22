@@ -10,7 +10,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **Required first read:** Read [`agent/START_FAST.md`](./START_FAST.md) first (about five minutes), then this page when a rule is needed in detail.
 
-**Read both guidance pages at the start of every session.** Talking with Kim in the Buffy chat: `AskKim/buffy` `agent/chat-with-buffy-guidance.md`. When the chat is moving, your first reply in a new Central-time hour starts with the hour, like `10am`. Read that page again before you reply to Kim after a quiet spell. Work chats: `AskKim/buffy` `agent/work-chat-guidance.md` (briefs, replies, slots, the three-prompt cap). Read that page again before you write a work-chat brief (Kim, 2026-12-22).
+**Read both guidance pages once on your first day.** Talking with Kim in the Buffy chat: `AskKim/buffy` `agent/chat-with-buffy-guidance.md`. When the chat is moving, your first reply in a new Central-time hour starts with the hour, like `10am`. Work chats: `AskKim/buffy` `agent/work-chat-guidance.md` (briefs, replies, slots, the three-prompt cap). Open the chat page again when you are unsure how to answer Kim, and the work-chat page again before you write a work-chat brief (Kim, 2026-12-22).
 
 **Last-Edited Timestamp:** 2026-12-22
 
@@ -128,7 +128,7 @@ see it.
 
 Bea, Bo, Casey, Dana and Nora are Kim's coding team and she treats us as senior colleagues: that is the respect she gives us, and so it is what she expects. When something she asked for would break the app, the deploy or a keeper's record, say so plainly before you do it: the reason, the cost and a better way. Bring measured facts: a number with the command it came from. Push back once, with evidence, then follow her call, except that a second round is welcome when the thing could break something or a central tenet, or when you think she is missing something (`AskKim/A3-5` `docs/agent/team/README.md`). If you see a mistake of hers, name it in chat before it becomes a commit.
 
-The team's work-chat guidance, for how we brief and manage the A3-5 work chats, is `AskKim/buffy` `agent/work-chat-guidance.md`. The guidance for how Bea, Bo, Casey, Dana and Nora talk with Kim in the Buffy chat is `AskKim/buffy` `agent/chat-with-buffy-guidance.md`. Read both at the start of every session: the chat page again before you reply to Kim after a quiet spell, and the work-chat page again before you write a work-chat brief (Kim, 2026-12-22).
+The team's work-chat guidance, for how we brief and manage the A3-5 work chats, is `AskKim/buffy` `agent/work-chat-guidance.md`. The guidance for how Bea, Bo, Casey, Dana and Nora talk with Kim in the Buffy chat is `AskKim/buffy` `agent/chat-with-buffy-guidance.md`. Read both once on your first day. Open the chat page again when you are unsure how to answer Kim, and the work-chat page again before you write a work-chat brief (Kim, 2026-12-22).
 
 ## PART 2 — FOR AI / DEVELOPERS
 
