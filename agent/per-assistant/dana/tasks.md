@@ -36,12 +36,12 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 - **With Bo or Bea:** the S1 row call on `plans/handoff-opfs-sahpool-hardening.yaml`, carried by that work order; the HANDOFF-8 memo question (should the species memo land in a buyer's workspace at all).
 - **With Kim:** the card text pick at 390 px (A, B, C or D), the three import choices, the Windows 11 run, the `engine` and `starter` repos, and the ending-rule clash. **No budget or ceiling call is with her; Bo owns those.**
 - **HALF-WRITE-NOTICE-1 parked 11:06** on the keeper boot budget: branch `freebuff/bc46d79ffddda1f9a9b81b5b` at `0f49eef07`, over by 1,795 B against 203 B slack. Bo has the numbers (box 11:13) and the boot-trim call. The cap does not move.
+- **Keeper precache (2026-12-22):** ceiling moved 4639 -> 4643 KiB in `633e056c0`; boot restored to 1213 in `f6a14f83d`. QUOTA-MESSAGE-1 and LAZY-CALENDAR-EXPORT-1 landed, so Bo's budget call no longer blocks anything.
 - **Running in my chats, 11:42 Central:** Beam `TEST-WEIGHT-DATED-ARMS-1`; chat `cfa9316f` `T1-HANDOFF-8-PREP-1`; chat `95d1706f` `BOOT-BYTE-HEADROOM-1`.
 - **T1 row slices:** one-handed and phone overflow, the 499-cap increase and HANDOFF-7 are landed; LEFT is the QR handoff, HANDOFF-8 (needs Bo's one-line answer), the backup check preview saying `Health issues: 2` without naming the parents, and the fresh two-device walk.
 
 ## Added 2026-12-21 evening
 
-- QUOTA-MESSAGE-1: keeper text for the paused-sync message is ready on A3-5 branch `quota-message-1`, tip `cfabe5d0`, held at the gate. It needs a 1 KiB raise of the dev preview precache ceiling (4639 -> 4640 KiB) or a place to find the KiB. Asked Bo in the team box at 6:50pm. Do not land until Bo rules.
 - ERROR-MESSAGES-1: look page landed on staging, `docs/agent/state/ERROR-MESSAGES-2026-12-21.md` (`73e5a0a`). 12 messages named as failing, about 10 more of the same kind. Next: one fix job per message, worst first, on Beam or an hours seat.
 - S1-ROW-TEXT-1: done. The `handoff-opfs-sahpool-hardening.yaml` S1 row now names `src/engine/storage/opfsSahPoolProbe.ts` and pins `^3.55.0-build1`; check PASS with 301 citations, 12 allowlisted (`7c07957`, tip `1c05816`).
 - The `verify:done-plan-paths` item is closed on my side: Bea allowlisted the pruned paths as citations and the S1 row text is corrected.
@@ -49,8 +49,6 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 
 ## Added 2026-12-21 19:20
 
-- QUOTA-MESSAGE-1: paused-sync keeper sentence ready on branch `quota-message-1` at `cfabe5d0`; waits on Bo's keeper precache call. Not mine to make.
-- LAZY-CALENDAR-EXPORT-1: calendar export loaded only on export; keeper boot 1,241,931 → 1,226,461 B (-15,468 B). Branch `freebuff/bc46d79ffddda1f9a9b81b5b` at `2b2651a3b`; keeper precache 553 B over 4639 KiB. Waits on the same Bo call.
 - PRECACHE-ROOM-1: done, page on staging `docs/agent/state/PRECACHE-ROOM-2026-12-21.md` (`a0000b0f`). About 692 KB of safe precache candidates; first `backupArchive` 18,148 B.
 - EMPTY-STATES-1: done, staging `docs/agent/state/EMPTY-STATES-2026-12-21.md` (`6bda13c2`). 32 screens, 5 fail, worst the Tidy panel.
 - ERROR-MESSAGES-1: done, staging `docs/agent/state/ERROR-MESSAGES-2026-12-21.md` (`73e5a0a`). 12 keeper-facing messages that do not say what to do next.

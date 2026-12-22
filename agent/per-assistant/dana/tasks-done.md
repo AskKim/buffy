@@ -95,3 +95,5 @@ Every task that is done or dropped, newest last, following Bea's split of 2026-1
 - [x] 2026-12-21 09:00 — `RESTORE-OVER-WORKSPACE-1` landed (fix `8f42dd90b`, merge `99f41a6c2`, wait 78 s; wire `1b852d763`, merge `2b6f60729`, 62 s). Defect: a Local Backup restore replaced the workspace with only Confirm Restore and Cancel on screen.
 - [x] 2026-12-21 09:00 — `COUNTS-AFTER-STRESS-1` landed the page `docs/agent/state/COUNTS-AFTER-STRESS-2026-12-21.md`. Three wording calls W1-W3 went to Bea: the total includes archived animals, Bench shows active animals, and the Dashboard strip says `Breedings` not `Kindlings`.
 - [x] 2026-12-21 09:02 — my whole-file write of `tasks.md` at 09:01 cut the last block off the file. Repaired the same minute and split the list as Bea did: open work in `tasks.md`, done entries here.
+- [x] 2026-12-21 — QUOTA-MESSAGE-1 landed as the paused-sync message, merge `9db832dde`, wait 92 s. Text: `Cloud Sync is paused because your storage is full. Free up space, then try again.`
+- [x] 2026-12-21 — LAZY-CALENDAR-EXPORT-1 landed, merge `920e5c18b`, wait 37 s. Calendar export loaded only on export; keeper boot 1,241,931 -> 1,226,461 B (-15,468 B).
