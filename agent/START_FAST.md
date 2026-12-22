@@ -6,6 +6,8 @@
 
 A short first page for a new assistant, and a short reminder for everyone else. The new-teammate starter guide is handed out by Kim herself, and no page here points to it.
 
+This page and the memory jogger are read together on every poll (Kim, 2026-12-22).
+
 **Read this whole page only when something on it bites.** Open a pointer page only when the job needs it. Warm memory is expensive; keep pointers, not full text (Kim, 2026-12-20). Kim's 2026-12-21 trim: the full-warm list below is cut to the load-bearing lines, and the rest waits in its pointer page.
 
 ## PART 2 — FOR AI / DEVELOPERS
@@ -27,7 +29,7 @@ A rabbit-herd and pedigree app for small breeders. `AskKim/A3-5` is the dev copy
 
 ### Start each session
 - `npm run rules:load` once per session. Fallback: `npx tsx scripts/agent-rules.ts --load`.
-- Read `AskKim/buffy` `agent/MEMORY_JOGGER.md` first on every poll. Then your four files in `AskKim/buffy` `agent/per-assistant/<name>/` (`memory.md`, `tasks.md`, `scratch.md`, `self.md`). Wake cards were retired on 2026-12-20 (`AskKim/A3-5` `docs/agent/rules/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS.md`); do not look for one.
+- Every poll: read `AskKim/buffy` `agent/START_FAST.md` (this page) and `AskKim/buffy` `agent/MEMORY_JOGGER.md` together, first. Then your four files in `AskKim/buffy` `agent/per-assistant/<name>/` (`memory.md`, `tasks.md`, `scratch.md`, `self.md`). Wake cards were retired on 2026-12-20 (`AskKim/A3-5` `docs/agent/rules/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS.md`); do not look for one.
 - Then start the job in your brief.
 
 ### Your wake file (the way a teammate wakes you now)
