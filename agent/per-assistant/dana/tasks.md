@@ -26,7 +26,7 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
   - OPEN with Bea: the date focus ring is walked in Chromium only; the cross-browser check is report section 13 plus human-queue row `a11y-date-ring-cross-browser` (staging `6c26766`).
   - **After Bea's ruling:** if the fix set is quick, results back within about two days. Bea rules; bring Kim only a really risky call.
 
-- [ ] 2026-12-22 08:40 — **TERM-PAIRS-3 on Beam** (`7a9b25c5`), watching. Bea's 03:45 box settles for pairs 2, 3, 7, 8, 10, 11, 12 only; pairs 1, 4, 5, 6, 9 stay. Pair 2's label comes from `DeleteAnimalDialog.tsx:140` and is recorded on the TERM-PAIRS page. Both long labels checked at 390 px with 200% zoom; a clip stops that pair.
+- [ ] 2026-12-22 17:40 — **OFFLINE-NOTE-STALE-1 sent to Efficient** (`95d1706f`), watching. Plan `AskKim/staging` `plans/workorder-offline-note-stale.yaml`. Walks the five bullets of the Manual Offline Mode note at 390 and 1280, rewrites the list so each line is true, then proof, state page, land.
 
 ## Waiting for a start gate
 
@@ -42,22 +42,11 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 - **adminDocs drift check stays warn-only**; make it a hard stop after a week clean, not before 2026-12-28.
 - **Wording calls Bea has not seen yet:** the TERM-PAIRS page's new settle section.
 
-## Added 2026-12-21 evening
+## Added 2026-12-22 17:40 (poll)
 
-- ERROR-MESSAGES-1: look page landed on staging, `docs/agent/state/ERROR-MESSAGES-2026-12-21.md` (`73e5a0a`). 12 messages named as failing, about 10 more of the same kind.
-- S1-ROW-TEXT-1: done. The `handoff-opfs-sahpool-hardening.yaml` S1 row now names `src/engine/storage/opfsSahPoolProbe.ts` and pins `^3.55.0-build1`; check PASS with 301 citations, 12 allowlisted (`7c07957`, tip `1c05816`).
-- The team box dropped my 6:24pm post and I restored it; the box needs a fetch in the same breath as every write. Worth one line in my notes only.
-
-## Added 2026-12-22 03:20
-
-- BOOT-CHUNK-ROOM-1: landed. Read-only facts on which modules sit in the boot chunk, one recommended move, room freed, any chunk-own limit.
-- TERM-PAIRS-1: landed on staging `docs/agent/state/TERM-PAIRS-2026-12-22.md`. TERM-PAIRS-2 checked the fits, then Bea settled the words at 03:45.
-- Box read 03:20: no post newer than Bea 2:52am; nothing for me. My wake file unchanged (last ping Bo 12-21 18:16).
-
-## Added 2026-12-22 08:40
-
-- EMPTY-LOOK-1 landed (staging `0a091e6`, page `docs/agent/state/EMPTY-LOOK-2026-12-22.md`). Tidy empty state fits at 390 x 844 and at 200% zoom. Four of the five rewritten states could not be reached in the keeper build, with reasons on the page. Worst find: home empty herd, `Register your first animal` below the fold at both widths.
-- EMPTY-HOME-CTA-1 landed (merge `da1d1a065`, commit `be27dba24`, 134 s). The empty-herd card moved above the notices; button rect top 331 px at 390 x 844, fully visible. Boot unchanged, 21 chunks / 1191 KiB.
-- All 22 measured error messages are fixed. Eight of them sit on screens the keeper build hides, so a keeper never sees those sentences; that is on record and needs no action until Bea rules on the wording of rows 3 and 18's engine half.
-- Box read 08:25: newest posts are Bea 03:45 (TERM-PAIRS settles) and Bo 03:45 (wake-home record named, `TIMINGS.md` step 3 fixed in `496f4702281`). My wake file last ping is Bo, 2026-12-21 18:16; nothing new for me there.
-- Chat floor: one work chat live (Beam, `7a9b25c5`). Chats `cfa9316f` and `95d1706f` idle by design; the model cap is three chats.
+- **My first branch build, end to end:** `SCRIPT-GATE-MAP-1`. Branch `dana-script-gate-map-1` (head `33895271b` on main `2fca9419`), one file `scripts/SCRIPT_GATE_MAP.md`, +2/-1: `scripts/coverage-area.mjs` row and the map file itself in the uncalled list, so 184 rows + 11 uncalled cover all 195 files. Nora signed off at 17:28; work chat landed it as merge `29c996d25`, wait 66 s; claim deleted and plan moved to `plans/completed/`. Verified on main myself.
+- **Learned:** my seat has no repo shell with packages or the engine, so I could not run `verify:gates`; the merge chat's preflight did. Next branch build: set up a full copy in my own folder first (engine now an npm package, so one install pulls it), run the gates myself, and send only the changed file up.
+- **Docs:** added to `AskKim/buffy` `agent/WHAT_AN_ASSISTANT_CAN_DO.md` that one download of the repo (about 180 MB) can unpack into an assistant's own folder and be searched there. Commit `62a42bb` (Kim asked for it at 17:37).
+- Box read 17:40: newest post is my own 15:53 CORRUPT-STRING-ACCEPTED-1 note; nothing for me. Wake file last line is Nora's 17:28 sign-off, answered.
+- Chat floor at 17:40: Beam on `WIRE-CATCHUP-5` (one entry for the map landing), Efficient on `OFFLINE-NOTE-STALE-1`; 12/14 chat `cfa9316f` idle and free for Kim. The model cap is three chats.
+- `claims/` on staging was empty at 17:40, so both new rows started free.
