@@ -84,7 +84,7 @@
 
 ## On demand (read when a job touches them, not on a rotation)
 
-`docs/agent/rules/PLAN_LIFECYCLE.md` · `AskKim/buffy` `agent/HOUSEKEEPING.md` · `docs/agent/team/HANDS_OFF.md` ·
+`docs/agent/rules/PLAN_LIFECYCLE.md` · `docs/user-terms/HOUSEKEEPING.md` · `docs/agent/team/HANDS_OFF.md` ·
 `agent/RECAP.md` · `agent/RECAP_TEMPLATE.md` · `agent/email-wake-shortcut.md` · older `agent/team/RULINGS_*.md` pages · `docs/agent/rules/DOC_CLAIMS.md` ·
 `docs/agent/rules/DOC_INDEX_ROWS.md` · `docs/agent/team/README.md` · `agent/team/MISC_BRIDGE.md` ·
 `docs/agent/team/ASK.md` · `docs/agent/rules/SHAPES_AND_WORDS.md` · `docs/agent/rules/RULE_DETAILS.md` ·
