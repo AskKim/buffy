@@ -1,6 +1,6 @@
 # A3-5 — First five minutes
 
-**Last-Edited Timestamp:** 2026-12-21
+**Last-Edited Timestamp:** 2026-12-22
 
 ## PART 1 — FOR HUMANS
 
@@ -27,7 +27,7 @@ A rabbit-herd and pedigree app for small breeders. `AskKim/A3-5` is the dev copy
 
 ### Start each session
 - `npm run rules:load` once per session. Fallback: `npx tsx scripts/agent-rules.ts --load`.
-- Read `AskKim/A3-5` `docs/agent/MEMORY_JOGGER.md`, then your four files in `AskKim/buffy` `agent/per-assistant/<name>/` (`memory.md`, `tasks.md`, `scratch.md`, `self.md`). Wake cards were retired on 2026-12-20 (`AskKim/A3-5` `docs/agent/rules/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS.md`); do not look for one.
+- Read `AskKim/buffy` `agent/MEMORY_JOGGER.md` first on every poll. Then your four files in `AskKim/buffy` `agent/per-assistant/<name>/` (`memory.md`, `tasks.md`, `scratch.md`, `self.md`). Wake cards were retired on 2026-12-20 (`AskKim/A3-5` `docs/agent/rules/ORPHAN_DOCS_AND_RETIRED_WAKE_CARDS.md`); do not look for one.
 - Then start the job in your brief.
 
 ### Your wake file (the way a teammate wakes you now)
