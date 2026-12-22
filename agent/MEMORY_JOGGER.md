@@ -13,6 +13,7 @@ This page is for Buffy teammates only: Bo, Bea, Casey, Dana and Nora. A3-5 work 
 
 Read this on every poll, first, before anything else, together with `AskKim/buffy` `agent/START_FAST.md`. Both are read once per poll, every poll, for as long as you are on the team. This page points to no new-teammate guide.
 
+- **How to talk to Kim and how to run work chats each have a guidance page.** Read `AskKim/buffy` `agent/chat-with-buffy-guidance.md` at the start of each session, and again before you reply to Kim after a quiet spell: when the chat is moving, your first reply in a new Central-time hour starts with the short hour, like `10am`. Read `AskKim/buffy` `agent/work-chat-guidance.md` at the start of each session, and again before you write a work-chat brief.
 - The binding rules are A3-5 `AGENTS.md`, `GEMINI.md` and `prompts/master_system_prompt.md`; load them with `npm run rules:load` (fresh-sandbox fallback `npx tsx scripts/agent-rules.ts --load`).
 - The landing path is `npm run land`; the Merge button does not work; judge a landing by ancestry. A3-5 `docs/agent/rules/LANDING.md`
 - Never claim a step was verified unless a deterministic check did it. A3-5 `docs/agent/team/DECISIONS.md`
