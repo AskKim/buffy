@@ -89,7 +89,7 @@ Landing order, one at a time, each proven by the new tip:
 
 - The old note that `#26`, `#30` and `#31` land last because they share generated renders no longer holds: `#26` and `#30` are already on `main`.
 
-- `handoff-v4-package-shell-and-gate-split` and `handoff-v4-boot-lock-shims-and-cutover` are unclaimed again as of 2026-12-14.
+- `handoff-v4-package-shell-and-gate-split` and `handoff-v4-boot-lock-shims-and-cutover` were unclaimed as of 2026-12-14. Both are closed now: they sit in `AskKim/staging` `plans/completed/` as of 2026-12-22, so neither waits for a claim (Nora, 2026-12-22).
 
 A red test now blocks a landing. The only way past it is an owner-applied `allow-red-tests` label, which records the red tests by name.
 
