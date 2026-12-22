@@ -33,5 +33,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-21 22:00 — `WALK-WORDS-1` landed `992d2160e`: backup metadata line wraps, own-CSV import says `Herd (.CSV)` in toast and receipt, animal record says `No ID`.
 - [x] 2026-12-21 22:20 — `WALK-BEHAVIOUR-1` landed `44b967569`: Enter in the Breed picker no longer saves the form early, Herd nav clears the open record. Pedigree picker was already grouped Active then Archived.
 - [x] 2026-12-21 22:35 — `K3-PROOF-1` (read-only): the Skip/Import choice works on a name-only file; same name plus same tattoo still merges silently. Kim asked again to rule on that merge.
-- [ ] In flight: `MERGE-ONE-1` (button says `Merge 1 Animals` with one animal staged).
+- [x] 2026-12-21 22:50 — `MERGE-ONE-1` landed: one animal staged now reads `Merge 1 Animal Into This App`, plural kept above one. Code `52f3957f0`, docs `057872f78`, merge `935aee86b`; state page `docs/agent/state/MERGE-ONE-1-2026-12-22.md`. Bea read still open.
+- [x] 2026-12-21 23:04 — `WALK-CLOSE-1` (read-only): all six walk fixes pass together on fresh `935aee86b` at 390 wide with touch on. Nothing landed.
+- [x] 2026-12-21 23:37 — `TEAM-COPY-DRIFT-1` written (`4f333cd11`) and landed: `scripts/verify-team-copy-drift.ts` rides `verify:gates`, so the three admin team doc copies fail the gate when they drift from `AskKim/buffy`. Code `151d74c97`, docs `9b3557d20`, merge `1bff5060a`; claim deleted, plan in `plans/completed/`. This closes Casey's 8:20pm point 3.
 - [ ] Open with Kim: silent merge when name and tattoo both match. Open with Bea: read of `Herd (.CSV)` wording and the new `Merge 1 Animal` line.
