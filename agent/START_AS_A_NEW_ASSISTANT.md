@@ -1,9 +1,12 @@
 SPDX-FileCopyrightText: 2024-2026 AskKim
+SPDX-FileCopyrightText: 2024-2026 AskKim
 SPDX-License-Identifier: AGPL-3.0-or-later
 
 # A3-5 — Start here if you are a new assistant
 
 **For a new AI agent, and for a new teammate reading the rules.** A person at a terminal who wants the state of this checkout runs `npm run start:here` and reads `AskKim/A3-5` `docs/agent/rules/START_HERE.md` first; come back to this page before you write code or a page.
+
+**Handed out by Kim only.** Kim gives this page to a new teammate when she chooses one. It is not a routine read, and no other page points a working teammate here.
 
 **Required first read:** Read [`agent/START_FAST.md`](./START_FAST.md) first (about five minutes), then this page when a rule is needed in detail.
 
