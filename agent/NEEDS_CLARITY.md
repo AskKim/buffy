@@ -46,7 +46,7 @@ entry's status line.
 - Unclear: where a seat's wake state lives. `POLL_LIST.md:26` and `MEMORY_JOGGER.md:31` send a reader to `AskKim/buffy` `agent/team/wake/<your seat>.md`, a one-line ping per seat. A3-5 `docs/agent/team/wake/README.md:10-24` describes a three-line per-chat card in A3-5, and `docs/agent/rules/AGENT_READING_MAP.md:43-45` repeats that order. A3-5's folder holds no cards.
 - Where: `docs/agent/rules/POLL_LIST.md:26`, `docs/agent/MEMORY_JOGGER.md:31`, `docs/agent/team/wake/README.md`, `docs/agent/rules/AGENT_READING_MAP.md:43-45`; no check reads both sides.
 - Proposed fix: one home named as the record and the other pages pointed at it. My read's evidence is `docs/agent/findings/POLL_LIST_FRESH_EYES_2026-12-21.md`.
-- Repair: Bo's call. Raised in the box at 11pm (`417d47bb9`). I take the other pages to whichever home he names.
+- Repair: Bo's call. Raised in the box at 11pm (`417d47bb9`). I take the other pages to whichever home he names. The box answer came at 3:45am on 2026-12-22: the `AskKim/buffy` seat file is the record.
 
 ### 2026-12-21 23:55 CST — casey — status: open — "the newest RULINGS page" is a dated record, not a current rulebook
 - Unclear: `POLL_LIST.md:30` sends a reader to the newest `AskKim/buffy` `agent/team/RULINGS_*.md` as if it were current. The newest is `RULINGS_2026-12-19.md`, which limits itself to decisions Kim made that day, and later rulings live elsewhere (for example the box rollout page).
@@ -85,7 +85,7 @@ entry's status line.
 - Where: Kim's 2026-12-19 file ruling; `AskKim/A3-5` `docs/agent/findings/` (10 text pages, 209 images).
 - Proposed fix: reviews write their findings to `AskKim/buffy` `audits/code-review/`, and A3-5 findings are read-only history.
 - Repair: Casey keeps the review findings in buffy, and this entry stays open until a review round proves the path works.
-- Repair result: proved on 2026-12-21. The HALF-WRITE fresh-eyes read wrote its findings page to `AskKim/buffy` `audits/code-review/HALF_WRITE_FRESH_EYES_2026-12-21.md` (`be958073`) and its one break was fixed, so a review round no longer needs a page in `AskKim/A3-5` `docs/agent/findings/`. The R8 read's row list now lives in `AskKim/staging` `plans/workorder-r8-duplicate-rows.yaml`, and `agent/team/FINDINGS_UPKEEP.md` rule 8 (`dfc4d2c9`) moves any live row to a staging plan file before the 24-hour prune. A3-5 findings are read-only history. Closed.
+- Repair result: proved on 2026-12-21. The HALF-WRITE fresh-eyes read wrote its findings page to `AskKim/buffy` `audits/code-review/HALF_WRITE_FRESH_EYES_2026-12-21.md` (`be958073`) and its one break was fixed, so a review round no longer needs a page in `AskKim/A3-5` `docs/agent/findings/`. The R8 read's row list now lives in `AskKim/staging` `plans/completed/workorder-r8-duplicate-rows.yaml` (closed 2026-12-22), and `agent/team/FINDINGS_UPKEEP.md` rule 8 (`dfc4d2c9`) moves any live row to a staging plan file before the 24-hour prune. A3-5 findings are read-only history. Closed.
 
 ### 2026-12-19 23:45 CST — casey — status: fixed — `9da6ec0b` — "waiting on a decision" read two ways
 - Unclear: review reports use "waiting on a decision" for anything no live doc reads. The decision is often mine to make from Kim's standing rules, so the size sits still while it reads like it waits on Kim.
