@@ -14,7 +14,9 @@ Safe work is the list of small shapes in `agent/SAFE_WORK.md`. Standard work is 
 - Work orders from `AskKim/staging` `plans/` rows and the job orders written from them.
 - The poll each seat runs on its timings (`agent/TIMINGS.md`).
 - Jobs on Bea's task list and scratch, and one-off asks from Kim.
+- A seat's own personal tasks: its task list and scratch.
 - The side projects, such as the model behaviour test in `AskKim/model-dash-test` and the memory research.
+- Idle work: the shapes in `agent/IDLE_WORK_SHAPES.md`, fresh-eyes reads of state pages, and fixes that need no work order.
 - Recaps, claims, wire entries, ask entries and landings through the Merge Train.
 
 ## What it expects of the seat
@@ -24,6 +26,9 @@ Safe work is the list of small shapes in `agent/SAFE_WORK.md`. Standard work is 
 - It uses the claims rules and lands through the Merge Train or a work chat with keys.
 - It follows `agent/GITHUB_TOKEN_PERMISSIONS.md` for where it may write.
 - It aims at the chat floor of four working chats with one slot free for Kim, and says so plainly when the hour makes that impossible. No one is punished for a quiet hour.
+- **Fill the chats in this order (Kim, 2026-12-22):** one chat on personal tasks until they are exhausted, then one chat on work orders until they are exhausted, then any remaining available chats on other work that can be found. Other work is everything else this page lists: one-off projects, idle-work shapes, fresh-eyes reads, and the rest. A step that runs out moves the seat to the next one; a seat never leaves a chat idle because one list is empty.
+- **Work chats and your own hands are both the job (Kim, 2026-12-22).** Above and beyond the work chats, a seat on standard work completes its personal tasks and the other work that needs no work chat itself.
+- **Never send work that needs no work chat to a work chat (Kim, 2026-12-22).** Doc work, pages, notes, briefs, work orders, logs and edits in unprotected repos go straight to the repo with the seat's own tools.
 
 ## How a seat enters standard work
 
