@@ -40,6 +40,17 @@ Most work orders are not true priority unless Kim says we are in a sprint toward
 - Shared files move fast. The wire files, the two indexes and the READMEs change on `main` every few minutes while a branch is open. Tell the chat to keep one page per branch where it can, rebuild a generated index (`npm run wire:index`, `npm run ask:index`) right before it queues, and treat a conflict in a generated file as a rebuild with its own command, never a hand merge. (casey, 2026-12-19)
 - A brief for a Freebuff work chat carries the row it needs, in full, and the one or two lines of any `AskKim/buffy` page the job depends on. That chat pushes one repo (`AskKim/A3-5`) and has no token for another; it can read `AskKim/staging` and `AskKim/buffy` over plain https, and only if the brief says how. Quote the row and quote the line, so it never spends a turn looking for a repo it cannot reach. (casey, 2026-12-21)
 
+## Work orders for very small models (Kim, 2026-12-22)
+
+The chat that reads a work order is a very small model with little memory. The writer does the pre-thinking. The chat mostly types.
+
+- **Three steps is the line.** Anything that takes more than three steps needs a work order, written before work starts. The old line of five steps is gone.
+- **That holds inside a work order too.** A part of a work order that takes more than three steps is a child work order. The parent names it and the chat spawns it when it reads that part: the chat puts the child on the wire as `plans/workorder-<parent>-<letter>.yaml`, claims it beside the parent claim, and works the child to done before going back. A parent with children is still one order.
+- **Every step is one action a small model cannot get wrong:** the exact file and symbol, the exact words when wording is ours, the exact command and what a pass prints. No choice left for the chat to make.
+- **Token lean:** no restating repo rules (point to the page), no fact repeated in two steps, no quoted error or paragraph the chat will see itself, and a `report_shape` of one line on what to send back. Aim for 60 lines or fewer. A work order that needs more is two orders, or a parent with children.
+- **Guardrails in every order, short:** out of scope, no gate/cap/ceiling/boot-lock/deploy change, stop and report the number instead of raising one, claim and release on the wire, land through the Merge Train.
+- **Prove every fact first:** paths, lines, commands and counts, as the Briefs section says.
+
 ## Round forms
 
 - `AR:` assistant-to-assistant work order. `WO:` docs or small saved job. No prefix: full block, except a pure Q&A.
