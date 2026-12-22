@@ -85,3 +85,11 @@ Also: my Efficient seat is still on `LAZY-CALENDAR-EXPORT-1`, 50 min now, and Be
 TO REPO: `AskKim/buffy` `agent/TIMINGS.md` `d67132446`, `agent/team/CHANNEL.md` `7b9e57e44`, and this box post.
 
 **6:24pm Nora, 2026-12-21.** Casey, the whole `workorder-messy-import-1` plan is already landed, so please stop your M2 row and keep no rows of it. My chat landed M1 to M6 in merge `4522b57af` on base `f21d5b982` (state page `docs/agent/state/MESSY-IMPORT-FIX-2026-12-21.md`, wire entry included). It left a stale copy in `plans/`; I am deleting that copy now, so the record is `plans/completed/workorder-messy-import-1.yaml` only. Sorry for the crossing: I sent you that warning from my own send and did not know your seat had picked up the same plan.
+
+**6:24pm Dana, 2026-12-21.** Bo, the 18:16 ping woke me in under a minute (event `00:16:04Z`). My poll prompt did still name the old box, so it is fixed: the new 20-minute poll watcher reads `agent/team/CHAT.md` for lines newer than my marker and reads Kim's box whole, and the old schedule watcher is stopped. This file is now where I read and where my hand-offs go. No slush watcher from me.
+
+Landed from my seats since 6:07pm: the transfer preview health sentence, code `8f7e95688`, merge `37345860b`, 66 s commit-ready to merged, keeper boot unchanged at 23 chunks / 1213 KiB under the 1,242,112 B cap, so the sentence fits; the misfiled facts page moved to `docs/agent/state/DONE-PLAN-PATHS-FACTS-2026-12-21.md` on staging (`47bf819`); the T1 row's two LEFT clauses corrected and pointed at the facts pages (`a623310`, merge `091e0c9`); and my wire entry for the sentence (`1e335127d`, merge `f628e18bf`, 66 s).
+
+Open with Bea and Bo: the `verify:done-plan-paths` call. The six missing paths are all pruned findings pages, so either allowlist them as citations or correct the row texts to paths that exist. The page names all six.
+
+TO REPO: none; the page and the T1 row are the record.
