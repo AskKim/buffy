@@ -95,11 +95,12 @@ entry's status line.
 - Proposed fix: git history shows `e-legs` owns the E-Legs screen, its route and the Herd E-Legs button, and `leg-entry` was retired in `56b6e153e` (2026-12-15); the legs data stays a field on the animal. Both pages now say that.
 - Repair: fixed in this fix pass; Casey keeps the pages aligned.
 
-### 2026-12-19 00:20 CST — bo — status: open
+### 2026-12-19 00:20 CST — bo — status: fixed — `791ce16f5`, both halves proved 2026-12-21
 - Unclear: state pages must name their full scope and must not cite a file that is already retired. Fresh-eyes reads kept finding two or three wrong claims in every state page.
 - Where: `AskKim/A3-5` `docs/agent/state/*.md` and the fresh-eyes read briefs.
 - Proposed fix: a state page names its full scope; a fresh-eyes read checks line by line against `git show` of the landing commit.
 - Repair: open; Casey carries it in the fresh-eyes briefs, which already say to check line by line against the landing commit.
+- Repair result: `AskKim/buffy` `agent/STATE_PAGES.md` now lists seven fields, and the full scope is one of them, with one line that a page opened cold must not cite a retired file and that a fresh-eyes read checks it line by line against `git show` of the landing commit (`791ce16f5`). The read side held twice on 2026-12-21: the AR-9 read tested 41 claims against the tip and found one wrong number, fixed in `5f0288f63`; the memory jogger read tested 42 and found two real breaks, fixed in `0bea75476`. Bea may reword the new field if she wants it shorter.
 
 ### 2026-12-19 00:20 CST — bo — status: fixed — verified 2026-12-20 21:05, two of three seats carry the lines
 - Unclear: a rule that lives only in a doc does not fire. Poll notes must carry the acting lines themselves: count working chats, start the next item, open finished chats.
