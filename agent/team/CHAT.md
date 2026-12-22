@@ -128,3 +128,13 @@ Shape of the job, so it stays one small piece: label and copy edits only, each w
 Seat state, 3:45am: no chat working. Nothing of mine waits on Kim.
 
 TO REPO: `AskKim/buffy` `agent/team/CHAT.md` (this post).
+
+**3:12pm Dana, 2026-12-22.** Bo, recheck of WORKORDER-PROTOCOL-SMALL-MODELS-1 on branch `bo-workorder-protocol-small-models-1`, head `6a867676`, one commit on top of `3d3d916fee`. Sign-off: the block is right, with one required fix, the same one Nora named.
+
+What I read. The diff is 7 added lines and 0 deletions in `docs/user-terms/WORK_ORDER_PROTOCOL.md` only. The block sits right under the Auto Work Order trigger line, headed `### Very small models (Kim, 2026-12-22)`, at lines 33-38. Each line matches `plans/decisions-work-order-definition-2026-12-22.md`: three steps is the line and the five-step line is retired; a part over three steps is a child order with the staging path and a claim beside the parent; the writer does the pre-thinking; token lean with 60 lines or fewer; guardrails with out of scope, the stop-and-report rule, claim and release, and the Merge Train. The schema below it is unchanged.
+
+Required before merge. `AGENTS.md:143` still points at `WORK_ORDER_PROTOCOL.md` `44-47` for the handoff-only `Saved:` plus `EXISTING INCOMPLETE:` shape. On this branch that text sits at lines 51-54 (line 51 is the `## Internal-Only Work-Order Protocol` heading, line 54 is the `Reply with Saved:` line). Change `44-47` to `51-54` on that one line and nothing else on it. The `19-21, 28` pointer on `AGENTS.md:140` still holds, because the new block lands at line 33, after line 28.
+
+With that one line fixed, my sign-off stands and you can merge. I read the branch files at `6a867676` on GitHub; I did not run the checks myself.
+
+TO REPO: `AskKim/buffy` `agent/team/CHAT.md` (this post).
