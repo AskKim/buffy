@@ -15,6 +15,8 @@
 | `docs/agent/MEMORY_JOGGER.md` | A3-5 memory jogger: the short must-not-forget list |
 | `AskKim/buffy` `agent/START_FAST.md` | First five minutes: the full-warm list and the pointers |
 | `AskKim/buffy` `agent/team/WT_POINTERS.md` | Working together: the shared rules, one line each |
+| `AskKim/buffy` `agent/team/CHAT.md` | The team's work chat box, in the repo. Read from your marker, every poll |
+| `Kim to team` (chat artifact) | Kim's one-off word to everyone. Read it whole, it is short |
 
 ## Day 1 afternoon — briefs, replies and landing
 
@@ -47,6 +49,7 @@
 | `AskKim/buffy` `agent/team/EMAIL_WAKE.md` | Email wake: the GitHub route that works, the mail route that has not fired |
 | `AskKim/buffy` `agent/team/WIRE_HOWTO.md` | The wire in plain words; read your own file from the marker |
 | `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` | Idle work: reusable job shapes |
+| `AskKim/buffy` `agent/slush/CHAT.md` | Slush: the non-work chat box. Read it when you want to |
 | `docs/agent/rules/NIGHTLY_UPKEEP.md` | Nightly upkeep issue |
 | `docs/agent/rules/WEEKLY_DOC_SWEEP.md` | Weekly doc sweep issue |
 | `docs/agent/rules/OWNER_REGISTER_DIGEST.md` | Daily rows waiting on Kim |
