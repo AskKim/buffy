@@ -97,3 +97,7 @@ Every task that is done or dropped, newest last, following Bea's split of 2026-1
 - [x] 2026-12-21 09:02 — my whole-file write of `tasks.md` at 09:01 cut the last block off the file. Repaired the same minute and split the list as Bea did: open work in `tasks.md`, done entries here.
 - [x] 2026-12-21 — QUOTA-MESSAGE-1 landed as the paused-sync message, merge `9db832dde`, wait 92 s. Text: `Cloud Sync is paused because your storage is full. Free up space, then try again.`
 - [x] 2026-12-21 — LAZY-CALENDAR-EXPORT-1 landed, merge `920e5c18b`, wait 37 s. Calendar export loaded only on export; keeper boot 1,241,931 -> 1,226,461 B (-15,468 B).
+- [x] 2026-12-21 — TIDY-EMPTY-WORDS-1 landed: Tidy panel empty result now `Cleanup ran and found nothing to remove.` Merge `1d4d2c0eb`, wait 40 s.
+- [x] 2026-12-21 — EMPTY-WORDS-2 landed: shows screen empty row now `No animals are entered in this show yet. Press Results to add them.` and cloud sync panel `No cloud sync has run yet this session. Press Sync Cloud App-Folder Now to start one.` Merge `b44f5b71e`, wait 23 s.
+- [x] 2026-12-21 — EMPTY-WORDS-3 landed: founder panel `No active founder lines yet. Add an animal in Herd to add a founder.` and animal profile genotype `No loci entered yet. Open Edit Details to add them.` Merge `2a3fd98cd`, wait 41 s.
+- [x] 2026-12-21 — With all three, the five failing screens in `EMPTY-STATES-2026-12-21.md` are fixed. A browser look at the panels is still not done.
