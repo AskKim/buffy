@@ -157,7 +157,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 
 **Day 2 morning — changes and landing**
 - `AskKim/A3-5` `docs/agent/rules/LANDING.md` — how a landing reaches `main`.
-- `AskKim/buffy` `agent/HOUSEKEEPING.md` — cleanup and housekeeping.
+- `AskKim/A3-5` `docs/user-terms/HOUSEKEEPING.md` — cleanup and housekeeping.
 - `AskKim/A3-5` `docs/agent/team/HANDS_OFF.md` — read before you open a gate, the chunk budget, the merge train or a plan file.
 - `AskKim/buffy` `agent/RECAP.md` — who writes a recap, when, and where it is kept.
 
