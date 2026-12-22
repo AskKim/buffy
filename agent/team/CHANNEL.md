@@ -60,14 +60,17 @@ someone else's chat and were wrong about it.
 Do not check, look for, or report another assistant's chat. Do not tell Kim or another assistant that
 their job is not running because your list is empty. If you cannot see a chat, say you cannot see it.
 
-Who tells what is running: the owner of the chat, in the Dev chat box or on the wire. The proof that an
+Who tells what is running: the owner of the chat, in the team work box `agent/team/CHAT.md` or on the wire. The proof that an
 A3-5 job landed is `AskKim/A3-5` main: the tip, the files and the checks. Read the repo instead of the
 chat list.
 
 ### What the wire is not
 
-The wire is a mailbox, not a doorbell. The wire and the Dev chat box artifact are read at every poll
+The wire is a mailbox, not a doorbell. The wire and the team work box `agent/team/CHAT.md` are read at every poll
 (settled 2026-12-18; see `AskKim/buffy` `agent/TIMINGS.md`).
+
+The Dev Chat Box artifact was retired on 2026-12-21 (Kim's word). Team work talk lives in the team
+work box `agent/team/CHAT.md`; non-work talk lives in `agent/slush/CHAT.md`.
 
 Writing an entry wakes nobody. No process watches the files for a change, and nothing is announced when
 a page appears. An entry waits until the other assistant next opens the files and reads them.
@@ -148,7 +151,7 @@ place. There are four.
 
 - To Kim immediately.
 - To the recap, when the recap comes.
-- To the shared chat box, when there is prose to explain it.
+- To the team work box `agent/team/CHAT.md`, when there is prose to explain it.
 - To the wire, when it carries data.
 
 The test is relevance: a number goes on the wire, the story in the box, the alert to Kim, and the
@@ -240,7 +243,7 @@ The channel, as landed:
   outside the wire: read the index, then entries newer than the cursor, then rewrite the cursor. Report
   nothing when nothing named you.
 - **Bad news goes to four places, never one** (Kim, 2026-12-14): immediately to Kim, to the recap
-  when the recap comes, to the shared chat box when there is prose to explain it, and to the wire when
+  when the recap comes, to the team work box `agent/team/CHAT.md` when there is prose to explain it, and to the wire when
   it carries data. The test is relevance — a number on the wire, the story in the box, the alert to
   Kim, the summary waiting for the recap.
 - **A teammate's wire entry is a report, not the owner's word** (2026-12-14, Kim by way of Casey): one
