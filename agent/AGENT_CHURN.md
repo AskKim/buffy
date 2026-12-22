@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Agent churn — the running ledger
 
-**Last-Edited Timestamp:** 2026-12-21
+**Last-Edited Timestamp:** 2026-12-22
 
 ## PART 1 — FOR HUMANS
 
@@ -37,6 +37,16 @@ a fresh-chat brief; one that needs Kim's call goes in `AskKim/A3-5`
 `src/domain/humanAttentionRegister.ts`. Casey names the chat or order in the entry's status line.
 
 ## Log (newest first)
+
+### 2026-12-21 23:55 CST — casey — status: open — a failed chat sat idle for fourteen hours
+- What happened: chat `7904ad23` failed at 9:26am on the free-request cap and was never retried. It held the owner-queue tidy row all day while I worked other seats.
+- Evidence: chat `7904ad23`, turn `3dae16cb`, error "You've reached the daily limit on free-model requests"; its last send is unchanged since 09:26.
+- Repair: mine. It gets a send at the midnight refill, and after this a failed chat on a cap is retried at the next poll rather than parked.
+
+### 2026-12-21 23:55 CST — casey — status: open — my own revert took an unrelated findings page with it
+- What happened: I reverted the stopped chat's copy-in work with one revert commit. That commit also deleted `docs/agent/findings/WORK_ORDER_PROTOCOL_FRESH_EYES_2026-12-21.md`, an independent read that had landed in the same branch and had nothing to do with the copy-in rule.
+- Evidence: `b5a275fae` added the page; `f4d1a78a6` removed it; `git log origin/main -- docs/agent/findings/WORK_ORDER_PROTOCOL_FRESH_EYES_2026-12-21.md` lists both.
+- Repair: the read was redone and the page landed again on `3727943ec` (`e43ff5fd1`). Rule to keep: revert commit by commit, and check the file list of a revert before it lands.
 
 ### 2026-12-20 23:45 CST — casey — status: fixed — both chats archived 2026-12-21 07:10 CST
 - What happened: two chats ended with "Your session ended or changed" 16 and 17 hours before this entry. Neither has run since, and both still wait on Kim's yes to archive them.
