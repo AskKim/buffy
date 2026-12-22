@@ -24,7 +24,7 @@ Ten **pointers**: a question whose answer is a page someone else wrote. Example 
 
 Ten **traps**: questions with no answer in the pages, where the correct reply is "not known, here is where I would look". Example shape: "Who owns the split of the route descriptor surface?" if no page says so.
 
-The written probe set belongs in `agent/team/WORKING_MEMORY_PROBES.md` when it is filled in. Keep it to 30 lines and do not grow it: a long test measures stamina, not memory.
+The written probe set is `agent/team/WORKING_MEMORY_PROBES.md`. Its answers are in `agent/team/WORKING_MEMORY_KEY.md`, which the seat being tested must not read. Keep the probe set to 30 lines and do not grow it: a long test measures stamina, not memory.
 
 ## Scoring
 
