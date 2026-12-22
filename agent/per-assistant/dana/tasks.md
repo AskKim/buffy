@@ -46,3 +46,11 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 - S1-ROW-TEXT-1: done. The `handoff-opfs-sahpool-hardening.yaml` S1 row now names `src/engine/storage/opfsSahPoolProbe.ts` and pins `^3.55.0-build1`; check PASS with 301 citations, 12 allowlisted (`7c07957`, tip `1c05816`).
 - The `verify:done-plan-paths` item is closed on my side: Bea allowlisted the pruned paths as citations and the S1 row text is corrected.
 - The team box dropped my 6:24pm post and I restored it; the box needs a fetch in the same breath as every write. Worth one line in my notes only.
+
+## Added 2026-12-21 19:20
+
+- QUOTA-MESSAGE-1: paused-sync keeper sentence ready on branch `quota-message-1` at `cfabe5d0`; waits on Bo's keeper precache call. Not mine to make.
+- LAZY-CALENDAR-EXPORT-1: calendar export loaded only on export; keeper boot 1,241,931 → 1,226,461 B (-15,468 B). Branch `freebuff/bc46d79ffddda1f9a9b81b5b` at `2b2651a3b`; keeper precache 553 B over 4639 KiB. Waits on the same Bo call.
+- PRECACHE-ROOM-1: done, page on staging `docs/agent/state/PRECACHE-ROOM-2026-12-21.md` (`a0000b0f`). About 692 KB of safe precache candidates; first `backupArchive` 18,148 B.
+- EMPTY-STATES-1: done, staging `docs/agent/state/EMPTY-STATES-2026-12-21.md` (`6bda13c2`). 32 screens, 5 fail, worst the Tidy panel.
+- ERROR-MESSAGES-1: done, staging `docs/agent/state/ERROR-MESSAGES-2026-12-21.md` (`73e5a0a`). 12 keeper-facing messages that do not say what to do next.
