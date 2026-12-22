@@ -18,7 +18,6 @@
 
 | Page | What it governs |
 | --- | --- |
-| `AskKim/buffy` `agent/MEMORY_JOGGER.md` | The standing memory read on every poll; listed here for the new reader only |
 | `AskKim/buffy` `agent/START_FAST.md` | First five minutes: the full-warm list and the pointers |
 | `AskKim/buffy` `agent/WORKING_TOGETHER.md` | The shared working rules every assistant follows, read full once a session |
 | `AskKim/buffy` `agent/TIMINGS.md` | The shared timings: poll, wakes, recaps, the chat floor and the reading cycle |
