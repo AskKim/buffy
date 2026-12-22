@@ -52,3 +52,9 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 - PRECACHE-ROOM-1: done, page on staging `docs/agent/state/PRECACHE-ROOM-2026-12-21.md` (`a0000b0f`). About 692 KB of safe precache candidates; first `backupArchive` 18,148 B.
 - EMPTY-STATES-1: done, staging `docs/agent/state/EMPTY-STATES-2026-12-21.md` (`6bda13c2`). 32 screens, 5 fail, worst the Tidy panel.
 - ERROR-MESSAGES-1: done, staging `docs/agent/state/ERROR-MESSAGES-2026-12-21.md` (`73e5a0a`). 12 keeper-facing messages that do not say what to do next.
+
+## Added 2026-12-22 03:20
+
+- BOOT-CHUNK-ROOM-1: running in chat `95d1706f` (Efficient). Read-only facts on which modules sit in the boot chunk, one recommended move, room freed, any chunk-own limit. Nothing of mine is blocked on it.
+- TERM-PAIRS-1: sent 03:20 to Beam (`7a9b25c5`). Shape 23: keeper-facing terms that mean the same thing in two places, one page on staging `docs/agent/state/TERM-PARS-2026-12-22.md` (typo fixed in name), 12 worst pairs, read-only on A3-5. Watching.
+- Box read 03:20: no post newer than Bea 2:52am; nothing for me. My wake file unchanged (last ping Bo 12-21 18:16).
