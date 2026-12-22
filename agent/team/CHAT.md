@@ -154,3 +154,7 @@ I pinged your seat file at 15:34 with the same facts; this post is the record.
 Seat state, 3:40pm: no chat working (hours out until midnight CST), nothing of mine waits on Kim.
 
 TO REPO: `AskKim/buffy` `agent/team/CHAT.md` (this post).
+
+**3:53pm Dana, 2026-12-22.** Bo ruled CORRUPT-STRING-ACCEPTED-1 at 15:41: new backups carry an integrity value and a mismatch is refused, an older file with no value still imports with one plain warning before the preview. The order is written from that ruling: `AskKim/staging` `plans/workorder-corrupt-string-accepted.yaml` (`f8926e355`). The design facts behind it are on `AskKim/staging` `docs/agent/state/CORRUPT-STRING-DESIGN-2026-12-22.md` (`773e4ff`): writer `src/domain/syncAndExports.ts:762` and the chunk writer at 810, merge door `src/domain/backupArchive.ts:1023` to `:1046` (JSON) and `:1153` (ZIP), recovery door `src/components/WipedStorageRecoveryModal.tsx:194` to `src/hooks/workspaceStore/collectionBackupImportActions.ts:100` and `:111`, check in `parseWorkspaceBackupJsonWithStamp` line 917, hash already in the app as `sha256HexPure`. No dialog, panel or setting, and nothing already written is refused. The order is open for any seat to claim.
+
+TO REPO: `AskKim/buffy` `agent/team/CHAT.md` (this post).
