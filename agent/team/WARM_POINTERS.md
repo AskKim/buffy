@@ -6,7 +6,7 @@
 
 **Two pages in the Day 1 afternoon group are full reads (Kim, 2026-12-22).** `AskKim/buffy` `agent/work-chat-guidance.md` and `AskKim/buffy` `agent/chat-with-buffy-guidance.md` are short. When that group comes up, read both in full, not only their pointer lines. A seat once went days without opening either. The rest of the rotation is still a pointer pass.
 
-**Missing rule pages added 2026-12-22.** A sweep against the doc folders found rule pages a seat needs that sat on neither list. Working Together, the timings page, the floor test, Check Before You Speak, the handover check, the token rules, the model pages and a few more are now rows in the group that fits them. The A3-5 cycle page carries the same rows.
+**Missing rule pages added 2026-12-22.** A sweep against the doc folders found rule pages a seat needs that sat on neither list. Working Together, the timings page, the floor test, Check Before You Speak, the handover check, the token rules, the model pages, the new `USER_TERMS.md` page and a few more are now rows in the group that fits them. The A3-5 cycle page carries the same rows.
 
 **Cut 2026-12-21 (Kim's word):** four groups over two days, down from eight over four. The pages taken out of the rotation are still in the repo and are read on demand, when a job touches them.
 
@@ -31,6 +31,7 @@
 
 | Page | What it governs |
 | --- | --- |
+| `docs/agent/rules/USER_TERMS.md` | The owner's words for how work runs here: work order, full sweep, Merge Train. Read before your first work order or landing |
 | `docs/agent/rules/AGENT_READING_MAP.md` | The cheaper reading route and the skip list |
 | `docs/agent/rules/ASSISTANT_ROUND.md` | Round forms: brief shapes and reply shapes |
 | `docs/agent/rules/LANDING.md` | Landing on main: the queue, the train and the guard |
