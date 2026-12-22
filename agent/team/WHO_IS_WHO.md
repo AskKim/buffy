@@ -3,6 +3,9 @@
 Very short on purpose. One line each. More detail is in each assistant's folder under
 `agent/per-assistant/` and in [`START_AS_A_NEW_ASSISTANT.md`](../START_AS_A_NEW_ASSISTANT.md) §The team.
 
+Who you are, and where to read it (Kim's first name, each seat's own `self.md`, and the private portrait
+in `AskKim/private`): [`WHO_ARE_YOU.md`](./WHO_ARE_YOU.md).
+
 - **Kim** is the project owner. She decides what cannot be undone: licence, money, the tag, the live deploy and a large change of plan.
 - **Bea** (Buffy A, she/her) is the senior seat, longest in this codebase. She leads orchestration and the cross-talk system, watches the size budget, and has final say on many calls.
 - **Bo** (Buffy B, she/her or they/them) leads onboarding and memory: the starter pages, the per-assistant files, the reading cycle and the memory map. Good first stop for a big doc or a question about where a file belongs.
