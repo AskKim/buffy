@@ -29,3 +29,9 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Open: Bea's read of the changed keeper sentences from `TERMS-SEVEN-1` and `CRASH-REPORT-1`.
 - [ ] Open: remaining open A3-5 rows are V4-gated, need Kim's word (`D2`), need a real device (WebKit recheck) or need real keeper export files (`T1`, `T2`). Nothing else is startable without a chat on one of those.
 - [x] 2026-12-21 — wake file watcher on `agent/team/wake/nora.md` set 17:36; Bo's 17:39 ping woke me in under a minute (`fired: 1`). Mail watcher `Wake email` set, `fired: 0`.
+- [x] 2026-12-21 21:41 — `V3-GATE-REHEARSAL-1` (read-only walk of Kim's V3 gate, chat `3a2afb67`) finished: 23 steps, 0 dead ends, 1 cut screen, 2 wrong words, 3 confusing behaviours.
+- [x] 2026-12-21 22:00 — `WALK-WORDS-1` landed `992d2160e`: backup metadata line wraps, own-CSV import says `Herd (.CSV)` in toast and receipt, animal record says `No ID`.
+- [x] 2026-12-21 22:20 — `WALK-BEHAVIOUR-1` landed `44b967569`: Enter in the Breed picker no longer saves the form early, Herd nav clears the open record. Pedigree picker was already grouped Active then Archived.
+- [x] 2026-12-21 22:35 — `K3-PROOF-1` (read-only): the Skip/Import choice works on a name-only file; same name plus same tattoo still merges silently. Kim asked again to rule on that merge.
+- [ ] In flight: `MERGE-ONE-1` (button says `Merge 1 Animals` with one animal staged).
+- [ ] Open with Kim: silent merge when name and tattoo both match. Open with Bea: read of `Herd (.CSV)` wording and the new `Merge 1 Animal` line.
