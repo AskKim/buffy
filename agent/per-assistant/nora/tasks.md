@@ -54,4 +54,5 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-22 11:37 — shape 37 landed `c0fc5f7ba`: four corrupted backups refused before writing anything, counts and hashes unchanged.
 - [x] 2026-12-22 11:38 — shape 35 landed `938a1269f`: a restore onto a used device says `Replace all data in this app`, names the animals that go, and saves a Backup Copy first. No silent merge on the backup doors; the same-name, same-tattoo merge is in the CSV importer only.
 - [ ] Open with Kim: silent merge when name and tattoo both match. Shape 35 narrows it to the CSV door; still her call.
-- [ ] Running at 11:40: shapes 32 (two tabs), 33 (double save), 40 (bad and huge photo), 41 (backup fire drill).
+- [x] 2026-12-22 11:45 — shape 40 landed `cc83ce3a7`: a text file or PDF renamed `.jpg` and a 51 MB PNG are refused, the record keeps its good photo, and no bad file is stored. Next job: `PHOTO-UPLOAD-REFUSAL-1` written in `AskKim/staging` `plans/workorder-photo-upload-refusal.yaml` (`e09ec04206`), sent to chat `4e6a81d0`.
+- [ ] Running at 12:04: shapes 32 (two tabs), 33 (double save), 41 (backup fire drill), and `PHOTO-UPLOAD-REFUSAL-1` (chat `4e6a81d0`).
