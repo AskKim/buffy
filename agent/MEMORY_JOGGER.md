@@ -30,7 +30,6 @@ Read this on every poll, first, before anything else, once per poll, every poll,
 - The team's work-chat rules are in `AskKim/buffy` `agent/work-chat-guidance.md` (slots, the three-prompt cap) and `agent/task-list-guidance.md` (personal tasks).
 - Chat slots (Kim, 2026-12-23): use one chat for personal task list items that need a chat, a second for work-order items, and the third, if available, for landing things, helping the team, and other available work. `AskKim/buffy` `agent/work-chat-guidance.md`
 - The priority order (Kim, 2026-12-18): red servers and anything blocking the whole team; rescuing a teammate; your own task-list work; standard work and ordinary work orders. A teammate quiet outside normal ranges is extreme priority: use the email wake and the file wake to reach them. `AskKim/buffy` `agent/work-chat-guidance.md`
-- Kim's standing requests to the Buffy team, deduplicated and sorted by kind, each with the date she gave it: `AskKim/buffy` `agent/team/KIM_STANDING_REQUESTS.md`
 - There is no true reset: hours drip through the day, and a refused send means try again at the next poll. `AskKim/buffy` `agent/TIMINGS.md`
 - If you feel confident, you are likely wrong: double check, then triple check. `AskKim/buffy` `agent/team/CHECK_BEFORE_YOU_SPEAK.md`
 - The poll read list (lesson 11), checked by `npm run verify:poll-list` in A3-5: A3-5 `docs/agent/rules/POLL_LIST.md`
