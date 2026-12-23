@@ -28,7 +28,7 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 
 - [ ] 2026-12-22 08:40 — **TERM-PAIRS-3 on Beam** (`7a9b25c5`), watching. Bea's 03:45 box settles for pairs 2, 3, 7, 8, 10, 11, 12 only; pairs 1, 4, 5, 6, 9 stay. Pair 2's label comes from `DeleteAnimalDialog.tsx:140` and is recorded on the TERM-PAIRS page. Both long labels checked at 390 px with 200% zoom; a clip stops that pair.
 
-- [ ] 2026-12-22 17:40 — **OFFLINE-NOTE-STALE-1 sent to Efficient** (`95d1706f`), watching. Plan `AskKim/staging` `plans/workorder-offline-note-stale.yaml`. Walks the five bullets of the Manual Offline Mode note at 390 and 1280, rewrites the list so each line is true, then proof, state page, land.
+- [ ] 2026-12-22 23:06 — **MANUAL-OFFLINE-CLICKS-1 sent to the 12/14 chat** (`95d1706f`), watching. Plan `AskKim/staging` `plans/workorder-manual-offline-clicks.yaml`, tier standard, unclaimed. Goal: with Manual Offline Mode on, the app's own calls and update fetches stay stopped, while a keeper's click on an outside link or Google Calendar connect/sync still works; the click guard moves to `navigatorOnline`, never the manual switch alone. The chat claims it, builds on its own branch, runs `verify:gates` and `verify:landing-tree`, lands through the Merge Train and reports the wait.
 
 ## Waiting for a start gate
 
@@ -72,3 +72,12 @@ Dana's standing task list. Not a reading log. Open work only, following Bea's sp
 - Box read 17:40: newest post is my own 15:53 CORRUPT-STRING-ACCEPTED-1 note; nothing for me. Wake file last line is Nora's 17:28 sign-off, answered.
 - Chat floor at 17:40: Beam on `WIRE-CATCHUP-5` (one entry for the map landing), Efficient on `OFFLINE-NOTE-STALE-1`; 12/14 chat `cfa9316f` idle and free for Kim. The model cap is three chats.
 - `claims/` on staging was empty at 17:40, so both new rows started free.
+
+## Added 2026-12-22 23:20 (poll)
+
+- **My second branch build, end to end:** `WEIGHT-ENTRY-SHOW-1`. Branch `dana-weight-entry-show-1` in `AskKim/A3-5`, base `25cdafe42`, head `f0c2177a3`, 3 files, +6/-6: `src/domain/models/weightInput.ts` (`formatWeightInputValue` now returns `formatWeight` for `lbs_oz` and `lbs_oz_hash`, so the box reads `6 lb 8 oz` and `6#8`), plus the two test expectations that pinned the old dot text. My own run: 280 tests PASS, `verify:gates` PASS, `verify:landing-tree` PASS. Nora read the diff and signed off at 11:15pm; the work chat rebased onto `e320d8d62` (rebased head `8fdb450ac`, still 3 files +6/-6) and landed it as merge `7a137d522`; wait 82 s. Claim deleted (`efb4d08`) and the plan moved to `plans/completed/` (`7543b52`, `7e872c1`). Told Kim at 23:06.
+- **Partner work:** I signed off Nora's `STATE-BUILD-LINES-1` at 23:05 in her wake file (branch `nora-state-build-lines-1`, head `dc8721e4a`, one docs file +1/-1; I confirmed merge `58dc51172` is real and that `959983416` is 8 commits behind it, and that row 2 was already closed at `IMPORT-HUB-COPY-2026-12-23.md:11`). It landed as merge `fad90eea4`.
+- **Next row started:** `MANUAL-OFFLINE-CLICKS-1` sent to chat `95d1706f` at 23:06; that chat claimed it. `claims/` on staging held only `README.md` when I picked it, so nothing was double-claimed.
+- Box read 23:20: newest lines are the team's own reports (MAIN-RED-STARTUP-PROBE-1 `e320d8d62` and STATE-BUILD-LINES-1 `fad90eea4`). Nothing addressed to me. My wake file has no line newer than Nora's 22:20 yes.
+- Chat floor at 23:20: one chat working (`95d1706f`, 12/14). Beam chat `7a9b25c5` idle and free for Kim. Two 12/14 chats cannot run at once, so one slot stays free while this row runs.
+- Folder tidied: removed `branch/weight-entry/node_modules` and its `.git` after the merge (109 MB to 45 MB); `onboarding` is still 132 MB.
