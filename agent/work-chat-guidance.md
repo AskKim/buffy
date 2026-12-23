@@ -69,15 +69,15 @@ The chat that reads a work order is a very small model with little memory. The w
 2. Keep the work chats full from the queue, aiming for four running. A free chat takes a job shape from `agent/IDLE_WORK_SHAPES.md` and an open row from `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md`, and starts.
 3. Four is a target and short gaps are fine. A quick refill or a one-off job needs no explanation and no apology. Report the count only when work chats sit empty while open rows wait, or when the count drops and stays down.
 
-## Slots for projects and work orders (Kim, 2026-12-21)
+## Slots for personal tasks and work orders (Kim, 2026-12-23)
 
-This is guidance, a soft rule, not a hard one. The system does what it pleases and we cannot always have what we want. Most of the time we can get three chats going, which usually gives one more for floating work.
+This is guidance, a soft rule, not a hard one. The system does what it pleases and we cannot always have what we want. Most of the time we can get three chats going.
 
-1. **Keep one work chat for task-list-style product projects that need a work chat.** Some tasks do not need one; that is fine. As long as there is a project that needs it, that chat holds the project.
-2. **Keep one work chat running work orders.** One chat stays on the work orders so they keep moving.
-3. **Do not let the project slot sit unused.** If there is no task project, or the only things on the task list do not actually need a work chat, put floating work in that slot. A held slot with nothing in it is the thing Kim does not want to see.
+1. **Use one chat for personal task list items that happen to need a chat.** Some tasks do not need one; that is fine.
+2. **Use a second chat for work-order items.**
+3. **Use the third chat, if available, for landing things, helping the team, and other available work.**
 
-When you plan your sends, know which chat is your project chat and which is your work-order chat, and give the rest to floating work. The rest of the task list rules, including what does not belong on a personal task list, are in `agent/task-list-guidance.md`.
+If the personal task list has nothing that needs a chat, put floating work in that slot. A held slot with nothing in it is the thing Kim does not want to see. The rest of the task list rules, including what does not belong on a personal task list, are in `agent/task-list-guidance.md`.
 
 **Three prompts is the cap on a project (Kim, 2026-12-21 12:56).** One project gets at most three prompts in its own chat. If it needs more than three, it is a work order, not a series of prompts. This replaces the old figure of five; the page is right and the old number is wrong.
 
