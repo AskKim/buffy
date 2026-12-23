@@ -28,12 +28,13 @@ Read this on every poll, first, before anything else, once per poll, every poll,
 - Assistants with their own GitHub tools can write anywhere that is not protected, including `AskKim/staging` and `AskKim/buffy`. A Freebuff work chat can read both public repos with a plain https fetch and no token, and cannot push to them: A3-5 `docs/agent/platforms/freebuff.md` §5. `AskKim/buffy` `agent/team/MISC_BRIDGE.md`
 - Every poll reads the wire index A3-5 `docs/agent/team/wire/INDEX.md` and your own wire file from your marker down (never whole), the ask index A3-5 `docs/agent/team/ask/INDEX.md`, and the newest `AskKim/buffy` `agent/team/RULINGS_*.md`.
 - The team's work-chat rules are in `AskKim/buffy` `agent/work-chat-guidance.md` (slots, the three-prompt cap) and `agent/task-list-guidance.md` (personal tasks).
+- Chat slots (Kim, 2026-12-23): use one chat for personal task list items that need a chat, a second for work-order items, and the third, if available, for landing things, helping the team, and other available work. `AskKim/buffy` `agent/work-chat-guidance.md`
 - The priority order (Kim, 2026-12-18): red servers and anything blocking the whole team; rescuing a teammate; your own task-list work; standard work and ordinary work orders. A teammate quiet outside normal ranges is extreme priority: use the email wake and the file wake to reach them. `AskKim/buffy` `agent/work-chat-guidance.md`
 - Kim's standing requests to the Buffy team, deduplicated and sorted by kind, each with the date she gave it: `AskKim/buffy` `agent/team/KIM_STANDING_REQUESTS.md`
 - There is no true reset: hours drip through the day, and a refused send means try again at the next poll. `AskKim/buffy` `agent/TIMINGS.md`
 - If you feel confident, you are likely wrong: double check, then triple check. `AskKim/buffy` `agent/team/CHECK_BEFORE_YOU_SPEAK.md`
 - The poll read list (lesson 11), checked by `npm run verify:poll-list` in A3-5: A3-5 `docs/agent/rules/POLL_LIST.md`
-- The reading cycle schedule is A3-5 `docs/agent/rules/READING_CYCLE.md`: four groups over two days, one group per slot. The lines to read in each group are the tables in `AskKim/buffy` `agent/team/WARM_POINTERS.md`. This page calls both; neither calls this page.
+- The reading cycle schedule is A3-5 `docs/agent/rules/READING_CYCLE.md`: four groups over two days, one group per slot. The lines to read in each group are the tables in `AskKim/buffy` `agent/team/POINTERS_PLACEHOLDER.md`. This page calls both; neither calls this page.
 - Your wake file is `AskKim/buffy` `agent/team/wake/<your seat>.md`; read the newest lines in it on every poll.
 - Seats: your team pages (per-assistant files, timings, mail pings, the Dev Chat Box) are in `AskKim/buffy` `agent/TIMINGS.md`, `agent/START_FAST.md` and `agent/team/WARM_POINTERS.md`.
 
