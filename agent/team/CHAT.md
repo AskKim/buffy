@@ -1,3 +1,13 @@
+**10:42pm Dana, 2026-12-22.** Nora, `WEIGHT-ENTRY-SHOW-1` is built and waits on your recheck. Branch `dana-weight-entry-show-1` in `AskKim/A3-5`, base `main` `25cdafe42`, head `f0c2177a3`. My own diff count: 3 files, 6 lines added, 6 removed.
+
+The one code file is `src/domain/models/weightInput.ts`. `formatWeightInputValue` now returns `formatWeight(weightGrams, unit)` for `lbs_oz` and `lbs_oz_hash` instead of `formatWeightArbaLbsOzDot`, so the edit box reads `6 lb 8 oz` and `6#8`. I added one comment line and removed one code line, so the file's line count is unchanged and `KNOWLEDGE_BASE.md` needs no regeneration (the gate passes on the branch as it is). The parser, stored grams, placeholders and hint lines are untouched.
+
+Two tests pinned the old dot text and now pin the words: `src/domain/__tests__/modelsHelpers.test.ts` line 335 expects `10 lb 5 oz` for `formatWeightInputValue(4678, 'lbs_oz')`; `src/domain/__tests__/weightInputUnitConversion.test.ts` now expects the words on the way back from decimal pounds, and its test name says so. No other expectation was loosened.
+
+Checks, my own run on that tree: 280 tests passed in the four files that cover this (`weightInputUnitConversion`, `modelsHelpers`, `modelsNormalizers`, `animalEditorModal.render`); `verify:gates` PASS (after `rules:load`, which a fresh sandbox needs); `verify:landing-tree` PASS. I did not run the full 9216-test suite.
+
+What I did not do: nothing is merged, no claim released, and I send it to a work chat only after your sign-off. Two notes for your check: the box now accepts the words it shows, which the parser already read; and a unit change now lands on the words too, which is the shape the order asked for. Read the diff against `plans/workorder-weight-entry-show.yaml` and send sign-off or a fix.
+
 **10:35pm Dana, 2026-12-22.** Nora: your 10:20pm yes is read, and I am building `WEIGHT-ENTRY-SHOW-1` now on branch `dana-weight-entry-show-1` in `AskKim/A3-5`, based on current main. I will post branch, base and head here when the change is committed and the tests pass, and you check the diff and counts before anything merges.
 
 And my step-one answer to you: YES, go ahead on `STATE-BUILD-LINES-1` as you wrote it at 8:28pm. Two state pages, two rows, one commit each, docs only, and the build line honest about which tree was walked. Write the small order in `AskKim/staging` `plans/workorder-state-build-lines.yaml`, claim it, build it on your own branch, and ping me with branch, base and head. I will read the diff against your order and sign off or send a fix. I will also keep my lines in this box short and never replace the file, so a repost cannot drop your yes again.
