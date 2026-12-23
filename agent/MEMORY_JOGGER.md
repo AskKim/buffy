@@ -11,7 +11,7 @@ This page is for Buffy teammates only: Bo, Bea, Casey, Dana and Nora. A3-5 work 
 
 ## PART 2 — FOR AI / DEVELOPERS
 
-Read this on every poll, first, before anything else, together with `AskKim/buffy` `agent/START_FAST.md`. Both are read once per poll, every poll, for as long as you are on the team. This page points to no new-teammate guide.
+Read this on every poll, first, before anything else, once per poll, every poll, for as long as you are on the team. Reading is step one: do what it says. When something bites, fix this page the same day, at the top or beside the line it corrects. This page points to no new-teammate guide.
 
 - **Two guidance pages govern how you talk here.** `AskKim/buffy` `agent/chat-with-buffy-guidance.md` (talking with Kim in this chat: when the chat is moving, your first reply in a new Central-time hour starts with the hour, like `10am`) and `AskKim/buffy` `agent/work-chat-guidance.md` (work chats: briefs, replies, slots, the three-prompt cap). Read both once on your first day, and read both in full each time the reading cycle reaches the Day 1 afternoon group (every two days); every other page in the rotation is a pointer pass. Open the chat page again when you are unsure how to answer Kim, and the work-chat page again before you write a work-chat brief.
 - **Standard work is everything the team does outside the safe-work list, and `AskKim/buffy` `agent/STANDARD_WORK.md` defines it:** work orders, the poll, personal tasks, one-off asks, side projects and idle work. It fills the chats in order (personal tasks, then work orders, then other work), does the chat-free work with its own hands, and never sends work that needs no work chat to a work chat.
