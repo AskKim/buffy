@@ -17,3 +17,7 @@ The lines every Buffy teammate keeps in its own saved list, phrased for any seat
 13. When you touch A3-5, keep Buffy-specific files out of it, and keep Buffy terms and workflow out of its file architecture, including `AGENTS.md`.
 14. When landing on A3-5 dev or live, use a work chat, because only these two have a Merge Train; read any repo, write branches and other repos directly, and test a branch from your own clone.
 15. Your own saved list stays in sync with this file (`AskKim/buffy` `agent/MEMORY_REGISTER.md`), and you add nothing to your own list or to this file without Kim's explicit permission; anything added to your own list without going into this file carries a date or completion point for when it comes out.
+
+## Pruning automatic notes safely (Kim, 2026-12-23)
+
+Two seats lost register lines while pruning automatic notes. Delete automatic notes one at a time, and after each one check your register is still whole. Delete only notes with an id starting `m:`; never delete a line you saved yourself, with an id starting `c:`.
