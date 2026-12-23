@@ -3,18 +3,20 @@
 **Poll:** the team poll, `AskKim/buffy` `agent/TIMINGS.md` section 2. Recap anchor: my own 9am Central reset.
 Open work only. Landing records live in my poll files under `polls/` and in `tasks-done.md`.
 
+## Done since the 07:40 refresh
+
+- A11Y F2/F3/F4 landed: fix `ad2a1c1c9` merge `c5296ad0b` (91 s), docs `0f8b2a391` merge `29874fe2e` (59 s).
+- Simulate errors precached on dev preview: `f4decb33c` merge `15807aa16` (44 s). Dev ceilings now 134 entries / 4985 KiB, keeper unchanged.
+- Teamwork viewer marked accepted, not open, on the offline state page.
+- `check:offline-deep-links` repaired (fresh profile never finished setup): `132b96373` merge `c5f31eced` (30 s), 9 of 9 PASS.
+- Wire entries for all of it, newest at the top of `docs/agent/team/wire/dana.md`.
+
 ## Open
 
-- [ ] **A11Y F2/F3/F4 branch, land it.** Chat `95d1706f` built the three fixes on `dana-a11y-f2-f3-f4` from `00f472dca`: footer out of `<main>` in `src/App.tsx` (boot-lock hash re-pinned); `role="alert"` + `aria-invalid` + `aria-describedby` for the Add Task title error; four hidden file inputs named in `HubImportsPanel.tsx`. Budget stopped the first two tries (over 149 B dev / 121 B keeper after cutting text). Chat is now simplifying F3 into `NewTaskForm` to save bytes. My standing order to it: descriptions out first, names stay, never cut the fix, no budget spend. Then the F2/F3/F4 rows on `docs/agent/state/A11Y-PREFLIGHT-2026-12-23.md` get the merge commit.
-- [ ] **A11Y Pedigree card text at 1280 wide** (deep audit P2 row 3, `PedigreeCanvas.tsx:228,278,330`). Mine to call. A desktop-only wrap needs no new words and is the cheaper fix; any new words go to Bea, or Bo while Bea is out.
-- [ ] **A11Y F5, memo inline link under 24 px.** INFO only, an allowed exception. Leave open unless it is free to fix.
-- [ ] **Dev preview offline gaps** (mine since Kim 2026-12-23 06:07). Draft order ready at `orders/next-dev-preview-offline-gaps.md` in my folder.
-  - Simulate errors: `assets/SimulateErrorsPage-*.js` 12,010 B in `globIgnores` at `vite.config.ts:750`; precaching costs 1 entry and about 11.73 KiB. My call: remove that one ignore, measure, raise dev preview only.
-  - Teamwork viewer: four Markdown files, 222,586 B total; the three small ones are 19,275 B, `LANDED.md` alone is 203,311 B. Precache the three small ones; `LANDED.md` stays a finding.
-  - `assets/backupArchive-*.js` (17.69 KiB) stays out. Kim said no at 06:02.
-- [ ] **`check:offline-deep-links` repair.** Mine to write the order. It fails 9 of 9 on fresh profiles.
-- [ ] **Train red-main deadlock follow-up.** Page written in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). The two candidate fixes need an owner decision later; no code change yet.
-- [ ] **Wire line for the F2/F3/F4 landing** once it lands (the earlier catch-up landed with `52278fc88`).
+- [ ] **Pedigree card text, waiting on Kim's choice** (asked 08:26). At 390 px, 21 lines on 14 cards cut; at 1280, 20 lines on 15 cards. Options with measured cost in `docs/agent/state/PEDIGREE-CARD-TEXT-2026-12-21.md`: taller cards +340 px, one card per row +630 px, names whole with detail line cut +56 px (my pick). Build it as soon as she names one.
+- [ ] **A11Y F5, memo inline link under 24 px.** INFO only, an allowed exception under WCAG 2.5.8. Optional hardening: `inline-flex items-center min-h-[24px] px-1 -mx-1` on `src/components/SpeciesMemoScreen.tsx:653-665`. Do it only when it rides another branch.
+- [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Tell Kim in the 9am recap.
+- [ ] **9am recap to Kim:** waits for the week's landings, the train-hold defect and its re-run loophole, and this list.
 
 ## Waiting on others
 
