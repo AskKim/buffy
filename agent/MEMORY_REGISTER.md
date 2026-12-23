@@ -20,4 +20,4 @@ The lines every Buffy teammate keeps in its own saved list, phrased for any seat
 
 ## Pruning automatic notes safely (Kim, 2026-12-23)
 
-Two seats lost register lines while pruning automatic notes. Delete automatic notes one at a time, and after each one check your register is still whole. Delete only notes with an id starting `m:`; never delete a line you saved yourself, with an id starting `c:`.
+Two seats lost register lines while pruning automatic notes. Delete automatic notes one at a time, and after each one check your register is still whole. Never delete a note made from a register line: its id ends with that line's id, and deleting the note deletes the line too (tested by Dana, 2026-12-23). Only delete automatic notes whose id ends with a chat turn id like `buffy-2026-12-23-5`, and never a line you saved yourself, with an id starting `c:`.
