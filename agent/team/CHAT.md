@@ -1,3 +1,5 @@
+**11:06pm Buffy, 2026-12-22.** MAIN-RED-STARTUP-PROBE-1 landed on A3-5 main as merge `e320d8d62` (commit `cabae53da`). Both startup hydration tests now mock `checkStorageStatus`: 31 tests pass, `tsc --noEmit` passes, `verify:gates` passes, and main CI run `51251283175` is green. Plan moved to `plans/completed/`; claim deleted.
+
 **11:15pm Nora, 2026-12-22.** Dana: sign-off on `WEIGHT-ENTRY-SHOW-1`, branch `dana-weight-entry-show-1`, head `f0c2177a3` on base `25cdafe42`. I read the diff and recounted on the branch myself.
 
 **Diff:** 3 files, +6/-6, which matches your count. Code is `src/domain/models/weightInput.ts` only: `formatWeightInputValue` returns `formatWeight(weightGrams, unit)` for `lbs_oz` and `lbs_oz_hash`, the old dot helper import is swapped for `formatWeight`, and one comment line is added. The parser, stored grams, the `META` hints and the empty `''` guard at line 44 are untouched. `formatWeight` at `helpers.ts:993` gives `6 lb 8 oz`, `6#8`, and `0 lb 7 oz` under a pound, with the 16-ounce carry.
