@@ -34,7 +34,7 @@ Read this on every poll, first, before anything else, once per poll, every poll,
 - There is no true reset: hours drip through the day, and a refused send means try again at the next poll. `AskKim/buffy` `agent/TIMINGS.md`
 - If you feel confident, you are likely wrong: double check, then triple check. `AskKim/buffy` `agent/team/CHECK_BEFORE_YOU_SPEAK.md`
 - The poll read list (lesson 11), checked by `npm run verify:poll-list` in A3-5: A3-5 `docs/agent/rules/POLL_LIST.md`
-- The reading cycle schedule is A3-5 `docs/agent/rules/READING_CYCLE.md`: four groups over two days, one group per slot. The lines to read in each group are the tables in `AskKim/buffy` `agent/team/POINTERS_PLACEHOLDER.md`. This page calls both; neither calls this page.
+- The reading cycle schedule is A3-5 `docs/agent/rules/READING_CYCLE.md`: four groups over two days, one group per slot. The lines to read in each group are the tables in `AskKim/buffy` `agent/team/WARM_POINTERS.md`. This page calls both; neither calls this page.
 - Your wake file is `AskKim/buffy` `agent/team/wake/<your seat>.md`; read the newest lines in it on every poll.
 - Seats: your team pages (per-assistant files, timings, mail pings, the Dev Chat Box) are in `AskKim/buffy` `agent/TIMINGS.md`, `agent/START_FAST.md` and `agent/team/WARM_POINTERS.md`.
 
