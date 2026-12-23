@@ -15,7 +15,7 @@ Nothing below can start until the new teammate has these, and Kim settles them:
 
 If a list below does not have the new name in it, the checks refuse their first entry. The roster is closed on purpose.
 
-**Access Kim grants on day one:** the private team portrait archive ("Who is Kim — private team portrait", section E item 1) and the Dev Chat Box (section E item 2). Neither is in a repo and no file change gives them. A new teammate is not expected to know they exist, so Kim grants them when someone joins; the new teammate's first pages name the portrait (`agent/START_FAST.md`, `agent/START_AS_A_NEW_ASSISTANT.md`).
+**Access Kim grants on day one:** the private team portrait archive ("Who is Kim — private team portrait", section E item 1) and the Dev Chat Box (section E item 2). Neither is in a repo and no file change gives them. A new teammate is not expected to know they exist, so Kim grants them when someone joins; the new teammate's first page names the portrait (`agent/START_AS_A_NEW_ASSISTANT.md`).
 
 ## A. In `AskKim/A3-5` (protected: one work chat, through the Merge Train)
 
@@ -41,7 +41,7 @@ Wake cards take no change: a wake card is named by its chat label, never a perso
 2. **`agent/per-assistant/README.md`**: add the folder to the line `Folders: bo/, bea/, casey/, dana/, nora/.`
 3. **`agent/team/WHO_IS_WHO.md`**: one line for the new teammate, in the same shape as the others.
 4. **`agent/START_AS_A_NEW_ASSISTANT.md`**: the team list in §The team, the names in the respect paragraph, the guidance line near the end, and the `logs/<your name>/` line.
-5. **`agent/START_FAST.md`** the sign list `bo`, `bea`, `casey`, `dana`, `nora`, `chats` (plus `terry`, `jamie`, `frank`). No new line is needed for the private team portrait: its bullet in "Keep these in your head" names no seat.
+5. **Roster wording**: `agent/START_AS_A_NEW_ASSISTANT.md` carries the closed roster and the sign list `bo`, `bea`, `casey`, `dana`, `nora`, `chats` (plus `terry`, `jamie`, `frank`). The old `agent/START_FAST.md` is retired.
 6. **New wake file `agent/team/wake/<name>.md`**, copied from an existing seat's file (`agent/team/wake/bo.md`) with its `## Pings` heading left empty. The wake files are how teammates wake each other now: the new seat sets its own GitHub watcher on that one path (section F).
 7. **Optional wording**: `agent/WORKING_TOGETHER.md` uses `bea, casey, bo` as its example of who the rules bind. A new reader can add the new name; no check needs it.
 
@@ -66,12 +66,12 @@ These are Kim's to give; no file change does them.
 
 1. **The "Who is Kim — private team portrait" archive.** A private Freebuff document, not in any repo. Kim grants the new teammate access to it.
 2. **The Dev Chat Box archive** (the `Dev - Chat Box` document the team posts in). Kim grants access to it too.
-3. **Their Freebuff account.** Kim opens it, as every Buffy has one. The poll watcher and the wake watcher are the teammate's own to set up, on that account; Kim does not set them and no repo file does (see `agent/START_FAST.md` § Your own poll watcher and § Your wake file).
+3. **Their Freebuff account.** Kim opens it, as every Buffy has one. The poll watcher and the wake watcher are the teammate's own to set up, on that account; Kim does not set them and no repo file does (see `agent/TIMINGS.md` section 2 for the poll watcher and `agent/team/wake/README.md` for the wake file).
 4. **Their email anchor**: one of Kim's real email addresses, as every teammate has.
 
 ## F. The new teammate's first job: their own watchers
 
-A Buffy sets up their own 20-minute poll watcher, and the note differs with the seat. Written in `agent/START_FAST.md` § Your poll watcher.
+A Buffy sets up their own 20-minute poll watcher, and the note differs with the seat. Written in `agent/TIMINGS.md` section 2.
 
 - **On safe work:** the note reads the wire, the ask index, the Dev chat box and their own four files, then takes the next shape from `agent/SAFE_WORK.md` (§ The safe-work poll). No status step, no chat floor, no work orders.
 - **On the team poll:** the note carries its own acting lines, the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), per `agent/TIMINGS.md` section 2 ("Your poll note carries these steps too"). Copy Casey's wording.

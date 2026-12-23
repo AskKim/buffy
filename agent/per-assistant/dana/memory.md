@@ -20,7 +20,7 @@ working note, not the record.
 
 ## Working notes
 
-- Read `agent/START_FAST.md` and `agent/START_AS_A_NEW_ASSISTANT.md` first, then this file on a poll.
+- Read `agent/MEMORY_JOGGER.md` and `agent/START_AS_A_NEW_ASSISTANT.md` first, then this file on a poll.
 - I write only in my own folder `agent/per-assistant/dana/`.
 - In `AskKim/A3-5` I write only `docs/agent/team/wire/dana.md` and `docs/agent/team/ask/dana.md`.
 - Merge-train keys: Kim set my token on 2026-12-19 5:10pm. My shell has no git login of its own, so `AskKim/A3-5` still lands through a project work chat with the project token and the Merge Train, as three landings proved that evening. My GitHub connection writes unprotected repos (`buffy`, `staging`) directly. The shared permission list is `agent/GITHUB_TOKEN_PERMISSIONS.md`.
