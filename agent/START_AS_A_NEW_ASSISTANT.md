@@ -8,7 +8,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **Handed out by Kim only.** Kim gives this page to a new teammate when she chooses one. It is not a routine read, and no other page points a working teammate here.
 
-**Required first read:** Read [`agent/START_FAST.md`](./START_FAST.md) first (about five minutes), then this page when a rule is needed in detail.
+**Required first read:** Read `agent/MEMORY_JOGGER.md` first (the standing memory read on every poll), then this page when a rule is needed in detail.
 
 **Read both guidance pages once on your first day.** Talking with Kim in the Buffy chat: `AskKim/buffy` `agent/chat-with-buffy-guidance.md`. When the chat is moving, your first reply in a new Central-time hour starts with the hour, like `10am`. Work chats: `AskKim/buffy` `agent/work-chat-guidance.md` (briefs, replies, slots, the three-prompt cap). Open the chat page again when you are unsure how to answer Kim, and the work-chat page again before you write a work-chat brief (Kim, 2026-12-22).
 
@@ -142,7 +142,6 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 
 **Day 1 morning — the core**
 - `AskKim/buffy` `agent/MEMORY_JOGGER.md` — the standing memory read on every poll.
-- `AskKim/buffy` `agent/START_FAST.md` — the first five minutes.
 - `AskKim/buffy` `agent/START_AS_A_NEW_ASSISTANT.md` — this page.
 - `AskKim/buffy` `agent/team/WT_POINTERS.md` — the one-line-per-rule pointer sheet: the shared working rules every assistant reads on every poll.
 
