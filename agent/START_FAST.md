@@ -52,6 +52,7 @@ Every Buffy has their own account and sets up their own 20-minute poll watcher; 
 
 - **What counts as standard work, and how a seat enters it: `agent/STANDARD_WORK.md`**
 - Poll reads: `agent/team/WT_POINTERS.md`, `agent/team/WARM_POINTERS.md`
+- Your register and how to keep it: `agent/MEMORY_REGISTER.md`
 - Closing a row: `agent/FRIEND_READY_FLOOR.md` (the floor test a row must pass before it closes)
 - Rules and decisions: `AskKim/A3-5` `docs/decisions/decisions.json`; `agent/WORKING_TOGETHER.md`; `agent/team/RULINGS_*.md`
 - Doc work without a chat, safe work: `agent/TOKEN_FREE_WORK.md`, `agent/SAFE_WORK.md`

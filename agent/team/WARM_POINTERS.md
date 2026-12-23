@@ -50,6 +50,7 @@
 | `docs/agent/rules/MEASURING.md` | Measuring: one command per number |
 | `docs/agent/rules/BROWSER_EVIDENCE.md` | How to read the running app with your own browser, and the walk rule |
 | `AskKim/buffy` `agent/MEMORY_AND_JUDGEMENT.md` | What to keep, what to drop, and how to decide |
+| `AskKim/buffy` `agent/MEMORY_REGISTER.md` | The team memory register: the saved lines each seat keeps in its own list, one behavior per line, kept in sync with this file |
 | `AskKim/buffy` `agent/team/OWNERSHIP.md` | Ownership: who decides what |
 | `AskKim/buffy` `agent/team/STATE_OF_PLAY.md` | State of play; the newest `RULINGS_*.md` sits beside it |
 | `AskKim/buffy` `agent/team/CHECK_BEFORE_YOU_SPEAK.md` | Trust your gut less: rule 17, check before you say a thing |
