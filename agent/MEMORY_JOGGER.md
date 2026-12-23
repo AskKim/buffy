@@ -29,6 +29,7 @@ Read this on every poll, first, before anything else, once per poll, every poll,
 - Every poll reads the wire index A3-5 `docs/agent/team/wire/INDEX.md` and your own wire file from your marker down (never whole), the ask index A3-5 `docs/agent/team/ask/INDEX.md`, and the newest `AskKim/buffy` `agent/team/RULINGS_*.md`.
 - The team's work-chat rules are in `AskKim/buffy` `agent/work-chat-guidance.md` (slots, the three-prompt cap) and `agent/task-list-guidance.md` (personal tasks).
 - The priority order (Kim, 2026-12-18): red servers and anything blocking the whole team; rescuing a teammate, including one gone quiet; your own task-list work; ordinary work orders. `AskKim/buffy` `agent/work-chat-guidance.md`
+- Kim's standing requests to the Buffy team, deduplicated and sorted by kind, each with the date she gave it: `AskKim/buffy` `agent/team/KIM_STANDING_REQUESTS.md`
 - There is no true reset: hours drip through the day, and a refused send means try again at the next poll. `AskKim/buffy` `agent/TIMINGS.md`
 - If you feel confident, you are likely wrong: double check, then triple check. `AskKim/buffy` `agent/team/CHECK_BEFORE_YOU_SPEAK.md`
 - The poll read list (lesson 11), checked by `npm run verify:poll-list` in A3-5: A3-5 `docs/agent/rules/POLL_LIST.md`
