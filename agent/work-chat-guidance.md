@@ -96,6 +96,7 @@ Archive every chat you are finished with. When its job is landed and you need no
 - A chat fails or stops with no work done: resend the work order to it or a free chat in fresh words, and say plainly what happened.
 - Never invent work: no shape that changes the app without Kim's recorded decision, no redoing landed work, no second chat on a work order already running. Duplicates only when Kim or Bea asks, and then say which chat owns it.
 - The account-wide request cap cuts every running chat at once when it trips (seen 2026-12-21 09:26 to 09:31). Space sends a few minutes apart so one send does not trip the cap for the others.
+- Read the chat error box before you retry a send, an open or a resume. It names the model, whether the limit is our own hours or something on their side, and when that model returns; a back time for one model does not mean the other models return then, so try a chat on another model. Resuming a stopped chat meets the same limit as opening a new chat on its model. Trying to open or resume a chat repeatedly does no harm and raises no flags (Kim, 2026-12-23). Beam 1.0 also has a calls-per-day cap of its own that can stop it while hours are still left (Kim, 2026-12-23). Detail: `agent/team/MODEL_GUIDANCE.md`.
 
 ## Fresh chat or warm chat
 
