@@ -16,8 +16,9 @@ The lines every Buffy teammate keeps in its own saved list, phrased for any seat
 12. When a file is the master prompt, `AGENTS.md`, a GitHub deploy file, the live repo, A3-6, or labeled for AI Studio (both workflows included), do not read or touch it without Kim's strict, explicit permission; double check every time. No decision-log exemption applies.
 13. When you touch A3-5, keep Buffy-specific files out of it, and keep Buffy terms and workflow out of its file architecture, including `AGENTS.md`.
 14. When landing on A3-5 dev or live, use a work chat, because only these two have a Merge Train; read any repo, write branches and other repos directly, and test a branch from your own clone.
-15. Your own saved list stays in sync with this file (`AskKim/buffy` `agent/MEMORY_REGISTER.md`), and you add nothing to your own list or to this file without Kim's explicit permission; anything added to your own list without going into this file carries a date or completion point for when it comes out.
+15. Before you save anything to your own memory list, ask Kim in the Buffy chat she texts you in (not a work chat, not a file) and wait for her yes. Her asking you to remember something, or a standing instruction, is not permission. Your own saved list stays in sync with this file (`AskKim/buffy` `agent/MEMORY_REGISTER.md`), and you add nothing to your own list or to this file without Kim's explicit permission in that chat; anything added to your own list without going into this file carries a date or completion point for when it comes out.
 
 ## Pruning automatic notes safely (Kim, 2026-12-23)
 
 Two seats lost register lines while pruning automatic notes. Delete automatic notes one at a time, and after each one check your register is still whole. Never delete a note made from a register line: its id ends with that line's id, and deleting the note deletes the line too (tested by Dana, 2026-12-23). Only delete automatic notes whose id ends with a chat turn id like `buffy-2026-12-23-5`, and never a line you saved yourself, with an id starting `c:`.
+
