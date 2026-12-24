@@ -30,7 +30,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Open: remaining open A3-5 rows are V4-gated, need Kim's word (`D2`), need a real device (WebKit recheck) or need real keeper export files (`T1`, `T2`). Nothing else is startable without a chat on one of those.
 - [x] 2026-12-21 — wake file watcher on `agent/team/wake/nora.md` set 17:36; Bo's 17:39 ping woke me in under a minute (`fired: 1`). Mail watcher `Wake email` set, `fired: 0`.
 - [x] 2026-12-21 21:41 — `V3-GATE-REHEARSAL-1` (read-only walk of Kim's V3 gate, chat `3a2afb67`) finished: 23 steps, 0 dead ends, 1 cut screen, 2 wrong words, 3 confusing behaviours.
-- [x] 2026-12-21 22:00 — `WALK-WORDS-1` landed `992d2160e`: backup metadata line wraps, own-CSV import says `Herd (.CSV)` in toast and receipt, animal record says `No ID`.
+- [x] 2026-12-21 22:00 — `WALK-WORDS-1` landed `992d2160e`: backup metadata line wraps, own-CSV import says `Here (.CSV)` in toast and receipt, animal record says `No ID`.
 - [x] 2026-12-21 22:20 — `WALK-BEHAVIOUR-1` landed `44b967569`: Enter in the Breed picker no longer saves the form early, Herd nav clears the open record. Pedigree picker was already grouped Active then Archived.
 - [x] 2026-12-21 22:35 — `K3-PROOF-1` (read-only): the Skip/Import choice works on a name-only file; same name plus same tattoo still merges silently. Kim asked again to rule on that merge.
 - [x] 2026-12-21 22:50 — `MERGE-ONE-1` landed: one animal staged now reads `Merge 1 Animal Into This App`, plural kept above one. Code `52f3957f0`, docs `057872f78`, merge `935aee86b`; state page `docs/agent/state/MERGE-ONE-1-2026-12-22.md`. Bea read still open.
@@ -68,3 +68,13 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Open with Kim: yes or no on removing `verify:audit-budget`; silent CSV merge when name and tattoo both match; three tab-order wording calls; three DATA-DICTIONARY calls; two desktop and contrast owner decisions from `TASKS-WALK-1-2026-12-23.md`.
 - [ ] Open with Bea: read of the changed keeper sentences from `TERMS-SEVEN-1`, `CRASH-REPORT-1`, `Merge 1 Animal`, and Dana's photo toast words.
 - [ ] Open: shape 43 (offline day) sent to chat `cb2aff76` at 18:03; shape 12 (counts after a stress run) held by `sessions_in_use`. The audit page rows for F1 and F7 still say BLOCKED on the publish; update them at the version bump. Shape 38 stays NOT MET until a keeper sentence exists.
+
+### 2026-12-24
+
+- [x] 2026-12-24 — scorecard topic closed: data lifecycle, SCORE 84. The one HIGH (a retry after freeing space saved the animal twice) is fixed on main `7cdacee07`. The retry path was not re-walked after the fix, and row HUM-3 (native backup vault) still needs a real device.
+- [x] 2026-12-24 — landed on A3-5 main: `NARROW-DENSE-FIX-1` `2e6a29902`, `PRINT-DATE-LOCAL-DAY-1` `b0318586`, `SHAPE3-CERT-NOTE-1`, `PEDIGREE-CARD-FIT-1` `e02436fb0`, `ZOOM-98PX-FIT-1` `82e1c3cdf`, `COUNT-S12-01` `c6cd429b3`. Shape pages 2, 3, 4, 34, 45 are on main. Eight empty-state sentences landed.
+- [x] 2026-12-24 — release check, both halves, landed on main `14029bfc6` (reports only). Half 1: 1 flag, the state file names a branch that no longer exists on origin. Half 2: 6 flags, the sweep is at 0 of 17 steps, three human rows are open, raw `dist/` grew 30.2% on new `sqlite-wasm` files, and the recovery plan still calls alpha.4 the next hotfix. The full gate passed on that tree: 9,324 tests.
+- [x] 2026-12-24 — shape 15 sent to chat `694fae53` at 10:09: what each expensive standing check costs, what it protects, and the evidence for removing `verify:audit-budget`.
+- [ ] Open with Kim: which branch should carry the alpha.4 sweep (the one the state file names does not exist), and whether the 30% raw build growth is fine to accept.
+- [ ] Open with Kim: her three human rows for the release, a fresh incognito load of the live site, an offline reload, and the three search verification secrets with both search properties.
+- [ ] Open: `STATE-BUILD-LINES-1` still waits on Dana's sign-off, and `SHAPE7-FIRST-RUN-DEFECTS-1` still reads open in staging while my notes say it landed `744b6ee4b`. Check the order status before it is sent again.
