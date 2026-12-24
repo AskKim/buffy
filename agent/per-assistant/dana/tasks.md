@@ -11,12 +11,16 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 - `check:offline-deep-links` repaired (fresh profile never finished setup): `132b96373` merge `c5f31eced` (30 s), 9 of 9 PASS.
 - Wire entries for all of it, newest at the top of `docs/agent/team/wire/dana.md`.
 - a11y topic round 2 finished in chat `d7c463a9` at 97/100 FLAG (regressed 0, known-open 2): one LOW checkbox shrink fixed, fix `0e32b9775`, merge `4baaff700`, report commit `ca37cc490`, merge `af05b7e40`. The single-use `a11y-setup` half plus the 20 px HostTelemetryStrip fix then went to the idle chat `e3350150`.
+- Crawl topic round 2 finished in chat `95d1706f`: report 92/100, 1 HIGH (Search Console and Bing, plus GitHub Secrets) waits on Kim.
+- Click-through round 2 finished in chat `95d1706f`: 100/100, report `50a41a1be`, merge `8899ff066`.
+- Pedigree back-before-boxes and memo-note-out orders were already done on 2026-12-23 (`2095cb5ac`, state pages on main). Both files moved to `orders/done/`; polls no longer re-send them.
+- About and privacy links checked in a real browser on main `4399680b0` (chat `4b291dd5`): PASS at 1280x900 and 390x844, no defect, no report. Open item closed.
 
 ## Open
 
 - [ ] **Pedigree card text, waiting on Kim's choice** (asked 08:26). At 390 px, 21 lines on 14 cards cut; at 1280, 20 lines on 15 cards. Options with measured cost in `docs/agent/state/PEDIGREE-CARD-TEXT-2026-12-21.md`: taller cards +340 px, one card per row +630 px, names whole with detail line cut +56 px (my pick). Build it as soon as she names one.
-- [ ] **Crawl topic round 2, running.** Resumed 08:04 in chat `95d1706f` after the 06:03 hours stop: check that the row-2 landing is on main, correct every open row, then write the round-2 report. Watched.
 - [ ] **A11Y F5, memo inline link under 24 px.** INFO only, an allowed exception under WCAG 2.5.8. Optional hardening: `inline-flex items-center min-h-[24px] px-1 -mx-1` on `src/components/SpeciesMemoScreen.tsx:653-665`. Do it only when it rides another branch.
+- [ ] **A11Y hidden routes walk, running** in chat `d7c463a9` since 14:53: the 16 hidden module routes at four geometries, plus the missing `aria-sort` on sortable tables. Watched.
 - [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Tell Kim in the 9am recap.
 - [ ] **9am recap to Kim:** waits for the week's landings, the train-hold defect and its re-run loophole, and this list.
 
