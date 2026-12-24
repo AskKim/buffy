@@ -9,7 +9,9 @@ Where the scorecard lives: `AskKim/A3-5` `prompts/preflight/uni/`. The topic lis
 
 Kim's rule for round 2, 2026-12-24: walk the run files by hand, both files of each topic, and run the
 single-use setup file too after re-arming it. Stay out of the launcher. A topic is the pair: the run
-file `run/<name>.md` and its companion readme `run/read/<name>-readme.md`.
+file `run/<name>.md` and its companion readme `run/read/<name>-readme.md`. Where a topic has two parts,
+`release-check-p1` and `release-check-p2`, both parts are one topic and go to the same seat (Kim,
+2026-12-24 09:06).
 
 ## Marked done in round 2
 
@@ -43,10 +45,10 @@ file `run/<name>.md` and its companion readme `run/read/<name>-readme.md`.
 
 Both run files exist on main for each of the three, checked 2026-12-24 09:00.
 
-| Topic | Step | Who | Run files | Report | Why this one |
+| Topic | Step | Who | Run files | Reports | Why this one |
 | --- | --- | --- | --- | --- | --- |
 | Click-through | `click-through` | me, next | `run/click-through.md` and `run/read/click-through-readme.md` | `reports/click-through.md` | Three real journeys in headless Chromium against a served build (`npm run verify:click-through`); a missing browser is a HIGH finding, never a pass. Browser work is mine, and the a11y and crawl walks showed how to drive the served build. |
-| Release checks part 1 | `release-check-p1` | Nora | `run/release-check.md` (only the `RELEASE_CHECK_1_START` to `RELEASE_CHECK_1_END` block) and `run/read/release-check-readme.md` | `reports/release-check-p1.md` | Phase A, read-only release checks. Nora's security and regression work is close to release-safety checks. |
+| Release check (both parts, one topic) | `release-check-p1` and `release-check-p2` | Nora | `run/release-check.md` (part 1 is the `RELEASE_CHECK_1_START` to `RELEASE_CHECK_1_END` block, part 2 the `RELEASE_CHECK_2_START` to `RELEASE_CHECK_2_END` block) and `run/read/release-check-readme.md` | `reports/release-check-p1.md` and `reports/release-check-p2.md` | Phase A read-only release checks plus the Phase B half with the human-assisted post-merge smoke. Nora does both parts; part 2's smoke is human-assisted. |
 | Release plan | `release-plan` | Bo | `run/release-plan.md` and `run/read/release-plan-readme.md` | `reports/release-plan.md` | Phase B, release cut, post-deploy smoke test and the human-only sign-off list. Planning and doc work is Bo's strength. |
 
 ## Remaining, unclaimed
@@ -54,7 +56,6 @@ Both run files exist on main for each of the three, checked 2026-12-24 09:00.
 | Topic | Step | Run files | Last run | Report |
 | --- | --- | --- | --- | --- |
 | Version update | `ver-update` | `run/ver-update.md`, `run/read/ver-update-readme.md` | 2026-12-12 | `reports/ver-update.md` |
-| Release checks part 2 | `release-check-p2` | `run/release-check.md` (the `RELEASE_CHECK_2_START` to `RELEASE_CHECK_2_END` block), `run/read/release-check-readme.md` | 2026-12-12 | `reports/release-check-p2.md` |
 | Release recovery | `release-recovery` | `run/release-recovery.md`, `run/read/release-recovery-readme.md` | 2026-12-12 | `reports/release-recovery.md` |
 
 The release steps belong near a release, not on an ordinary night. `ver-update` runs on every release.
