@@ -26,13 +26,13 @@ single-use setup file too after re-arming it. Stay out of the launcher.
 | Scripts lint | `scripts-lint-setup` | me | closed at 100/100, 6 fixed, report merge `625fcc299` |
 | Attribution | `attribution-audit` | me | closed at 100/100, 6 fixed, report merge `cb3769ebf` |
 | Backup | `backup-check` | me | closed at 92/100, 4 med fixed; two cuts and the archive chunk wait on Kim |
-| Crawl | `crawl-guide` | me | topic run 2026-12-24; the 112 KB artifact block and the trap scan gate landed (fix `a059e98`, merge `9a73e26`); the round-2 report is not written yet |
 
 ## In flight
 
 | Topic | Step | Who |
 | --- | --- | --- |
-| Accessibility (round 2) | `a11y-check`, then setup `a11y-setup` after a re-arm | me, `a11y-check` running in chat d7c463a9 since 07:00; NOT done yet. The old 2026-12-23 result (score 72) was the first audit, not round 2. |
+| Accessibility (round 2) | `a11y-check`, then setup `a11y-setup` after a re-arm | me. `a11y-check` finished 07:45 at 97/100 FLAG (regressed 0, known-open 2); one LOW checkbox shrink fixed, fix `0e32b9775`, merge `4baaff700`, report `ca37cc490`, merge `af05b7e40`. Setup half `a11y-setup` and the 20 px HostTelemetryStrip fix are running in chat e3350150. |
+| Crawl | `crawl-guide` | me. The 112 KB artifact block and the trap scan gate landed (fix `a059e98`, merge `9a73e26`). Resumed 08:04 in chat 95d1706f after the 06:03 hours stop; the round-2 report is not written yet. |
 | Platform | `platform-check` | Bo, starting shortly |
 | Data lifecycle | `data-lifecycle` | Nora, running |
 | Regression | `regression-check` | Nora, next after data lifecycle or a hard block |
