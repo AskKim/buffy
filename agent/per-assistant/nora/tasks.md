@@ -72,7 +72,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 ### 2026-12-24
 
 - [x] 2026-12-24 — scorecard topic closed: data lifecycle, SCORE 84. The one HIGH (a retry after freeing space saved the animal twice) is fixed on main `7cdacee07`. The retry path was not re-walked after the fix, and row HUM-3 (native backup vault) still needs a real device.
-- [x] 2026-12-24 — landed on A3-5 main: `NARROW-DENSE-FIX-1` `6a29902`, `PRINT-DATE-LOCAL-DAY-1` `b0318586`, `SHAPE3-CERT-NOTE-1`, `PEDIGREE-CARD-FIT-1` `e02436fb0`, `ZOOM-98PX-FIT-1` `82e1c3cdf`, `COUNT-S12-01` `c6cd429b3`. Shape pages 2, 3, 4, 34, 45 are on main. Eight empty-state sentences landed.
+- [x] 2026-12-24 — landed on A3-5 main: `NARROW-DENSE-FIX-1` `2e6a29902`, `PRINT-DATE-LOCAL-DAY-1` `b0318586`, `SHAPE3-CERT-NOTE-1`, `PEDIGREE-CARD-FIT-1` `e02436fb0`, `ZOOM-98PX-FIT-1` `82e1c3cdf`, `COUNT-S12-01` `c6cd429b3`. Shape pages 2, 3, 4, 34, 45 are on main. Eight empty-state sentences landed.
 - [x] 2026-12-24 — release check, both halves, landed on main `14029bfc6` (reports only). Half 1: 1 flag, the state file names a branch that no longer exists on origin. Half 2: 6 flags, the sweep is at 0 of 17 steps, three human rows are open, raw `dist/` grew 30.2% on new `sqlite-wasm` files, and the recovery plan still calls alpha.4 the next hotfix. The full gate passed on that tree: 9,324 tests.
 - [x] 2026-12-24 — shape 15 sent to chat `694fae53` at 10:09: what each expensive standing check costs, what it protects, and the evidence for removing `verify:audit-budget`.
 - [x] 2026-12-24 — shape 11 (one record end to end) landed, merge `c5bf82b04`; shape 23 (one thing, two names) landed, merge `3b097a28c`, 61 pairs. Shape 49 (second consumer) sent to chat `694fae53` at 16:48.
