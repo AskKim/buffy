@@ -27,7 +27,8 @@ single-use setup file too after re-arming it. Stay out of the launcher.
 | Attribution | `attribution-audit` | me | closed at 100/100, 6 fixed, report merge `cb3769ebf` |
 | Backup | `backup-check` | me | closed at 92/100, 4 med fixed; two cuts and the archive chunk wait on Kim |
 | Crawl | `crawl-guide` | me | done 2026-12-24, score 92/100, 1 HIGH open: the Search Console and Bing check is Kim's (needs GitHub Secrets and owner sign-in). Two HIGH fixed and landed (`9a73e26ae`, `a23e73c33`), report merge `92a46b522`, triage line on main |
-| Accessibility check | `a11y-check` | me | done 2026-12-24, 97/100 FLAG (regressed 0, known-open 2); one LOW checkbox shrink fixed (`4baaff700`), report `ca37cc490`, merge `af05b7e40` |
+| Accessibility check | `a11y-check` | me | done 2026-12-24: 97/100 FLAG (regressed 0, known-open 2), one LOW checkbox shrink fixed (`4baaff700`), report `ca37cc490`, merge `af05b7e40`. After the setup half the scored-defect score is 100/100. |
+| Accessibility setup | `a11y-setup` | me | done 2026-12-24: re-ran on 11 shipped routes in both themes, baseline refreshed (`10882c77e`, merge `8effaa45f`), Host Telemetry button raised to 24 px (`89d5c3117`, merge `b33215cde`); baseline score 96/100, one scored LOW closed |
 | Data lifecycle | `data-lifecycle` | Nora | run 2026-12-24, score 84/100 with one HIGH, that HIGH fixed and landed; report on main |
 | Regression | `regression-check` | Nora | run 2026-12-24, score 88/100 with one HIGH (red-main Clear All test); the Clear All fix landed `56932e5aa`; report on main |
 
@@ -35,7 +36,6 @@ single-use setup file too after re-arming it. Stay out of the launcher.
 
 | Topic | Step | Who |
 | --- | --- | --- |
-| Accessibility setup | `a11y-setup` | me. The baseline was refreshed and landed `10882c77e`; the 20 px HostTelemetryStrip fix is running in chat e3350150 with the setup half. |
 | Platform | `platform-check` | Bo. Not yet run in round 2: the report on main is still the 2026-12-19 one and `_triage.md` has no 2026-12-24 PLATFORM line. |
 
 ## New topics picked 2026-12-24 08:57 (Kim hands them to Nora and Bo)
