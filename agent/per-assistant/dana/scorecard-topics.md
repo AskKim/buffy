@@ -15,7 +15,7 @@ single-use setup file too after re-arming it. Stay out of the launcher.
 | Topic | Step | Who | State (2026-12-24) |
 | --- | --- | --- | --- |
 | Security | `security-check` and the deep audit | Nora | done 2026-12-23: CRIT 0, HIGH 1, MED 4, LOW 2, INFO 1; `reports/security-check.md`, `docs/agent/state/SECURITY-AUDIT-2026-12-23.md`. Nora still owns the follow-up fixes. |
-| Modularity | `modularity-check` | me | report landed `31916e654`, score 86/100, 6 findings, all 6 fixed and landed |
+| Modularity | `modularity-check` | me | report landed `c992249d8` (score 86/100, 6 findings), all 6 fixed and landed right after (`414a2bff7`, `4502ff331`, `2bbba3123`, `443e1dd30`, `59a307758`). The report still reads FLAG 6 unresolved; a chat in 95d1706f is rewriting it to the closed state. No triage line until the manifest gets a `MODULARITY` family. |
 | Engine hygiene | `engine-hygiene` | me | report landed `c0188e449`, 7 of 8 rows closed; one LOW blocked: `support@everbreed.com` needs a source change in buffy and a new pin |
 | Reusability | `reusability-check` | me | closed at 100/100 |
 | Agent rules | `agent-optimization-audit` | Bo | run 2026-12-24, score 93/100, 0 HIGH, report on main |
@@ -38,21 +38,25 @@ single-use setup file too after re-arming it. Stay out of the launcher.
 | Accessibility setup | `a11y-setup` | me. The baseline was refreshed and landed `10882c77e`; the 20 px HostTelemetryStrip fix is running in chat e3350150 with the setup half. |
 | Platform | `platform-check` | Bo. Not yet run in round 2: the report on main is still the 2026-12-19 one and `_triage.md` has no 2026-12-24 PLATFORM line. |
 
+## New topics picked 2026-12-24 08:57 (Kim hands them to Nora and Bo)
+
+| Topic | Step | Who | Why this one |
+| --- | --- | --- | --- |
+| Click-through | `click-through` | me, next | Three real journeys in headless Chromium against a served build (`npm run verify:click-through`); a missing browser is a HIGH finding, never a pass. Browser work is mine, and the a11y and crawl walks showed how to drive the served build. Prompt `run/click-through.md`, report `reports/click-through.md`. |
+| Release checks part 1 | `release-check-p1` | Nora | Phase A, read-only release checks (only the `RELEASE_CHECK_1_START` to `RELEASE_CHECK_1_END` block of `run/release-check.md`), report `reports/release-check-p1.md`. Nora's security and regression work is close to release-safety checks. |
+| Release plan | `release-plan` | Bo | Phase B, release cut, post-deploy smoke test and the human-only sign-off list (`run/release-plan.md`, report `reports/release-plan.md`). Planning and doc work is Bo's strength. |
+
 ## Remaining, unclaimed
 
 | Topic | Step | Last run | Report |
 | --- | --- | --- | --- |
 | Version update | `ver-update` | 2026-12-12 | `reports/ver-update.md` |
-| Release checks part 1 | `release-check-p1` | 2026-12-12 | `reports/release-check-p1.md` |
 | Release checks part 2 | `release-check-p2` | 2026-12-12 | `reports/release-check-p2.md` |
-| Release plan | `release-plan` | 2026-12-12 | `reports/release-plan.md` |
 | Release recovery | `release-recovery` | 2026-12-12 | `reports/release-recovery.md` |
-| Click-through | `click-through` | 2026-12-12 | `reports/click-through.md` |
-| AI baseline | `ai-baseline` | 2026-12-03 | `reports/ai-baseline.md` |
-| Seed handshake | `seed-handshake` | 2026-12-03 | `reports/seed-handshake.md` |
 
-The release and click-through steps belong near a release, not on an ordinary night. `ver-update` runs
-on every release.
+The release steps belong near a release, not on an ordinary night. `ver-update` runs on every release.
+`seed-handshake` and `ai-baseline` are first-time single-use steps already recorded in
+`docs/preflight-state.json`, so they are not round-2 topics.
 
 ## Suite wiring Kim needs to add
 
