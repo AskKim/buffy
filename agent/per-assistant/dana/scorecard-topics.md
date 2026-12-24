@@ -18,11 +18,12 @@ one step, `release-check-p1` and `release-check-p2`, both parts go to the same s
 | Topic | Step | Who | State (2026-12-24) |
 | --- | --- | --- | --- |
 | Security | `security-check` and the deep audit | Nora | done 2026-12-23: CRIT 0, HIGH 1, MED 4, LOW 2, INFO 1; `reports/security-check.md`, `docs/agent/state/SECURITY-AUDIT-2026-12-23.md`. Nora still owns the follow-up fixes. |
-| Modularity | `modularity-check` | me | report refreshed and landed `13a8ca935` (merge `1dbac096f`): score 86 to 94/100, five findings closed (`414a2bff7`, `4502ff331`, `59a307758`, `0898a0de3`, `2bbba3123`, `b7cf1c93f`, `443e1dd30`), one LOW stays open: `EXTRACTION_INVENTORY.md:5` still says 106 + 693 = 799 modules and pin `d211728` while `MODULES.md` says 109 + 697 = 806 and the submodule is `9dc381f`; `verify:inventory` does not read that sentence. Kim's call: fix that line and extend the gate. No triage line until the manifest gets a `MODULARITY` family. |
+| Modularity | `modularity-check` | me | report refreshed and landed `13a8ca935` (merge `1dbac096f`): score 86 to 94/100, five findings closed (`414a2bff7`, `4502ff331`, `59a307758`, `0898a0de3`, `2bbba3123`, `b7cf1c93f`, `443e1dd30`), one LOW stays open: `EXTRACTION_INVENTORY.md:5` still says 106 + 693 = 799 modules and pin `d211728` while `MODULES.md` says 109 + 697 = 806 and the submodule is `9dc381f`; `verify:inventory` does not read that sentence. Kim said yes 09:15 to fixing that line and extending the gate, on one limit: A3-5 docs and the gate only, no engine source edit and no engine pin bump. Queued for the next free session. No triage line until the manifest gets a `MODULARITY` family. |
 | Engine hygiene | `engine-hygiene` | me | report landed `c0188e449`, 7 of 8 rows closed; one LOW blocked: `support@everbreed.com` needs a source change in buffy and a new pin |
 | Reusability | `reusability-check` | me | closed at 100/100 |
 | Agent rules | `agent-optimization-audit` | Bo | run 2026-12-24, score 93/100, 0 HIGH, report on main |
 | Spaghetti | `spaghetti-audit` | Bo | run 2026-12-24, report on main (`spaghetti-audit.md`, 3 HIGH at the run) |
+| Platform | `platform-check` | Bo | closed 2026-12-24 as far as it can go, by Kim's decision (09:15); Kim hands Bo the next topic |
 | Memory | `memory-audit` | me | report landed `bfc3e7ba8`; the one MED fixed and landed, closed |
 | Hardening | `hardening-check` | me | closed at 100/100, 12 fixed, merge `db2bc3c67` |
 | CI health | `ci-guide` | me | closed at 100/100, 8 fixed, merge `5f10ca872` |
@@ -39,8 +40,8 @@ one step, `release-check-p1` and `release-check-p2`, both parts go to the same s
 
 | Topic | Step | Who |
 | --- | --- | --- |
-| Platform | `platform-check` | Bo. Not yet run in round 2: the report on main is still the 2026-12-19 one and `_triage.md` has no 2026-12-24 PLATFORM line. |
 | Click-through | `click-through` | me, started 09:12 in chat 95d1706f, watched. |
+| Modularity inventory line | `modularity-check` follow-up | me, queued for the next free session; chat e3350150 took the brief at 09:15 and was refused for the session being in use. |
 
 ## New topics picked 2026-12-24 (Kim hands them to Nora and Bo)
 
@@ -50,7 +51,7 @@ Both prompt files exist on main for each topic, checked 2026-12-24 09:00.
 | --- | --- | --- | --- | --- |
 | Click-through | `run/click-through.md` | me, next | `reports/click-through.md` | Three real journeys in headless Chromium against a served build (`npm run verify:click-through`); a missing browser is a HIGH finding, never a pass. Browser work is mine, and the a11y and crawl walks showed how to drive the served build. |
 | Release check (both parts, one topic) | `run/release-check.md` (part 1 is the `RELEASE_CHECK_1_START` to `RELEASE_CHECK_1_END` block, part 2 the `RELEASE_CHECK_2_START` to `RELEASE_CHECK_2_END` block) | Nora | `reports/release-check-p1.md` and `reports/release-check-p2.md` | Phase A read-only release checks plus the Phase B half with the human-assisted post-merge smoke. Nora does both parts; part 2's smoke is human-assisted. |
-| Release plan and recovery | `run/release-plan.md` and `run/release-recovery.md` | Bo | `reports/release-plan.md` and `reports/release-recovery.md` | The last two release steps in one topic: `release-plan` turns prior evidence into the ordered cut plan and the human-only sign-off list, and `release-recovery` gives the rollback anchors, forward-only site/tag/APK routes, the hotfix and backport plan. Planning and doc work is Bo's strength. |
+| Release plan and recovery | `run/release-plan.md` and `run/release-recovery.md` | Bo, handed by Kim 09:15 | `reports/release-plan.md` and `reports/release-recovery.md` | The last two release steps in one topic: `release-plan` turns prior evidence into the ordered cut plan and the human-only sign-off list, and `release-recovery` gives the rollback anchors, forward-only site/tag/APK routes, the hotfix and backport plan. Planning and doc work is Bo's strength. |
 
 ## Remaining, unclaimed
 
