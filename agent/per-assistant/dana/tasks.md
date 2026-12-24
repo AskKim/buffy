@@ -15,12 +15,12 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 - Click-through round 2 finished in chat `95d1706f`: 100/100, report `50a41a1be`, merge `8899ff066`.
 - Pedigree back-before-boxes and memo-note-out orders were already done on 2026-12-23 (`2095cb5ac`, state pages on main). Both files moved to `orders/done/`; polls no longer re-send them.
 - About and privacy links checked in a real browser on main `4399680b0` (chat `4b291dd5`): PASS at 1280x900 and 390x844, no defect, no report. Open item closed.
+- A11y topic closed at 100/100 in chat `d7c463a9` (turn `85d0c09e`): all 16 hidden module routes walked in the audit build, and the `aria-sort` row closed because those tables sort by dropdown and card, not by column header. Report, triage and state agree on `main` `1407d7d2c` (known-open 0, severity all zero). Docs only.
 
 ## Open
 
 - [ ] **Pedigree card text, waiting on Kim's choice** (asked 08:26). At 390 px, 21 lines on 14 cards cut; at 1280, 20 lines on 15 cards. Options with measured cost in `docs/agent/state/PEDIGREE-CARD-TEXT-2026-12-21.md`: taller cards +340 px, one card per row +630 px, names whole with detail line cut +56 px (my pick). Build it as soon as she names one.
 - [ ] **A11Y F5, memo inline link under 24 px.** INFO only, an allowed exception under WCAG 2.5.8. Optional hardening: `inline-flex items-center min-h-[24px] px-1 -mx-1` on `src/components/SpeciesMemoScreen.tsx:653-665`. Do it only when it rides another branch.
-- [ ] **A11Y hidden routes walk, running** in chat `d7c463a9` since 14:53: the 16 hidden module routes at four geometries, plus the missing `aria-sort` on sortable tables. Watched.
 - [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Tell Kim in the 9am recap.
 - [ ] **9am recap to Kim:** waits for the week's landings, the train-hold defect and its re-run loophole, and this list.
 
