@@ -14,16 +14,16 @@ Where the scorecard lives: `AskKim/A3-5` `prompts/preflight/uni/`. The topic lis
 | Accessibility | `a11y-check` | me | done 2026-12-23, score 72/100, fixes landed |
 | Security | `security-check` and the deep audit | Nora | done 2026-12-23 |
 | Modularity | `modularity-check` | me | report landed `31916e654`, score 86/100, 6 findings, all 6 fixed and landed |
-| Engine hygiene | `engine-hygiene` | me | report landed `c0188e449`, 7 findings, cleanup running |
-| Reusability | `reusability-check` | me | report landed `230498885`, score 90/100, 7 findings, fixes running |
+| Engine hygiene | `engine-hygiene` | me | report landed `c0188e449`, 7 of 8 rows closed; one LOW blocked: `support@everbreed.com` needs a source change in buffy and a new pin |
+| Reusability | `reusability-check` | me | report landed `230498885`, score 90/100, 7 findings, fixes landing one row at a time |
 | Agent rules | `agent-optimization-audit` | Bo | done |
 | Spaghetti | `spaghetti-audit` | Bo | done |
+| Memory | `memory-audit` | me | report landed `bfc3e7ba8`, FLAG flagged=1 unresolved=1; the one MED (whole photo table held in memory) fixed and landed, tip `54c970385` |
 
 ## In flight
 
 | Topic | Step | Who |
 | --- | --- | --- |
-| Memory | `memory-audit` | me, report running |
 | Platform | `platform-check` | Bo, starting shortly |
 | Data lifecycle | `data-lifecycle` | Nora, running |
 | Regression | `regression-check` | Nora, next after data lifecycle or a hard block |
