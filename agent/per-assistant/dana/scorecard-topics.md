@@ -7,23 +7,32 @@ Where the scorecard lives: `AskKim/A3-5` `prompts/preflight/uni/`. The topic lis
 `manifest/preflight.manifest.json` (31 steps). Each step writes a report in `reports/` and one line in
 `reports/_triage.md`. The triage family for a step must be listed in `manifest.coverage.triage`.
 
+Kim's rule for round 2, 2026-12-24: walk the run files by hand, both files of each topic, and run the
+single-use setup file too after re-arming it. Stay out of the launcher.
+
 ## Marked off in round 2
 
-| Topic | Step | Who | State (2026-12-23 night) |
+| Topic | Step | Who | State (2026-12-24 morning) |
 | --- | --- | --- | --- |
-| Accessibility | `a11y-check` | me | done 2026-12-23, score 72/100, fixes landed |
-| Security | `security-check` and the deep audit | Nora | done 2026-12-23 |
+| Security | `security-check` and the deep audit | Nora | done 2026-12-23: CRIT 0, HIGH 1, MED 4, LOW 2, INFO 1; `reports/security-check.md`, `docs/agent/state/SECURITY-AUDIT-2026-12-23.md`. Nora still owns the follow-up fixes. |
 | Modularity | `modularity-check` | me | report landed `31916e654`, score 86/100, 6 findings, all 6 fixed and landed |
 | Engine hygiene | `engine-hygiene` | me | report landed `c0188e449`, 7 of 8 rows closed; one LOW blocked: `support@everbreed.com` needs a source change in buffy and a new pin |
-| Reusability | `reusability-check` | me | report landed `230498885`, score 90/100, 7 findings, fixes landing one row at a time |
+| Reusability | `reusability-check` | me | closed at 100/100 |
 | Agent rules | `agent-optimization-audit` | Bo | done |
 | Spaghetti | `spaghetti-audit` | Bo | done |
-| Memory | `memory-audit` | me | report landed `bfc3e7ba8`, FLAG flagged=1 unresolved=1; the one MED (whole photo table held in memory) fixed and landed, tip `54c970385` |
+| Memory | `memory-audit` | me | report landed `bfc3e7ba8`; the one MED fixed and landed, closed |
+| Hardening | `hardening-check` | me | closed at 100/100, 12 fixed, merge `db2bc3c67` |
+| CI health | `ci-guide` | me | closed at 100/100, 8 fixed, merge `5f10ca872` |
+| Scripts lint | `scripts-lint-setup` | me | closed at 100/100, 6 fixed, report merge `625fcc299` |
+| Attribution | `attribution-audit` | me | closed at 100/100, 6 fixed, report merge `cb3769ebf` |
+| Backup | `backup-check` | me | closed at 92/100, 4 med fixed; two cuts and the archive chunk wait on Kim |
+| Crawl | `crawl-guide` | me | topic run 2026-12-24; the 112 KB artifact block and the trap scan gate landed (fix `a059e98`, merge `9a73e26`); the round-2 report is not written yet |
 
 ## In flight
 
 | Topic | Step | Who |
 | --- | --- | --- |
+| Accessibility (round 2) | `a11y-check`, then setup `a11y-setup` after a re-arm | me, `a11y-check` running in chat d7c463a9 since 07:00; NOT done yet. The old 2026-12-23 result (score 72) was the first audit, not round 2. |
 | Platform | `platform-check` | Bo, starting shortly |
 | Data lifecycle | `data-lifecycle` | Nora, running |
 | Regression | `regression-check` | Nora, next after data lifecycle or a hard block |
@@ -32,12 +41,6 @@ Where the scorecard lives: `AskKim/A3-5` `prompts/preflight/uni/`. The topic lis
 
 | Topic | Step | Last run | Report |
 | --- | --- | --- | --- |
-| Hardening | `hardening-check` | 2026-12-03 | `reports/hardening-audit.md` |
-| Attribution | `attribution-audit` | 2026-12-03 | `reports/attribution-audit.md` |
-| Crawl | `crawl-guide` | 2026-12-03 | `reports/crawl-audit.md` |
-| CI health | `ci-guide` | 2026-12-03 | `reports/ci-health.md` |
-| Backup | `backup-check` | 2026-12-03 | `reports/backup-check.md` |
-| Scripts lint | `scripts-lint-setup` | 2026-12-03 | `reports/scripts-lint.md` |
 | Version update | `ver-update` | 2026-12-12 | `reports/ver-update.md` |
 | Release checks part 1 | `release-check-p1` | 2026-12-12 | `reports/release-check-p1.md` |
 | Release checks part 2 | `release-check-p2` | 2026-12-12 | `reports/release-check-p2.md` |
