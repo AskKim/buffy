@@ -18,7 +18,7 @@ one step, `release-check-p1` and `release-check-p2`, both parts go to the same s
 | Topic | Step | Who | State (2026-12-24) |
 | --- | --- | --- | --- |
 | Security | `security-check` and the deep audit | Nora | done 2026-12-23: CRIT 0, HIGH 1, MED 4, LOW 2, INFO 1; `reports/security-check.md`, `docs/agent/state/SECURITY-AUDIT-2026-12-23.md`. Nora still owns the follow-up fixes. |
-| Modularity | `modularity-check` | me | report landed `c992249d8` (score 86/100, 6 findings), all 6 fixed and landed right after (`414a2bff7`, `4502ff331`, `2bbba3123`, `443e1dd30`, `59a307758`). The report still reads FLAG 6 unresolved; a chat in 95d1706f is rewriting it to the closed state. No triage line until the manifest gets a `MODULARITY` family. |
+| Modularity | `modularity-check` | me | report refreshed and landed `13a8ca935` (merge `1dbac096f`): score 86 to 94/100, five findings closed (`414a2bff7`, `4502ff331`, `59a307758`, `0898a0de3`, `2bbba3123`, `b7cf1c93f`, `443e1dd30`), one LOW stays open: `EXTRACTION_INVENTORY.md:5` still says 106 + 693 = 799 modules and pin `d211728` while `MODULES.md` says 109 + 697 = 806 and the submodule is `9dc381f`; `verify:inventory` does not read that sentence. Kim's call: fix that line and extend the gate. No triage line until the manifest gets a `MODULARITY` family. |
 | Engine hygiene | `engine-hygiene` | me | report landed `c0188e449`, 7 of 8 rows closed; one LOW blocked: `support@everbreed.com` needs a source change in buffy and a new pin |
 | Reusability | `reusability-check` | me | closed at 100/100 |
 | Agent rules | `agent-optimization-audit` | Bo | run 2026-12-24, score 93/100, 0 HIGH, report on main |
@@ -40,6 +40,7 @@ one step, `release-check-p1` and `release-check-p2`, both parts go to the same s
 | Topic | Step | Who |
 | --- | --- | --- |
 | Platform | `platform-check` | Bo. Not yet run in round 2: the report on main is still the 2026-12-19 one and `_triage.md` has no 2026-12-24 PLATFORM line. |
+| Click-through | `click-through` | me, started 09:12 in chat 95d1706f, watched. |
 
 ## New topics picked 2026-12-24 (Kim hands them to Nora and Bo)
 
