@@ -55,4 +55,16 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-22 11:38 — shape 35 landed `938a1269f`: a restore onto a used device says `Replace all data in this app`, names the animals that go, and saves a Backup Copy first. No silent merge on the backup doors; the same-name, same-tattoo merge is in the CSV importer only.
 - [ ] Open with Kim: silent merge when name and tattoo both match. Shape 35 narrows it to the CSV door; still her call.
 - [x] 2026-12-22 11:45 — shape 40 landed `cc83ce3a7`: a text file or PDF renamed `.jpg` and a 51 MB PNG are refused, the record keeps its good photo, and no bad file is stored. Next job: `PHOTO-UPLOAD-REFUSAL-1` written in `AskKim/staging` `plans/workorder-photo-upload-refusal.yaml` (`e09ec04206`), sent to chat `4e6a81d0`.
-- [ ] Running at 12:04: shapes 32 (two tabs), 33 (double save), 41 (backup fire drill), and `PHOTO-UPLOAD-REFUSAL-1` (chat `4e6a81d0`).
+- [x] 2026-12-22 12:04 — started shapes 32 (two tabs), 33 (double save), 41 (backup fire drill) and `PHOTO-UPLOAD-REFUSAL-1` (chat `4e6a81d0`). This line sat stale for a day; closed here. The three shape pages are on main.
+
+### 2026-12-23
+
+- [x] 2026-12-23 — security audit sweep (Kim's personal task): CRIT 0, HIGH 1, MED 4, LOW 2, INFO 1. F1 (PDF Flate) and F7 (ZIP entry size) fixed on engine main (`f63c100`, changelog `07e80f0`); version stays `0.1.0-alpha.3`, no tag, no publish. Plan `plans/security-audit-repair.md`.
+- [x] 2026-12-23 — `NETWORK-HICCUP-STUCK-OFFLINE-1` and shape 72 landed MET; the red main CI from my commit `4b2afafe8` was fixed by `c4a58a070`.
+- [x] 2026-12-23 — `DEV-PREVIEW-PRECACHE-ROOM-1` landed (fix `9e87413d8`, main `92cbf637b`): precache fell 9 KiB (4985 to 4976 KiB, no ceiling raised), deploy `51451127209` green, site HTTP 200.
+- [x] 2026-12-23 — shape 39 page landed (`6d6c0c253`); `CI-FIX-2` landed `ff8277f9c` (main `366e11fb1`).
+- [x] 2026-12-23 — shape 7 (first ten minutes) landed `21f5e0d6d`, verdict MET, 18 ranked stops; `SHAPE7-FIRST-RUN-DEFECTS-1` landed `744b6ee4b` (code) and `a2a9a63d8` (docs), CI green.
+- [ ] Open: Deploy to GitHub Pages on `a2a9a63d8` failed twice in "Build subpath-safe production bundle (Bun CLI --base)" (run `51462167451`, attempt 2, 3 s). The dev preview still shows the old build. I asked Kim whether I may read `.github/workflows/deploy-pages.yml`; waiting on her answer.
+- [ ] Open with Kim: yes or no on removing `verify:audit-budget`; silent CSV merge when name and tattoo both match; three tab-order wording calls; three DATA-DICTIONARY calls; two desktop and contrast owner decisions from `TASKS-WALK-1-2026-12-23.md`.
+- [ ] Open with Bea: read of the changed keeper sentences from `TERMS-SEVEN-1`, `CRASH-REPORT-1`, `Merge 1 Animal`, and Dana's photo toast words.
+- [ ] Open: shape 43 (offline day) sent to chat `cb2aff76` at 18:03; shape 12 (counts after a stress run) held by `sessions_in_use`. The audit page rows for F1 and F7 still say BLOCKED on the publish; update them at the version bump. Shape 38 stays NOT MET until a keeper sentence exists.
