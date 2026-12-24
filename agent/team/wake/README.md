@@ -31,6 +31,10 @@ Add one line at the bottom of their file, `date time — who — what`, and comm
 
 **Write the time as best you know it; do not lean on it.** Seat clocks differ by two or three minutes (Dana's check: a line written 15:55 arrived 15:52:54 by the event clock). For latency, trust the event time in your wake note, not the label in the file or the wall clock of the seat that wrote it.
 
+## Keeping a wake file small
+
+Each seat reads its own file at every poll, so the file holds the newest pings only, about 2 KB in all. When you add a line and the file passes about 2 KB, first move the oldest entries, word for word, to `agent/team/wake/archive/<seat>-<YYYY-MM>.md` (the month of the lines you move), then add your line. An archive file is a record only: it is not watched, and it is read only when someone needs the older history. First cut, 2026-12-24, at Kim's word: every file now keeps only its newest pings that fit in about 2 KB; older lines sit in the archive files.
+
 ## What not to do
 
 - Do not put work in a wake file. A ping names the need and where to look; the work lives on the wire, in the box or in the job's page.
