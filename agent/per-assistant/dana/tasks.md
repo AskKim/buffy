@@ -10,10 +10,12 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 - Teamwork viewer marked accepted, not open, on the offline state page.
 - `check:offline-deep-links` repaired (fresh profile never finished setup): `132b96373` merge `c5f31eced` (30 s), 9 of 9 PASS.
 - Wire entries for all of it, newest at the top of `docs/agent/team/wire/dana.md`.
+- a11y topic round 2 finished in chat `d7c463a9` at 97/100 FLAG (regressed 0, known-open 2): one LOW checkbox shrink fixed, fix `0e32b9775`, merge `4baaff700`, report commit `ca37cc490`, merge `af05b7e40`. The single-use `a11y-setup` half plus the 20 px HostTelemetryStrip fix then went to the idle chat `e3350150`.
 
 ## Open
 
 - [ ] **Pedigree card text, waiting on Kim's choice** (asked 08:26). At 390 px, 21 lines on 14 cards cut; at 1280, 20 lines on 15 cards. Options with measured cost in `docs/agent/state/PEDIGREE-CARD-TEXT-2026-12-21.md`: taller cards +340 px, one card per row +630 px, names whole with detail line cut +56 px (my pick). Build it as soon as she names one.
+- [ ] **Crawl topic round 2, running.** Resumed 08:04 in chat `95d1706f` after the 06:03 hours stop: check that the row-2 landing is on main, correct every open row, then write the round-2 report. Watched.
 - [ ] **A11Y F5, memo inline link under 24 px.** INFO only, an allowed exception under WCAG 2.5.8. Optional hardening: `inline-flex items-center min-h-[24px] px-1 -mx-1` on `src/components/SpeciesMemoScreen.tsx:653-665`. Do it only when it rides another branch.
 - [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Tell Kim in the 9am recap.
 - [ ] **9am recap to Kim:** waits for the week's landings, the train-hold defect and its re-run loophole, and this list.
