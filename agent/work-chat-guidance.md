@@ -60,8 +60,16 @@ The chat that reads a work order is a very small model with little memory. The w
 ## Replies
 
 - End with a short report: what changed, the checks, the hashes, what is left open, what Kim must recheck on a real device.
-- Detail goes in the page the chat wrote. Never paste command output or the findings page into the reply.
+- Report the findings in the reply as numbered rows. Never paste command output.
 - A Q&A round answers the question and stops.
+
+## What a work chat saves and reports (Kim, 2026-12-25)
+
+- Report results as text in the reply. Bring back images or screenshots only when Kim asks for them explicitly. A walk comes back as text.
+- Each finding is one numbered row: control, screen, width, the pixels or words cut. Mark each row with a completion or removal mark so Kim can work the list without proof pictures.
+- Save nothing extra in A3-5 for a job: no walk pages, no dated report pages, no state pages, no screenshots, no index rows for a job report. A fix keeps its code, and its finding page when the finding is kept in `docs/agent/findings/`.
+- A screenshot Kim asks for goes to `AskKim/staging` `workchat/<NAME>-<YYYY-MM-DD>/`, never into A3-5. That repo's `workchat/README.md` holds the layout. Delete a staged folder once its work is copied where it belongs.
+- Add no check or test that only guards report pages, screenshots or index rows. A check that reads a report page that no longer exists goes with it.
 
 ## Keeping chats full
 
