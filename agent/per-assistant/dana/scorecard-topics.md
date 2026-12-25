@@ -17,6 +17,7 @@ Status meaning:
 - **DANA: FINISHED** means the topic is closed for round 2. The report on main shows nothing flagged
   and nothing unresolved, or the only open item belongs to Kim. No commit digging needed.
 - **OPEN** means one or more items are still waiting (on Kim, on a chat, or on an owner decision).
+- **DANA: TAKEN, double-check** means Dana has taken the item and it is not done yet. Check it.
 
 ## My topics (Dana)
 
@@ -36,11 +37,20 @@ Status meaning:
 | Backup | `backup-check` | OPEN, waits on Kim | 92/100, 4 MED fixed. Two cuts and the archive chunk wait on Kim's decision. |
 | Crawl | `crawl-guide` | OPEN, one item is Kim's | 92/100. Two HIGH fixed and landed. The one HIGH left is the Search Console and Bing check, which needs Kim's GitHub Secrets and owner sign-in. |
 
+## Taken by Dana 2026-12-24 21:26 (Kim said take these)
+
+| Item | Step | Status | State |
+| --- | --- | --- | --- |
+| Security fix: PDF Flate expansion (F1) | `SEC-FIX-PDF-FLATE-1` | DANA: TAKEN, double-check | Engine half is in engine `main` and published in `0.1.0-alpha.5` (CHANGELOG alpha.5; bounded inflater, 8 MB cap). A3-5 half is left: alpha.5 pin, focused PDF tests, report row F1 closed. Then re-run `security-check` and work every finding. Parked patch: staging `plans/SEC-FIX-PDF-FLATE-1.patch.md`. |
+| Security fix: ZIP forged header (F7) | `SEC-FIX-ZIP-HEADER-1` | DANA: TAKEN, double-check | Engine half is in `0.1.0-alpha.5` (CHANGELOG alpha.5: declared entry size checked against the bytes it really produces). A3-5 half is left: alpha.5 pin, focused ZIP/archive tests, report row F7 closed. Then re-run `security-check` and work every finding. Parked patch: staging `plans/SEC-FIX-ZIP-HEADER-1.patch.md`. |
+
+Order file: `orders/sec-alpha5-closeout-1.md` (in Dana's folder). Held until the alpha.5 pin bump lands, because Kim said no new starts before it is through. Double-check these: the engine side is already published, so only the app side and the scorecard re-run remain.
+
 ## Other owners' topics
 
 | Topic | Step | Who | State (checked on main 2026-12-24 21:13) |
 | --- | --- | --- | --- |
-| Security | `security-check` and the deep audit | Nora | done 2026-12-23: CRIT 0, HIGH 1, MED 4, LOW 2, INFO 1; Nora owns the follow-up fixes. |
+| Security | `security-check` and the deep audit | Nora ran it; Dana takes the round-2 re-run | run 2026-12-23: CRIT 0, HIGH 1, MED 4, LOW 2, INFO 1. F1 and F7 fixes taken by Dana 2026-12-24 (see above), then `security-check` runs again with every finding worked. |
 | Agent rules | `agent-optimization-audit` | Bo | report on main: 97/100 FLAG, 2 flagged, 2 unresolved (owner-gated rows). |
 | Spaghetti | `spaghetti-audit` | Bo | report on main: FLAG, 3 HIGH, 3 MED, 3 LOW unresolved; needs its own work order. |
 | Platform | `platform-check` | Bo | closed as far as it can go by Kim's decision (09:15); rows are owner-gated. |
