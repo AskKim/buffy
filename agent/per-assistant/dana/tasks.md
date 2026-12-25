@@ -19,7 +19,7 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 
 ## Open
 
-- [ ] **Pedigree card text, waiting on Kim's choice** (asked 08:26). At 390 px, 21 lines on 14 cards cut; at 1280, 20 lines on 15 cards. Options with measured cost in `docs/agent/state/PEDIGREE-CARD-TEXT-2026-12-21.md`: taller cards +340 px, one card per row +630 px, names whole with detail line cut +56 px (my pick). Build it as soon as she names one.
+- [ ] **Pedigree card text, waiting on Kim's choice** (asked 08:26). At 390 px, 21 lines on 14 cards cut; at 1280, 20 lines on 15 cards. Options with measured cost, recovered from `AskKim/A3-5` `92679981b^` `docs/agent/state/PEDIGREE-CARD-TEXT-2026-12-21.md` (that state page was cut on 2026-12-25; a copy is in my folder `notes/recovered-2026-12-25/`): taller cards +340 px, one card per row +630 px, names whole with detail line cut +56 px (my pick). Build it as soon as she names one.
 - [ ] **A11Y F5, memo inline link under 24 px.** INFO only, an allowed exception under WCAG 2.5.8. Optional hardening: `inline-flex items-center min-h-[24px] px-1 -mx-1` on `src/components/SpeciesMemoScreen.tsx:653-665`. Do it only when it rides another branch.
 - [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Tell Kim in the 9am recap.
 - [ ] **9am recap to Kim:** waits for the week's landings, the train-hold defect and its re-run loophole, and this list.
@@ -39,6 +39,6 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 
 ## Rules I keep
 
-- One 12/14 chat at a time. Chat floor four working, one slot free for Kim. Archive chats I have finished.
+- One 12/14 chat at a time. Chat floor four working, one slot free for Kim. Archive chats I finished.
 - A3-5 lands only through a chat and the Merge Train. No direct writes. Docs and budget only beside the fix.
 - Fit new work into an existing order before writing a new one. More than three steps needs a written order.
