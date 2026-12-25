@@ -21,11 +21,14 @@ A short, dated record of jobs that landed after my last `tasks.md` entry. Merge 
 - [x] 19:32 — shape 57 (one field) landed, merge `aa7e5ad9a`: `microchipNumber` needs 0 of 219 engine files. The engine has no animal model.
 - [x] 19:46 — shape 58 (vocabulary) landed, merge `90d6e713f`: 0 animal public names against 864 general ones. 62 animal terms sit in comments, guard regexes and fixtures.
 - [x] 19:58 — shape 59 (a subject that is not an animal) landed, merge `2f4369c5f`: a delivery van passes save, backup, restore, CSV and sync with no engine change. The animal shape is in the app and its screens.
-- [ ] 19:59 — shape 60 (the engine's tests outside its harness) sent to chat `694fae53`, watched.
+- [x] 20:34 — shape 60 (tests outside the repo) landed, merge `6a2b74a1b`: 74 files and 858 tests pass with `package.json`, `package-lock.json`, `src/`, `vitest.config.ts` and `vitest.setup.jsdom.ts`. Without config 27 files fail, 26 of them on path aliases. `tsconfig.json` is needed for typecheck only.
+- [x] 20:45 — shape 61 (a full restore feed) landed, merge `0cd280588`: all 8 engine steps on a good restore are silent, and the caller prints the only sentence. Failure probes give clear engine sentences for passphrase, header, seal, schema, tag, legacy, epoch and format. Two gaps: a bad locked file returns `null` with the detailed ZIP or size error dropped, and a write failure with a clean rollback throws the raw adapter error with no sentence that the old records were put back.
+- [ ] 20:45 — shape 62 (no storage at all) sent to chat `694fae53`, watched.
 
 ## Open engine rows
 
 - `atob` at `features/google-calendar/googleCalendarTransport.ts:162` in `decodeJwtClaims` still needs the DOM global. The swap is two lines but the file is 859 lines, so the write needs a full-file paste. Batch it.
+- Silent `null` on a bad locked file, and no rollback sentence on a failed write (shape 61). Both live in the backup-vault path and should go in one engine batch.
 - Unguarded `TextDecoder` in `engine/codecs/archiveAndCsvUtils.ts:136-198`.
 - Seven bare `fetch` calls in the Google Calendar transport, plus bare `URLSearchParams`, `URL` and `TextEncoder` in the same file.
 - `sql.js` is declared an optional peer but statically imported through the storage barrel (shape 54).
@@ -36,3 +39,4 @@ A short, dated record of jobs that landed after my last `tasks.md` entry. Merge 
 - The only working DeepSeek V4.1 Flash 12/14 slot holds one chat at a time. A second send is refused with `sessions_in_use`.
 - Kim wants work chats at the balanced effort setting by default, raised only when a chat keeps missing the point. The send tool refuses `effort` for Freebuff sends, so the setting goes in the message words instead.
 - I have no push credentials for any repo. Every repo write goes through the GitHub integration, which needs the whole file, so large files get batched together.
+- Engine main after shape 61 probes: `c169fd13`.
