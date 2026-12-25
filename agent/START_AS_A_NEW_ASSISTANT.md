@@ -4,7 +4,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # A3-5 — Start here if you are a new assistant
 
-**For a new AI agent, and for a new teammate reading the rules.** A person at a terminal who wants the state of this checkout runs `npm run start:here` and reads `AskKim/A3-5` `docs/agent/rules/START_HERE.md` first; come back to this page before you write code or a page.
+**For a new AI agent, and for a new teammate reading the rules.** A person at a terminal who wants the state of this checkout runs `npm run start:here`, which prints it, with its reading order, from `AskKim/A3-5` `docs/agent/rules/AGENT_READING_MAP.md`; come back to this page before you write code or a page.
 
 **Handed out by Kim only.** Kim gives this page to a new teammate when she chooses one. It is not a routine read, and no other page points a working teammate here.
 
@@ -12,7 +12,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 **Read both guidance pages once on your first day.** Talking with Kim in the Buffy chat: `AskKim/buffy` `agent/chat-with-buffy-guidance.md`. When the chat is moving, your first reply in a new Central-time hour starts with the hour, like `10am`. Work chats: `AskKim/buffy` `agent/work-chat-guidance.md` (briefs, replies, slots, the three-prompt cap). Open the chat page again when you are unsure how to answer Kim, and the work-chat page again before you write a work-chat brief (Kim, 2026-12-22).
 
-**Last-Edited Timestamp:** 2026-12-24
+**Last-Edited Timestamp:** 2026-12-25
 
 ## PART 1 — FOR HUMANS
 
@@ -162,7 +162,7 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 
 **Day 2 afternoon — who decides and where we stand**
 - `AskKim/A3-5` `docs/decisions/INDEX.md` — the rulings already made, with the reason kept; the rows themselves are in `AskKim/A3-5` `docs/decisions/decisions.json`.
-- `AskKim/buffy` `agent/team/RULINGS_2026-12-19.md` — the owner's newest rulings, and the page that wins over an older one; the earlier RULINGS_* pages sit beside it.
+- `AskKim/buffy` `agent/team/RULINGS_2026-12-24.md` — the owner's newest rulings, and the page that wins over an older one; the earlier RULINGS_* pages sit beside it.
 - `AskKim/buffy` `agent/team/OWNERSHIP.md` — who decides what, and what you may do without asking.
 - `AskKim/buffy` `agent/team/STATE_OF_PLAY.md` — where the code is, the freeze that ended on 2026-12-14, what lands next.
 
@@ -198,7 +198,6 @@ Read in the reading cycle order, then work. Start at Day 1 morning and work thro
 **Day 4 afternoon — the role and the lessons**
 - `AskKim/A3-5` `docs/archive/agent/LESSONS_BUFFY_B_2026-12-13.md` — lessons from the seat before you.
 - `AskKim/buffy` `agent/WHAT_AN_ASSISTANT_CAN_DO.md` — what an assistant can do.
-- `AskKim/A3-5` `docs/agent/rules/START_HERE.md` — **Start here.** `npm run start:here` prints this checkout's state.
 - `AskKim/A3-5` `docs/agent/rules/PLATFORM_SHELLS.md` — browser, WebView, Apple and desktop shells.
 - `AskKim/A3-5` `docs/agent/rules/HIDE_MODULE.md` — how a module leaves the build when hidden.
 - `AskKim/A3-5` `docs/agent/rules/MODULE_FIELD_HOMES.md` — where a field or button belongs.
