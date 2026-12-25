@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Moved from AskKim/A3-5
 
-**Last-Edited Timestamp:** 2026-12-20
+**Last-Edited Timestamp:** 2026-12-25
 
 Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER.md` rule 8. The old paths are in `AskKim/A3-5`; the new paths are in this repo.
 
@@ -663,5 +663,10 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/findings/DOC_REACHABILITY_2026-12-16.md` | `agent/archive/findings/DOC_REACHABILITY_2026-12-16.md` | Batch 26, 2026-12-20 | Moved as-is; stale on A3-5 main; relative links adjusted for buffy. |
 | `docs/agent/findings/PEDIGREE_DESKTOP_8GEN_2026-12-20.md` | `agent/archive/findings/PEDIGREE_DESKTOP_8GEN_2026-12-20.md` | Batch 26, 2026-12-20 | Moved as-is; stale on A3-5 main (fix landed); relative screenshot links adjusted for buffy. |
 | `docs/agent/findings/STATE_SCREENSHOT_FOLDERS_2026-12-19.md` | `agent/archive/findings/STATE_SCREENSHOT_FOLDERS_2026-12-19.md` | Batch 26, 2026-12-20 | Moved as-is; stale on A3-5 main; relative links adjusted for buffy. |
+
+| `docs/agent/state/PRE-V4-OPEN-ITEMS-2026-12-25.md` | `—` | Cut, 2026-12-25 | Cut, not moved: deleted from A3-5 in commit `92679981b`; content stays in that commit's diff. Held Kim's before-v4 open list, 25 rows from five records with owner and one closing step each. |
+| `docs/agent/state/V4-ROWS-RECHECK-2026-12-25.md` | `—` | Cut, 2026-12-25 | Cut, not moved: deleted from A3-5 in commit `92679981b`; content stays in that commit's diff. Held the read-only re-check of V4 plan rows M1, M2 and M4 `P3` against fresh main, the proof the staging V4 plan rows cite. |
+| `docs/agent/state/LANDED-PLANS-ON-MAIN-2026-12-25.md` | `—` | Cut, 2026-12-25 | Cut, not moved: deleted from A3-5 in commit `92679981b`; content stays in that commit's diff. Held the read-only check of 60 staging plans against main for landed commit ids. |
+| `docs/agent/state/SHAPE-70-REASON-LINES-2026-12-25.md` | `—` | Cut, 2026-12-25 | Cut, not moved: deleted from A3-5 in commit `92679981b`; content stays in that commit's diff. Held the reason lines for hidden module rows: 18 chart `hideNote` rows filled, 8 rows left empty. |
 
 Every pointer in `AskKim/A3-5` now names the buffy path.
