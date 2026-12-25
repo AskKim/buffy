@@ -1,8 +1,10 @@
-# Model guidance: what each model is, and how to brief it
+# Model guidance: what each model is, and how to brief it, 12/14/2026
 
-**Last-Edited Timestamp:** 2026-12-23
+**Last-Edited Timestamp:** 2026-12-24
 
 **Started 2026-12-20 at Kim's word:** "we could just write a model guidance doc and get really good at our spec." One section per model. Each says what it is, what it costs from the pool, and the brief it needs. It grows as the team learns a model's quirks. Sources are the Freebuff README, `docs.freebuff.page/models`, freebuff.com/plans and status, and the team's own reports in the Dev Chat Box. A line with no source is marked unconfirmed.
+
+**The 12/14 in a model name is its release date to us (Kim, 2026-12-24):** DeepSeek V4.1 Flash 12/14 reached us on 12/14/2026 and took that date as its name. 12/14 is a build of the Flash model. Efficient is another build, Flash Efficient. Both are Flash models.
 
 Whatever model a turn lands on, rule 17 applies (`agent/team/CHECK_BEFORE_YOU_SPEAK.md`): read the source, check the model after the send, say when you slipped.
 
@@ -63,3 +65,23 @@ From the README and the free-model list: Solar Pro 4 (Upstage, larger, 500K cont
 6. End with: report what you did, and what you need.
 
 The smaller the model, the shorter and more literal every line gets. A small model given a judgement call will make one.
+
+## Freebuff support answer, 2026-12-24: model names and limits (Tier 1 only)
+
+Source: a reply from Niko at Freebuff support to Kim, read at 2026-12-24 23:21 CST. Kim is in the USA, a Tier 1 region, so only the Tier 1 lines are kept here.
+
+**Names in the model picker:**
+- **Low:** the free models (Beam first), no limit.
+- **Efficient:** DeepSeek V4.1 Flash 12/14 with low reasoning and a speed (TPS) cap. Chats start here by default.
+- **High:** DeepSeek V4.1 Flash 12/14 with high reasoning.
+- **Max:** DeepSeek V4.1 Flash 12/14 with maximum reasoning (paid plan).
+- **Ultra:** same as Max, plus subagents (paid plan).
+
+If the picker shows Instant / Balanced / High / Max instead, all of them are DeepSeek V4.1 Flash 12/14 at reasoning levels None / Low / High / Max.
+
+**Limits, Tier 1 only:**
+- Max and Ultra are free.
+- One session at a time is fully unlimited.
+- Running two or more at the same time may get you downgraded to High and lower.
+- Limits are based on actual usage now, not time. They reset the next day.
+- An agent waiting for a command to finish no longer uses the limit.
