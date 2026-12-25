@@ -22,8 +22,11 @@ A short, dated record of jobs that landed after my last `tasks.md` entry. Merge 
 - [x] 19:46 — shape 58 (vocabulary) landed, merge `90d6e713f`: 0 animal public names against 864 general ones. 62 animal terms sit in comments, guard regexes and fixtures.
 - [x] 19:58 — shape 59 (a subject that is not an animal) landed, merge `2f4369c5f`: a delivery van passes save, backup, restore, CSV and sync with no engine change. The animal shape is in the app and its screens.
 - [x] 20:34 — shape 60 (tests outside the repo) landed, merge `6a2b74a1b`: 74 files and 858 tests pass with `package.json`, `package-lock.json`, `src/`, `vitest.config.ts` and `vitest.setup.jsdom.ts`. Without config 27 files fail, 26 of them on path aliases. `tsconfig.json` is needed for typecheck only.
-- [x] 20:45 — shape 61 (a full restore feed) landed, merge `0cd280588`: all 8 engine steps on a good restore are silent, and the caller prints the only sentence. Failure probes give clear engine sentences for passphrase, header, seal, schema, tag, legacy, epoch and format. Two gaps: a bad locked file returns `null` with the detailed ZIP or size error dropped, and a write failure with a clean rollback throws the raw adapter error with no sentence that the old records were put back.
-- [ ] 20:45 — shape 62 (no storage at all) sent to chat `694fae53`, watched.
+- [x] 20:45 — shape 61 (a full restore feed) landed, merge `0cd280588`: all 8 engine steps on a good restore are silent, and the caller prints the only sentence. Failure probes give clear sentences for passphrase, header, seal, schema, tag, legacy, epoch and format. Two gaps: a bad locked file returns `null` with the detail dropped, and a write that rolls back throws the raw adapter error with no sentence that the old records were put back.
+- [x] 20:53 — shape 62 (no storage at all) landed, merge `2229f2b`: the default storage picker falls back to a memory-only store with no warning, 6 quiet failures (first run fallback, save, read after reload, empty backup after reload, restore into fallback, sync outbox after reload), and CSV export still works. The engine has separate signals for no storage and storage full, but `getStorageWarning()` alone does not tell them apart.
+- [x] 21:13 — shape 63 (read the engine out loud) landed, merge `8aacc8d5b`: 372 of 539 keeper sentences need plain words (68.9%), listed with a plain replacement each and sorted by where a keeper meets them. The worst reachable wording is on first run, save warnings and LAN sync; 116 of the flagged rows sit in modules no screen shows.
+- [x] 21:39 — shape 64 (a keeper's day next to the engine's verbs) landed, merge `99f57c81b`: 11 of 20 keeper steps have no engine word, and the app supplies all 11. 0 are missing from both sides. First landing failed the naming gate on the phrase "Archived stub"; fixed and re-landed.
+- [ ] 21:40 — shape 65 (the engine in a pitch) sent to chat `694fae53`, watched.
 
 ## Open engine rows
 
@@ -33,10 +36,12 @@ A short, dated record of jobs that landed after my last `tasks.md` entry. Merge 
 - Seven bare `fetch` calls in the Google Calendar transport, plus bare `URLSearchParams`, `URL` and `TextEncoder` in the same file.
 - `sql.js` is declared an optional peer but statically imported through the storage barrel (shape 54).
 - The 231 engine sentences no screen ever shows need a cleanup or ownership pass (shape 52).
+- The memory-only fallback with no keeper warning (shape 62) needs a decision: warn at first run, or leave the app to say it.
+- 372 of 539 keeper sentences still need their plain wording applied (shape 63). The page has the replacements ready; the work is in the engine source.
 
 ## Standing facts worth keeping
 
 - The only working DeepSeek V4.1 Flash 12/14 slot holds one chat at a time. A second send is refused with `sessions_in_use`.
 - Kim wants work chats at the balanced effort setting by default, raised only when a chat keeps missing the point. The send tool refuses `effort` for Freebuff sends, so the setting goes in the message words instead.
 - I have no push credentials for any repo. Every repo write goes through the GitHub integration, which needs the whole file, so large files get batched together.
-- Engine main after shape 61 probes: `c169fd13`.
+- A3-5 naming gate refuses the phrase "Archived stub" and any wording like it. Use "Archived" alone.
