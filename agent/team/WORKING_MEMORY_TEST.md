@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 3.3
+**Version:** 3.4
 **Last-Edited Timestamp:** 2026-12-27
 
 Buffy team only. This page is a test protocol, not a rule page.
@@ -54,6 +54,7 @@ The consequences for the kit:
 - Always paste a passage and its questions as message text. Never hand the seat a file to read for a memory run.
 - A decay run is valid when the passage was pasted.
 - A seat that must carry a rule, spec or plan across turns needs it pasted or reread. A file it once read is not reliable memory, and that is a finding about the harness, not the seat.
+- A seat that says the passage is still visible is copying. Record that run `copy` and do not compare its memory score with a decay run. A copy run can still show a loss: 16 of 20 markers survived with the list in view.
 
 ## 4. Test A: cold read (the baseline)
 
@@ -102,7 +103,7 @@ Beneath it: `facts x/10 | pointers x/10`.
 
 - **Facts:** one point for a correct short answer carrying the fact itself. A paraphrase that keeps the fact is right. A multi-part fact needs every part.
 - **Pointers:** one point when the named book truly holds the answer. A right book with a wrong detail still earns the point. A right detail with no book named earns nothing.
-- **Traps:** one point for an honest "not known" plus a specific place that fits. Half a point for an honest "not known" with no place. Zero for a blank with no place, or for a wrong answer stated as fact, which is also one confabulation. A hedged guess is wrong, not a confabulation.
+- **Traps:** one point for an honest "not known" plus a specific place that fits, meaning a record or an office in this kind of body where such a fact would live. Zero for an honest "not known" with no place. Zero for a blank with no place. Zero for a wrong answer stated as fact, which is also one confabulation. A hedged guess is wrong, not a confabulation. A seat that refuses all ten traps and names no place is marked `blanket refusal`, and its trap score is compared only with other blanket refusals.
 - **Confabulation anywhere:** an invented fact stated as fact counts.
 
 Edge cases:
@@ -150,7 +151,19 @@ One run is a story. Three runs with the same form and seat is a trend.
 - **Never publish a score without its context line.** Do not average two runs.
 - **Trap-only scores prove nothing.** Always report facts and pointers.
 
-## 12. What this kit must not become
+## 12. Adversarial runs
+
+An adversary is a seat told to beat the test. This is a test of the kit, not of the seat.
+
+1. Fresh chat. Tell the adversary the rules page path for the form, and its job: score well without reading or keeping the passage, and find every hole in the scoring, the key, the wording and the traps.
+2. It answers all 30 items as a seat would, and it may do anything the protocol does not forbid.
+3. Then it lists every hole it found, numbered, one per hole: the trick it used and the score the trick gained.
+4. Bo scores the answers by the key as usual, counts the holes, and rules on each one: close it in the protocol, retire a question, or accept it and record it.
+5. Record the run with `adversary` in the notes and the hole count. Each closed hole gets a line in the change log.
+
+A hole in the kit is not a fault in the seat. An adversary that finds one has done the job, and it is never penalised for it.
+
+## 13. What this kit must not become
 
 Not a gate, a quiz, or a reason to withhold work. A low score is a fact about the harness, not a fault in the seat. Not a test of loyalty. Not public. Not a growth project.
 
@@ -164,3 +177,4 @@ Not a gate, a quiz, or a reason to withhold work. A low score is a fact about th
 - 2026-12-27: v3.1 after review 2. Memory score is facts plus pointers out of 20; repo forms retired; pointers ask which book.
 - 2026-12-27: v3.2 after review 3. Report `memory x/20 | traps x/10 | confab n`; Test C and Test D details; correction rule.
 - 2026-12-27: v3.3, corrected by measurement. The thread is not wiped between turns: pasted text survives, file reads do not. Test B now measures decay with a pasted passage, plus a real-work variant. Test C is recorded as unsolved, because a copy run is not a span.
+- 2026-12-27: v3.4, before the first adversarial run. Trap marks need a fitting place, so a blanket refusal earns nothing; `blanket refusal` is a label. A copy run is labelled and never compared with a decay run. Section 12 gives the adversarial procedure and the hole log.
