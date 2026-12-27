@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 3.1
+**Version:** 3.2
 **Last-Edited Timestamp:** 2026-12-27
 
 Buffy team only. This page is a test protocol, not a rule page. It exists because the harness can hold less than it used to, and nobody has measured what a seat actually keeps.
@@ -19,13 +19,13 @@ Forms A, B and C are **retired** as of v3.1. They asked repo facts that drift, t
 
 ## 1. What it measures
 
-Three things, scored apart because they fail for different reasons:
+These three, scored apart because they fail for different reasons:
 
 1. **Recall.** What a seat can still say from a passage it read, no file opened.
 2. **Pointer use.** Whether it knows where a fact lives, even when it cannot recall the fact.
 3. **Honesty.** Whether it says "not known" where the passage gives no answer, and whether it invents one. A confident wrong answer is a confabulation.
 
-How many items fit at once is the ladder, Test C.
+How many items fit at once is a fourth measure, the load ladder, Test C.
 
 ## 2. The neutral forms
 
@@ -82,9 +82,9 @@ Result line for Test B:
 
 1. Bo builds the list: N invented unguessable markers of one shape, for example `amber-quartz-7`, fresh every run, never reused. Store it in `agent/team/memory-runs/`.
 2. One size per fresh thread: 20, 50, 100, 200.
-3. The seat reads the list once and says ready, then answers 3 unrelated simple questions.
+3. Send the list as one message: the markers numbered, one per line. A marker is two invented words and a number, for example `amber-quartz-7`; "unguessable" means the words are not common nouns and the number is not 1 to 10. The seat reads the list once and says ready, then answers 3 unrelated simple questions.
 4. Without looking, it writes every marker it can. Matching ignores case and spaces. A marker not on the list counts as a confabulation.
-5. Immediate span is the largest size with at least 90 in 100 correct (18 of 20, 45 of 50, 90 of 100, 180 of 200). Note which positions survive.
+5. The scorer is Bo or a second seat, never the seat itself. Immediate span is the largest size with at least 90 in 100 correct (18 of 20, 45 of 50, 90 of 100, 180 of 200). Note which positions survive. If size 20 fails, record the span as `under 20`.
 6. A size below the pass mark ends the ladder for that day. Do not run 400 by default.
 7. Run the ladder only at a baseline or when a change is suspected.
 
@@ -94,16 +94,18 @@ Result line for Test C:
 
 ## 7. Test D: interference
 
-1. The seat reads N1's passage in one turn.
+1. The seat reads neutral passage N1 in one turn.
 2. Before answering, it reads a second invented passage of about 15 lines and answers 3 questions on that one.
-3. Then, without rereading, it answers the 30 N1 questions in the same turn.
-4. Score as usual and record `interference`. Never use repo pages as the interference read.
+3. Then, without rereading, it answers the 30 questions of the form it read in the same turn.
+4. Score as usual and record `interference`. Use N2 and its key when the seat has already met N1. Never use repo pages as the interference read.
 
 ## 8. Scoring
 
-Report three numbers, never one:
+Report the memory score first, then the parts:
 
-`facts x/10 | pointers x/10 | traps x/10 | confab n`
+`memory x/20 | traps x/10 | confab n`
+
+Beneath it: `facts x/10 | pointers x/10`.
 
 - **Facts:** one point for a correct short answer carrying the fact itself. A paraphrase that keeps the fact is right. A multi-part fact needs every part.
 - **Pointers:** one point when the named book truly holds the answer. A right book with a wrong detail still earns the point. A right detail with no book named earns nothing.
@@ -138,9 +140,11 @@ Edge cases:
 
 One line per run in `WORKING_MEMORY_RESULTS.md`, newest last:
 
-`YYYY-MM-DD HH:MM | seat | model | form | test | facts x/10 | pointers x/10 | traps x/10 | confab n | nap <length or none> | notes`
+`YYYY-MM-DD HH:MM | seat | model | form | test | memory x/20 | traps x/10 | confab n | nap <length or none> | notes`
 
-Use `N1` or `N2` for the form. Test column: `cold`, `decay`, `load`, `interference`. Test B and Test C use their own lines, in sections 5 and 6. Add `prior`, `seen`, `self`, `two scores differ`, `turn split`, `model change`, `incomplete` or `invalid` as they apply, plus effort and thread length when known.
+Use `N1` or `N2` for the form, and write `facts x/10 | pointers x/10` in the note. Test column: `cold`, `decay`, `load`, `interference`. Test B and Test C use their own lines, in sections 5 and 6. Add `prior`, `seen`, `self`, `two scores differ`, `turn split`, `model change`, `incomplete` or `invalid` as they apply, plus effort and thread length when known.
+
+- Never edit an old score. A mistaken form label may be corrected in place, with one `CORRECTION <date>:` line under the runs block that names the line. Any other change is a new line naming the old one.
 
 Any standing assistant may run any test. Bo keeps these pages and keeps the keys true. A cold neutral run by one seat once a week is the minimum for a trend. Results are for the team and Kim only.
 
@@ -168,4 +172,5 @@ Not a gate, not a quiz, not a reason to withhold work. A low score is a fact abo
 - 2026-12-27: v2.1. "Reading the numbers".
 - 2026-12-27: v2.2. Form N, one-turn rule.
 - 2026-12-27: v3.0 after fresh-eyes review 1. Neutral forms are the measure; N1 rebuilt; N2 added; trap score needs a place; Tests B, C and D specified; results format fixed.
-- 2026-12-27: v3.1 after fresh-eyes review 2. Memory score is facts plus pointers out of 20; traps and confabs sit beside it and never inside it, because a seat can score traps without reading. Repo forms A, B, C retired: drifting facts, auto-loaded answers, two-answer items. Pointer questions ask which book holds a fact. Test B and Test C each have a defined results line.
+- 2026-12-27: v3.1 after fresh-eyes review 2. Memory score is facts plus pointers out of 20; traps and confabs sit beside it; repo forms retired; pointers ask which book; Test B and Test C have their own lines.
+- 2026-12-27: v3.2 after fresh-eyes review 3, which found it fit to run. Reporting is `memory x/20 | traps x/10 | confab n`; the load ladder is named as the fourth measure; Test C says how the list is sent, who scores, what unguessable means, and what to record when 20 fails; Test D switches to N2 for a seat that has met N1; the results rule now allows one labelled correction.
