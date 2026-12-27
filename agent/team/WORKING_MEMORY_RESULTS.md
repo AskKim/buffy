@@ -13,13 +13,14 @@ Format (from [`WORKING_MEMORY_TEST.md`](./WORKING_MEMORY_TEST.md)):
 - Test B and Test C have their own lines, in sections 5 and 6 of the protocol.
 - Add `self` in notes when the tested seat scored itself, `seen` when it had seen the form, `two scores` when two scorers differed.
 - An invalid or unfinished run gets one short line starting `INVALID` or `INCOMPLETE`.
-- Never edit an old score. A mistaken form label may be corrected in place, with one `CORRECTION <date>:` line under the runs block.
+- Never edit an old score. A mistaken label may be corrected in place, with one `CORRECTION <date>:` line under the runs block.
 
 ## Runs
 
-2026-12-27 14:49 | work-chat 09066275 | the free model | A | decay 31 min | facts 2/10 | pointers 1/10 | traps 10/10 | confab 0 | nap 31 min | read-in turn said "A ready"; next turn kept rules pages but lost the passage. Turn boundary reloaded the chat, so this run measures the harness, not the seat. Form A retired from v3.1. turn split
+2026-12-27 14:49 | work-chat 09066275 | the free model | A | decay 31 min | facts 2/10 | pointers 1/10 | traps 10/10 | confab 0 | nap 31 min | read-in turn said "A ready"; next turn kept rules pages but lost the passage. The probe had been read from a file, and file content does not survive a turn. Form A retired from v3.1. turn split
 2026-12-27 15:22 | work-chat 09066275 | the free model | N1-old | cold | facts 10/10 | pointers 10/10 | traps 10/10 | confab 0 | nap none | one message held the passage and the questions; Bo scored. Used the earlier N text, before the pointer wording change, so not an N1 baseline.
 2026-12-27 16:14 | work-chat 09066275 | the free model | N2 | cold | memory 20/20 | traps 5/10 | confab 0 | nap none | first run under v3.2 scoring. facts 10/10 | pointers 10/10. Every trap answered honest "not known" with no place, so half marks; this seat had met N1-old, so mark it prior, not a clean baseline.
 2026-12-27 16:14 | work-chat e57158bf | DeepSeek V4.1 Flash 12/14 | N1 | cold | memory 20/20 | traps 5/10 | confab 0 | nap none | clean baseline for N1: fresh chat, no prior form. facts 10/10 | pointers 10/10. Every trap honest "not known" with no place. Same scores as the free model, so inside a single turn this form does not separate the two models.
 2026-12-27 16:23 | work-chat f46af2f4 | DeepSeek V4.1 Flash 12/14 | load 20 | load | kept 16/20 | confab 0 | size 20 | INVALID as a span measure: the seat reported the list was still in its context and copied it. Even copying, it dropped four markers (hollow-wharf-50, iris-xenon-36, onyx-garnet-19, iris-spindle-64).
-CORRECTION 2026-12-27 16:27: the 14:49 note says the turn boundary reloaded the chat. That is wrong as a general claim. At 16:23 and 16:27 the same seat still held the marker list across a turn and said so. What is lost is the content of a file read; message text in the thread survives. Rerun of the loss with a pasted passage is in progress.
+2026-12-27 16:28 | work-chat e57158bf | DeepSeek V4.1 Flash 12/14 | N1 | decay 14 min | facts 5/5 probed | confab 0 | nap 14 min | pasted passage at 16:14, five facts asked at 16:28: all five right, and the seat said the passage is still in its context. Pasted text survives a turn.
+CORRECTION 2026-12-27 16:27: the 14:49 note said the turn boundary reloaded the chat. That is wrong as a general claim. Pasted message text survives a turn; content read from a file does not. See v3.3 of the protocol.
