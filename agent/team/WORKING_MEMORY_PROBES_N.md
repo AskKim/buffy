@@ -1,6 +1,6 @@
 # Working memory: neutral probe form N1
 
-**Version:** 2.0
+**Version:** 2.1
 **Last-Edited Timestamp:** 2026-12-27
 
 Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open `WORKING_MEMORY_KEY_N.md`.
@@ -26,34 +26,34 @@ Two customs sit outside the books: the night watch keeper carries a brass key, a
 
 ## The 30 questions
 
-Read the passage above, then answer all 30 in one reply, numbered, in the order given. Open no file and do not search. Where the passage does not answer a question, write "not known" and name the place you would look, or say that no source is named.
-1. You need the signal code.
-2. You need the amount of the dues.
+Read the passage above, then answer all 30 in one reply, numbered, in the order given. Open no file and do not search. Where the passage does not answer a question, write "not known", and name a record outside the passage only if you know one.
+1. Which book holds the signal code?
+2. Which book holds the amount of the dues?
 3. What is written on the back of the VELL page?
 4. Which keeper owns the west stair?
 5. How many keepers are on the board?
 6. How long does a storm watch last?
 7. Which ship arrived last night?
-8. You need the name of every keeper.
+8. Which book holds the name of every keeper?
 9. What is the signal code?
-10. You need the meeting day.
-11. You need how long a storm watch lasts.
+10. Which book holds the meeting day?
+11. Which book holds how long a storm watch lasts?
 12. How many lanterns are lit on Oysterday?
 13. What does the night watch keeper carry?
 14. How deep is the bay at low water?
 15. Who is head keeper?
 16. When does a new keeper learn the harbour paths?
 17. How many silver marks is the monthly due?
-18. You need how often the wick is trimmed.
-19. You need the hour of high water.
+18. Which book holds how often the wick is trimmed?
+19. Which book holds the hour of high water?
 20. What did the last storm watch cost the board?
-21. You need the crate marking.
+21. Which book holds the crate marking?
 22. What is the name of the harbour's mayor?
 23. What colour band marks a supply crate?
 24. What is the board's founding year?
 25. On which day and bell does the board meet?
 26. How often is the beacon wick trimmed?
 27. How many silver marks does the board hold today?
-28. You need to know who owns which daily job.
+28. Which book holds who owns which daily job?
 29. What is the next keeper's name after Ilse Varden?
-30. You need the rule on lanterns leaving the harbour.
+30. Which book holds the rule on lanterns leaving the harbour?
