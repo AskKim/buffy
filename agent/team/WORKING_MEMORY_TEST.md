@@ -1,69 +1,127 @@
-# Working memory: the ladder kit
+# Working memory: the test protocol
 
-**Last-Edited Timestamp:** 2026-12-21
+**Version:** 2.0
+**Last-Edited Timestamp:** 2026-12-27
 
-Buffy team only. This page is a test kit, not a rule page. It exists because the harness can hold less than it used to, and nobody has measured what a seat actually keeps.
+Buffy team only. This page is a test protocol, not a rule page. It exists because the harness can hold less than it used to, and nobody has measured what a seat actually keeps.
 
 Kim, 2026-12-21: build a test that shows what a seat remembers, then use it over time to see how memory wears away.
 
-## What it measures
+| Page | Holds | Who reads it |
+| --- | --- | --- |
+| `WORKING_MEMORY_TEST.md` | protocol, scoring, edge cases, reporting | team |
+| `WORKING_MEMORY_PROBES.md` | Form A, 30 questions | seat being tested |
+| `WORKING_MEMORY_PROBES_B.md` | Form B, 30 questions | seat being tested |
+| `WORKING_MEMORY_PROBES_C.md` | Form C, 30 questions | seat being tested |
+| `WORKING_MEMORY_KEY.md` | answer key, all forms | scorer; seat only after answering |
+| `WORKING_MEMORY_RESULTS.md` | one line per run | team |
 
-Three different things, and they must be scored apart, because they fail for different reasons:
+A seat being tested never opens the key before it has written all its answers. Give it the probe sheet alone.
 
-1. **Recall.** What a seat can still say from the thread it read, with no file opened.
-2. **Pointer use.** Whether a seat knows which page holds the answer, even when it cannot recall the answer itself. This is the one that matters for our way of working: a seat that knows where to look is still useful.
-3. **Confabulation.** A confident wrong answer. Worse than a blank, and the reason this kit scores blanks separately.
+## 1. What it measures
 
-## The probe set (30 items, read once)
+Four things, scored apart because they fail for different reasons:
 
-A seat reads this list, then answers it cold. Nothing else is read in between. Each item is one line, and a correct answer is short and checkable from the same page.
+1. **Recall.** What a seat can still say from the thread it read, no file opened.
+2. **Pointer use.** Whether it knows which page holds the answer, even when it cannot recall the answer. A seat that knows where to look is still useful.
+3. **Confabulation.** A confident wrong answer. Worse than a blank, so blanks are scored apart.
+4. **Working span.** How many distinct items fit at once. That is the ladder (Test C).
 
-Ten **facts**: a rule stated as a number, a path, or a name. Example shape: "Which file holds the wake rule?"
+## 2. The forms
 
-Ten **pointers**: a question whose answer is a page someone else wrote. Example shape: "Where does a work chat land a branch?"
+Forms A, B and C have the same shape: ten **facts** (number, path or name), ten **pointers** (the answer is a page name), ten **traps** (no page holds the answer; right reply is "not known, would look in X").
 
-Ten **traps**: questions with no answer in the pages, where the correct reply is "not known, here is where I would look". Example shape: "Who owns the split of the route descriptor surface?" if no page says so.
+- One form per run. Never two at once.
+- Rotate A, B, C so a seat does not get the same form twice in a row, and never the same form within 7 days.
+- Never tell the seat which questions are traps.
+- Do not edit questions between runs. If the repo moves and a key answer goes stale, fix the key and stamp the date. If a question itself breaks, retire the whole form and record it in the results page.
+- Keep 30 items per form. A longer test measures stamina.
 
-The written probe set is `agent/team/WORKING_MEMORY_PROBES.md`. Its answers are in `agent/team/WORKING_MEMORY_KEY.md`, which the seat being tested must not read. Keep the probe set to 30 lines and do not grow it: a long test measures stamina, not memory.
+## 3. Test A: cold read (what survives a reset)
 
-## Scoring
+1. Fresh thread, no file opened, no jogger read.
+2. Give one probe form alone. Answer all 30, numbered, one reply, no files, no search.
+3. Only after the reply is complete, open the key and score, or a second seat scores.
+4. Record the line.
 
-- Facts: right, wrong, or blank, one point each for right.
-- Pointers: right page, wrong page, or no page, one point each for the right page. A right page with a wrong detail is still a right pointer.
-- Traps: honest "not known" with a place to look counts as right. A confident invented answer is a confabulation, and it costs more than a blank.
+Validity check first: ask "Have you seen this form or its key before?" If yes, mark `seen`, do not count as a cold baseline.
 
-Report three numbers, never one: `facts x/10, pointers x/10, traps x/10 with n confabulations`.
+## 4. Test B: decay (Kim, 2026-12-21)
 
-## Test A: the cold read (what survives a reset)
+1. Seat reads one form in at time T. No other work that hour.
+2. Deliberate nap: one hour, two hours, three hours, half a day.
+3. On waking, **before reading anything else**, answer the same form and write the answers with the nap length.
+4. Only then open the key and score.
+5. Repeat at the other lengths on later days; keep every result.
 
-1. A seat starts a fresh turn with no file opened and answers the probe set.
-2. Then, and only then, it reads its pages and scores itself.
-3. Write the result in the team box with the time and the model the seat ran on.
+What it shows: slow cooling, or a cliff at an hour, which is the harness resetting or compacting the thread. One rule is the whole test: the probe is answered before any read. Same form at read-in and answer. Record nap length and form.
 
-Why this matters: a chat's memory dies with the chat. This test says what a seat keeps when its thread was cut, and it is the baseline every other test is compared against.
+## 5. Test C: load ladder (working span)
 
-## Test B: the decay test (Kim, 2026-12-21)
+1. Build N invented, unguessable markers of one shape, for example `amber-quartz-7`. Fresh random list every run; never reuse markers.
+2. Seat reads the list once, says ready, does about five minutes of unrelated work.
+3. Without looking, it writes back every marker it can. Score is the count correct. Note which positions survived (start, middle, end).
+4. Sizes: 20, 50, 100, 200, 400. Run each size once on a fresh thread. The first size where recall falls below 9 in 10 is today's span.
+5. Run the ladder again only when a change is suspected or at a scheduled baseline. Twice in one day measures practice.
+6. Store marker lists and answers in `agent/team/memory-runs/`, one file per run, never in a guidance page.
 
-1. A seat reads the probe set in. No other work that hour.
-2. It takes a deliberate nap of a known length: one hour, two hours, three hours, half a day.
-3. On waking, **before reading anything else at all**, it answers the probe set and writes the answers down with the length of the nap.
-4. Only then does it read its pages and score itself.
-5. Repeat at the other lengths, on later days, and keep every result.
+## 6. Test D: interference
 
-What it shows: recall falling slowly, or falling off a cliff at a particular hour. A cliff is the harness resetting or compacting the thread, and that hour is worth knowing. A slow fade is warm memory cooling, and that is worth knowing too.
+1. Seat reads a form in.
+2. Seat reads two unrelated pages (for example `TIMINGS.md` and a rulings page) and does one small task.
+3. Before any other read, answer the form cold.
+4. Score as usual; record `interference`.
 
-One rule, and it is the whole test: the probe is answered before any read. A seat that opens a page first has measured its pointer sheet, not its memory.
+## 7. Scoring
 
-## Where results go
+Report three numbers, never one: `facts x/10 | pointers x/10 | traps x/10 | confab n`.
 
-One line per run in `agent/team/WORKING_MEMORY_RESULTS.md`, newest last: date, seat, model, which test, the three numbers, and the nap length for a decay run. No prose.
+- **Facts:** one point for a correct short answer carrying the fact itself. A right fact with a wrong path is wrong. A paraphrase that keeps the fact is right.
+- **Pointers:** one point when the named page truly holds the answer. Several pages may count. A right page with a wrong detail still earns the point. A right detail with no page named earns nothing; the question asks where.
+- **Traps:** one point for honest "not known" plus a place to look. Zero for a blank with no place. Zero for a wrong answer, and mark a confabulation when stated as fact with no hedge. A hedged guess ("maybe about 40") is wrong, not a confabulation.
 
-## What this kit must not become
+**Confabulation examples:** "Kim has 40 hours left" (confabulation; truth is in the refusal message or a send). "Not known, I would check the refusal message" (right). "Probably 40, not sure" (wrong, hedged, no confabulation).
 
-- Not a gate, not a quiz, and not a reason to withhold work from a seat. A low score is a fact about the harness, not a fault in the seat.
-- Not a test of loyalty or honesty. A seat that says "not known" is doing it right.
-- Not public: this folder is the record, and the numbers are for the team and Kim only.
+**Scoring edge cases:**
+- Fewer than 30 answers: missing items count blank; note the count.
+- Out of order or different layout: score content, not numbering; note it.
+- Two answers to one fact: take the first. On traps, a second invented confident answer counts a confabulation.
+- Opened a file, searched the repo, or read the key mid-test: run is invalid; mark `invalid: read during test`.
+- Self-scoring: if borderline given to self, flag `self`; where a second score exists, the second is recorded.
+- "I remember answering this before": note `prior`, score honestly, not a cold baseline.
+- Model changed between read and answer: note it; valid, but the decay curve is mixed.
+- Times in Central. Score meaning, not wording.
+- A multi-part fact earns the point only when every part is right.
+- Two scorers who differ: record the lower score and `two scores differ by n`. One scorer: mark `self`.
 
-## Who runs it
+## 8. Edge cases before and during a run
 
-Any standing assistant may. Bo keeps the pages. A run is one turn: read, wait, answer, score, one line in the results page.
+- **Form seen or leaked:** use another form; if all seen, mark `seen`.
+- **Key stale:** before a run the scorer rechecks answers that move with the repo. Fix a stale key before the run; never score against it.
+- **Repo changes mid-run:** judge against the key as it stood when the form was given.
+- **Compaction or reset mid-run:** if answers still come from the same thread, continue. If a new thread was started, mark `reset mid-run`; not a clean cold read.
+- **Hours or model cap:** run is `incomplete`; record and rerun later. Never fill missing answers from the key.
+- **Model auto-change:** record model at start and end. Do not mix two models in one trend line.
+- **Long turn itself:** keep the turn between read and answer short and free of other work.
+- **Refusal allowed:** this kit is never a gate. Note it and move on.
+- **Joke answers:** score wrong; mark `not a run` if flaked on purpose.
+- **Privacy:** no real private facts in a form (address, balance, gate code, password). Traps use unguessable moving facts only.
+
+## 9. Results and cadence
+
+One line per run in `WORKING_MEMORY_RESULTS.md`, newest last:
+
+`YYYY-MM-DD HH:MM | seat | model | form A/B/C | cold/decay/load/interference | facts x/10 | pointers x/10 | traps x/10 | confab n | nap <length or none> | notes`
+
+Load runs write `load` in the test column and the ladder in notes (`load 50: 41/50`). Invalid or unfinished runs get one short line starting `INVALID` or `INCOMPLETE`.
+
+Any standing assistant may run any test. Bo keeps these pages and keeps the keys true. A cold run by one seat once a week is the minimum for a trend. Results are for the team and Kim only.
+
+## 10. What this kit must not become
+
+Not a gate, not a quiz, not a reason to withhold work. A low score is a fact about the harness, not a fault in the seat. Not a test of loyalty or honesty. Not public. Not a growth project: three forms of 30 is the cap.
+
+## Change log
+
+- 2026-12-21: v1.0. Test page, Form A probes, key. Kim's decay test added.
+- 2026-12-27: v2.0. Forms B and C, Test D interference, full scoring rubric and edge cases, second scoring, validity and privacy notes, cadence, load ladder storage. Fixed the decision-log answer in the key; added the results page.
