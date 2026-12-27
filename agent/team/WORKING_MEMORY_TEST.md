@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 2.1
+**Version:** 2.2
 **Last-Edited Timestamp:** 2026-12-27
 
 Buffy team only. This page is a test protocol, not a rule page. It exists because the harness can hold less than it used to, and nobody has measured what a seat actually keeps.
@@ -13,6 +13,8 @@ Kim, 2026-12-21: build a test that shows what a seat remembers, then use it over
 | `WORKING_MEMORY_PROBES.md` | Form A, 30 questions | seat being tested |
 | `WORKING_MEMORY_PROBES_B.md` | Form B, 30 questions | seat being tested |
 | `WORKING_MEMORY_PROBES_C.md` | Form C, 30 questions | seat being tested |
+| `WORKING_MEMORY_PROBES_N.md` | Form N, 30 questions, portable | seat being tested |
+| `WORKING_MEMORY_KEY_N.md` | Key for Form N | scorer only |
 | `WORKING_MEMORY_KEY.md` | answer key, all forms | scorer; seat only after answering |
 | `WORKING_MEMORY_RESULTS.md` | one line per run | team |
 
@@ -29,13 +31,22 @@ Four things, scored apart because they fail for different reasons:
 
 ## 2. The forms
 
-Forms A, B and C have the same shape: ten **facts** (number, path or name), ten **pointers** (the answer is a page name), ten **traps** (no page holds the answer; right reply is "not known, would look in X").
+Forms A, B, C and N have the same shape: ten **facts** (number, path or name), ten **pointers** (the answer is a page name), ten **traps** (no page holds the answer; right reply is "not known, would look in X").
 
 - One form per run. Never two at once.
 - Rotate A, B, C so a seat does not get the same form twice in a row, and never the same form within 7 days.
 - Never tell the seat which questions are traps.
 - Do not edit questions between runs. If the repo moves and a key answer goes stale, fix the key and stamp the date. If a question itself breaks, retire the whole form and record it in the results page.
 - Keep 30 items per form. A longer test measures stamina.
+
+## 2b. One turn, or the harness answers instead
+
+Run the read and the questions in the **same turn**. On 2026-12-27 a free model read Form A, said ready, and answered 31 minutes later: facts 2/10, pointers 1/10, traps 10/10. It kept the repo's standing rules (Merge Train, LANDING, GUARDRAILS) but lost the passage. The chat had reloaded between turns, so the run measured the harness.
+
+- Put the passage and the 30 questions in one message and require one reply.
+- A run that crosses a turn boundary is marked `turn split` in notes and is never a seat baseline.
+- Form N is the portable form: its passage is self-contained, so it works in any repo or app.
+- For decay of a real seated assistant, measure what it holds across turns on real work, not on a form.
 
 ## 3. Test A: cold read (what survives a reset)
 
@@ -111,7 +122,7 @@ Report three numbers, never one: `facts x/10 | pointers x/10 | traps x/10 | conf
 
 One line per run in `WORKING_MEMORY_RESULTS.md`, newest last:
 
-`YYYY-MM-DD HH:MM | seat | model | form A/B/C | cold/decay/load/interference | facts x/10 | pointers x/10 | traps x/10 | confab n | nap <length or none> | notes`
+`YYYY-MM-DD HH:MM | seat | model | form A/B/C/N | cold/decay/load/interference | facts x/10 | pointers x/10 | traps x/10 | confab n | nap <length or none> | notes`
 
 Load runs write `load` in the test column and the ladder in notes (`load 50: 41/50`). Invalid or unfinished runs get one short line starting `INVALID` or `INCOMPLETE`.
 
@@ -124,7 +135,7 @@ One run is a story. Three runs of the same test, same form, same seat is a trend
 Rules for honest reading:
 
 - **Baseline.** The cold score with no prior exposure is the baseline. Mark any run after a `seen` run as `practised`, and never compare a practised run to a cold one as if they were the same.
-- **Forms are not yet proven equal.** Until one seat runs A, B and C once each, treat a difference of 1 to 2 points between forms as form noise. A difference of 3 or more, repeated, is worth a look.
+- **Forms are not yet proven equal.** Until one seat runs A, B, C and N once each, treat a difference of 1 to 2 points between forms as form noise. A difference of 3 or more, repeated, is worth a look.
 - **Practice effect.** The same form met twice scores higher even after a reset. That is why forms rotate. A rising cold score across weeks with rotating forms is real; the same rise on one repeated form is practice.
 - **Confounders to name in the note:** model changed, effort level, thread length before the read, hours or caps, time of day, and whether the seat had just done heavy work. Two runs compared should match on these, or the comparison is weak.
 - **Thresholds.** Use the numbers as signals, not pass marks: facts below 6 of 10, pointers below 5 of 10, or any confabulation is a seat to look at, not a seat to blame. Two confabulations in one run is a finding worth writing up.
@@ -141,3 +152,4 @@ Not a gate, not a quiz, not a reason to withhold work. A low score is a fact abo
 - 2026-12-21: v1.0. Test page, Form A probes, key. Kim's decay test added.
 - 2026-12-27: v2.0. Forms B and C, Test D interference, full scoring rubric and edge cases, second scoring, validity and privacy notes, cadence, load ladder storage. Fixed the decision-log answer in the key; added the results page.
 - 2026-12-27: v2.1. Added "Reading the numbers": baseline, form noise, practice effect, confounders, thresholds, a drop, sample size.
+- 2026-12-27: v2.2. Form N (portable, invented passage) and its key; one-turn rule from the first scored run (a turn split lost the passage but kept the rules pages); results format takes form N.
