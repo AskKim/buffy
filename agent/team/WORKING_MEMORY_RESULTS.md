@@ -17,4 +17,4 @@ Format (from [`WORKING_MEMORY_TEST.md`](./WORKING_MEMORY_TEST.md)):
 
 ## Runs
 
-_None yet._
+2026-12-27 14:49 | work-chat 09066275 | the free model | A | decay 31 min | facts 2/10 | pointers 1/10 | traps 10/10 | confab 0 | nap 31 min | read-in turn said "A ready"; next turn kept rules pages (Merge Train, LANDING, GUARDRAILS) but lost the passage. Turn boundary reloaded the chat, so this run measures the harness, not the seat. Form A pointer 16 scored no; 19 only pointer right; 20 answered with decisions.json.
