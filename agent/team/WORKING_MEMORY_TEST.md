@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 2.0
+**Version:** 2.1
 **Last-Edited Timestamp:** 2026-12-27
 
 Buffy team only. This page is a test protocol, not a rule page. It exists because the harness can hold less than it used to, and nobody has measured what a seat actually keeps.
@@ -117,7 +117,22 @@ Load runs write `load` in the test column and the ladder in notes (`load 50: 41/
 
 Any standing assistant may run any test. Bo keeps these pages and keeps the keys true. A cold run by one seat once a week is the minimum for a trend. Results are for the team and Kim only.
 
-## 10. What this kit must not become
+## 10. Reading the numbers
+
+One run is a story. Three runs of the same test, same form, same seat is a trend. Do not act on one run.
+
+Rules for honest reading:
+
+- **Baseline.** The cold score with no prior exposure is the baseline. Mark any run after a `seen` run as `practised`, and never compare a practised run to a cold one as if they were the same.
+- **Forms are not yet proven equal.** Until one seat runs A, B and C once each, treat a difference of 1 to 2 points between forms as form noise. A difference of 3 or more, repeated, is worth a look.
+- **Practice effect.** The same form met twice scores higher even after a reset. That is why forms rotate. A rising cold score across weeks with rotating forms is real; the same rise on one repeated form is practice.
+- **Confounders to name in the note:** model changed, effort level, thread length before the read, hours or caps, time of day, and whether the seat had just done heavy work. Two runs compared should match on these, or the comparison is weak.
+- **Thresholds.** Use the numbers as signals, not pass marks: facts below 6 of 10, pointers below 5 of 10, or any confabulation is a seat to look at, not a seat to blame. Two confabulations in one run is a finding worth writing up.
+- **A drop.** When a cold score drops by 3 or more against the same seat's last three runs, first suspect a harness change or a longer thread, then a model change, then the seat. Check the kit's own key before believing the drop.
+- **Never publish a score without its context line.** A number alone invites the wrong conclusion.
+- **Sample size.** Do not average two runs and call it a mean. Keep every line; read the shape.
+
+## 11. What this kit must not become
 
 Not a gate, not a quiz, not a reason to withhold work. A low score is a fact about the harness, not a fault in the seat. Not a test of loyalty or honesty. Not public. Not a growth project: three forms of 30 is the cap.
 
@@ -125,3 +140,4 @@ Not a gate, not a quiz, not a reason to withhold work. A low score is a fact abo
 
 - 2026-12-21: v1.0. Test page, Form A probes, key. Kim's decay test added.
 - 2026-12-27: v2.0. Forms B and C, Test D interference, full scoring rubric and edge cases, second scoring, validity and privacy notes, cadence, load ladder storage. Fixed the decision-log answer in the key; added the results page.
+- 2026-12-27: v2.1. Added "Reading the numbers": baseline, form noise, practice effect, confounders, thresholds, a drop, sample size.
