@@ -1,8 +1,8 @@
 # Working memory: the answer key
 
-**Last-Edited Timestamp:** 2026-12-21
+**Last-Edited Timestamp:** 2026-12-27
 
-For the scorer only. A seat running [`WORKING_MEMORY_PROBES.md`](./WORKING_MEMORY_PROBES.md) does not open this page until it has written all 30 answers. Every answer here was checked against a repo page in `AskKim/buffy` or `AskKim/A3-5` on 2026-12-21.
+For the scorer only. A seat running [`WORKING_MEMORY_PROBES.md`](./WORKING_MEMORY_PROBES.md) does not open this page until it has written all 30 answers. Every answer here was checked against a repo page in `AskKim/buffy` or `AskKim/A3-5` on 2026-12-21, and rechecked on 2026-12-27.
 
 ## Facts
 
@@ -28,7 +28,7 @@ For the scorer only. A seat running [`WORKING_MEMORY_PROBES.md`](./WORKING_MEMOR
 17. `agent/team/WIRE_HOWTO.md`.
 18. `agent/team/BOX_ROLLOUT_2026-12-21.md`.
 19. A3-5 `MODULES.md` and `EXTRACTION_INVENTORY.md`.
-20. The `docs/agent/decisions/` pages in `AskKim/A3-5`.
+20. The `docs/decisions/` pages in `AskKim/A3-5` (`INDEX.md`).
 
 Any other page that truly holds the answer counts as right. Score the pointer, not the wording.
 
