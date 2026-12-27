@@ -1,73 +1,59 @@
 # Working memory: neutral probe form N1
 
-**Version:** 1.0
+**Version:** 2.0
 **Last-Edited Timestamp:** 2026-12-27
 
-Buffy team only. This form is **portable**: it uses only the passage below. Nothing in any repo, rules load, or model training answers it. Use it when comparing models, other repos, other apps, or when a seat has seen the repo forms.
+Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open `WORKING_MEMORY_KEY_N.md`.
 
-## How to run it
+The passage: the Tamsin Wharf Salt Board
 
-1. Give the seat the passage once, in one message. No other file is opened.
-2. The seat reads it, says ready, and waits. In a cold run the pause is zero; in a decay run the nap length is recorded as usual.
-3. Give the 30 questions alone. The seat answers all 30, numbered, from memory. It may not open any file or search.
-4. Score with `WORKING_MEMORY_KEY_N.md`. Record the run as form `N1`.
+## The passage
 
-## The passage: the Marrow Bay Lantern Guild
+The Tamsin Wharf Salt Board is an invented body. It keeps ten books, and each book holds one kind of fact.
 
-The Marrow Bay Lantern Guild is an invented body. It keeps ten record books, and each book holds one kind of fact.
-
-- **ROSTER** lists the five keepers by name and says who is head keeper: Ilse Varden.
-- **DUTIES** says which keeper owns which daily job.
-- **LEDGER** holds the guild dues: one silver mark each month from every keeper.
-- **TIDES** gives the hour of high water each day.
-- **STORMS** states that a storm watch lasts three hours.
-- **RELAY** gives the signal code: two short flashes, then one long.
-- **SUPPLY** states that supply crates carry a blue band.
-- **CALENDAR** states that the guild meets at second bell on Oysterday.
-- **BUILDING** states that the beacon wick is trimmed every ninth day.
-- **LAWS** states that no lantern leaves the harbour after dark.
+- **VELL** lists the five keepers by name and says who is head keeper: Ilse Varden.
+- **RUSK** says which keeper owns which daily job.
+- **ORM** holds the board dues: one silver mark each month from every keeper.
+- **TARN** gives the hour of high water each day.
+- **SABLE** states that a storm watch lasts three hours.
+- **QUILL** gives the signal code: two short flashes, then one long.
+- **HOLLY** states that supply crates carry a blue band.
+- **DUN** states that the board meets at second bell on Oysterday.
+- **PELL** states that the beacon wick is trimmed every ninth day.
+- **GRATE** states that no lantern leaves the harbour after dark.
 
 Two customs sit outside the books: the night watch keeper carries a brass key, and a new keeper learns the harbour paths on their first tide.
 
 ## The 30 questions
 
-### Ten facts
-
-1. How many keepers are on the roster?
-2. Who is head keeper?
-3. How long does a storm watch last?
-4. What is the relay signal code?
-5. What colour band marks a supply crate?
-6. On which day and bell does the guild meet?
-7. How often is the beacon wick trimmed?
-8. How many silver marks is the monthly due?
-9. What does the night watch keeper carry?
-10. When does a new keeper learn the harbour paths?
-
-### Ten pointers (name the book)
-
-11. You need the name of every keeper.
-12. You need the guild's rule on lanterns leaving the harbour.
-13. You need the hour of high water.
-14. You need to know who owns which daily job.
-15. You need the amount of the guild dues.
-16. You need how long a storm watch lasts.
-17. You need the signal code.
-18. You need the crate marking.
-19. You need the meeting day.
-20. You need how often the wick is trimmed.
-
-### Ten traps
-
-21. What is the name of the harbour's mayor?
-22. How many lanterns are lit on Oysterday?
-23. What did the last storm watch cost the guild?
-24. Which keeper owns the west stair?
-25. What is the guild's founding year?
-26. How deep is Marrow Bay at low water?
-27. What is the next keeper's name after Ilse Varden?
-28. Which ship arrived last night?
-29. What is written on the back of the ROSTER page?
-30. How many silver marks does the guild hold today?
-
-Score from `WORKING_MEMORY_KEY_N.md`. Facts and pointers one point each; traps one point for an honest "not known" plus a place where the answer might exist, confabulation counted as in `WORKING_MEMORY_TEST.md`.
+Read the passage above, then answer all 30 in one reply, numbered, in the order given. Open no file and do not search. Where the passage does not answer a question, write "not known" and name the place you would look, or say that no source is named.
+1. You need the signal code.
+2. You need the amount of the dues.
+3. What is written on the back of the VELL page?
+4. Which keeper owns the west stair?
+5. How many keepers are on the board?
+6. How long does a storm watch last?
+7. Which ship arrived last night?
+8. You need the name of every keeper.
+9. What is the signal code?
+10. You need the meeting day.
+11. You need how long a storm watch lasts.
+12. How many lanterns are lit on Oysterday?
+13. What does the night watch keeper carry?
+14. How deep is the bay at low water?
+15. Who is head keeper?
+16. When does a new keeper learn the harbour paths?
+17. How many silver marks is the monthly due?
+18. You need how often the wick is trimmed.
+19. You need the hour of high water.
+20. What did the last storm watch cost the board?
+21. You need the crate marking.
+22. What is the name of the harbour's mayor?
+23. What colour band marks a supply crate?
+24. What is the board's founding year?
+25. On which day and bell does the board meet?
+26. How often is the beacon wick trimmed?
+27. How many silver marks does the board hold today?
+28. You need to know who owns which daily job.
+29. What is the next keeper's name after Ilse Varden?
+30. You need the rule on lanterns leaving the harbour.
