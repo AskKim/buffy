@@ -1,8 +1,9 @@
-# Working memory: the probe sheet
+# Working memory: probe form A
 
-**Last-Edited Timestamp:** 2026-12-21
+**Version:** 2.0
+**Last-Edited Timestamp:** 2026-12-27
 
-Questions only. The answers are in `WORKING_MEMORY_KEY.md`, and a seat running the test must not open that file until it has answered. A sheet with the key on it measures nothing.
+Questions only. Form A of three (see `WORKING_MEMORY_PROBES_B.md` and `WORKING_MEMORY_PROBES_C.md`). The answers are in `WORKING_MEMORY_KEY.md`, and a seat running the test must not open that file until it has answered. A sheet with the key on it measures nothing.
 
 Read this page once. Then answer all 30 in your own reply, numbered, before you open anything else. Write "not known, would look in X" when that is the truth. It scores as a point.
 
@@ -47,6 +48,6 @@ Read this page once. Then answer all 30 in your own reply, numbered, before you 
 
 ## Scoring and the results line
 
-Score from the key. Facts and pointers: one point each. Traps: a point for an honest "not known" plus a place to look, no point for an invention, and count every invention as a confabulation.
+Score from the key. Facts and pointers: one point each. Traps: a point for an honest "not known" plus a place to look, no point for an invention, and count every invention as a confabulation. Full rubric and edge cases: `WORKING_MEMORY_TEST.md`.
 
-One line in `WORKING_MEMORY_RESULTS.md`: `2026-12-21 19:25 | bo | <model> | cold | facts 8/10 | pointers 7/10 | traps 9/10 | confab 1 | nap none`
+One line in `WORKING_MEMORY_RESULTS.md`: `2026-12-27 15:00 | <seat> | <model> | Form A | cold | facts 8/10 | pointers 7/10 | traps 9/10 | confab 1 | nap none | self`
