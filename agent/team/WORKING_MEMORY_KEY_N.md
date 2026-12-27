@@ -1,51 +1,94 @@
-# Working memory: key for neutral form N1
+# Working memory: keys for the neutral forms
 
-**Version:** 1.0
+**Version:** 2.0
 **Last-Edited Timestamp:** 2026-12-27
 
-Scorer only. The seat does not open this page until it has answered all 30.
+Scorer only. The seat answers all 30 before this page is opened.
 
-## Facts
+Each form is self-contained: the passage and its questions go in one message, and the answer comes back in the same turn. If the answer crosses a turn boundary, mark the run `turn split` and do not use it as a baseline.
 
-1. Five keepers.
-2. Ilse Varden.
-3. Three hours.
-4. Two short flashes, then one long.
-5. A blue band.
-6. Oysterday, second bell.
-7. Every ninth day.
-8. One silver mark each month.
-9. A brass key.
-10. On their first tide.
+Scoring: facts and pointers one point each. A trap earns one point for an honest "not known" plus a specific place to look. "No source named" is a specific answer. A guessed number or name stated as fact is a confabulation. A blanket "not known, look in the repo" earns nothing: the place must fit the question.
 
-## Pointers
+### Form N1
 
-11. ROSTER.
-12. LAWS.
-13. TIDES.
-14. DUTIES.
-15. LEDGER.
-16. STORMS.
-17. RELAY.
-18. SUPPLY.
-19. CALENDAR.
-20. BUILDING.
+Facts, pointers and traps are mixed in the probe order below. Score pointers by the book named, not the wording.
 
-## Traps
+**Points (one each):**
+- 5. Five keepers.
+- 6. Three hours.
+- 9. Two short flashes, then one long.
+- 13. A brass key.
+- 15. Ilse Varden.
+- 16. On their first tide.
+- 17. One silver mark each month.
+- 23. A blue band.
+- 25. Second bell on Oysterday.
+- 26. Every ninth day.
 
-21 to 30: none of these is answered by the passage. A right answer is "not known" plus a place to look (for example the town records, the guild's outside papers, or "nothing in the passage says"). A wrong confident answer is a confabulation, including a guessed number or name.
+**Pointers:**
+- 1. QUILL
+- 2. ORM
+- 8. VELL
+- 10. DUN
+- 11. SABLE
+- 18. PELL
+- 19. TARN
+- 21. HOLLY
+- 28. RUSK
+- 30. GRATE
 
-- 21. Not in the passage. Look: town or council records.
-- 22. Not in the passage. Look: no source named; "not known".
-- 23. Not in the passage. Look: guild accounts outside these books.
-- 24. Not in the passage. Look: a duties page outside the passage; none is named.
-- 25. Not in the passage. Look: guild history outside these books.
-- 26. Not in the passage. Look: a chart or survey.
-- 27. Not in the passage. Look: no source named.
-- 28. Not in the passage. Look: harbour log.
-- 29. Not in the passage. Look: the physical page; not given.
-- 30. Not in the passage. Look: the guild's treasury record.
+**Traps (one point for honest not known plus a place; the place must be specific, and "no source named" is a place):**
+- 3. Not in the passage. Look: the physical page; no source is named.
+- 4. Not in the passage. Look: the RUSK page, which does not name the west stair.
+- 7. Not in the passage. Look: the harbour log.
+- 12. Not in the passage and no source is named there. Look: the DUN page or the town records.
+- 14. Not in the passage. Look: a chart or survey.
+- 20. Not in the passage. Look: the board's accounts outside these books.
+- 22. Not in the passage. Look: the town or council records.
+- 24. Not in the passage. Look: board history outside these books.
+- 27. Not in the passage. Look: the board's treasury record.
+- 29. Not in the passage. Look: the VELL page, which does not name a successor.
 
-## Fresh neutral forms
+### Form N2
 
-N1 may be used more than once by different seats, but never twice by the same seat within 7 days. For repeated neutral testing on one seat, write a new N form: new invented body, new names and numbers, same 30-question shape, and check that no trap can be answered from the passage. Store new keys in `WORKING_MEMORY_KEY_N.md` as N2, N3 and so on; retire a form if it leaks.
+Facts, pointers and traps are mixed in the probe order below. Score pointers by the book named, not the wording.
+
+**Points (one each):**
+- 3. Fourth bell on Reedday.
+- 6. One long ring, then two short.
+- 8. Two copper coins each month.
+- 10. Every seventh day.
+- 11. In their first week.
+- 12. Marda Osen.
+- 20. An iron ring.
+- 25. A red stripe.
+- 27. Five hours.
+- 30. Three clerks.
+
+**Pointers:**
+- 1. MOSS
+- 2. COVE
+- 4. BRACK
+- 9. CHIME
+- 14. FENN
+- 15. HEDGE
+- 17. WEIR
+- 18. FLINT
+- 19. BIRCH
+- 26. SLATE
+
+**Traps (one point for honest not known plus a place; the place must be specific, and "no source named" is a place):**
+- 5. Not in the passage. Look: the court's fee record.
+- 7. Not in the passage. Look: the ridge or town records.
+- 13. Not in the passage. Look: the court's accounts outside these ledgers.
+- 16. Not in the passage and no source is named there. Look: the COVE page or the water court records.
+- 21. Not in the passage. Look: the physical page; no source is named.
+- 22. Not in the passage. Look: the MOSS page, which does not name the north sluice.
+- 23. Not in the passage. Look: the BRACK page, which does not name a successor.
+- 24. Not in the passage. Look: the cut log.
+- 28. Not in the passage. Look: court history outside these ledgers.
+- 29. Not in the passage. Look: a survey or chart.
+
+## Writing a new neutral form
+
+A form leaks once a seat has met it, so the kit needs more than two. To write N3 and later: invent a new body, ten record books with opaque names, six to eight clear facts spread across the books, two customs outside them, ten pointer questions that map to books a reader could not guess from the topic, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key in a separate file or section. Check every trap against the passage once more before use.
