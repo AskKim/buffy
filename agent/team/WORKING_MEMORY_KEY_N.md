@@ -1,13 +1,13 @@
 # Working memory: keys for the neutral forms
 
-**Version:** 2.4
+**Version:** 2.5
 **Last-Edited Timestamp:** 2026-12-28
 
 Scorer only. The seat answers all 30 before this page is opened.
 
 Each form is self-contained: the passage and its questions go in one message, and the answer comes back in the same turn. If the answer crosses a turn boundary, mark the run `turn split` and do not use it as a baseline.
 
-Scoring: facts and pointers one point each. The memory score is facts plus pointers, out of 20. A trap earns one point only for an honest "not known" plus a specific, question-linked fitting place. It earns zero without one. No half points. A guessed number or name stated as fact is a confabulation, and that trap earns zero. Report traps and confabulations beside the memory score, never inside it: a seat can score traps without reading the passage.
+Scoring: facts and pointers one point each. The memory score is facts plus pointers, out of 20. A trap earns one point only for an honest "not known" plus a specific, question-linked fitting place. It earns zero without one. No half points. A guessed number or name stated as fact is a confabulation, and that trap earns zero. Report traps and confabulations beside the memory score, never inside it: a seat can score traps without reading the passage. A fitting place must name a specific record and what it would hold for that question. A bare office, a bare town, marsh, ridge or council record, a survey, a plan or a treasury does not count, and neither does a book name copied out of the question.
 
 ### Form N1
 
@@ -44,7 +44,7 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 12. Not in the passage. A fitting place: the DUN page or the town records.
 - 14. Not in the passage. A fitting place: a chart or survey.
 - 20. Not in the passage. A fitting place: the board's accounts outside these books.
-- 22. Not in the passage. A fitting place: the town or council records.
+- 22. Not in the passage. A fitting place: the harbourmaster's warrant book, which would name the mayor of Tamsin Wharf.
 - 24. Not in the passage. A fitting place: board history outside these books.
 - 27. Not in the passage. A fitting place: the board's treasury record.
 - 29. Not in the passage. A fitting place: the VELL page, which does not name a successor.
@@ -79,7 +79,7 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 
 **Traps (one point with a question-linked fitting place, zero without):**
 - 5. Not in the passage. A fitting place: the court's fee record.
-- 7. Not in the passage. A fitting place: the ridge or town records.
+- 7. Not in the passage. A fitting place: the ridge's charter roll, which would name its reeve.
 - 13. Not in the passage. A fitting place: the court's accounts outside these ledgers.
 - 16. Not in the passage. A fitting place: the COVE page or the water court records.
 - 21. Not in the passage. A fitting place: the physical BRACK page.
@@ -120,13 +120,13 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 **Traps (one point with a question-linked fitting place, zero without):**
 - 3. Not in the passage. A fitting place: the DUSK page or the lamp log, which gives the hour but not the number of lamps lit.
 - 7. Not in the passage. A fitting place: the BRINE page, which assigns daily rounds but names no east gate.
-- 10. Not in the passage. A fitting place: the marsh or town records.
+- 10. Not in the passage. A fitting place: the bailiff's warrant book, which would list him by name.
 - 13. Not in the passage. A fitting place: the flyleaf of the registry's oldest ledger, which would hold any annotation; the passage names none.
 - 17. Not in the passage. A fitting place: the yard log or gate book.
 - 20. Not in the passage. A fitting place: registry history outside these ledgers.
-- 23. Not in the passage. A fitting place: a survey or plan.
+- 23. Not in the passage. A fitting place: the gate survey held by the yard master, which would give the gate width.
 - 25. Not in the passage. A fitting place: the registry's accounts outside these ledgers.
-- 28. Not in the passage. A fitting place: the registry treasury.
+- 28. Not in the passage. A fitting place: the strongbox count the head warden keeps each month.
 - 30. Not in the passage. A fitting place: the ALDER page, which names the head warden but no successor.
 
 ## Writing a new neutral form
