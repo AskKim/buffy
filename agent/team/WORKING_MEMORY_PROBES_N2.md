@@ -1,6 +1,6 @@
 # Working memory: neutral probe form N2
 
-**Version:** 2.1
+**Version:** 2.2
 **Last-Edited Timestamp:** 2026-12-27
 
 Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open `WORKING_MEMORY_KEY_N.md`.
@@ -42,14 +42,14 @@ Read the passage above, then answer all 30 in one reply, numbered, in the order 
 13. What did the last flood watch cost the court?
 14. Which book holds the amount of the fees?
 15. Which book holds the rule on boats leaving the cut?
-16. How many boats pass the cut on Reedday?
+16. How many boats pass the cut in a season?
 17. Which book holds the hour the sluice opens?
 18. Which book holds how often the gate is greased?
 19. Which book holds the seed sack marking?
 20. What does the night clerk carry?
-21. What is written on the back of the BRACK page?
+21. What is written on the flyleaf of the court's oldest ledger?
 22. Which clerk owns the north sluice?
-23. What is the next head clerk's name after Marda Osen?
+23. What is the name of the next head clerk, after the present one?
 24. Which barge arrived last night?
 25. What stripe marks a seed sack?
 26. Which book holds the bell code?
