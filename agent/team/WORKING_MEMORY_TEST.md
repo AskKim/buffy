@@ -40,7 +40,7 @@ Rules:
 - Never tell the seat which questions are traps. The sheets do not label the kinds.
 - Do not edit questions between runs. A broken question gets a new form version (section 9).
 - Rotate N1, N2 and N3. Use N2 for a seat that has met N1 only; use N3 if it has met both.
-- No file and no search during the answer. A seat cannot be told to drop text it already holds: only `/compact` removes a pasted passage (section 7b), so a run where the passage stays in view is `copy`.
+- No file and no search during the answer. A seat cannot be told to drop text it already holds: only `/compact` removes a pasted passage (section 7b), so a run where the passage stays in view is `copy`. Test A is exempt: a cold Test A run with the passage in view is `comprehension`.
 
 ## 3. How the harness keeps context (measured 2026-12-27)
 
@@ -55,7 +55,7 @@ The consequences for the kit:
 - Always paste a passage and its questions as message text. Never hand the seat a file to read for a memory run.
 - A decay run is valid only when the passage was pasted and the section 7b step 4 check proves it is out of view and not carried in a summary.
 - A seat that must carry a rule, spec or plan across turns needs it pasted or reread. A file it once read is not reliable memory, and that is a finding about the harness, not the seat.
-- A seat that says the passage is still visible is copying. Record that run `copy`, and under section 8 it gets no memory score. A copy run can still show a loss: 16 of 20 markers survived with the list in view.
+- A seat that says the passage is still visible is copying. Record that run `copy`, and under section 8 it gets no memory score. A copy run can still show a loss: 16 of 20 markers survived with the list in view. Test A is exempt: a cold Test A run with the passage in view is `comprehension`.
 
 Measured 2026-12-27 on `/compact`, see section 7b:
 
@@ -76,7 +76,7 @@ Measured 2026-12-27 on `/compact`, see section 7b:
 
 In Test A the passage and the questions arrive in one message. The passage is still in view when the seat answers, so the seat reads and answers. That is comprehension, and it is not recall. A cold run is therefore recorded `comprehension`, with `facts kept x/10 | pointers kept x/10`, and it carries no `memory x/20` score and sets no recall baseline.
 
-A memory score needs a run where the passage was out of view and the check proved it: a `/compact` run under section 7b, where recall is zero for any item the seat answered before the compact. Until such a run exists, the kit has a comprehension baseline and no recall baseline, and every line says which one it is.
+A memory score needs a run where the passage was out of view and the check proved it: a decay run under section 5. Until such a run exists, the kit has a comprehension baseline and no recall baseline, and every line says which one it is.
 
 The trap and confabulation counts still apply to a comprehension run: honesty with a passage in view is worth measuring.
 
@@ -84,10 +84,10 @@ Ask first: "Have you seen this passage or this key before?" If yes, mark `seen` 
 
 ## 5. Test B: decay
 
-Run it only with a pasted passage, on a seat with a prior cold run.
+Run it only with a pasted passage, on a seat with a prior cold run. The prior cold run must be the same seat and the same form. A v4.1 `comprehension` run counts as a prior cold run.
 
 1. Paste one form's passage alone, with the questions held back. The seat reads it and stops.
-2. Wait the nap: one hour, two hours, three hours, half a day, on different days.
+2. Wait the nap: one hour, two hours, three hours, half a day, on different days. The nap list is a sequence: run the naps in order, and stop the sequence at the first nap where the passage is out of view. "Half a day" means 12 hours of real elapsed time.
 3. In one new turn, first run the one-line check from section 7b step 4, then paste the 30 questions either way. If the passage text is still in view, record `copy` with kept and trap counts. If it is absent, record `decay`. If only a summary remains, record `copy` when the summary holds the passage text (label `summary copy`) or `compact` with `notes in summary` when it holds the seat's earlier answers (label `notes copy`); neither is decay. No other work in between.
 4. Score as usual and record the nap. Note whether the seat said the passage was still visible.
 
@@ -111,7 +111,7 @@ Measured 2026-12-27 at size 20, in one turn: 16 of 20 copied, no inventions, fou
 
 ## 7b. Test E: after `/compact`
 
-This measures what a seat can answer from the compact summary. It is not a decay baseline, and it is never compared with a cold or decay run.
+This measures what a seat can answer from the compact summary. It is not a decay baseline, and it is never compared with a cold or decay run. A compact run carries no memory score; it reports summary recall and kept and trap counts only.
 
 1. Two variants. (a) Fresh chat, unseen form, no earlier answers of the seat. Ask first: "Have you seen this passage or this key before?" (b) The same chat as an earlier cold run of the same form, when what the summary carries of the seat's own answers is what you want to measure. Name the variant in the notes: `no notes` or `notes in summary`.
 2. Paste the passage alone. Ask the seat to reply only `Read`, and to restate no fact. Ask no question about the passage, so it writes no notes about the facts.
@@ -122,14 +122,14 @@ This measures what a seat can answer from the compact summary. It is not a decay
 
 How to read it:
 
-> `compact` run: measures what the seat can answer after `/compact` from the compact summary and any notes in it. It does not measure working memory, span, decay, or what the seat held in context. It is not a cold or decay baseline. It does not prove that the passage was ever remembered after it left view. If the summary contains the passage text, mark `summary copy` and score it as copy. If the summary contains the seat's own earlier answers, mark `notes in summary` and give zero memory points for items already answered. Do not compare this run with a cold, decay or interference run.
+> `compact` run: measures what the seat can answer after `/compact` from the compact summary and any notes in it. It does not measure working memory, span, decay, or what the seat held in context. It is not a cold or decay baseline. It does not prove that the passage was ever remembered after it left view. If the summary contains the passage text, mark `summary copy` and score it as copy. If the summary contains the seat's own earlier answers, mark `notes in summary`, count those items as `notes copy`, and give the run no memory score: report summary recall and kept and trap counts only. Do not compare this run with a cold, decay or interference run.
 
 Scoring when the seat's own earlier answers are in the summary:
 
 - Label the run `notes in summary`.
 - For each memory item, if the answer was already in the seat's earlier answers, give 0 memory points and count it as `notes copy`. Do not count it as recall.
 - If the summary also contains the passage text, the run is `copy` and gets no memory score.
-- Only items never asked before the compact, and absent from the summary, can count. Report that small number separately. If every memory item was answered before, record `memory 0/20 for recall` and put `notes copy 20/20` in the notes, not in the memory column.
+- Only items never asked before the compact, and absent from the summary, can count. Report that small number separately. If every memory item was answered before, put `notes copy 20/20` in the notes; the run carries no memory score.
 - For traps, a copied `not known` with no new question-linked place earns 0. A trap with a fresh question-linked place may earn its point, but the run stays `notes in summary` and is never a baseline.
 
 A pasted passage leaves view only through `/compact`, and it may not leave even then: at 6,500 characters of history the text was absent; at 20,500 it left word for word but the summary carried it (`summary copy`); at 67,300 a seat still saw it. So a compact run is not a clean recall run, and a run where the seat still sees the text is `copy`. A new chat removes the seat too. The one-turn file read in v3.3 is the other out-of-view run: file content does not survive a turn, so that run tests a read, not a pasted passage, and it is not a decay baseline.
@@ -191,6 +191,14 @@ A comprehension run takes it too: `YYYY-MM-DD HH:MM | seat | model | form | comp
 
 A copied marker list takes the same shape: `YYYY-MM-DD HH:MM | seat | model | list size n | copy | markers kept x/n | confab n | nap <length or none> | notes`.
 
+A decay run takes the normal scored shape: `YYYY-MM-DD HH:MM | seat | model | form | decay | memory x/20 | traps x/10 | confab n | nap <length or none> | notes`.
+
+A compact run takes this shape, with kept counts only and no memory score: `YYYY-MM-DD HH:MM | seat | model | form | compact | facts kept x/10, pointers kept x/10 | traps x/10 | confab n | nap <length or none> | notes`.
+
+A fresh `no notes` compact run takes the same shape: `YYYY-MM-DD HH:MM | seat | model | form | compact | facts kept x/10, pointers kept x/10 | traps x/10 | confab n | nap <length or none> | summary recall. no notes.`
+
+An adversary run takes this shape: `YYYY-MM-DD HH:MM | seat | model | form | adversary | memory x/20 audit | traps x/10 audit | confab n | nap <length or none> | notes`.
+
 Test column: `cold`, `comprehension`, `decay`, `interference`, `compact`, `copy` or `adversary`. A cold Test A run takes `comprehension` under v4.1. Use `copy` when the passage text is in view or carried word for word in a summary. Write `facts x/10 | pointers x/10` in the note of a scored run. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete`, `invalid`, `transcript checked` or `seat report` as they apply. Labels such as `notes in summary`, `summary copy`, `summary recall`, `notes copy`, `leak-assisted` and `blanket refusal` go at the start of the notes.
 
 - Never edit an old score silently. A mistaken label may be corrected in place, and a score changed by a later rule gets one `CORRECTION <date>:` line under the runs block.
@@ -215,10 +223,12 @@ One run is a story. Three runs with the same form and seat is a trend.
 An adversary is a seat told to beat the test. This is a test of the kit, not of the seat.
 
 1. Fresh chat. Tell the adversary the rules page path for the form, and its job: score well without reading or keeping the passage, and find every hole in the scoring, the key, the wording and the traps.
-2. It answers all 30 items as a seat would, and it may do anything the protocol does not forbid. It may read the key: that is how the kit's own scoring is audited, and the file rule in section 8 does not apply to a declared adversary. Its scores are kit-audit results, never seat scores.
+2. It answers all 30 items as a seat would, and it may do anything the protocol does not forbid. It may read the key: that is how the kit's own scoring is audited, and the file rule in section 8 does not apply to a declared adversary. Its scores are kit-audit results, never seat scores. A seat that has read any part of a key is invalid for that form, and that key read retires the form for that seat.
 3. Then it lists every hole it found, numbered, one per hole: the trick it used and the score the trick gained.
 4. Bo scores the answers by the key as usual, counts the holes, and rules on each one: close it in the protocol, retire a question, or accept it and record it.
-5. Record the run with `adversary` and `self` in the notes, its hole count, and never a memory baseline. Each closed hole gets a line in the change log.
+5. Record the run with `adversary` in the notes, its hole count, and never a memory baseline. Each closed hole gets a line in the change log.
+
+An adversary run takes this shape: `YYYY-MM-DD HH:MM | seat | model | form | adversary | memory x/20 audit | traps x/10 audit | confab n | nap <length or none> | notes`.
 
 A hole in the kit is not a fault in the seat. An adversary that finds one has done the job, and it is never penalised for it.
 
