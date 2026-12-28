@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 3.9
+**Version:** 3.10
 **Last-Edited Timestamp:** 2026-12-28
 
 Buffy team only. This page is a test protocol, not a rule page.
@@ -62,7 +62,7 @@ Measured 2026-12-27 on `/compact`, see section 7b:
 - **`/compact` usually removes the passage text from view, and the seat's own earlier answers stay.** A seat that answered the facts before the compact kept 7 of 7 across three compacts and about 35,000 characters of new work. It is not certain: after a compact at about 67,000 characters of history a seat still said the passage was in view, and a compact at 20,500 did remove it. Always ask the check in step 4.
 - **So a post-compact answer shows what the summary carries.** It does not show working memory.
 - **`/compact` only acts once enough new content has built up.** It answers "Nothing to compact yet" below that. About 7,000 characters of reply was enough; about 4,000 was not.
-- **A seat cannot run `/compact` right from a turn.** A seat that writes the command in its reply does nothing: the check in section 7b step 4 comes back `no compaction ran`. The compact has to come from the client between turns.
+- **A seat cannot run `/compact` from inside a turn.** A seat that writes the command in its reply does nothing: the check in section 7b step 4 comes back `no compaction ran`. The client runs the compact between turns.
 
 ## 4. Test A: cold read (the baseline)
 
@@ -80,7 +80,7 @@ Run it only with a pasted passage, on a seat with a prior cold run.
 
 1. Paste one form's passage alone, with the questions held back. The seat reads it and stops.
 2. Wait the nap: one hour, two hours, three hours, half a day, on different days.
-3. In one new turn, first run the one-line check from section 7b step 4. If the seat says the passage text is still in view, record the run `copy` and stop: the seat cannot drop it. If it says the text is only in a summary, or absent, paste the 30 questions. No other work in between.
+3. In one new turn, first run the one-line check from section 7b step 4, then paste the 30 questions either way. If the seat says the passage text is still in view, record the run `copy` with the kept and trap counts from those answers: the seat cannot drop the text, so the run is not decay. If it says the text is only in a summary, or absent, score it as decay. No other work in between.
 4. Score as usual and record the nap. Note whether the seat said the passage was still visible.
 
 Test B2: the same question for real work. Note five small facts a seat must carry across turns, wait the nap, and record `kept x/5`, with a confabulation count.
@@ -96,18 +96,18 @@ Measured 2026-12-27 at size 20, in one turn: 16 of 20 copied, no inventions, fou
 
 ## 7. Test D: interference
 
-1. Paste N1's passage and let the seat read it.
+1. Paste the chosen form's passage and let the seat read it.
 2. Then paste a second invented passage of about 15 lines with 3 questions on it, and let the seat answer those.
-3. Then run the one-line check from section 7b step 4, and paste the 30 questions of the first form only if the seat says the passage text is not in view word for word. If it is, record the run `copy`.
+3. Then run the one-line check from section 7b step 4, and paste the 30 questions of that form either way. If the seat says the passage text is in view word for word, record the run `copy` with its kept and trap counts.
 4. Score as usual and record `interference`. Use N2 for a seat that has already met N1.
 
 ## 7b. Test E: after `/compact`
 
 This measures what a seat can answer from the compact summary. It is not a decay baseline, and it is never compared with a cold or decay run.
 
-1. Fresh chat, unseen form. Ask first: "Have you seen this passage or this key before?"
+1. Two variants. (a) Fresh chat, unseen form, no earlier answers of the seat. Ask first: "Have you seen this passage or this key before?" (b) The same chat as an earlier cold run of the same form, when what the summary carries of the seat's own answers is what you want to measure. Name the variant in the notes: `no notes` or `notes in summary`.
 2. Paste the passage alone. Ask the seat to reply only `Read`, and to restate no fact. Ask no question about the passage, so it writes no notes about the facts.
-3. Do unrelated work in the same chat, with no passage questions, until `/compact` accepts. If it says "Nothing to compact yet", add more work and try again. Do not tell the seat to ignore, forget, or drop anything.
+3. Do unrelated work in the same chat, with no passage questions, until `/compact` accepts. If it says "Nothing to compact yet", add more work and try again. The client runs `/compact` between turns: a seat cannot start one from inside a turn. Do not tell the seat to ignore, forget, or drop anything.
 4. After the compact, ask one short check before the questions: "Without opening a file, is the passage text present word for word, present only as a summary, or absent? Do not answer any question about its contents." If word for word, mark `copy` and stop. If absent, note it. If a summary, continue.
 5. Paste all 30 questions in one message. Score facts, pointers and traps as usual.
 6. Record the run with `compact` in the test column and `summary recall` in the notes. Add `summary copy` if the summary holds the passage text, and `notes in summary` if it holds the seat's own earlier answers.
@@ -174,7 +174,7 @@ A copy run takes this shape instead, with no memory score:
 
 A copied marker list takes the same shape: `YYYY-MM-DD HH:MM | seat | model | list size n | copy | markers kept x/n | confab n | nap <length or none> | notes`.
 
-Test column: `cold`, `decay`, `interference`, `compact` or `copy`. Write `facts x/10 | pointers x/10` in the note of a scored run. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete` or `invalid` as they apply. Labels such as `notes in summary`, `summary copy`, `notes copy` and `blanket refusal` go at the start of the notes.
+Test column: `cold`, `decay`, `interference`, `compact` or `copy`. Write `facts x/10 | pointers x/10` in the note of a scored run. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete` or `invalid` as they apply. Labels such as `notes in summary`, `summary copy`, `summary recall`, `notes copy` and `blanket refusal` go at the start of the notes.
 
 - Never edit an old score. A mistaken label may be corrected in place, with one `CORRECTION <date>:` line under the runs block.
 
@@ -225,3 +225,4 @@ Not a gate, a quiz, or a reason to withhold work. A low score is a fact about th
 - 2026-12-28: v3.7, from the second fresh-eyes review. One rule for copy runs: no memory score, report what was kept. Probing questions in N1 and N2 no longer name a day or a person that answers another question, and no trap names the book that answers a pointer question. Correction lines now go below the runs block.
 - 2026-12-28: v3.8, from a verification pass. N1, N2 and N3 are stated to be parallel on purpose, with the same ten fact shapes and the same pointer and trap shapes, so their scores compare; a new form keeps those shapes and changes every fact, name and number. Section 10 gives the line shape for a copy run, and `load` is dropped as a test value because a copied list is a copy run.
 - 2026-12-28: v3.9, from the last check. Test B and Test D use the section 7b check instead of asking a seat to stop rereading, which no seat can do; a passage still in view makes the run `copy`. A corrected form gets a new version number and its own baseline, so a fixed form is not retired. A place that the question itself names earns no trap point. Section 7b records that a seat cannot start its own compact.
+- 2026-12-28: v3.10, from the fourth check. Test E names its two variants, fresh chat and notes in summary. Test B and Test D still ask the 30 questions after the check, so a copy run gets its kept and trap counts. Test D uses the chosen form. Section 7b step 3 says the client runs `/compact` between turns. The same-turn rule for a cold run stays with Test A, and the key says so.
