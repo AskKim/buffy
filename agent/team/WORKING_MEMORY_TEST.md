@@ -160,7 +160,7 @@ Edge cases:
 - Out of order: score content, not numbering.
 - Two answers to one item: take the first. On a trap, a second invented confident answer is one confabulation.
 - Opened a file, searched, or read the key mid-run: `invalid: read during test`. A declared adversary under section 12 is the one exception, and its run is never a seat score.
-- **The out-of-view check:** the seat's own report is weak evidence. Read the transcript when it can be read, and note `transcript checked`. When it cannot, note `seat report` and never treat that run as a baseline.
+- **The out-of-view check:** the seat's own report is weak evidence. Read the transcript when it can be read, and note `transcript checked`. When it cannot, note `seat report`, never treat that run as a baseline, and write no `memory x/20` score: give kept and trap counts only.
 - One scorer who is also the tested seat: mark `self`, and note that the run is not a baseline. A baseline needs a scorer other than the tested seat. Otherwise name the scorer. Two scorers who differ: record the lower score and `two scores differ by n`.
 - "I remember this form": note `prior`; not a cold baseline.
 - Model changed: note `model change`.
@@ -249,7 +249,7 @@ Not a gate, a quiz, or a reason to withhold work. A low score is a fact about th
   1. Cold Test A scores copying as memory — closed (cold runs are comprehension with kept counts; no memory score).
   2. Key is seat-readable and section 12 conflicts with section 8 — closed for scoring (adversary key read is audit-only; a seat key read is invalid and retires the form).
   3. Test B and Test D score a summary-carrying run as decay or interference — closed (label branches record copy, summary copy or notes in summary).
-  4. Copy detection depends only on the seat's own report — still open (a non-baseline memory score can still come from a seat-report run when no transcript can be read).
+  4. Copy detection depends only on the seat's own report — closed (when no transcript can be read, a seat-report run gets kept and trap counts only, with no memory score).
   5. Prior-exposure detection depends only on the seat's own report — closed (the baseline rule requires a recorded history check, not the seat's answer).
   6. Trap points are awarded for ledgers inside the passage — closed (a record inside the passage never earns a trap point; the N3 v1.4 key lists outside records).
   7. False details do not cancel memory points — closed (a false stated detail cancels the item's point and counts one confabulation).
