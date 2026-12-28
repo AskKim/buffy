@@ -1,6 +1,6 @@
 # Working memory: neutral probe form N3
 
-**Version:** 1.1
+**Version:** 1.2
 **Last-Edited Timestamp:** 2026-12-28
 
 Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open the N3 key.
@@ -36,7 +36,7 @@ Read the passage above, then answer all 30 in one reply, numbered, in the order 
 10. What is the name of the marsh bailiff?
 11. Which ledger holds the hour the gate lamp is lit?
 12. What does the night warden carry?
-13. What is written on the flyleaf of the registry's oldest ledger?
+13. How many years has the night warden served?
 14. Which ledger holds the rule on carts leaving the yard?
 15. Who is head warden?
 16. How many tin pennies is the monthly due?
