@@ -1,6 +1,6 @@
 # Working memory: neutral probe form N2
 
-**Version:** 2.2
+**Version:** 2.3
 **Last-Edited Timestamp:** 2026-12-27
 
 Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open `WORKING_MEMORY_KEY_N.md`.
@@ -47,7 +47,7 @@ Read the passage above, then answer all 30 in one reply, numbered, in the order 
 18. Which book holds how often the gate is greased?
 19. Which book holds the seed sack marking?
 20. What does the night clerk carry?
-21. What is written on the flyleaf of the court's oldest ledger?
+21. What did the court pay its water bailiff last year?
 22. Which clerk owns the north sluice?
 23. What is the name of the next head clerk, after the present one?
 24. Which barge arrived last night?
