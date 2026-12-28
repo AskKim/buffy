@@ -1,6 +1,6 @@
 # Working memory: neutral probe form N3
 
-**Version:** 1.3
+**Version:** 1.4
 **Last-Edited Timestamp:** 2026-12-28
 
 Questions only. For Test A, give the passage below first, then these 30 questions in the **same turn**. Tests B, D and E split the passage and the questions across turns; follow `WORKING_MEMORY_TEST.md` for those. Do not name the question kinds to the seat, and do not open the N3 key.
@@ -11,7 +11,7 @@ The Vesk Hollow Signal Registry is an invented body. It keeps ten ledgers, and e
 - **ALDER** lists the four wardens by name and says who is head warden: Tovan Mire.
 - **BRINE** says which warden owns which daily round.
 - **CREST** holds the registry dues: two tin pennies each month from every warden.
-- **DUSK** gives the hour the gate lamp is lit each day.
+- **DUSK** gives the hour the gate lamps are lit each day.
 - **EMBER** states that a fire watch lasts six hours.
 - **FROST** states that the gate bell rings only in fog.
 - **GORSE** states that the yard holds eleven grain sacks.
@@ -34,12 +34,12 @@ Read the passage above, then answer all 30 in one reply, numbered, in the order 
 8. Which ledger holds when the gate bell rings?
 9. On which day and bell does the registry meet?
 10. What is the name of the marsh bailiff?
-11. Which ledger holds the hour the gate lamp is lit?
+11. Which ledger holds the hour the gate lamps are lit?
 12. What does the night warden carry?
 13. How many years has the night warden served?
 14. Which ledger holds the rule on carts leaving the yard?
 15. Who is head warden?
-16. How many tin pennies is the monthly due?
+16. How many tin pennies does each warden owe each month?
 17. Which cart arrived last night?
 18. Which ledger holds who owns which daily round?
 19. When does the gate bell ring?
