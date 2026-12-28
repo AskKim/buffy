@@ -26,7 +26,7 @@ Read the passage above, then answer all 30 in one reply, numbered, in the order 
 
 1. Which ledger holds the amount of the dues?
 2. Which ledger holds the meeting day?
-3. How many gate lamps are lit on Harrowday?
+3. How many gate lamps does the registry light?
 4. What colour stripe marks a grain sack?
 5. Which ledger holds the name of every warden?
 6. How many wardens are in the registry?
@@ -53,4 +53,4 @@ Read the passage above, then answer all 30 in one reply, numbered, in the order 
 27. Which ledger holds how long a fire watch lasts?
 28. How many tin pennies does the registry hold today?
 29. How often is the signal mast greased?
-30. Who is the next head warden after Tovan Mire?
+30. Who will be the next head warden?
