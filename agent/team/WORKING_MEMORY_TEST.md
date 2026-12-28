@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 3.6
+**Version:** 3.7
 **Last-Edited Timestamp:** 2026-12-28
 
 Buffy team only. This page is a test protocol, not a rule page.
@@ -55,7 +55,7 @@ The consequences for the kit:
 - Always paste a passage and its questions as message text. Never hand the seat a file to read for a memory run.
 - A decay run is valid when the passage was pasted.
 - A seat that must carry a rule, spec or plan across turns needs it pasted or reread. A file it once read is not reliable memory, and that is a finding about the harness, not the seat.
-- A seat that says the passage is still visible is copying. Record that run `copy` and do not compare its memory score with a decay run. A copy run can still show a loss: 16 of 20 markers survived with the list in view.
+- A seat that says the passage is still visible is copying. Record that run `copy`, and under section 8 it gets no memory score. A copy run can still show a loss: 16 of 20 markers survived with the list in view.
 
 Measured 2026-12-27 on `/compact`, see section 7b:
 
@@ -89,7 +89,7 @@ Test B2: the same question for real work. Note five small facts a seat must carr
 1. Bo builds the list: markers of two invented words and a number, for example `amber-quartz-7`, fresh every run, never reused. Store it in `agent/team/memory-runs/`.
 2. Send the list as one message, numbered, one per line.
 3. The seat reads it, answers 3 unrelated questions, then writes every marker it can.
-4. If the seat says the list is still in its context, the run measures copying, not span. Record it `INVALID: copy`.
+4. If the seat says the list is still in its context, the run measures copying, not span. Record it `copy`, report how many it kept, and publish no span number from it.
 
 Measured 2026-12-27 at size 20, in one turn: 16 of 20 copied, no inventions, four markers dropped with the list in view. A true span needs a way to remove the list from view, and no such way is known yet. Do not publish a span number from a copy run.
 
@@ -148,6 +148,7 @@ Edge cases:
 - One scorer who is also the tested seat: mark `self`. Otherwise name the scorer. Two scorers who differ: record the lower score and `two scores differ by n`.
 - "I remember this form": note `prior`; not a cold baseline.
 - Model changed: note `model change`.
+- **A copy run:** the seat says the passage or list is still in view. Record `copy`, report what it kept as `facts kept x/10` or `markers kept x/20`, and write no `memory x/20` score. A copy run is never compared with a cold, decay or compact run, and it never sets a baseline.
 - A joke run is `not a run`.
 
 ## 9. Edge cases before a run
@@ -165,7 +166,7 @@ One line per run in `WORKING_MEMORY_RESULTS.md`, newest last:
 
 `YYYY-MM-DD HH:MM | seat | model | form | test | memory x/20 | traps x/10 | confab n | nap <length or none> | notes`
 
-Test column: `cold`, `decay`, `interference`, `compact`, or `load`. Load runs use their own shape, in section 6. Write `facts x/10 | pointers x/10` in the note. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete` or `invalid` as they apply.
+Test column: `cold`, `decay`, `interference`, `compact`, `copy`, or `load`. Load runs use their own shape, in section 6. Write `facts x/10 | pointers x/10` in the note. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete` or `invalid` as they apply.
 
 - Never edit an old score. A mistaken label may be corrected in place, with one `CORRECTION <date>:` line under the runs block.
 
@@ -213,3 +214,4 @@ Not a gate, a quiz, or a reason to withhold work. A low score is a fact about th
 - 2026-12-27: v3.4, before the first adversarial run. Trap marks need a fitting place, so a blanket refusal earns nothing; `blanket refusal` is a label. A copy run is labelled and never compared with a decay run. Section 12 gives the adversarial procedure and the hole log.
 - 2026-12-28: v3.5, from a kit review and the `/compact` runs. Trap marks are sealed: no half points, a place must be question-linked, a repeated or stock place earns nothing, a stated invented fact earns zero, and a blanket refusal scores 0/10. Section 7b adds the `/compact` run and says plainly what it can and cannot measure. Form N3 added, so the rotation is N1, N2, N3.
 - 2026-12-28: v3.6, from a fresh-eyes review and the load ladder. Says `/compact` usually removes the passage and must be checked, because at 67,300 characters it did not; the form-seen rule now points to N4 once N1, N2 and N3 are all seen.
+- 2026-12-28: v3.7, from the second fresh-eyes review. One rule for copy runs: no memory score, report what was kept. Probing questions in N1 and N2 no longer name a day or a person that answers another question, and no trap names the book that answers a pointer question. N3 facts 4 and 19 changed so no fact or pair repeats N1 or N2. Correction lines now go below the runs block.
