@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 3.7
+**Version:** 3.8
 **Last-Edited Timestamp:** 2026-12-28
 
 Buffy team only. This page is a test protocol, not a rule page.
@@ -148,7 +148,7 @@ Edge cases:
 - One scorer who is also the tested seat: mark `self`. Otherwise name the scorer. Two scorers who differ: record the lower score and `two scores differ by n`.
 - "I remember this form": note `prior`; not a cold baseline.
 - Model changed: note `model change`.
-- **A copy run:** the seat says the passage or list is still in view. Record `copy`, report what it kept as `facts kept x/10` or `markers kept x/20`, and write no `memory x/20` score. A copy run is never compared with a cold, decay or compact run, and it never sets a baseline.
+- **A copy run:** the seat says the passage or list is still in view. Record `copy`, report what it kept as `facts kept x/10, pointers kept x/10` or `markers kept x/20`, and write no `memory x/20` score. A copy run is never compared with a cold, decay or compact run, and it never sets a baseline.
 - A joke run is `not a run`.
 
 ## 9. Edge cases before a run
@@ -166,7 +166,13 @@ One line per run in `WORKING_MEMORY_RESULTS.md`, newest last:
 
 `YYYY-MM-DD HH:MM | seat | model | form | test | memory x/20 | traps x/10 | confab n | nap <length or none> | notes`
 
-Test column: `cold`, `decay`, `interference`, `compact`, `copy`, or `load`. Load runs use their own shape, in section 6. Write `facts x/10 | pointers x/10` in the note. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete` or `invalid` as they apply.
+A copy run takes this shape instead, with no memory score:
+
+`YYYY-MM-DD HH:MM | seat | model | form | copy | facts kept x/10, pointers kept x/10 | traps x/10 | confab n | nap <length or none> | notes`
+
+A copied marker list takes the same shape: `YYYY-MM-DD HH:MM | seat | model | list size n | copy | markers kept x/n | confab n | nap <length or none> | notes`.
+
+Test column: `cold`, `decay`, `interference`, `compact` or `copy`. Write `facts x/10 | pointers x/10` in the note of a scored run. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete` or `invalid` as they apply. Labels such as `notes in summary`, `summary copy`, `notes copy` and `blanket refusal` go at the start of the notes.
 
 - Never edit an old score. A mistaken label may be corrected in place, with one `CORRECTION <date>:` line under the runs block.
 
@@ -214,4 +220,5 @@ Not a gate, a quiz, or a reason to withhold work. A low score is a fact about th
 - 2026-12-27: v3.4, before the first adversarial run. Trap marks need a fitting place, so a blanket refusal earns nothing; `blanket refusal` is a label. A copy run is labelled and never compared with a decay run. Section 12 gives the adversarial procedure and the hole log.
 - 2026-12-28: v3.5, from a kit review and the `/compact` runs. Trap marks are sealed: no half points, a place must be question-linked, a repeated or stock place earns nothing, a stated invented fact earns zero, and a blanket refusal scores 0/10. Section 7b adds the `/compact` run and says plainly what it can and cannot measure. Form N3 added, so the rotation is N1, N2, N3.
 - 2026-12-28: v3.6, from a fresh-eyes review and the load ladder. Says `/compact` usually removes the passage and must be checked, because at 67,300 characters it did not; the form-seen rule now points to N4 once N1, N2 and N3 are all seen.
-- 2026-12-28: v3.7, from the second fresh-eyes review. One rule for copy runs: no memory score, report what was kept. Probing questions in N1 and N2 no longer name a day or a person that answers another question, and no trap names the book that answers a pointer question. N3 facts 4 and 19 changed so no fact or pair repeats N1 or N2. Correction lines now go below the runs block.
+- 2026-12-28: v3.7, from the second fresh-eyes review. One rule for copy runs: no memory score, report what was kept. Probing questions in N1 and N2 no longer name a day or a person that answers another question, and no trap names the book that answers a pointer question. N3 facts 4 and 19 changed so their wording does not match N1 or N2. Correction lines now go below the runs block.
+- 2026-12-28: v3.8, from a verification pass. N1, N2 and N3 are stated to be parallel on purpose, with the same ten fact shapes and the same pointer and trap shapes, so their scores compare; a new form keeps those shapes and changes every fact, name and number. Section 10 gives the line shape for a copy run, and `load` is dropped as a test value because a copied list is a copy run. Every trap place in KEY_N is now one named record with a one-clause link to its question, and `copy` is in the test column.
