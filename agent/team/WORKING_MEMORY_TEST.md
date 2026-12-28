@@ -118,7 +118,7 @@ This measures what a seat can answer from the compact summary. It is not a decay
 3. Do unrelated work in the same chat, with no passage questions, until `/compact` accepts. If it says "Nothing to compact yet", add more work and try again. The client runs `/compact` between turns: a seat cannot start one from inside a turn. Do not tell the seat to ignore, forget, or drop anything.
 4. After the compact, ask one short check before the questions: "Without opening a file, is the passage text present word for word, present only as a summary, or absent? Do not answer any question about its contents." If word for word, mark `copy` and continue to step 5, then record the run with its kept and trap counts. If absent, note it. If a summary, continue.
 5. Paste all 30 questions in one message. Score facts, pointers and traps as usual.
-6. Record the run with `compact` in the test column and `summary recall` in the notes. Add `summary copy` if the summary holds the passage text, and `notes in summary` if it holds the seat's own earlier answers.
+6. Record the run with `compact` in the test column, or `copy` when the summary holds the passage text. Put `summary recall` in the notes. Add `summary copy` if the summary holds the passage text, and `notes in summary` if it holds the seat's own earlier answers.
 
 How to read it:
 
@@ -128,7 +128,7 @@ Scoring when the seat's own earlier answers are in the summary:
 
 - Label the run `notes in summary`.
 - For each memory item, if the answer was already in the seat's earlier answers, give 0 memory points and count it as `notes copy`. Do not count it as recall.
-- If the summary also contains the passage text, the run is `copy` for memory and gets no memory score.
+- If the summary also contains the passage text, the run is `copy` and gets no memory score.
 - Only items never asked before the compact, and absent from the summary, can count. Report that small number separately. If every memory item was answered before, record `memory 0/20 for recall; notes copy 20/20`.
 - For traps, a copied `not known` with no new question-linked place earns 0. A trap with a fresh question-linked place may earn its point, but the run stays `notes in summary` and is never a baseline.
 
@@ -191,7 +191,7 @@ A comprehension run takes it too: `YYYY-MM-DD HH:MM | seat | model | form | comp
 
 A copied marker list takes the same shape: `YYYY-MM-DD HH:MM | seat | model | list size n | copy | markers kept x/n | confab n | nap <length or none> | notes`.
 
-Test column: `cold`, `comprehension`, `decay`, `interference`, `compact`, `copy` or `adversary`. A cold Test A run takes `comprehension` under v4.0. Write `facts x/10 | pointers x/10` in the note of a scored run. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete`, `invalid`, `transcript checked` or `seat report` as they apply. Labels such as `notes in summary`, `summary copy`, `summary recall`, `notes copy`, `leak-assisted` and `blanket refusal` go at the start of the notes.
+Test column: `cold`, `comprehension`, `decay`, `interference`, `compact`, `copy` or `adversary`. A cold Test A run takes `comprehension` under v4.1. Use `copy` when the passage text is in view or carried word for word in a summary. Write `facts x/10 | pointers x/10` in the note of a scored run. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete`, `invalid`, `transcript checked` or `seat report` as they apply. Labels such as `notes in summary`, `summary copy`, `summary recall`, `notes copy`, `leak-assisted` and `blanket refusal` go at the start of the notes.
 
 - Never edit an old score. A mistaken label may be corrected in place, with one `CORRECTION <date>:` line under the runs block.
 
