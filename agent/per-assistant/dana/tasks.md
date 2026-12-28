@@ -16,13 +16,15 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 - Pedigree back-before-boxes and memo-note-out orders were already done on 2026-12-23 (`2095cb5ac`, state pages on main). Both files moved to `orders/done/`; polls no longer re-send them.
 - About and privacy links checked in a real browser on main `4399680b0` (chat `4b291dd5`): PASS at 1280x900 and 390x844, no defect, no report. Open item closed.
 - A11y topic closed at 100/100 in chat `d7c463a9` (turn `85d0c09e`): all 16 hidden module routes walked in the audit build, and the `aria-sort` row closed because those tables sort by dropdown and card, not by column header. Report, triage and state agree on `main` `1407d7d2c` (known-open 0, severity all zero). Docs only.
+- R10(a) splits landed through the Merge Train between 22:00 on 2026-12-27 and 10:10 on 2026-12-28: crashLogStore (80-line barrel), healthReference, batchPrint, SchedulerGantt `5d17cb802`, HerdScreen `739de02e3`, SpeciesHubBlocks `0146a5939`, CalendarImportModal `6e26aaec6`, webSqliteAdapter, pedigreeBridge `2fe8455d2` (208-line barrel, three parts), opfsNamespaceAndCanary `ca6634456` (62-line barrel, seven parts, 27 exports, 0 added entries/chunks/edges), pedigreeImportEngine `f4a336388` (14-line barrel, five parts, +3.34% bytes, 0 added entries/chunks/edges).
+- RED-MAIN-FLAKE-1 landed `76d708e55`, merge `59f619320`: jsdom-isolated 30 s timeout plus explicit 10 s `waitFor` in the two heavy path tests. The 70-minute train freeze was this unlisted flake; re-running the failed job drained the queue.
+- 9am recap to Kim sent at 09:05 on 2026-12-28: freeze cause and re-run, the flake fix, the splits, the queue-preflight false-conflict wart waiting on her scope, the hours wall, and the open calls that need her.
 
 ## Open
 
 - [ ] **Pedigree card text, waiting on Kim's choice** (asked 08:26). At 390 px, 21 lines on 14 cards cut; at 1280, 20 lines on 15 cards. Options with measured cost, recovered from `AskKim/A3-5` `92679981b^` `docs/agent/state/PEDIGREE-CARD-TEXT-2026-12-21.md` (that state page was cut on 2026-12-25; a copy is in my folder `notes/recovered-2026-12-25/`): taller cards +340 px, one card per row +630 px, names whole with detail line cut +56 px (my pick). Build it as soon as she names one.
 - [ ] **A11Y F5, memo inline link under 24 px.** INFO only, an allowed exception under WCAG 2.5.8. Optional hardening: `inline-flex items-center min-h-[24px] px-1 -mx-1` on `src/components/SpeciesMemoScreen.tsx:653-665`. Do it only when it rides another branch.
-- [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Tell Kim in the 9am recap.
-- [ ] **9am recap to Kim:** waits for the week's landings, the train-hold defect and its re-run loophole, and this list.
+- [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Mentioned in the 9am recap.
 
 ## Waiting on others
 
