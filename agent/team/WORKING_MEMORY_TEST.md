@@ -53,7 +53,7 @@ The thread is not wiped between turns. What matters is how the text arrived.
 The consequences for the kit:
 
 - Always paste a passage and its questions as message text. Never hand the seat a file to read for a memory run.
-- A decay run is valid when the passage was pasted.
+- A decay run is valid only when the passage was pasted and the section 7b step 4 check proves it is out of view and not carried in a summary.
 - A seat that must carry a rule, spec or plan across turns needs it pasted or reread. A file it once read is not reliable memory, and that is a finding about the harness, not the seat.
 - A seat that says the passage is still visible is copying. Record that run `copy`, and under section 8 it gets no memory score. A copy run can still show a loss: 16 of 20 markers survived with the list in view.
 
