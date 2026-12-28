@@ -1,9 +1,9 @@
 # Working memory: neutral probe form N3
 
-**Version:** 1.2
+**Version:** 1.3
 **Last-Edited Timestamp:** 2026-12-28
 
-Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open the N3 key.
+Questions only. For Test A, give the passage below first, then these 30 questions in the **same turn**. Tests B, D and E split the passage and the questions across turns; follow `WORKING_MEMORY_TEST.md` for those. Do not name the question kinds to the seat, and do not open the N3 key.
 
 ## The passage
 The Vesk Hollow Signal Registry is an invented body. It keeps ten ledgers, and each ledger holds one kind of fact.
