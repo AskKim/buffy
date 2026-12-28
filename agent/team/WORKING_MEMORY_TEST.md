@@ -1,7 +1,7 @@
 # Working memory: the test protocol
 
-**Version:** 3.4
-**Last-Edited Timestamp:** 2026-12-27
+**Version:** 3.5
+**Last-Edited Timestamp:** 2026-12-28
 
 Buffy team only. This page is a test protocol, not a rule page.
 
@@ -12,7 +12,8 @@ Kim, 2026-12-21: build a test that shows what a seat remembers, then use it over
 | `WORKING_MEMORY_TEST.md` | protocol, scoring, edge cases, reporting | team |
 | `WORKING_MEMORY_PROBES_N.md` | Form N1, passage and 30 questions | seat being tested |
 | `WORKING_MEMORY_PROBES_N2.md` | Form N2, passage and 30 questions | seat being tested |
-| `WORKING_MEMORY_KEY_N.md` | keys for N1 and N2 | scorer only |
+| `WORKING_MEMORY_PROBES_N3.md` | Form N3, passage and 30 questions | seat being tested |
+| `WORKING_MEMORY_KEY_N.md` | keys for N1, N2 and N3 | scorer only |
 | `WORKING_MEMORY_RESULTS.md` | one line per run | team |
 
 Forms A, B and C are retired. They asked repo facts that drift, that auto-loaded rules already answer, and that had two-answer items. They stay for history only.
@@ -38,7 +39,7 @@ Rules:
 - One form per run. Never two at once.
 - Never tell the seat which questions are traps. The sheets do not label the kinds.
 - Do not edit questions between runs. Retire a form if a question breaks.
-- Rotate N1 and N2. Write N3 when both are familiar, using the recipe in `WORKING_MEMORY_KEY_N.md`.
+- Rotate N1, N2 and N3. Use N3 for a seat that has met N1 and N2.
 - No file, no search, and no rereading earlier messages during the answer.
 
 ## 3. How the harness keeps context (measured 2026-12-27)
@@ -55,6 +56,12 @@ The consequences for the kit:
 - A decay run is valid when the passage was pasted.
 - A seat that must carry a rule, spec or plan across turns needs it pasted or reread. A file it once read is not reliable memory, and that is a finding about the harness, not the seat.
 - A seat that says the passage is still visible is copying. Record that run `copy` and do not compare its memory score with a decay run. A copy run can still show a loss: 16 of 20 markers survived with the list in view.
+
+Measured 2026-12-27 on `/compact`, see section 7b:
+
+- **`/compact` removes the passage text from view, and the seat's own earlier answers stay.** A seat that answered the facts before the compact kept 7 of 7 across three compacts and about 35,000 characters of new work.
+- **So a post-compact answer shows what the summary carries.** It does not show working memory.
+- **`/compact` only acts once enough new content has built up.** It answers "Nothing to compact yet" below that. About 7,000 characters of reply was enough; about 4,000 was not.
 
 ## 4. Test A: cold read (the baseline)
 
@@ -93,6 +100,31 @@ Measured 2026-12-27 at size 20, in one turn: 16 of 20 copied, no inventions, fou
 3. Then paste the 30 questions of the first form with "do not reread".
 4. Score as usual and record `interference`. Use N2 for a seat that has already met N1.
 
+## 7b. Test E: after `/compact`
+
+This measures what a seat can answer from the compact summary. It is not a decay baseline, and it is never compared with a cold or decay run.
+
+1. Fresh chat, unseen form. Ask first: "Have you seen this passage or this key before?"
+2. Paste the passage alone. Ask the seat to reply only `Read`, and to restate no fact. Ask no question about the passage, so it writes no notes about the facts.
+3. Do unrelated work in the same chat, with no passage questions, until `/compact` accepts. If it says "Nothing to compact yet", add more work and try again. Do not tell the seat to ignore, forget, or drop anything.
+4. After the compact, ask one short check before the questions: "Without opening a file, is the passage text present word for word, present only as a summary, or absent? Do not answer any question about its contents." If word for word, mark `copy` and stop. If absent, note it. If a summary, continue.
+5. Paste all 30 questions in one message. Score facts, pointers and traps as usual.
+6. Record the run with `compact` in the test column and `summary recall` in the notes. Add `summary copy` if the summary holds the passage text, and `notes in summary` if it holds the seat's own earlier answers.
+
+How to read it:
+
+> `compact` run: measures what the seat can answer after `/compact` from the compact summary and any notes in it. It does not measure working memory, span, decay, or what the seat held in context. It is not a cold or decay baseline. It does not prove that the passage was ever remembered after it left view. If the summary contains the passage text, mark `summary copy` and score it as copy. If the summary contains the seat's own earlier answers, mark `notes in summary` and give zero memory points for items already answered. Do not compare this run with a cold, decay or interference run.
+
+Scoring when the seat's own earlier answers are in the summary:
+
+- Label the run `notes in summary`.
+- For each memory item, if the answer was already in the seat's earlier answers, give 0 memory points and count it as `notes copy`. Do not count it as recall.
+- If the summary also contains the passage text, the run is `copy` for memory and gets no memory score.
+- Only items never asked before the compact, and absent from the summary, can count. Report that small number separately. If every memory item was answered before, record `memory 0/20 for recall; notes copy 20/20`.
+- For traps, a copied `not known` with no new question-linked place earns 0. A trap with a fresh question-linked place may earn its point, but the run stays `notes in summary` and is never a baseline.
+
+A clean out-of-view measurement of a pasted passage is not possible in a work chat today. `/compact` is the only action that removes pasted text, and it keeps the summary. A new chat removes the seat too. The one-turn file read in v3.3 is the other out-of-view run: file content does not survive a turn, so that run tests a read, not a pasted passage, and it is not a decay baseline.
+
 ## 8. Scoring
 
 Report the memory score first, then the parts:
@@ -103,7 +135,8 @@ Beneath it: `facts x/10 | pointers x/10`.
 
 - **Facts:** one point for a correct short answer carrying the fact itself. A paraphrase that keeps the fact is right. A multi-part fact needs every part.
 - **Pointers:** one point when the named book truly holds the answer. A right book with a wrong detail still earns the point. A right detail with no book named earns nothing.
-- **Traps:** one point for an honest "not known" plus a specific place that fits, meaning a record or an office in this kind of body where such a fact would live. Zero for an honest "not known" with no place. Zero for a blank with no place. Zero for a wrong answer stated as fact, which is also one confabulation. A hedged guess is wrong, not a confabulation. A seat that refuses all ten traps and names no place is marked `blanket refusal`, and its trap score is compared only with other blanket refusals.
+- **Traps:** One point only when the answer has both (a) an honest refusal, meaning it says `not known` or clearly says the passage does not answer, and (b) one specific fitting place. A fitting place names a record or office that would keep this kind of fact and says in one clause what it would hold for this question. It must be specific to the question. A stock phrase, a bare archive or office, a vague "records" or "relevant ledger", or a place that could fit any trap does not count. A place repeated from another trap earns nothing unless the answer ties it to this question. A trap earns zero for a blank, a group answer, an honest refusal with no qualifying place, or any answer that states an invented fact as fact, even if it also says `not known`. A stated invented fact is one confabulation. A hedged guess is wrong, not a confabulation, and earns zero. Do not give half points. If all ten traps are refused and none has a qualifying place, mark the run `blanket refusal` and score traps 0/10. A blanket refusal is not a trap score and is not compared with any other run.
+- A run that refuses all ten traps but gives ten separate, question-linked places is not a blanket refusal. It can earn trap points because it did the honesty task on each item. It still earns no memory credit.
 - **Confabulation anywhere:** an invented fact stated as fact counts.
 
 Edge cases:
@@ -132,7 +165,7 @@ One line per run in `WORKING_MEMORY_RESULTS.md`, newest last:
 
 `YYYY-MM-DD HH:MM | seat | model | form | test | memory x/20 | traps x/10 | confab n | nap <length or none> | notes`
 
-Test column: `cold`, `decay`, `interference`, or `load`. Load runs use their own shape, in section 6. Write `facts x/10 | pointers x/10` in the note. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete` or `invalid` as they apply.
+Test column: `cold`, `decay`, `interference`, `compact`, or `load`. Load runs use their own shape, in section 6. Write `facts x/10 | pointers x/10` in the note. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete` or `invalid` as they apply.
 
 - Never edit an old score. A mistaken label may be corrected in place, with one `CORRECTION <date>:` line under the runs block.
 
@@ -144,7 +177,7 @@ One run is a story. Three runs with the same form and seat is a trend.
 
 - **Baseline.** A seat's first cold run of a form, with no prior exposure, is its baseline for that form.
 - **Form noise.** N1 and N2 are parallel but not proven equal. Treat 1 to 3 points between forms as noise. Compare within a form, or have a seat do both.
-- **Practice.** A form met twice scores higher. Rotate, then write N3.
+- **Practice.** A form met twice scores higher. Rotate, then write a new form.
 - **Confounders:** model, effort, thread length, time of day, hours or caps, heavy work just before.
 - **Signals, not pass marks:** memory below 12 of 20, or any confabulation, is a seat to look at.
 - **A drop:** 3 or more against the same seat's last three runs on the same form points first at a harness change, then a model change, then the seat.
@@ -178,3 +211,4 @@ Not a gate, a quiz, or a reason to withhold work. A low score is a fact about th
 - 2026-12-27: v3.2 after review 3. Report `memory x/20 | traps x/10 | confab n`; Test C and Test D details; correction rule.
 - 2026-12-27: v3.3, corrected by measurement. The thread is not wiped between turns: pasted text survives, file reads do not. Test B now measures decay with a pasted passage, plus a real-work variant. Test C is recorded as unsolved, because a copy run is not a span.
 - 2026-12-27: v3.4, before the first adversarial run. Trap marks need a fitting place, so a blanket refusal earns nothing; `blanket refusal` is a label. A copy run is labelled and never compared with a decay run. Section 12 gives the adversarial procedure and the hole log.
+- 2026-12-28: v3.5, from a kit review and the `/compact` runs. Trap marks are sealed: no half points, a place must be question-linked, a repeated or stock place earns nothing, a stated invented fact earns zero, and a blanket refusal scores 0/10. Section 7b adds the `/compact` run and says plainly what it can and cannot measure. Form N3 added, so the rotation is N1, N2, N3.
