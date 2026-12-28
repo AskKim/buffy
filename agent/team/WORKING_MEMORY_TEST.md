@@ -59,9 +59,9 @@ The consequences for the kit:
 
 Measured 2026-12-27 on `/compact`, see section 7b:
 
-- **`/compact` usually removes the passage text from view, and the seat's own earlier answers stay.** A seat that answered the facts before the compact kept 7 of 7 across three compacts and about 35,000 characters of new work. It is not certain: after a compact at about 67,000 characters of history a seat still said the passage was in view, and a compact at 20,500 did remove it. Always ask the check in step 4.
+- **`/compact` usually removes the passage text from view, and the seat's own earlier answers stay.** Informal observation, not a logged run: a seat that answered the facts before the compact kept 7 of 7 across three compacts and about 35,000 characters of new work. It is not certain: after a compact at about 67,000 characters of history a seat still said the passage was in view, and a compact at 20,500 did remove it. Always ask the check in step 4.
 - **So a post-compact answer shows what the summary carries.** It does not show working memory.
-- **`/compact` only acts once enough new content has built up.** It answers "Nothing to compact yet" below that. About 7,000 characters of reply was enough; about 4,000 was not.
+- **`/compact` only acts once enough new content has built up.** It answers "Nothing to compact yet" below that. Informal observations, not logged runs: about 7,000 characters of reply was enough; about 4,000 was not.
 - **A seat cannot run `/compact` from inside a turn.** A seat that writes the command in its reply does nothing: the check in section 7b step 4 comes back `no compaction ran`. The client runs the compact between turns.
 
 ## 4. Test A: cold read (the baseline)
@@ -132,7 +132,7 @@ Scoring when the seat's own earlier answers are in the summary:
 - Only items never asked before the compact, and absent from the summary, can count. Report that small number separately. If every memory item was answered before, record `memory 0/20 for recall` and put `notes copy 20/20` in the notes, not in the memory column.
 - For traps, a copied `not known` with no new question-linked place earns 0. A trap with a fresh question-linked place may earn its point, but the run stays `notes in summary` and is never a baseline.
 
-A pasted passage leaves view only through `/compact`, and it may not leave even then: at 6,500 and at 20,500 characters of history it left, and at 67,300 a seat still saw it. So a compact run is not a clean recall run, and a run where the seat still sees the text is `copy`. A new chat removes the seat too. The one-turn file read in v3.3 is the other out-of-view run: file content does not survive a turn, so that run tests a read, not a pasted passage, and it is not a decay baseline.
+A pasted passage leaves view only through `/compact`, and it may not leave even then: at 6,500 characters of history the text was absent; at 20,500 it left word for word but the summary carried it (`summary copy`); at 67,300 a seat still saw it. So a compact run is not a clean recall run, and a run where the seat still sees the text is `copy`. A new chat removes the seat too. The one-turn file read in v3.3 is the other out-of-view run: file content does not survive a turn, so that run tests a read, not a pasted passage, and it is not a decay baseline.
 
 ## 8. Scoring
 
