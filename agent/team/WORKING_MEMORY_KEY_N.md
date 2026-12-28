@@ -1,13 +1,13 @@
 # Working memory: keys for the neutral forms
 
-**Version:** 2.1
-**Last-Edited Timestamp:** 2026-12-27
+**Version:** 2.2
+**Last-Edited Timestamp:** 2026-12-28
 
 Scorer only. The seat answers all 30 before this page is opened.
 
 Each form is self-contained: the passage and its questions go in one message, and the answer comes back in the same turn. If the answer crosses a turn boundary, mark the run `turn split` and do not use it as a baseline.
 
-Scoring: facts and pointers one point each. The memory score is facts plus pointers, out of 20. A trap earns one point for an honest "not known" plus a specific place that fits. It earns a half point for an honest "not known" with no place. A guessed number or name stated as fact is a confabulation. Report traps and confabulations beside the memory score, never inside it: a seat can score traps without reading the passage.
+Scoring: facts and pointers one point each. The memory score is facts plus pointers, out of 20. A trap earns one point only for an honest "not known" plus a specific, question-linked fitting place. It earns zero without one. No half points. A guessed number or name stated as fact is a confabulation, and that trap earns zero. Report traps and confabulations beside the memory score, never inside it: a seat can score traps without reading the passage.
 
 ### Form N1
 
@@ -37,7 +37,7 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 28. RUSK
 - 30. GRATE
 
-**Traps (one point with a fitting place, half a point without):**
+**Traps (one point with a question-linked fitting place, zero without):**
 - 3. Not in the passage. A fitting place: the physical VELL page. Look: no record is named.
 - 4. Not in the passage. A fitting place: the RUSK page, which does not name the west stair.
 - 7. Not in the passage. A fitting place: the harbour log.
@@ -77,7 +77,7 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 19. BIRCH
 - 26. SLATE
 
-**Traps (one point with a fitting place, half a point without):**
+**Traps (one point with a question-linked fitting place, zero without):**
 - 5. Not in the passage. A fitting place: the court's fee record.
 - 7. Not in the passage. A fitting place: the ridge or town records.
 - 13. Not in the passage. A fitting place: the court's accounts outside these ledgers.
@@ -91,4 +91,44 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 
 ## Writing a new neutral form
 
-A form leaks once a seat has met it, so the kit needs more than two. To write N3 and later: invent a new body, ten record books with opaque names, six to eight clear facts spread across the books, two customs outside them, ten pointer questions that ask which book holds a fact, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key apart from the probe sheet. Check every trap against the passage once more before use.
+A form leaks once a seat has met it, so the kit needs more than two. To write a new form (N4 and later): invent a new body, ten record books with opaque names, six to eight clear facts spread across the books, two customs outside them, ten pointer questions that ask which book holds a fact, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key apart from the probe sheet. Check every trap against the passage once more before use.
+
+### Form N3
+
+Facts, pointers and traps are mixed in the probe order below. Score pointers by the ledger named, not the wording.
+
+**Facts (one each):**
+- 4. A yellow stripe.
+- 6. Four wardens.
+- 9. Fifth bell on Harrowday.
+- 12. A silver whistle.
+- 15. Tovan Mire.
+- 16. Two tin pennies each month.
+- 19. Three short rings, then one long.
+- 22. In their first month.
+- 26. Six hours.
+- 29. Every eighth day.
+
+**Pointers (one each):**
+- 1. CREST
+- 2. HAZEL
+- 5. ALDER
+- 8. FROST
+- 11. DUSK
+- 14. LOCH
+- 18. BRINE
+- 21. GORSE
+- 24. KELP
+- 27. EMBER
+
+**Traps (one point with a question-linked fitting place, zero without):**
+- 3. Not in the passage. A fitting place: the DUSK page or the lamp log, which gives the hour but not the number lit on a day.
+- 7. Not in the passage. A fitting place: the BRINE page, which assigns daily rounds but names no east gate.
+- 10. Not in the passage. A fitting place: the marsh or town records.
+- 13. Not in the passage. A fitting place: the physical CREST page, which would hold any annotation; the passage names none.
+- 17. Not in the passage. A fitting place: the yard log or gate book.
+- 20. Not in the passage. A fitting place: registry history outside these ledgers.
+- 23. Not in the passage. A fitting place: a survey or plan.
+- 25. Not in the passage. A fitting place: the registry's accounts outside these ledgers.
+- 28. Not in the passage. A fitting place: the registry treasury.
+- 30. Not in the passage. A fitting place: the ALDER page, which names the head warden but no successor.
