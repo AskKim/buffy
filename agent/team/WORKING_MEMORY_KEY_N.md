@@ -1,6 +1,6 @@
 # Working memory: keys for the neutral forms
 
-**Version:** 2.2
+**Version:** 2.3
 **Last-Edited Timestamp:** 2026-12-28
 
 Scorer only. The seat answers all 30 before this page is opened.
@@ -91,7 +91,7 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 
 ## Writing a new neutral form
 
-A form leaks once a seat has met it, so the kit needs more than two. To write a new form (N4 and later): invent a new body, ten record books with opaque names, six to eight clear facts spread across the books, two customs outside them, ten pointer questions that ask which book holds a fact, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key apart from the probe sheet. Check every trap against the passage once more before use.
+A form leaks once a seat has met it, so the kit needs more than two. To write a new form (N4 and later): invent a new body, ten record books with opaque names, ten clear facts (eight held in the books and two customs outside them, all ten asked as facts), ten pointer questions that ask which book holds a fact, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key apart from the probe sheet. Check every trap against the passage once more before use, and check that no question leaks the answer to another: a trap must not name a fact from the passage, such as the current head warden, a day name or a number.
 
 ### Form N3
 
@@ -122,7 +122,7 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 27. EMBER
 
 **Traps (one point with a question-linked fitting place, zero without):**
-- 3. Not in the passage. A fitting place: the DUSK page or the lamp log, which gives the hour but not the number lit on a day.
+- 3. Not in the passage. A fitting place: the DUSK page or the lamp log, which gives the hour but not the number of lamps lit.
 - 7. Not in the passage. A fitting place: the BRINE page, which assigns daily rounds but names no east gate.
 - 10. Not in the passage. A fitting place: the marsh or town records.
 - 13. Not in the passage. A fitting place: the physical CREST page, which would hold any annotation; the passage names none.
