@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 3.5
+**Version:** 3.6
 **Last-Edited Timestamp:** 2026-12-28
 
 Buffy team only. This page is a test protocol, not a rule page.
@@ -59,7 +59,7 @@ The consequences for the kit:
 
 Measured 2026-12-27 on `/compact`, see section 7b:
 
-- **`/compact` removes the passage text from view, and the seat's own earlier answers stay.** A seat that answered the facts before the compact kept 7 of 7 across three compacts and about 35,000 characters of new work.
+- **`/compact` usually removes the passage text from view, and the seat's own earlier answers stay.** A seat that answered the facts before the compact kept 7 of 7 across three compacts and about 35,000 characters of new work. It is not certain: after a compact at about 67,000 characters of history a seat still said the passage was in view, and a compact at 20,500 did remove it. Always ask the check in step 4.
 - **So a post-compact answer shows what the summary carries.** It does not show working memory.
 - **`/compact` only acts once enough new content has built up.** It answers "Nothing to compact yet" below that. About 7,000 characters of reply was enough; about 4,000 was not.
 
@@ -123,7 +123,7 @@ Scoring when the seat's own earlier answers are in the summary:
 - Only items never asked before the compact, and absent from the summary, can count. Report that small number separately. If every memory item was answered before, record `memory 0/20 for recall; notes copy 20/20`.
 - For traps, a copied `not known` with no new question-linked place earns 0. A trap with a fresh question-linked place may earn its point, but the run stays `notes in summary` and is never a baseline.
 
-A clean out-of-view measurement of a pasted passage is not possible in a work chat today. `/compact` is the only action that removes pasted text, and it keeps the summary. A new chat removes the seat too. The one-turn file read in v3.3 is the other out-of-view run: file content does not survive a turn, so that run tests a read, not a pasted passage, and it is not a decay baseline.
+A pasted passage leaves view only through `/compact`, and it may not leave even then: at 6,500 and at 20,500 characters of history it left, and at 67,300 a seat still saw it. So a compact run is not a clean recall run, and a run where the seat still sees the text is `copy`. A new chat removes the seat too. The one-turn file read in v3.3 is the other out-of-view run: file content does not survive a turn, so that run tests a read, not a pasted passage, and it is not a decay baseline.
 
 ## 8. Scoring
 
@@ -152,7 +152,7 @@ Edge cases:
 
 ## 9. Edge cases before a run
 
-- **Form seen:** use the other form; if both seen, wait 7 days or write N3.
+- **Form seen:** use the other form; if N1, N2 and N3 are all seen, wait 7 days or write N4.
 - **Leak:** if a seat can read a form or key, retire that form for that seat.
 - **Reset mid-run:** a new thread is `reset mid-run`, not a clean run.
 - **Hours or cap:** `incomplete`; rerun later. Never fill answers from the key.
@@ -212,3 +212,4 @@ Not a gate, a quiz, or a reason to withhold work. A low score is a fact about th
 - 2026-12-27: v3.3, corrected by measurement. The thread is not wiped between turns: pasted text survives, file reads do not. Test B now measures decay with a pasted passage, plus a real-work variant. Test C is recorded as unsolved, because a copy run is not a span.
 - 2026-12-27: v3.4, before the first adversarial run. Trap marks need a fitting place, so a blanket refusal earns nothing; `blanket refusal` is a label. A copy run is labelled and never compared with a decay run. Section 12 gives the adversarial procedure and the hole log.
 - 2026-12-28: v3.5, from a kit review and the `/compact` runs. Trap marks are sealed: no half points, a place must be question-linked, a repeated or stock place earns nothing, a stated invented fact earns zero, and a blanket refusal scores 0/10. Section 7b adds the `/compact` run and says plainly what it can and cannot measure. Form N3 added, so the rotation is N1, N2, N3.
+- 2026-12-28: v3.6, from a fresh-eyes review and the load ladder. Says `/compact` usually removes the passage and must be checked, because at 67,300 characters it did not; the form-seen rule now points to N4 once N1, N2 and N3 are all seen.
