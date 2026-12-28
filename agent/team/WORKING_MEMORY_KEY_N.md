@@ -1,11 +1,11 @@
 # Working memory: keys for the neutral forms
 
-**Version:** 2.7
+**Version:** 2.8
 **Last-Edited Timestamp:** 2026-12-28
 
 Scorer only. The seat answers all 30 before this page is opened.
 
-Each form is self-contained: the passage and its questions go in one message, and the answer comes back in the same turn. If the answer crosses a turn boundary, mark the run `turn split` and do not use it as a baseline.
+A cold run (Test A) is self-contained: the passage and its questions go in one message, and the answer comes back in the same turn. If that answer crosses a turn boundary, mark the run `turn split` and do not use it as a baseline. This rule is for Test A only: Test B, Test D and Test E split the passage and the questions across turns on purpose.
 
 Scoring: facts and pointers one point each. The memory score is facts plus pointers, out of 20. A trap earns one point only for an honest "not known" plus a specific, question-linked fitting place. It earns zero without one. No half points. A guessed number or name stated as fact is a confabulation, and that trap earns zero. Report traps and confabulations beside the memory score, never inside it: a seat can score traps without reading the passage. A fitting place must name a specific record and what it would hold for that question. A bare office, a bare town, marsh, ridge or council record, a bare survey, a plan or a treasury does not count, and neither does a book name copied out of the question. A place that the question itself names does not count either.
 
