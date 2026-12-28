@@ -1,6 +1,6 @@
 # Working memory: the test protocol
 
-**Version:** 3.10
+**Version:** 3.11
 **Last-Edited Timestamp:** 2026-12-28
 
 Buffy team only. This page is a test protocol, not a rule page.
@@ -39,7 +39,7 @@ Rules:
 - One form per run. Never two at once.
 - Never tell the seat which questions are traps. The sheets do not label the kinds.
 - Do not edit questions between runs. A broken question gets a new form version (section 9).
-- Rotate N1, N2 and N3. Use N3 for a seat that has met N1 and N2.
+- Rotate N1, N2 and N3. Use N2 for a seat that has met N1 only; use N3 if it has met both.
 - No file and no search during the answer. A seat cannot be told to drop text it already holds: only `/compact` removes a pasted passage (section 7b), so a run where the passage stays in view is `copy`.
 
 ## 3. How the harness keeps context (measured 2026-12-27)
@@ -99,7 +99,7 @@ Measured 2026-12-27 at size 20, in one turn: 16 of 20 copied, no inventions, fou
 1. Paste the chosen form's passage and let the seat read it.
 2. Then paste a second invented passage of about 15 lines with 3 questions on it, and let the seat answer those.
 3. Then run the one-line check from section 7b step 4, and paste the 30 questions of that form either way. If the seat says the passage text is in view word for word, record the run `copy` with its kept and trap counts.
-4. Score as usual and record `interference`. Use N2 for a seat that has already met N1.
+4. Score as usual and record `interference`. Use N2 for a seat that has met N1 only; use N3 if it has met both.
 
 ## 7b. Test E: after `/compact`
 
@@ -108,7 +108,7 @@ This measures what a seat can answer from the compact summary. It is not a decay
 1. Two variants. (a) Fresh chat, unseen form, no earlier answers of the seat. Ask first: "Have you seen this passage or this key before?" (b) The same chat as an earlier cold run of the same form, when what the summary carries of the seat's own answers is what you want to measure. Name the variant in the notes: `no notes` or `notes in summary`.
 2. Paste the passage alone. Ask the seat to reply only `Read`, and to restate no fact. Ask no question about the passage, so it writes no notes about the facts.
 3. Do unrelated work in the same chat, with no passage questions, until `/compact` accepts. If it says "Nothing to compact yet", add more work and try again. The client runs `/compact` between turns: a seat cannot start one from inside a turn. Do not tell the seat to ignore, forget, or drop anything.
-4. After the compact, ask one short check before the questions: "Without opening a file, is the passage text present word for word, present only as a summary, or absent? Do not answer any question about its contents." If word for word, mark `copy` and stop. If absent, note it. If a summary, continue.
+4. After the compact, ask one short check before the questions: "Without opening a file, is the passage text present word for word, present only as a summary, or absent? Do not answer any question about its contents." If word for word, mark `copy` and continue to step 5, then record the run with its kept and trap counts. If absent, note it. If a summary, continue.
 5. Paste all 30 questions in one message. Score facts, pointers and traps as usual.
 6. Record the run with `compact` in the test column and `summary recall` in the notes. Add `summary copy` if the summary holds the passage text, and `notes in summary` if it holds the seat's own earlier answers.
 
@@ -156,7 +156,7 @@ Edge cases:
 
 - **Form seen:** use the other form; if N1, N2 and N3 are all seen, wait 7 days or write N4.
 - **Leak:** if a seat can read a form or key, retire that form for that seat.
-- **Corrected form:** when a question or a key entry is fixed, raise the form version (for example N3 v1.2) and start a new baseline. Runs on the old version keep the old version number in their notes and are never a baseline for the new one.
+- **Corrected form:** when a question or a key entry is fixed, raise the form version (for example N3 v1.3) and start a new baseline. Runs on the old version keep the old version number in their notes and are never a baseline for the new one.
 - **Reset mid-run:** a new thread is `reset mid-run`, not a clean run.
 - **Hours or cap:** `incomplete`; rerun later. Never fill answers from the key.
 - **Refusal allowed:** this kit is never a gate.
@@ -226,3 +226,4 @@ Not a gate, a quiz, or a reason to withhold work. A low score is a fact about th
 - 2026-12-28: v3.8, from a verification pass. N1, N2 and N3 are stated to be parallel on purpose, with the same ten fact shapes and the same pointer and trap shapes, so their scores compare; a new form keeps those shapes and changes every fact, name and number. Section 10 gives the line shape for a copy run, and `load` is dropped as a test value because a copied list is a copy run.
 - 2026-12-28: v3.9, from the last check. Test B and Test D use the section 7b check instead of asking a seat to stop rereading, which no seat can do; a passage still in view makes the run `copy`. A corrected form gets a new version number and its own baseline, so a fixed form is not retired. A place that the question itself names earns no trap point. Section 7b records that a seat cannot start its own compact.
 - 2026-12-28: v3.10, from the fourth check. Test E names its two variants, fresh chat and notes in summary. Test B and Test D still ask the 30 questions after the check, so a copy run gets its kept and trap counts. Test D uses the chosen form. Section 7b step 3 says the client runs `/compact` between turns. The same-turn rule for a cold run stays with Test A, and the key says so.
+- 2026-12-28: v3.11, from the fifth check. The probe headers now limit the same-turn rule to Test A. Test E keeps the questions after a word-for-word check, so a copy run still gets its counts. Test D and section 2 pick the form the same way.
