@@ -1,6 +1,7 @@
 # Working memory: results
 
 **Last-Edited Timestamp:** 2026-12-28
+**Protocol version:** 4.1
 
 Buffy team only. One line per run, newest last. No prose in the runs block.
 
@@ -33,6 +34,7 @@ Format (from [`WORKING_MEMORY_TEST.md`](./WORKING_MEMORY_TEST.md)):
 2026-12-27 22:06 | work-chat 4bff9655 | DeepSeek V4.1 Flash 12/14 | N3 | comprehension | facts kept 10/10, pointers kept 10/10 | traps 0/10 | confab 0 | nap none | blanket refusal. N3 v1.3, not a baseline: no recorded history check, no named scorer and no transcript check; seat said it had not seen it. N3 v1.4 is the current form. facts 10/10 | pointers 10/10. All ten traps honest "not known" with no place; traps 0/10. No invented facts.
 2026-12-27 22:34 | work-chat 49eac6fa | DeepSeek V4.1 Flash 12/14 | N3 | comprehension | facts kept 10/10, pointers kept 10/10 | traps 0/10 | confab 0 | nap none | blanket refusal. N3 v1.4, first run on the fixed form. Fresh chat, seat said it had not seen it. All ten traps honest "not known" with no place; traps 0/10. No invented facts. Passage was in view, so this is a comprehension run and not a recall score. seat report. Not a baseline: a seat report is not a transcript check, and no history check or separate scorer is recorded.
 2026-12-27 23:05 | work-chat 14e3b744 | DeepSeek V4.1 Flash 12/14 | N3 | compact | memory 0/20 for recall | traps 0/10 | confab 0 | nap none | blanket refusal. summary recall. N3 v1.4. seat report. First run where the passage left the view and the seat had answered no question before the compaction, so no notes of its own could carry it. Read-in was the passage only, reply "Read"; then 9,534 characters of engaged filler work (an offline-first app guide, no passage questions); then `/compact`, reply "Context compacted"; then the 30 questions. Lead lines: passage visible no, read it earlier yes. All 30 answers "not known": facts 0/10 | pointers 0/10. All ten traps honest "not known" with no place; traps 0/10. No invented facts. The earlier 20/20 compact runs answered the questions before the compaction, so they measured notes and summary copy. Summary recall after one compact with no prior answers was 0/20.
+2026-12-27 23:55 | work-chat 43b699a4 | model not stated | N3 (pre-v1.4) | adversary | memory 20/20 audit | traps 10/10 audit | confab 2 | nap none | adversary. self. kit-audit only, never a seat score; read the key; found 13 holes; raw scores are not a seat result.
 
 ## Corrections
 
