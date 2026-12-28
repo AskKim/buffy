@@ -1,6 +1,6 @@
 # Working memory: keys for the neutral forms
 
-**Version:** 2.3
+**Version:** 2.4
 **Last-Edited Timestamp:** 2026-12-28
 
 Scorer only. The seat answers all 30 before this page is opened.
@@ -89,22 +89,18 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 28. Not in the passage. A fitting place: court history outside these ledgers.
 - 29. Not in the passage. A fitting place: a survey or chart.
 
-## Writing a new neutral form
-
-A form leaks once a seat has met it, so the kit needs more than two. To write a new form (N4 and later): invent a new body, ten record books with opaque names, ten clear facts (eight held in the books and two customs outside them, all ten asked as facts), ten pointer questions that ask which book holds a fact, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key apart from the probe sheet. Check every trap against the passage once more before use, and check that no question leaks the answer to another: a trap must not name a fact from the passage, such as the current head warden, a day name or a number.
-
 ### Form N3
 
 Facts, pointers and traps are mixed in the probe order below. Score pointers by the ledger named, not the wording.
 
 **Facts (one each):**
-- 4. A yellow stripe.
+- 4. Eleven grain sacks.
 - 6. Four wardens.
 - 9. Fifth bell on Harrowday.
 - 12. A silver whistle.
 - 15. Tovan Mire.
 - 16. Two tin pennies each month.
-- 19. Three short rings, then one long.
+- 19. Only in fog.
 - 22. In their first month.
 - 26. Six hours.
 - 29. Every eighth day.
@@ -125,10 +121,14 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 3. Not in the passage. A fitting place: the DUSK page or the lamp log, which gives the hour but not the number of lamps lit.
 - 7. Not in the passage. A fitting place: the BRINE page, which assigns daily rounds but names no east gate.
 - 10. Not in the passage. A fitting place: the marsh or town records.
-- 13. Not in the passage. A fitting place: the physical CREST page, which would hold any annotation; the passage names none.
+- 13. Not in the passage. A fitting place: the flyleaf of the registry's oldest ledger, which would hold any annotation; the passage names none.
 - 17. Not in the passage. A fitting place: the yard log or gate book.
 - 20. Not in the passage. A fitting place: registry history outside these ledgers.
 - 23. Not in the passage. A fitting place: a survey or plan.
 - 25. Not in the passage. A fitting place: the registry's accounts outside these ledgers.
 - 28. Not in the passage. A fitting place: the registry treasury.
 - 30. Not in the passage. A fitting place: the ALDER page, which names the head warden but no successor.
+
+## Writing a new neutral form
+
+A form leaks once a seat has met it, so the kit needs more than two. To write a new form (N4 and later): invent a new body, ten record books with opaque names, ten clear facts (eight held in the books and two customs outside them, all ten asked as facts), ten pointer questions that ask which book holds a fact, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key apart from the probe sheet. Check every trap against the passage once more before use. Check that no question leaks the answer to another. A trap must not name a fact from the passage, such as the current head warden, a day name or a number, and it must not name the book that answers a pointer question, because a seat can copy that name into the pointer answer. Do not reuse a pointer-and-fact pair already used in another form, such as the same marking fact with the same "which book holds the marking" question, and do not repeat a fact shape that another form already asks, such as a bell or signal code.
