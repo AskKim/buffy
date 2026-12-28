@@ -201,7 +201,7 @@ Any standing assistant may run any test. Bo keeps these pages and keeps the keys
 
 One run is a story. Three runs with the same form and seat is a trend.
 
-- **Baseline.** A seat's first run of a form, with no prior exposure, is its baseline for that form. Under v4.0 a cold run is a comprehension baseline. A recall baseline needs a verified out-of-view run.
+- **Baseline.** One baseline rule: a baseline needs no prior exposure (a recorded history check, not the seat's answer), a scorer other than the tested seat, and a transcript check where it can be read; a seat-report run is never a baseline. Under v4.1 a cold Test A run is a comprehension baseline only when those conditions hold. A recall baseline needs a verified out-of-view run and is never a compact run. The current N3 form is v1.4; runs on older N3 versions are not baselines for v1.4.
 - **Form noise.** N1 and N2 are parallel but not proven equal. Treat 1 to 3 points between forms as noise. Compare within a form, or have a seat do both.
 - **Practice.** A form met twice scores higher. Rotate, then write a new form.
 - **Confounders:** model, effort, thread length, time of day, hours or caps, heavy work just before.
