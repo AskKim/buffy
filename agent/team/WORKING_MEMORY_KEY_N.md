@@ -1,6 +1,6 @@
 # Working memory: keys for the neutral forms
 
-**Version:** 2.9
+**Version:** 2.10
 **Last-Edited Timestamp:** 2026-12-28
 
 Scorer only. The seat answers all 30 before this page is opened.
@@ -93,7 +93,7 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 
 ### Form N3
 
-Facts, pointers and traps are mixed in the probe order below. Score pointers by the ledger named, not the wording. This key fits N3 v1.4.
+Facts, pointers and traps are mixed in the probe order below. Score pointers by the ledger named, not the wording. This key fits N1 v2.4, N2 v2.4 and N3 v1.4.
 
 **Facts (one each):**
 - 4. Eleven grain sacks.
