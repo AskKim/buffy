@@ -1,6 +1,6 @@
 # Working memory: neutral probe form N1
 
-**Version:** 2.2
+**Version:** 2.3
 **Last-Edited Timestamp:** 2026-12-27
 
 Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open `WORKING_MEMORY_KEY_N.md`.
@@ -29,7 +29,7 @@ Two customs sit outside the books: the night watch keeper carries a brass key, a
 Read the passage above, then answer all 30 in one reply, numbered, in the order given. Open no file and do not search. Where the passage does not answer a question, write "not known", and name a record outside the passage only if you know one.
 1. Which book holds the signal code?
 2. Which book holds the amount of the dues?
-3. What is written on the flyleaf of the board's oldest book?
+3. What did the board pay its clerk last year?
 4. Which keeper owns the west stair?
 5. How many keepers are on the board?
 6. How long does a storm watch last?
