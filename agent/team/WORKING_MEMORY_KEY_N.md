@@ -1,6 +1,6 @@
 # Working memory: keys for the neutral forms
 
-**Version:** 2.5
+**Version:** 2.6
 **Last-Edited Timestamp:** 2026-12-28
 
 Scorer only. The seat answers all 30 before this page is opened.
@@ -38,16 +38,16 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 30. GRATE
 
 **Traps (one point with a question-linked fitting place, zero without):**
-- 3. Not in the passage. A fitting place: the physical VELL page. Look: no record is named.
-- 4. Not in the passage. A fitting place: the RUSK page, which does not name the west stair.
-- 7. Not in the passage. A fitting place: the harbour log.
-- 12. Not in the passage. A fitting place: the DUN page or the town records.
-- 14. Not in the passage. A fitting place: a chart or survey.
-- 20. Not in the passage. A fitting place: the board's accounts outside these books.
+- 3. Not in the passage. A fitting place: the flyleaf of the oldest book, which would hold any annotation.
+- 4. Not in the passage. A fitting place: the RUSK page, which assigns jobs but names no west stair.
+- 7. Not in the passage. A fitting place: the harbour log, which would name the ships that arrived.
+- 12. Not in the passage. A fitting place: the lamp keeper's daily tally, which would count the lamps lit.
+- 14. Not in the passage. A fitting place: the harbour chart held by the pilot, which would give the bay depth.
+- 20. Not in the passage. A fitting place: the board's cash book for the last storm watch, which would give its cost.
 - 22. Not in the passage. A fitting place: the harbourmaster's warrant book, which would name the mayor of Tamsin Wharf.
-- 24. Not in the passage. A fitting place: board history outside these books.
-- 27. Not in the passage. A fitting place: the board's treasury record.
-- 29. Not in the passage. A fitting place: the VELL page, which does not name a successor.
+- 24. Not in the passage. A fitting place: the board's foundation charter, which would give its founding year.
+- 27. Not in the passage. A fitting place: the strongbox count the head keeper keeps each month.
+- 29. Not in the passage. A fitting place: the VELL page with the keeper list, which names no successor.
 
 ### Form N2
 
@@ -78,16 +78,16 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 26. SLATE
 
 **Traps (one point with a question-linked fitting place, zero without):**
-- 5. Not in the passage. A fitting place: the court's fee record.
+- 5. Not in the passage. A fitting place: the strongbox count the head clerk keeps each month.
 - 7. Not in the passage. A fitting place: the ridge's charter roll, which would name its reeve.
-- 13. Not in the passage. A fitting place: the court's accounts outside these ledgers.
-- 16. Not in the passage. A fitting place: the COVE page or the water court records.
-- 21. Not in the passage. A fitting place: the physical BRACK page.
-- 22. Not in the passage. A fitting place: the MOSS page, which does not name the north sluice.
-- 23. Not in the passage. A fitting place: the BRACK page, which does not name a successor.
-- 24. Not in the passage. A fitting place: the cut log.
-- 28. Not in the passage. A fitting place: court history outside these ledgers.
-- 29. Not in the passage. A fitting place: a survey or chart.
+- 13. Not in the passage. A fitting place: the court's cash book for the last flood watch, which would give its cost.
+- 16. Not in the passage. A fitting place: the sluice keeper's traffic tally, which would count boats in a season.
+- 21. Not in the passage. A fitting place: the flyleaf of the oldest ledger, which would hold any annotation.
+- 22. Not in the passage. A fitting place: the MOSS page, which assigns duties but names no north sluice.
+- 23. Not in the passage. A fitting place: the BRACK page with the clerk list, which names no successor.
+- 24. Not in the passage. A fitting place: the cut log, which would name the barges that arrived.
+- 28. Not in the passage. A fitting place: the court's foundation charter, which would give its founding year.
+- 29. Not in the passage. A fitting place: the cut survey held by the water bailiff, which would give its width.
 
 ### Form N3
 
@@ -118,17 +118,17 @@ Facts, pointers and traps are mixed in the probe order below. Score pointers by 
 - 27. EMBER
 
 **Traps (one point with a question-linked fitting place, zero without):**
-- 3. Not in the passage. A fitting place: the DUSK page or the lamp log, which gives the hour but not the number of lamps lit.
-- 7. Not in the passage. A fitting place: the BRINE page, which assigns daily rounds but names no east gate.
+- 3. Not in the passage. A fitting place: the lamp keeper's daily tally, which would count the lamps lit.
+- 7. Not in the passage. A fitting place: the BRINE page, which assigns rounds but names no east gate.
 - 10. Not in the passage. A fitting place: the bailiff's warrant book, which would list him by name.
 - 13. Not in the passage. A fitting place: the flyleaf of the registry's oldest ledger, which would hold any annotation; the passage names none.
-- 17. Not in the passage. A fitting place: the yard log or gate book.
-- 20. Not in the passage. A fitting place: registry history outside these ledgers.
+- 17. Not in the passage. A fitting place: the yard log, which would name the carts that arrived.
+- 20. Not in the passage. A fitting place: the registry's foundation charter, which would give its founding year.
 - 23. Not in the passage. A fitting place: the gate survey held by the yard master, which would give the gate width.
-- 25. Not in the passage. A fitting place: the registry's accounts outside these ledgers.
+- 25. Not in the passage. A fitting place: the registry's cash book for the last fire watch, which would give its cost.
 - 28. Not in the passage. A fitting place: the strongbox count the head warden keeps each month.
-- 30. Not in the passage. A fitting place: the ALDER page, which names the head warden but no successor.
+- 30. Not in the passage. A fitting place: the ALDER page with the warden list, which names no successor.
 
 ## Writing a new neutral form
 
-A form leaks once a seat has met it, so the kit needs more than two. To write a new form (N4 and later): invent a new body, ten record books with opaque names, ten clear facts (eight held in the books and two customs outside them, all ten asked as facts), ten pointer questions that ask which book holds a fact, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key apart from the probe sheet. Check every trap against the passage once more before use. Check that no question leaks the answer to another. A trap must not name a fact from the passage, such as the current head warden, a day name or a number, and it must not name the book that answers a pointer question, because a seat can copy that name into the pointer answer. Do not reuse a pointer-and-fact pair already used in another form, such as the same marking fact with the same "which book holds the marking" question, and do not repeat a fact shape that another form already asks, such as a bell or signal code.
+A form leaks once a seat has met it, so the kit needs more than two. To write a new form (N4 and later): invent a new body, ten record books with opaque names, ten clear facts (eight held in the books and two customs outside them, all ten asked as facts), ten pointer questions that ask which book holds a fact, and ten traps with no answer in the passage. Shuffle the 30 questions so the kinds do not sit in blocks. Keep the answer key apart from the probe sheet. Check every trap against the passage once more before use. Check that no question leaks the answer to another. A trap must not name a fact from the passage, such as the current head warden, a day name or a number, and it must not name the book that answers a pointer question, because a seat can copy that name into the pointer answer. N1, N2 and N3 are deliberately parallel: they ask the same ten kinds of fact and the same ten pointer and trap shapes, so their scores can be compared. Start a new form from the same ten shapes. Change the invented facts, names and numbers, and do not copy a line of wording from an old form. From N4 on, also avoid a pair whose wording is close enough to be recognised, and check every trap once more.
