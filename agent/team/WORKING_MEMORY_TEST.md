@@ -88,7 +88,7 @@ Run it only with a pasted passage, on a seat with a prior cold run.
 
 1. Paste one form's passage alone, with the questions held back. The seat reads it and stops.
 2. Wait the nap: one hour, two hours, three hours, half a day, on different days.
-3. In one new turn, first run the one-line check from section 7b step 4, then paste the 30 questions either way. If the seat says the passage text is still in view, record the run `copy` with the kept and trap counts from those answers: the seat cannot drop the text, so the run is not decay. If it says the text is only in a summary, or absent, score it as decay, and apply the section 7b labels first: a summary that holds the passage text makes the run `summary copy`, and a summary that holds the seat's earlier answers makes it `notes copy`, and neither is decay. No other work in between.
+3. In one new turn, first run the one-line check from section 7b step 4, then paste the 30 questions either way. If the passage text is still in view, record `copy` with kept and trap counts. If it is absent, record `decay`. If only a summary remains, record `copy` when the summary holds the passage text (label `summary copy`) or `compact` with `notes in summary` when it holds the seat's earlier answers (label `notes copy`); neither is decay. No other work in between.
 4. Score as usual and record the nap. Note whether the seat said the passage was still visible.
 
 Test B2: the same question for real work. Note five small facts a seat must carry across turns, wait the nap, and record `kept x/5`, with a confabulation count.
@@ -107,7 +107,7 @@ Measured 2026-12-27 at size 20, in one turn: 16 of 20 copied, no inventions, fou
 1. Paste the chosen form's passage and let the seat read it.
 2. Then paste a second invented passage of about 15 lines with 3 questions on it, and let the seat answer those.
 3. Then run the one-line check from section 7b step 4, and paste the 30 questions of that form either way. If the seat says the passage text is in view word for word, record the run `copy` with its kept and trap counts.
-4. Score as usual and record `interference`, and apply the section 7b labels first: a summary or a still-visible passage makes the run a copy run, and it is not interference. Use N2 for a seat that has met N1 only; use N3 if it has met both.
+4. Score as usual. If the passage text is in view or a summary holds it, record `copy` with `summary copy`; it is not interference. If a summary holds only earlier answers, record `compact` with `notes in summary`; it is not interference. Only a clean absent passage is `interference`. Use N2 for a seat that has met N1 only; use N3 if it has met both.
 
 ## 7b. Test E: after `/compact`
 
@@ -129,7 +129,7 @@ Scoring when the seat's own earlier answers are in the summary:
 - Label the run `notes in summary`.
 - For each memory item, if the answer was already in the seat's earlier answers, give 0 memory points and count it as `notes copy`. Do not count it as recall.
 - If the summary also contains the passage text, the run is `copy` and gets no memory score.
-- Only items never asked before the compact, and absent from the summary, can count. Report that small number separately. If every memory item was answered before, record `memory 0/20 for recall; notes copy 20/20`.
+- Only items never asked before the compact, and absent from the summary, can count. Report that small number separately. If every memory item was answered before, record `memory 0/20 for recall` and put `notes copy 20/20` in the notes, not in the memory column.
 - For traps, a copied `not known` with no new question-linked place earns 0. A trap with a fresh question-linked place may earn its point, but the run stays `notes in summary` and is never a baseline.
 
 A pasted passage leaves view only through `/compact`, and it may not leave even then: at 6,500 and at 20,500 characters of history it left, and at 67,300 a seat still saw it. So a compact run is not a clean recall run, and a run where the seat still sees the text is `copy`. A new chat removes the seat too. The one-turn file read in v3.3 is the other out-of-view run: file content does not survive a turn, so that run tests a read, not a pasted passage, and it is not a decay baseline.
@@ -193,7 +193,7 @@ A copied marker list takes the same shape: `YYYY-MM-DD HH:MM | seat | model | li
 
 Test column: `cold`, `comprehension`, `decay`, `interference`, `compact`, `copy` or `adversary`. A cold Test A run takes `comprehension` under v4.1. Use `copy` when the passage text is in view or carried word for word in a summary. Write `facts x/10 | pointers x/10` in the note of a scored run. Add `prior`, `seen`, `self`, `turn split`, `model change`, `incomplete`, `invalid`, `transcript checked` or `seat report` as they apply. Labels such as `notes in summary`, `summary copy`, `summary recall`, `notes copy`, `leak-assisted` and `blanket refusal` go at the start of the notes.
 
-- Never edit an old score. A mistaken label may be corrected in place, with one `CORRECTION <date>:` line under the runs block.
+- Never edit an old score silently. A mistaken label may be corrected in place, and a score changed by a later rule gets one `CORRECTION <date>:` line under the runs block.
 
 Any standing assistant may run any test. Bo keeps these pages and keeps the keys true. One cold run by a seat a week is the minimum for a trend.
 
