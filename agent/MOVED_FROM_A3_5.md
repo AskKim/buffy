@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Moved from AskKim/A3-5
 
-**Last-Edited Timestamp:** 2026-12-25
+**Last-Edited Timestamp:** 2026-12-28
 
 Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER.md` rule 8. The old paths are in `AskKim/A3-5`; the new paths are in this repo.
 
@@ -668,5 +668,9 @@ Living, non-load-bearing docs moved out of `AskKim/A3-5` under `WORKING_TOGETHER
 | `docs/agent/state/V4-ROWS-RECHECK-2026-12-25.md` | `—` | Cut, 2026-12-25 | Cut, not moved: deleted from A3-5 in commit `92679981b`; content stays in that commit's diff. Held the read-only re-check of V4 plan rows M1, M2 and M4 `P3` against fresh main, the proof the staging V4 plan rows cite. |
 | `docs/agent/state/LANDED-PLANS-ON-MAIN-2026-12-25.md` | `—` | Cut, 2026-12-25 | Cut, not moved: deleted from A3-5 in commit `92679981b`; content stays in that commit's diff. Held the read-only check of 60 staging plans against main for landed commit ids. |
 | `docs/agent/state/SHAPE-70-REASON-LINES-2026-12-25.md` | `—` | Cut, 2026-12-25 | Cut, not moved: deleted from A3-5 in commit `92679981b`; content stays in that commit's diff. Held the reason lines for hidden module rows: 18 chart `hideNote` rows filled, 8 rows left empty. |
+
+| `docs/agent/state/failed-1798411915244-b33bfd4-2026-12-27.md` | `agent/archive/state/failed-1798411915244-b33bfd4-2026-12-27.md` | Batch 27, 2026-12-28 | Moved as-is; no relative links. Held the resolution of quarantined branch `failed-1798411915244-b33bfd4` (`b33bfd4bf`): rejected for an add/add conflict on `src/domain/__tests__/suggestionsBacklog.test.ts`, then found superseded on `main`; the branch can be deleted. |
+| `docs/agent/state/npm-package-extraction-prep-2026-12-27.md` | `agent/archive/state/npm-package-extraction-prep-2026-12-27.md` | Batch 27, 2026-12-28 | Moved as-is; no relative links. Held the prep notes for installing `admin` and the 7 route-less plugins from npm under `node_modules/@askkim/*`, plus the gates that still stop at `src/`. |
+| `docs/agent/findings/DEAD_WEIGHT_AUDIT_305.md` | `agent/archive/findings/DEAD_WEIGHT_AUDIT_305.md` | Batch 27, 2026-12-28 | Moved as-is; no relative links. Held the final dead-export removal pass for audit 305: 119 export keywords removed across 69 files, no scripts touched, no files deleted. |
 
 Every pointer in `AskKim/A3-5` now names the buffy path.
