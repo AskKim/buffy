@@ -1,9 +1,9 @@
 # Working memory: neutral probe form N1
 
-**Version:** 2.3
+**Version:** 2.4
 **Last-Edited Timestamp:** 2026-12-27
 
-Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open `WORKING_MEMORY_KEY_N.md`.
+Questions only. For Test A, give the passage below first, then these 30 questions in the **same turn**. Tests B, D and E split the passage and the questions across turns; follow `WORKING_MEMORY_TEST.md` for those. Do not name the question kinds to the seat, and do not open `WORKING_MEMORY_KEY_N.md`.
 
 The passage: the Tamsin Wharf Salt Board
 
