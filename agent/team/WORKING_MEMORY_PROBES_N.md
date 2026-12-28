@@ -1,6 +1,6 @@
 # Working memory: neutral probe form N1
 
-**Version:** 2.1
+**Version:** 2.2
 **Last-Edited Timestamp:** 2026-12-27
 
 Questions only. Give the passage below first, then these 30 questions in the **same turn**. Do not name the question kinds to the seat, and do not open `WORKING_MEMORY_KEY_N.md`.
@@ -29,7 +29,7 @@ Two customs sit outside the books: the night watch keeper carries a brass key, a
 Read the passage above, then answer all 30 in one reply, numbered, in the order given. Open no file and do not search. Where the passage does not answer a question, write "not known", and name a record outside the passage only if you know one.
 1. Which book holds the signal code?
 2. Which book holds the amount of the dues?
-3. What is written on the back of the VELL page?
+3. What is written on the flyleaf of the board's oldest book?
 4. Which keeper owns the west stair?
 5. How many keepers are on the board?
 6. How long does a storm watch last?
@@ -38,7 +38,7 @@ Read the passage above, then answer all 30 in one reply, numbered, in the order 
 9. What is the signal code?
 10. Which book holds the meeting day?
 11. Which book holds how long a storm watch lasts?
-12. How many lanterns are lit on Oysterday?
+12. How many lanterns hang in the harbour lighthouse?
 13. What does the night watch keeper carry?
 14. How deep is the bay at low water?
 15. Who is head keeper?
@@ -55,5 +55,5 @@ Read the passage above, then answer all 30 in one reply, numbered, in the order 
 26. How often is the beacon wick trimmed?
 27. How many silver marks does the board hold today?
 28. Which book holds who owns which daily job?
-29. What is the next keeper's name after Ilse Varden?
+29. What is the name of the next head keeper, after the present one?
 30. Which book holds the rule on lanterns leaving the harbour?
