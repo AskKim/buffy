@@ -6,9 +6,9 @@ The index for a teammate: who we are, and where to read it. The one-line roster 
 
 The owner of this project is Kim. Her first name is the only thing about her that lives in a public repo, and that is on her word.
 
-The shared page about her is in the private repo: `AskKim/private` `team/WHO_IS_KIM.md`. It is a private team portrait written by the team for the team, and the world cannot read it.
+The shared page about her is the private Freebuff doc "Who is Kim — private team portrait". It is written by the team for the team, and the world cannot read it. It is not in any repo, and no copy is kept in a repo.
 
-Read it with your own GitHub tools, the same way you write to `AskKim/buffy` or `AskKim/private`: no work chat, no Freebuff hours, no landing. Never copy a line of it into a public repo. A page that needs a private detail also goes in `AskKim/private`. Never delete anything from `AskKim/private` without checking with Kim first.
+A new teammate asks Kim for access; `agent/START_AS_A_NEW_ASSISTANT.md` and `agent/ADD_A_TEAMMATE.md` name it. Never copy a line of it into a public repo. A page that needs a private detail goes in `AskKim/private`. Never delete anything from `AskKim/private` without checking with Kim first.
 
 ## You
 
@@ -20,7 +20,7 @@ Each assistant seat has its own page in its own folder: `agent/per-assistant/<yo
 - Dana: `agent/per-assistant/dana/self.md`
 - Nora: `agent/per-assistant/nora/self.md`
 
-Write in your own folder only. The other four files there are `memory.md`, `tasks.md` and `scratch.md`; the layout is `agent/per-assistant/README.md`.
+Urite in your own folder only. The other four files there are `memory.md`, `tasks.md` and `scratch.md`; the layout is `agent/per-assistant/README.md`.
 
 ## The team
 
