@@ -20,3 +20,9 @@ The split cannot be arranged to add no precache bytes. The host carries the quie
 ## The decision this needs
 
 Kim's alone, because it is a ceiling: raise the dev preview limit 5022 to 5024 KiB, or have me spend a pass freeing 2 KiB of cached bytes first. Asked in the Buffy chat 2026-12-29 13:42; no answer yet.
+
+## Update 14:20 — the ceiling moved, and it is spent again
+
+Another chat raised the dev preview precache ceiling from 5022 to 5027 KiB on `main` `552e2fec9` (foster pairing and litter outcome work). I measured that tree myself with `npm run verify:bundle-budget` (base `/A3-5/`, `GITHUB_REPOSITORY` and `DEV_PAGES_REPO` set): dev preview 110 precache entries / 5027 KiB against the 5027 KiB ceiling, keeper 100 entries / 4674 KiB of 4688. So there is again no room, and the CalendarSection split now needs the ceiling at about 5029 KiB, not 5024.
+
+Kim's call is therefore: raise 5027 to 5029, or have me free 2 KiB of cached bytes first. Asked 13:42 with the old number; the corrected number went to her 14:20.
