@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # A3-5 — What to keep, what to drop, and how to decide
 
-**Last-Edited Timestamp:** 2026-12-17
+**Last-Edited Timestamp:** 2026-12-29
 
 ## PART 1 — FOR HUMANS
 
@@ -34,7 +34,7 @@ Ask them in this order, and stop at the first that settles it.
 - Anything on its way to being true: the current tip, the count that is about to change, today's list of open branches.
 - Anything the code says better than prose does. If a reader can open the file, do not paraphrase it.
 - Anything that only mattered during one conversation and has no second reader.
-- Duplicated rules. Two copies of a rule is how a rule stops being read — link instead.
+- Duplicated rules. A rule has one home. A second copy gets fixed in one place and rots in the other, and the stale copy still reads like a rule. Repeating a rule in a second page is the wrong fix for a failure: fix the rule where it lives, or add a check, and point the other page at it. If you find a copy, move the fact home and leave a pointer.
 
 ### How to write one
 - One page, one subject, and a title a stranger can search for.
