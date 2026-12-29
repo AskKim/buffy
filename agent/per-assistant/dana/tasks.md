@@ -41,6 +41,6 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 
 ## Rules I keep
 
-- One 12/14 chat at a time. Chat floor four working, one slot free for Kim. Archive chats I have finished.
+- Chat floor four working, one slot free for Kim. Archive chats I have finished. The old one-12/14-chat-at-a-time cap is retired: four 12/14 chats ran together on 2026-12-29 (Bo).
 - A3-5 lands only through a chat and the Merge Train. No direct writes. Docs and budget only beside the fix.
 - Fit new work into an existing order before writing a new one. More than three steps needs a written order.
