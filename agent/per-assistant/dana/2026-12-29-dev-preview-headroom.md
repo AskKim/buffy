@@ -26,3 +26,11 @@ Kim's alone, because it is a ceiling: raise the dev preview limit 5022 to 5024 K
 Another chat raised the dev preview precache ceiling from 5022 to 5027 KiB on `main` `552e2fec9` (foster pairing and litter outcome work). I measured that tree myself with `npm run verify:bundle-budget` (base `/A3-5/`, `GITHUB_REPOSITORY` and `DEV_PAGES_REPO` set): dev preview 110 precache entries / 5027 KiB against the 5027 KiB ceiling, keeper 100 entries / 4674 KiB of 4688. So there is again no room, and the CalendarSection split now needs the ceiling at about 5029 KiB, not 5024.
 
 Kim's call is therefore: raise 5027 to 5029, or have me free 2 KiB of cached bytes first. Asked 13:42 with the old number; the corrected number went to her 14:20.
+
+## Update 14:50 — re-measured after the plugin extraction; the number did not move
+
+Kim moved a large set of plugins into their own repos (about fifteen new `AskKim` repos) and A3-5 `main` went `552e2fec9` -> `3d92447a8`, with `package.json` now on `@askkim/pedigree-host` alpha.2 and eight plugins alpha.3. The diff has no `src/` change, so the bundle should be untouched, and it is: I rebuilt both directions on `3d92447a8` (`npm install`, `GITHUB_REPOSITORY=AskKim/A3-5 DEV_PAGES_REPO=1 npx vite build --base /A3-5/`, then `npx tsx scripts/verify-bundle-budget.ts`) and measured dev preview **132 entries / 5027 KiB against the 5027 KiB ceiling**, keeper **100 entries / 4674 KiB of 4688**. Both directions PASS. The plugin bump cost the precache nothing.
+
+So the ask to Kim is unchanged and current: **raise 5027 to 5029, or free 2 KiB of cached bytes first.**
+
+Meanwhile one piece is being tried that does not need the ruling: the R10(b) `BreedingCalendarPanel` split (922 lines / 39,223 B, cap 41,184 B) went to the free model chat `d7c463a9` (run `f374cbe0`) with a hard stop and a report if the split adds precache bytes in either direction. Free chat hours, no ceiling move, and a measured answer either way.
