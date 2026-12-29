@@ -1,6 +1,6 @@
 # Model guidance: what each model is, and how to brief it, 12/14/2026
 
-**Last-Edited Timestamp:** 2026-12-24
+**Last-Edited Timestamp:** 2026-12-29
 
 **Started 2026-12-20 at Kim's word:** "we could just write a model guidance doc and get really good at our spec." One section per model. Each says what it is, what it costs from the pool, and the brief it needs. It grows as the team learns a model's quirks. Sources are the Freebuff README, `docs.freebuff.page/models`, freebuff.com/plans and status, and the team's own reports in the Dev Chat Box. A line with no source is marked unconfirmed.
 
@@ -22,9 +22,9 @@ Kim's costs as she put them (2026-12-23): Flash, and 12/14 is a Flash model too,
 
 - **What it is:** the strongest free model (the README puts it at Claude Opus 5 level on its own benchmarks). 1M context. It is a Flash model, at the 3x cost.
 - **Cost:** 3 pool hours per chat hour. A full pool gave Dana about four hours on 2026-12-20.
-- **Limit:** one chat at a time holds a 12/14 session, and the preset names (instant, balanced, powerful) all resolve to the same session.
+- **Limit:** the old line that one chat at a time holds a 12/14 session is retired. On the Android app four 12/14 chats ran together on 2026-12-29 with every send accepted (Bo, 05:37 Central). The preset names (instant, balanced, powerful) all resolve to the same session.
 - **Brief it with:** the whole job in one message, in the master-prompt shape the repo already uses. It can carry a full work order, a multi-file change and its own checks. It still gets the checks named, because its report is its word for it.
-- **Do not:** open a second 12/14 chat expecting it to run, or spend it on a small chore that Efficient or Beam could do.
+- **Do not:** spend it on a small chore that Efficient or Beam could do.
 
 ## DeepSeek V4.1 Flash Efficient (the only 1x model)
 
