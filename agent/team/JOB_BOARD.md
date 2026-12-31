@@ -17,9 +17,8 @@ Fill the chat floor as far as blocks, timers and hours allow on every turn, even
 2. **Downloaded Backup Copy loses its reason.** `verifyDownloadedVaultBackupZip` returns the generic "not a whole Backup Copy" for an older or newer schema or one changed byte, and a stored newer-schema Backup Copy says only "Could not restore this Backup Copy." Name the reason in plain words. Files: `src/domain/backupVault.ts`, `src/components/unifiedBackupVault/useUnifiedBackupVaultController.ts`. Existing test `src/domain/__tests__/backupCopyRestore.test.ts:76` pins the generic sentence and must change with it. Owner: free.
 3. **Two decision citations point nowhere.** In `src/app/moduleReferenceTable.ts`, the `growth` row cites a 2026-12-15 HIDE-GROWTH-1 record that does not exist. Cite `2026-12-21-growth-chart-decision` instead. The `evans` row can cite `2026-12-14-v3-gate-csv-in-and-out-imports-after-v3`. Wording is Nora's call. Table must stay under 46,500 B. Owner: free.
 4. **Shape 28 and shape 42** need days of idle readings. Start the reading for one module and record the numbers. Owner: Buffy, chat `freebuff/bebbc3fb7728105f32951959`.
-5. **Module README rows:** 101 module README rows are missing from the docs, and 20 code files lack the PART 1 / PART 2 header. Pick one module and fill it. Owner: Buffy, chat `freebuff/fbc677a07fad248dbad05483` (working on `src/domain/growthTargetStatus.ts`).
-6. **Shape 30 leftovers:** `TAB-CLOSE-NOTICE-HIDDEN-1`, `TAB-CLOSE-SAVE-TEST-GAP-1`, and a pending save mark for breeding and care log saves. Owner: free.
-7. **Held app defects (each small, a work chat lands each one):**
+5. **Shape 30 leftovers:** `TAB-CLOSE-NOTICE-HIDDEN-1`, `TAB-CLOSE-SAVE-TEST-GAP-1`, and a pending save mark for breeding and care log saves. Owner: free.
+6. **Held app defects (each small, a work chat lands each one):**
    - Bench `Pedigree / Print` lands Home when `pedigree` is hidden.
    - `2C · Calendar File Import` card shows when `ics-calendar` is hidden.
    - Dashboard preset captions show when `tasks` is hidden.
