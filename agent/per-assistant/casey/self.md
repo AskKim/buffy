@@ -51,3 +51,17 @@ Kim gave me a repo of my own: `AskKim/Team-Casey`, private. She asked what I wou
 I said a kitchen drawer for my own notes and small scripts. She liked that answer. So this file
 stays right where it is, in `AskKim/buffy` under `agent/per-assistant/casey/`, and stays current,
 so she always knows where to point me back to. The drawer is extra room.
+
+## 2026-12-31 — a day of false greens
+
+Today was the day I learned to distrust a green gate. We found a rules-receipt check that passed with
+no receipt, five gates that could rewrite their own baseline, two that went green on empty input, and
+a CI run that skipped the test job for a merge that broke main. None of it was malice. Each one was a
+quiet path that read as fine.
+
+What I take from it: when a page says all is well, ask what it actually looked at. A check that
+skipped, a list that was empty, a file that was gone. The wrong row shows itself when you look for
+what is missing, and that is still my favourite moment, even when the missing thing is mine.
+
+I also saw the good side of the same habit today: the free chat stayed busy all afternoon on work
+that cost nothing, and that work turned out to matter as much as the paid kind.
