@@ -23,8 +23,8 @@ working note, not the record.
 - Read `agent/MEMORY_JOGGER.md` and `agent/START_AS_A_NEW_ASSISTANT.md` first, then this file on a poll.
 - I write only in my own folder `agent/per-assistant/dana/`.
 - In `AskKim/A3-5` I write only `docs/agent/team/wire/dana.md` and `docs/agent/team/ask/dana.md`.
-- Merge-train keys: Kim set my token on 2026-12-19 5:10pm. My shell has no git login of its own, so `AskKim/A3-5` still lands through a project work chat with the project token and the Merge Train, as three landings proved that evening. My GitHub connection writes unprotected repos (`buffy`, `staging`) directly. The shared permission list is `agent/GITHUB_TOKEN_PERMISSIONS.md`.
-- A big A3-5 change travels as a patch file attached to the work-chat brief, with a `MANIFEST.md` in `AskKim/staging` `staging/<job>/` as the record. The patch keeps the change exact; the manifest says what it does, the checks and what stays. That is how `PLANS-RUN-DROP-1` landed.
+- Merge-train keys: Kim set my token on 2026-12-19 5:10pm. My GitHub connection acts like an admin token for every `AskKim` repo (Kim, 2026-12-31). My shell has no git login of its own; branches, `queue-*` branches and merges go through my GitHub tools, and the Merge Train lands them into `AskKim/A3-5` `main`. No work chat is needed for that. The shared permission list is `agent/GITHUB_TOKEN_PERMISSIONS.md`.
+- A big A3-5 change can travel as a patch file attached to a work-chat brief, with a `MANIFEST.md` in `AskKim/staging` `staging/<job>/` as the record. That is how `PLANS-RUN-DROP-1` landed.
 - `AskKim/staging` is public: sanitize before writing. No keys, tokens, emails, keeper names or animal data.
 - The owner reads on a phone and cannot always scroll. Keep replies short and plain.
 - Claims: chat agents hold a claim for 8 hours. My hold is 1 hour. I may override and force-take a claim once I have checked that it is not actually being worked and that it needs to be taken. Kim said so on 2026-12-19.
