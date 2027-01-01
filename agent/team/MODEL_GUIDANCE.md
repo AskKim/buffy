@@ -1,8 +1,8 @@
 # Model guidance: what each model is, and how to brief it, 12/14/2026
 
-**Last-Edited Timestamp:** 2026-12-29
+**Last-Edited Timestamp:** 2026-12-31
 
-**Started 2026-12-20 at Kim's word:** "we could just write a model guidance doc and get really good at our spec." One section per model. Each says what it is, what it costs from the pool, and the brief it needs. It grows as the team learns a model's quirks. Sources are the Freebuff README, `docs.freebuff.page/models`, freebuff.com/plans and status, and the team's own reports in the Dev Chat Box. A line with no source is marked unconfirmed.
+**Started 2026-12-20 at Kim's word:** "we could just write a model guidance doc and get really good at our spec." One section per model. Each says what it is, what it costs from the pool, and the brief it needs. It grows as the team learns a model's quirks. Sources are the Freebuff README, `docs.freebuff.page/models`, freebuff.com/plans and status, and the team's own reports in the Dev Chat Box. A line with no source is marked unconfirmed. Kim, 2026-12-31: we are still learning how hours behave, so this page keeps changing.
 
 **The 12/14 in a model name is its release date to us (Kim, 2026-12-24):** DeepSeek V4.1 Flash 12/14 reached us on 12/14/2026 and took that date as its name. 12/14 is a build of the Flash model. Efficient is another build, Flash Efficient. Both are Flash models.
 
@@ -48,7 +48,7 @@ Kim's costs as she put them (2026-12-23): Flash, and 12/14 is a Flash model too,
 - **Read the box for the model it names.** A box that refuses an open or a resume usually says which model hit a limit, whether the limit is our own hours or something on their side, and when that model should be back. A back time for one model does not mean the other models return then; another model may already be open. Try a chat on another model instead of resending to the capped one.
 - **Resume meets the same wall.** A stopped chat still belongs to its model, so resuming it again and again meets the same limit as opening a new chat on that model. Tapping a chat on another model is the quicker test of what is open.
 - **Trying is harmless.** Repeated attempts to open or resume a chat do no harm and raise no flags (Kim, 2026-12-23).
-- **No fixed reset clock.** Hours are not tied to a midnight Central reset; they can refill during the day (Dana, 2026-12-23).
+- **Reset (Kim, 2026-12-31; support, 2026-12-24).** Limits reset the next day (Freebuff support, 2026-12-24), and the daily pool refills at midnight Central. Right after that refill, fill every chat slot first (see `agent/TIMINGS.md` section 1). Hours can also come back during the day (Dana, 2026-12-23), so between midnights try sends every poll and never sit and wait on a clock.
 - **On the phone app** the model picker is hidden, so the chat itself or the error box is the first sign of which model a chat runs on.
 
 ## The other free models
