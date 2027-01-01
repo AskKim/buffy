@@ -1,9 +1,9 @@
 # Working memory: the answer key
 
 **Version:** 2.1
-**Last-Edited Timestamp:** 2026-12-27
+**Last-Edited Timestamp:** 2026-12-31
 
-For the scorer only. A seat running any probe form does not open this page until it has written all 30 answers. Every answer here was checked against a repo page in `AskKim/buffy` or `AskKim/A3-5` on 2026-12-21, rechecked on 2026-12-27, and re-audited against file and line on 2026-12-27. Recheck any answer that moves with the repo before a run.
+For the scorer only. A seat running any probe form does not open this page until it has written all 30 answers. Every answer here was checked against a repo page in `AskKim/buffy` or `AskKim/A3-5` on 2026-12-21, rechecked on 2026-12-27, and re-audited against file and line on 2026-12-27. Recheck any answer that moves with the repo before a run. Form C answer 9 was updated for Kim's new floor rule of 2026-12-31.
 
 ## Form A
 
@@ -103,7 +103,7 @@ Any other page that truly holds the answer counts as right.
 6. `agent/team/CHAT-ARCHIVE.md`.
 7. `agent/team/RULINGS_2026-12-24.md`.
 8. `WAKE`.
-9. Four working chats, one slot free for Kim.
+9. As many chats as the system allows, at each poll, up to five: every model tried, filled first after the midnight reset, each on balanced with the thinking already done (Kim, 2026-12-31). `agent/TIMINGS.md` step 11.
 10. Stop for that poll on the first refusal.
 
 ### Pointers
