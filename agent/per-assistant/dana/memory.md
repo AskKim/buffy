@@ -50,3 +50,10 @@ working note, not the record.
 
 - Do not mirror Bea's extra personal files while she tests them. They may roll out to everyone after about a week; wait until we know more. Kim's words, 2026-12-19.
 - Memory integrity is first and foremost for this team. Compact leaves holes, so we avoid it and patch gaps carefully.
+
+## The free-model daily cap, found 2027-01-01
+
+- At about 01:05 CST all five A3-5 chats failed within minutes of each other with "You've reached the daily limit on free-model requests ... It resets in about 9 hours". DeepSeek V4.1 Flash 12/14 spends from that same cap.
+- Treat the cap as account-wide, not per chat: a fresh send to an idle chat can fail the same way. One send try per poll, and never four sends to prove it.
+- What the stop left behind: `dana-fifth-t208a` and `dana-fifth-t208b` are on main; `dana-fifth-t207c` sits in the train as `queue-1798786588027-7a5525a`; T2-08d passed every pre-queue gate but never pushed its branch, so that work lives only in chat `3332e3f1`'s workspace.
+- Never quote a reset time to Kim as fact. Say the cap stops the chats and that I retry once a poll.
