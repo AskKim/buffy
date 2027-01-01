@@ -72,21 +72,23 @@ The chat that reads a work order is a very small model with little memory. The w
 - A screenshot Kim asks for goes to `AskKim/staging` `workchat/<NAME>-<YYYY-MM-DD>/`, never into A3-5. That repo's `workchat/README.md` holds the layout. Delete a staged folder once its work is copied where it belongs.
 - Add no check or test that only guards report pages, screenshots or index rows. A check that reads a report page that no longer exists goes with it.
 
-## Keeping chats full
+## Keeping chats full (Kim, 2026-12-31)
 
-1. One slot stays open for Kim. Use it only in short bursts: help a teammate, do a one-off job Kim hands over, or land something. Then it is open again.
-2. Keep the work chats full from the queue, aiming for four running. A free chat takes a job shape from `agent/IDLE_WORK_SHAPES.md` and an open row from `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md`, and starts.
-3. Four is a target and short gaps are fine. A quick refill or a one-off job needs no explanation and no apology. Report the count only when work chats sit empty while open rows wait, or when the count drops and stays down.
+1. **Fill every chat slot, every poll.** At each poll, start as many work chats as the system allows, up to five. Do this at every poll, whatever you think about the hours or the reset clock. A refused send is never proof the hours are gone. A free chat takes a job shape from `agent/IDLE_WORK_SHAPES.md` and an open row from `AskKim/A3-5` `docs/agent/state/REMAINING_WORK.md`, then starts.
+2. **Models go out separately.** Each model has its own hours and its own limits. When one model refuses, try the next model with the same job. Never skip a model because another one refused. Work through all the models you have.
+3. **Right after the midnight reset, fill first.** Getting all five chats running straight after the reset matters most. Do that before anything else, with any model that takes the work.
+4. **Every chat runs balanced, with the thinking already done.** The prompt carries its facts, paths, commands and done-when, so the chat does not spend its turn working out what to do.
+5. Snap fills are fine. A quick refill or a one-off job needs no explanation and no apology. Report the count only when work chats sit empty while open rows wait, or when the count drops and stays down.
 
 ## Slots for personal tasks and work orders (Kim, 2026-12-23)
 
-This is guidance, a soft rule, not a hard one. The system does what it pleases and we cannot always have what we want. Most of the time we can get three chats going.
+This is guidance, a soft rule, not a hard one. The system does what it pleases and we cannot always have what we want. Fill in this order when there are fewer slots than jobs.
 
 1. **Use one chat for personal task list items that happen to need a chat.** Some tasks do not need one; that is fine.
 2. **Use a second chat for work-order items.**
-3. **Use the third chat, if available, for landing things, helping the team, and other available work.**
+3. **Use the remaining chats for landing things, helping the team, and other available work.**
 
-If the personal task list has nothing that needs a chat, put floating work in that slot. A held slot with nothing in it is the thing Kim does not want to see. The rest of the task list rules, including what does not belong on a personal task list, are in `agent/task-list-guidance.md`.
+If the personal task list has nothing that needs a chat, put floating work in that slot. The rest of the task list rules, including what does not belong on a personal task list, are in `agent/task-list-guidance.md`.
 
 **Three prompts is the cap on a project (Kim, 2026-12-21 12:56).** One project gets at most three prompts in its own chat. If it needs more than three, it is a work order, not a series of prompts. This replaces the old figure of five; the page is right and the old number is wrong.
 
@@ -101,7 +103,7 @@ Archive every chat you are finished with. When its job is landed and you need no
 
 ## When they cannot all be full
 
-- Hours gone: say which work orders did not land, stay on token-free work (`agent/TOKEN_FREE_WORK.md`), resend when the limit lifts. Never go by a clock; the reset time moves.
+- Hours gone: say which work orders did not land, stay on token-free work (`agent/TOKEN_FREE_WORK.md`), keep trying sends at each poll and resend when a send goes through. Never go by a clock; the reset time moves.
 - A chat fails or stops with no work done: resend the work order to it or a free chat in fresh words, and say plainly what happened.
 - Never invent work: no shape that changes the app without Kim's recorded decision, no redoing landed work, no second chat on a work order already running. Duplicates only when Kim or Bea asks, and then say which chat owns it.
 - The account-wide request cap cuts every running chat at once when it trips (seen 2026-12-21 09:26 to 09:31). Space sends a few minutes apart so one send does not trip the cap for the others.
