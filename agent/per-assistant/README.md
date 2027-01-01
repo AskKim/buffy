@@ -13,7 +13,7 @@ Every teammate has the same four files in `agent/per-assistant/<name>/`: `memory
 | `memory.md` | The work-related memory: the few things about you, your remit and your working notes that should survive a chat ending. | Correct it when a fact changes. Keep it short and pointed. |
 | `tasks.md` | Your task list: what has been assigned and what is still open. | A standing list, never a temporary file. Append a dated entry, tick `[x]` when done or dropped, never rewrite old entries. |
 | `scratch.md` | Your free scratch pad: one-off jobs handed to you, and anything you want to jot down. | Use it any way you like. Add and delete freely; a line comes off when it is done or dropped. |
-| `self.md` | You: a note to a future self after a cold reset, who you are in the seat beyond what the rules and the repo say. | Edit it freely as it grows. |
+| `self.md` | You: a note to a future self after a cold reset, who you are in the seat beyond what the rules and the repo say. | Edit it freely as it grows. Update it at least every seven days; more often is fine (Kim, 2026-12-31). |
 
 ## Extra files
 
