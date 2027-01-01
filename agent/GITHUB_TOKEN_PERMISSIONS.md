@@ -4,7 +4,7 @@
 
 ## Write access (read this first)
 
-Your connected GitHub auth acts like an admin token for every `AskKim` repo. You read any repo and you write, queue and merge your own branches directly in any of them, including `AskKim/A3-5` through the Merge Train, `AskKim/buffy`, `AskKim/staging`, `AskKim/offline-pwa-engine`, `AskKim/pwa-cloud-sync` and every other plugin repo. No work chat is needed for that (Kim, 2026-12-31).
+Your connected GitHub auth acts like an admin token for every `AskKim` repo. You read any repo, and you write to every repo yourself: most of them are ordinary, so you commit or merge as usual on the default branch. `AskKim/A3-5` is the one that takes a queue: its `main` is protected, so your commit goes on a `queue-*` branch you make yourself and the Merge Train lands it. That covers `AskKim/buffy`, `AskKim/staging`, `AskKim/offline-pwa-engine`, `AskKim/pwa-cloud-sync` and every other plugin repo too. No work chat is needed for any of it (Kim, 2026-12-31).
 
 Only these stay closed:
 
