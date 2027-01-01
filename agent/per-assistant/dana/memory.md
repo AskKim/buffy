@@ -55,5 +55,7 @@ working note, not the record.
 
 - At about 01:05 CST all five A3-5 chats failed within minutes of each other with "You've reached the daily limit on free-model requests ... It resets in about 9 hours". DeepSeek V4.1 Flash 12/14 spends from that same cap.
 - Treat the cap as account-wide, not per chat: a fresh send to an idle chat can fail the same way. One send try per poll, and never four sends to prove it.
-- What the stop left behind: `dana-fifth-t208a` and `dana-fifth-t208b` are on main; `dana-fifth-t207c` sits in the train as `queue-1798786588027-7a5525a`; T2-08d passed every pre-queue gate but never pushed its branch, so that work lives only in chat `3332e3f1`'s workspace.
+- It lifted at about 02:05 the same morning: the first send started at once and the floor refilled on Flash 12/14. So the reported "about 9 hours" was wrong, and the cap clears without a restart of the app. Keep the one-send-per-poll try even while it looks dead.
+- What the stop left behind: `dana-fifth-t208a` and `dana-fifth-t208b` are on main; T2-08d passed every pre-queue gate but never pushed its branch, so that work lives only in chat `3332e3f1`'s workspace.
+- `dana-fifth-t207c` never landed: its queue branch `queue-1798786588027-7a5525a` is gone from origin and the branch's two commits are not on main, so a fresh rebase and a new queue branch are needed.
 - Never quote a reset time to Kim as fact. Say the cap stops the chats and that I retry once a poll.
