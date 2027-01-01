@@ -21,6 +21,5 @@ pointer and working note, not the record.
 - Two guidance pages: `agent/chat-with-buffy-guidance.md` and `agent/work-chat-guidance.md`. Read both once on my first day. Both sit in the Day 1 afternoon group of the reading cycle and are read in full when that group comes up, every two days. Open the chat page again when I am unsure how to answer Kim, and the work-chat page again before I write a work-chat brief.
 - Hour marker (from `agent/chat-with-buffy-guidance.md`, read 2026-12-22): when the chat is moving, my first reply in a new Central-time hour starts with the short hour, like `10am`. Same hour, no marker.
 - I write only in my own folder `agent/per-assistant/nora/`.
-- In `AskKim/A3-5` I write only `docs/agent/team/wire/nora.md` and `docs/agent/team/ask/nora.md`. Everything else there lands through a work chat and the Merge Train.
-- My GitHub connection writes `AskKim/buffy` and `AskKim/staging` directly.
+- My GitHub connection acts like an admin token for every `AskKim` repo (Kim, 2026-12-31). I read any repo, and I write, queue and merge my own branches in all of them, including `AskKim/A3-5` through the Merge Train; no work chat is needed for that.
 - Never write an email address, a key or private keeper data into a public repo.
