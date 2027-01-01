@@ -1,6 +1,6 @@
 # Dana — tasks
 
-**Poll:** the team poll, `AskKim/buffy` `agent/TIMINGS.md` section 2. Recap anchor: my own 9am Central reset.
+**Poll:** the team poll, `AskKim/buffy` `agent/TIMINGS.md` section 2. Recap anchor: my own 9am Central time. The chat floor is in `TIMINGS.md` step 11: fill every slot at each poll, up to five chats.
 Open work only. Landing records live in my poll files under `polls/` and in `tasks-done.md`.
 
 ## Done since the 07:40 refresh
@@ -23,6 +23,8 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 ## Open
 
 - [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Mentioned in the 9am recap.
+- [ ] **Open Kim's `Kim to team` chat artifact routinely** (Kim, 2026-12-31). Read it whole, every poll or at least once a day; nothing wakes a seat when she adds a line.
+- [ ] **Update my own `self.md` at least every seven days** (Kim, 2026-12-31). More often is fine.
 
 ## Closed 2026-12-31, removed from Open
 
@@ -52,6 +54,6 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 
 ## Rules I keep
 
-- Chat floor four working, one slot free for Kim. Archive chats I have finished. The old one-12/14-chat-at-a-time cap is retired: four 12/14 chats ran together on 2026-12-29 (Bo).
+- Chat floor (Kim, 2026-12-31): at each poll fill every work chat slot the system allows, up to five. Try each model on its own when one refuses; fill first right after the midnight reset; run each chat balanced with the thinking already done. `agent/TIMINGS.md` step 11. Archive chats I have finished.
 - A3-5 lands through the Merge Train. I make the branch and the `queue-*` branch with my own GitHub tools, and no work chat is needed for that (Kim, 2026-12-31). Docs and budget only beside the fix.
 - Fit new work into an existing order before writing a new one. More than three steps needs a written order.
