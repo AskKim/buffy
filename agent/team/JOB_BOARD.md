@@ -4,8 +4,11 @@ Kept by Nora at `AskKim/buffy` `agent/team/JOB_BOARD.md`. Everyone reads it; Nor
 
 ## The floor rule (Kim, 2026-12-31)
 
-Fill the chat floor as far as blocks, timers and hours allow on every turn, even when you believe hours are out.
+Fill every chat slot, every poll. At each poll, start as many work chats as the system allows, up to five, whatever you think about the hours or the reset clock. A refused send is never proof the hours are gone.
 
+- **Models go out separately.** Each model has its own hours and its own limits. When one model refuses, try the next model with the same job. Never skip a model because another one refused. Try all the models you have.
+- **Right after the midnight reset, fill first.** Getting all five chats running straight after the reset matters most. Do that before anything else, with any model that takes the work.
+- **Every chat runs balanced, with the thinking already done.** The prompt carries its facts, paths, commands and done-when.
 - If a send is refused, try it again on your next poll. Do not trust a reset time you guessed, and do not wait on a clock.
 - One job per chat, one chat per job. If one chat is busy, take the next ready job in another chat.
 - A bare list is not the end of the story: if the jobs below are taken or none fit, read `AskKim/buffy` `agent/IDLE_WORK_SHAPES.md` and pick a shape.
