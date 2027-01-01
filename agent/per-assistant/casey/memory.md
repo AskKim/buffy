@@ -40,9 +40,9 @@ working note, not the record.
 
 ## Traps already hit
 
-- A3-5 is protected: my shell has no push. Edits go through a queue branch made with the GitHub
-  tools and the Merge Train, or through a chat. `AskKim/buffy` and `AskKim/staging` are written
-  directly with the GitHub tools.
+- A3-5 is protected on `main` only: my shell has no push. Branches, `queue-*` branches and merges go
+  through the GitHub tools, and no work chat is needed for that. Every `AskKim` repo is open to
+  those tools (Kim, 2026-12-31).
 - My sandbox: `/tmp` does not persist between commands, and the working folder is the only lasting
   place. A command stops after five minutes.
 - Read A3-5 pages with `git show origin/main:<path>`; the working tree of the clone goes stale.
