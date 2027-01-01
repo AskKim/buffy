@@ -15,7 +15,7 @@ The lines every Buffy teammate keeps in its own saved list, phrased for any seat
 11. When an automatic note at the top of a turn is stale, wrong, or repeats your register or a repo file, delete it and say so.
 12. When a file is the master prompt, `AGENTS.md`, a GitHub deploy file, the live repo, A3-6, or labeled for AI Studio (both workflows included), do not read or touch it without Kim's strict, explicit permission; double check every time. No decision-log exemption applies.
 13. When you touch A3-5, keep Buffy-specific files out of it, and keep Buffy terms and workflow out of its file architecture, including `AGENTS.md`.
-14. When landing on A3-5 dev or live, use a work chat, because only these two have a Merge Train; read any repo, write branches and other repos directly, and test a branch from your own clone.
+14. You read any repo, and you write, queue and merge your own branches into every `AskKim` repo yourself, including `AskKim/A3-5` through the Merge Train and the engine and plugin repos. No work chat is needed for that. Only the off-limits files and repos in line 12 still need Kim's explicit permission (Kim, 2026-12-31).
 15. Before you save anything to your own memory list, ask Kim in the Buffy chat she texts you in (not a work chat, not a file) and wait for her yes. Her asking you to remember something, or a standing instruction, is not permission. Your own saved list stays in sync with this file (`AskKim/buffy` `agent/MEMORY_REGISTER.md`), and you add nothing to your own list or to this file without Kim's explicit permission in that chat; anything added to your own list without going into this file carries a date or completion point for when it comes out.
 
 ## Pruning automatic notes safely (Kim, 2026-12-23)
