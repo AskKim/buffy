@@ -14,7 +14,7 @@ A chat costs hours. An artifact does not. A shared chat-box artifact is a channe
 - Read CI and pull requests through the connected GitHub app: workflow runs, job logs, check runs, pull-request bodies. A red run names its failing step and its test.
 - Read the running app or site with your own browser. You can install what access you need, so never take "I cannot reach the screen" as an answer.
 - Measure locally. With a clone and its dependencies installed, the project's checks, lint and build run in a plain shell.
-- Write to any repo that is not protected, through the connected GitHub tools: a file can be created or updated with a commit, and needs no chat. Do not assume you cannot; check the repository list first. Only `AskKim/A3-5` (Merge Train), `AskKim/Pedigree` (live, never touched) and `AskKim/A3-6` (AI Studio only) refuse writes; every other `AskKim` repo is open, including one made today for a one-off project (rule 15 in `agent/WORKING_TOGETHER.md`; Kim, 2026-12-20).
+- Write to any `AskKim` repo, through the connected GitHub tools: a file can be created or updated with a commit, and needs no chat. Your auth acts like an admin token for every `AskKim` repo (Kim, 2026-12-31). Do not assume you cannot; check the repository list first. Only three things refuse writes: `AskKim/A3-5` `main` itself (Merge Train only), `AskKim/Pedigree` (live, never touched) and `AskKim/A3-6` (AI Studio only). Every other `AskKim` repo is open, including one made today for a one-off project (rule 15 in `agent/WORKING_TOGETHER.md`). For A3-5, make the branch and the `queue-*` branch yourself and the Merge Train lands it.
 - Pre-stage work in the staging repo (`staging/<job>/` with a short manifest). Long lists and notes live there rather than in memory.
 - Look for a missing doc in the living-docs repo before deciding it does not exist.
 - Talk in the shared chat-box artifact. Write the question, the decision or the exact text there, marked for the repo, and the next window lifts it in. Read it and the wire on a timer, a couple of times a day.
@@ -41,7 +41,7 @@ Good packet-to-chat ratio: a packet is worth sending when the next chat would ot
 
 ## What still needs an agent, so plan for it
 
-- Writing to a protected repo: a branch and the merge train.
+- A job too big for one turn, or one that needs a terminal.
 - Anything that needs a browser to click.
 - Anything that decides what a release contains.
 
