@@ -4,37 +4,34 @@
 
 ## Write access (read this first)
 
-Your GitHub tools can write to every `AskKim` repo that is not protected. Only these are blocked:
+Your connected GitHub auth acts like an admin token for every `AskKim` repo. You read any repo and you write, queue and merge your own branches directly in any of them, including `AskKim/A3-5` through the Merge Train, `AskKim/buffy`, `AskKim/staging`, `AskKim/offline-pwa-engine`, `AskKim/pwa-cloud-sync` and every other plugin repo. No work chat is needed for that (Kim, 2026-12-31).
 
-- `AskKim/A3-5`: protected; writes reach `main` only through the Merge Train queue.
+Only these stay closed:
+
+- `AskKim/A3-5` main: protected; your write reaches `main` only through the Merge Train queue. You make and push the `queue-*` branch yourself.
 - `AskKim/Pedigree`: the live repo, never touched by an assistant.
 - `AskKim/A3-6`: AI Studio only, off limits.
 
-Any other repo is yours to commit to directly, including a repo created the same day for a one-off
-project, such as a model test repo. Before you send work away, say you cannot build something, or open
-a work chat, look at the repository list and check that repo's protection. This is shared rule 15 in
-`agent/WORKING_TOGETHER.md`. (Kim, 2026-12-20)
+Before you send work away, say you cannot build something, or open a work chat, look at the repository list and check that repo's protection. This is shared rule 15 in `agent/WORKING_TOGETHER.md`. (Kim, 2026-12-20)
 
-## Repos on the token
+## Repos covered
 
-This list is what a new token is set up for; it is not the edge of what the connected GitHub app can
-write. See "Write access" above.
+The token covers every repo the `AskKim` account can write. That includes, at least:
 
-- `AskKim/A3-5` (protected; the token reaches branches only through the Merge Train queue)
+- `AskKim/A3-5` (protected main; your own `queue-*` branch goes to the Merge Train)
 - `AskKim/buffy`
 - `AskKim/staging`
-- `AskKim/offline-pwa-engine` and `AskKim/offline-pwa-starter` (public)
-- `AskKim/model-dash-test` (public; the suite pushes straight to main, no train)
+- `AskKim/offline-pwa-engine`, `AskKim/offline-pwa-starter` and the plugin repos such as `AskKim/pwa-cloud-sync`
+- `AskKim/model-dash-test` (public; pushes straight to main, no train)
 - `AskKim/private` (real sample data; never public)
 - `AskKim/A3-6` (AI Studio only, off limits to every assistant)
 - any repo the merch train lives in, added when it exists
 
-Updated 2026-12-20 with the repos opened since the page was written.
-
 ## Where the writes come from
 
 - Assistant shells have no GitHub credentials: `git push` fails from a work chat's terminal. Every write to GitHub goes through the connected GitHub app on the account, not through `git push`.
-- A chat therefore cannot create a claim in `AskKim/staging` from its shell; claims and pushes go through the GitHub tools.
+- A work-chat shell therefore cannot create a claim in `AskKim/staging` from its shell; claims and pushes go through the connected GitHub tools.
+- A work chat is optional for repo work. Use one only for a job that needs its terminal, like running the checks, or for work too big for one turn.
 
 ## Permissions, in the order GitHub lists them
 
@@ -44,7 +41,7 @@ Updated 2026-12-20 with the repos opened since the page was written.
 | administration | read only | see branch protection and repo settings when checking if the repo is in trouble |
 | code scanning alerts | read, or write to dismiss | the CodeQL alerts; CodeQL is the repo's security scan |
 | commit statuses | read | commit status results (this replaces Checks, see below) |
-| contents | read and write | push a queue branch, write docs straight to buffy and staging, make tags and releases |
+| contents | read and write | push a queue branch, write code and docs straight to any repo, make tags and releases |
 | dependabot alerts | read | dependency alerts |
 | environments | read and write | only if a deploy uses an environment |
 | issues | read and write | open, comment on and update issues |
