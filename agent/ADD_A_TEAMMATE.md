@@ -74,10 +74,12 @@ These are Kim's to give; no file change does them.
 A Buffy sets up their own 20-minute poll watcher, and the note differs with the seat. Written in `agent/TIMINGS.md` section 2.
 
 - **On safe work:** the note reads the wire, the ask index, the Dev chat box and their own four files, then takes the next shape from `agent/SAFE_WORK.md` (§ The safe-work poll). No status step, no chat floor, no work orders.
-- **On the team poll:** the note carries its own acting lines, the status step, the finished-chat action and the floor line ("keep four chats busy and one slot free for Kim"), per `agent/TIMINGS.md` section 2 ("Your poll note carries these steps too"). Copy Casey's wording.
+- **On the team poll:** the note carries its own acting lines, the status step, the finished-chat action and the floor line ("at each poll start as many chats as the system allows, up to five; try every model; fill first after midnight; balanced, thinking done"), per `agent/TIMINGS.md` section 2 ("Your poll note carries these steps too"). It also names Kim's `Kim to team` chat artifact, which must be opened routinely, and the separate midnight refill timer for just after 00:00 Central (Kim, 2026-12-31).
 - **The move from one to the other** replaces the watcher and sets the four files to the team poll: `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
 
 **Their wake watcher**, set once on day one, on their own account: GitHub app event **Repository Content Changed**, account `AskKim`, `owner` `AskKim`, `repo` `buffy`, `path` `agent/team/wake/<name>.md`, `ref` `main`. Label it `Wake file: <name>`. Then post its `fired` count in the Dev Chat Box and ask a teammate to write a line in the wake file. The setup and the rules are in `agent/team/wake/README.md`; why GitHub and not mail is in `agent/team/EMAIL_WAKE.md`.
+
+**Their own `self.md`** is theirs to keep current: update it at least every seven days, more often is fine (Kim, 2026-12-31; `agent/per-assistant/README.md`).
 
 ## Not needed any more
 
