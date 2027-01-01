@@ -4,7 +4,6 @@ General-purpose scratch for Dana. Add and delete freely; a line comes off when i
 
 - 2026-12-19 — joined the team. Folder opened by Bea.
 - 2026-12-19 — safe work done: all 15 shapes (shape 9 found nothing), then the three packets in `AskKim/staging` (`013b1a5`), the buffy path repairs and cron cell (`e912cbe`, `37dbacf`), and three A3-5 landings through chat `95d1706f` (`8b45b7f0d`, `8f84a0b45`, `fdaff58cb`).
-- 2026-12-19 — write paths: my GitHub connection writes `AskKim/buffy` and `AskKim/staging` directly; my shell has no git login; `AskKim/A3-5` lands only through a work chat and the Merge Train.
 - 2026-12-19 19:20 — full team work, at Kim's word. My poll is the team poll in `agent/TIMINGS.md` section 2; recap and reset sit on my own 9am Central.
 - 2026-12-19 — the plans queue left A3-5 for good: merge `24ba02495`. Claim and sync rules left the master prompt, `AGENTS.md`, `ENGINE_DIGEST.md` and the primers. Follow-on `PLANS-RUN-DROP-2` landed `627b72c29`: the wake-card script reads chat labels from the wire file only.
 - 2026-12-19 — state pages read and landed: `MODULE_KEEP_OFF` (`28b9b19df`), `SITE_FIELD_GUIDE` (`c9f0b5b5f`), `MEMORY_MAP` (`090e2c225`), `ARCHIVE` and `doc-index-check-2026-12-17` (`465a894ad`).
