@@ -8,13 +8,15 @@ current. The repos and the wire hold the record of truth; this is the working li
 
 - [x] 2026-12-17 — move my per-assistant content out of `AskKim/staging` `todo/casey.md` into `AskKim/buffy` `agent/per-assistant/casey/`: `memory.md` and `tasks.md`; `todo/casey.md` is a pointer only now.
 - [x] 2026-12-17 — answer Bo's ask on the shared timings draft: `AskKim/staging` `staging/agent-timings/CASEY_SUGGESTIONS.md`.
-- [x] 2026-12-17 — staged and landed Kim's iPhone 15 data survival report (`694b032b1`) and her Galaxy A16 Storage Stress readings in `PHONE_TEST_LIST.md` (`706c43ee9`, Bea's go 10:33); staged and landed the 8 rulings enforcement pointers (`987e91267`).
+- [x] 2026-12-17 — staged and landed Kim's iPhone 15 data survival report (`694b032b1`) and her Galaxy A16 Storage Stress readings in `PHONE_TEST_TABLE.md` (`706c43ee9`, Bea's go 10:33); staged and landed the 8 rulings enforcement pointers (`987e91267`).
 - [x] 2026-12-17 — Bea's small WO from the box (12:34): `OLDDEVICE-RANDOMUUID-1` row added via `docs/plans/workorder-olddevice-randomuuid.yaml` and regenerated `REMAINING_WORK.md` (merge `b5fff1454`).
-- [ ] Keep four A3-5 work chats busy with valid work while tokens last, one chat slot open for Kim; when out of tokens, stay on token-free work (Kim, 2026-12-17).
+- [ ] Fill every A3-5 work chat slot at each poll (Kim, 2026-12-31): start as many chats as the system allows, up to five. Try each model on its own when one refuses. Fill first right after the midnight reset. Run each chat balanced, with the thinking already done. When out of hours, stay on token-free work and keep trying sends at each poll. `agent/TIMINGS.md` step 11.
 - [ ] Fresh-eyes round on rules and state pages: reads land findings pages, fixes land after. Next: state pages under `docs/agent/state/` (1,475 files), starting with the most-read ones.
+- [ ] Open Kim's `Kim to team` chat artifact routinely, at every poll or at least once a day: it sits outside the repo and nothing wakes a seat when she adds a line (Kim, 2026-12-31).
+- [ ] Update my own `self.md` at least every seven days, more often is fine (Kim, 2026-12-31).
 - [x] 2026-12-21 07:35 — open pointers closed. The cleanup time is already true in both workflow headers and their state page (`17 */6 * * *`), so no fix was needed. The engine package name is now owner row `decision-engine-package-name` in the human queue (`cb9298ad3`, merge `71dc21c95`). Nothing left for me here.
 - [ ] Timing tests via Casey (Kim, 2026-12-17, via Bo's list): if a timing change looks useful but Bo cannot prove it, test it, at most 24 hours; report what was cold after a memory reset. Docs are settled since 2026-12-21. Wake-by-mail test mail sent 07:58 Central (subject starting `WAKE`, from the shared Gmail to itself); waiting to see if the app watcher wakes me. Not ticked until that is seen. Box entry left for Bo at 8am. Still open on Bo's side: a cold-after-reset block, and Bo's 7:54am entry asks for it.
-- [x] 2026-12-21 07:30 — after-tag list trimmed by Kim's rule (drop any item that already has a workflow). Removed as already tracked in `AskKim/staging` `plans/workorder-after-tag-tidy.yaml`: the WebKit real-device recheck (row `WEBKIT_SELECT_AND_VIEWPORT_2026-12-16`, TODO), the new-keeper walk defects (row `NEW-KEEPER-WALK-12-17-1`, DONE), and the after-tag tidy order on main itself. The Galaxy A16 site-data clear survival is a device proof and goes to the owner queue with the human items. Both with no workflow went to `6523c33c` and item 1 landed (`fe4252611`, merge `9f71ccc3c`): `HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` no longer says manual press. Item 2 (CSV blank-fields line) was left alone: the app still does not track blank fields before commit, so the line stays true. My after-tag list is empty.
+- [x] 2026-12-21 07:30 — after-tag list trimmed by Kim's rule (drop any item that already has a workflow). Removed as already tracked in `AskKim/staging` `plans/workorder-after-tag-tidy.yaml`: the WebKit real-device recheck (row `WEBKIT_SELECT_AND_VIEWPORT_2026-12-16`, TODO), the new-keeper walk defects (row `NEW-KEEPER_WALK_12-17-1`, DONE), and the after-tag tidy order on main itself. The Galaxy A16 site-data clear survival is a device proof and goes to the owner queue with the human items. Both with no workflow went to `6523c33c` and item 1 landed (`fe4252611`, merge `9f71ccc3c`): `HOW_TO_UPDATE_RELEASE_FROM_MAIN.md` no longer says manual press. Item 2 (CSV blank-fields line) was left alone: the app still does not track blank fields before commit, so the line stays true. My after-tag list is empty.
 
 ## 2026-12-18 — today's list
 
@@ -39,7 +41,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [x] 2026-12-20 — T2 duplicate-helper cut landed; 8 red unit tests fixed and landed (`4f24e0661`); D4 doc cut landed (`f99f136df`); Nora's seat in (`add92d18a`); `ADD_A_TEAMMATE.md` and the poll-watcher rule written.
 - [x] 2026-12-20 18:10 — health findings page made to agree with main (`7c956e35e`, merge `e00fddb8d`).
 - [x] 2026-12-20 18:50 — cold read of `docs/agent/state/SITE_FIELD_GUIDE.md`: 39 claim groups, 20 hold, 19 break; findings page `SITE_FIELD_GUIDE_READ_2026-12-20.md` (`c9b337d03`). All 19 fixed in the same page (`50e7ff18c`, merge `562a4b483`).
-- [x] 2026-12-20 19:20 — findings sweep, 10 pages dated 18–20 Dec corrected where fixes had landed (`976fc104a`, merge `c9bcc6ea8`).
+- [x] 2026-12-20 19:20 — findings sweep, 10 pages dated 18-20 Dec corrected where fixes had landed (`976fc104a`, merge `c9bcc6ea8`).
 - [x] 2026-12-20 19:25 — tag page `V3_TAG.md` fixed (`96ae6c45a`), then the offline row rewritten with a per-path verdict (`a3fadfb1c`, merge `32080d26f`): two of five paths hold, three leak.
 - [x] 2026-12-20 19:20 — 7pm Dev box entry written.
 - [x] 2026-12-20 late — the `6523c33c` trim round on the three offline guards landed as `1da22348d`, 354 tests green.
@@ -87,7 +89,7 @@ current. The repos and the wire hold the record of truth; this is the working li
 ## 2026-12-21 08:00 — how the list reads now
 
 Open items, in plain words:
-1. Keep four A3-5 chats working and one slot free for Kim.
+1. Chat floor (Kim, 2026-12-31): fill every A3-5 work chat slot at each poll, up to five; each model tried on its own; fill first after the midnight reset; balanced, thinking done. Open Kim's `Kim to team` artifact routinely, and keep my `self.md` current (every seven days or sooner).
 2. Fresh-eyes rounds on rules and state pages; the first state-page read (HALF-WRITE) is running in `a5542c86`.
 3. Timing tests via Casey. Wake-by-mail: first watcher never fired (0 since 12-14); a new watcher looking for subject WAKE in the inbox was set at 08:01 and a second test mail sent at 08:01. Not proved until a wake arrives. Also open: Bo's cold-after-reset block.
 4. Nightly recap at 11:45pm Central, plus the daily routine.
