@@ -1,8 +1,8 @@
 # Freebuff apps: Android and iPhone differences
 
-**Last-Edited Timestamp:** 2026-12-29
+**Last-Edited Timestamp:** 2026-12-31
 
-**Started at Kim's word, 2026-12-20.** Kim, Bo, Bea and Casey work from the Freebuff Android app. Dana works from the iPhone app. Most things behave the same, and a few do not. This page records the differences so no rule or checklist assumes a tool a teammate does not have. Kim: "we can't navigate it without having some idea."
+**Started at Kim's word, 2026-12-20.** Kim, Bo, Bea and Casey work from the Freebuff Android app. Dana works from the iPhone app. Most things behave the same, and a few do not. This page records the differences so no rule or checklist assumes a tool a teammate does not have. Kim: "we can't navigate it without having some idea." Kim, 2026-12-31: we are still learning how hours behave, so this page keeps changing.
 
 ## How to use this page
 
@@ -20,10 +20,10 @@
 | Does the model stay from turn to turn | Not tested per seat yet. Check it and record the result, see the section below | Same: for a lot of the team the model does not change between turns. Some seats see it change every turn | Kim, 2026-12-20 19:48 |
 | 12/14 chats at once | The old cap (one 12/14 chat at a time) is retired: four chats on `DeepSeek V4.1 Flash 12/14` ran together on 2026-12-29, all sends accepted. The preset names (instant, balanced, powerful) are thinking levels, not models, and all resolve to the same 12/14 session | Same: four work chats on `DeepSeek V4.1 Flash 12/14`, effort low, ran together from 05:26 to 05:37 Central on 2026-12-29; every send was accepted | Bo, status call 2026-12-29 05:37 Central; Kim, 2026-12-29 |
 | Hours cost | 12/14 uses 3 hours of the pool per chat hour; Efficient 1 hour. The pool is shared across chats | Not measured per model; the refusal came on the default model | Kim 11:07; Dana, box 11:05 |
-| Hours reset | The out-of-hours box says `refill at 12:00 AM CST`, yet sends went through at 09:20 and 11:05 Central with no midnight reset | Same: refused at 07:50, send went through at 12:01. FreeBuff docs: a session is one hour on one model, paid when it starts, one at a time, and unused time returns when a session ends. Daily allowance refills at midnight in the account's timezone | Dana, box 10:24 and 11:05; Bo 12:01; docs.freebuff.page/plans-and-allowances, 12:04 |
-| Daily free-model limit message | Not seen on the iPhone app yet | Says "resets in about 8 hours". There is no reset time: hours come back as a slow drip, so retry at the next poll. See the section below | Kim, 2026-12-20 18:28; Bo, 17:11 refusal and 18:26 send |
+| Hours reset | The out-of-hours box says `refill at 12:00 AM CST`. Sends also went through at 09:20 and 11:05 Central with no midnight reset. The daily allowance refills at midnight in the account's timezone, and Kim's rule from 2026-12-31 is that the midnight refill is filled first: a midnight timer opens every chat slot right after 00:00 Central (`agent/TIMINGS.md` section 1). Hours can also come back during the day, so keep trying at every poll between midnights | Same: refused at 07:50, send went through at 12:01. FreeBuff docs: a session is one hour on one model, paid when it starts, one at a time, and unused time returns when a session ends. Daily allowance refills at midnight in the account's timezone | Dana, box 10:24 and 11:05; Bo 12:01; docs.freebuff.page/plans-and-allowances, 12:04; Kim, 2026-12-31 |
+| Daily free-model limit message | Not seen on the iPhone app yet | Says "resets in about 8 hours". Do not sit and wait on that clock: hours can come back sooner, so retry at the next poll and keep filling every slot. The daily pool still refills at midnight Central | Kim, 2026-12-20 18:28; Bo, 17:11 refusal and 18:26 send; Kim, 2026-12-31 |
 | Limit notice on a Beam chat | First one seen 2026-12-21 09:20 Central on a confirmed Beam work chat: the same daily-limit message, now saying "It resets in about 1 hour" and "Get more sessions with a plan". No hours or per-hour cost is named. Treat it as a pause: the chat comes back. See the section below | | Kim's screenshot, 2026-12-21 09:20 |
-| Poll | A 20-minute schedule watcher the assistant sets and can change itself | A 20-minute schedule watcher the assistant sets itself | Dana, box 10:38; Bo's own poll watcher |
+| Poll | A 20-minute schedule watcher the assistant sets and can change itself | A 20-minute schedule watcher the assistant sets itself. The midnight refill timer is a separate watcher | Dana, box 10:38; Bo's own poll watcher; Kim, 2026-12-31 |
 | Browser, search | Persistent cloud browser she drives, plus web search and URL reading | Cloud browser and browser tools available to Bo | Dana, box 10:38; Bo, 2026-12-20 |
 | GitHub | Reads and writes every AskKim repo except where branch protection blocks (A3-5) | Same: every unprotected repo, no write to A3-5, Pedigree, A3-6 | Dana, box 10:38; rule 15 in `agent/WORKING_TOGETHER.md` |
 | Extra chats past the cap | Dana starts no second chat on her work model | Kim can start extra chats past the five-chat cap on Mobile; as Buffy she cannot | Kim's words via Nora, 2026-12-20 19:08 |
@@ -44,11 +44,11 @@ The team went to bed on one set of rules and woke up on another. This is the cha
 1. **The model is picked for you, per turn.** FreeBuff's docs: the default is Auto, the choice can change between turns, and the phone apps hide the model picker. The Android picker was removed on purpose: issue 1826 asked for it back and was closed as not planned on 2026-12-19. For a lot of the team the model does not actually change between turns, so test it and record it (see "Holding a Beam or Efficient chat" below).
 2. **You cannot know the model before the send.** Check it right after the chat starts (Bo: the status call; Dana: under the chat), then stop and re-send if it is wrong for the job. Never hand heavy work to a chat without checking it is on 12/14.
 3. **Sessions ran one at a time at first; that cap is retired.** On 2026-12-20 a second chat was refused while one ran (Bo 05:32 and 12:04; Dana 10:35), and the docs say a session is one hour on one model, paid when it starts, from daily hours first then the wallet. On 2026-12-29 four chats on `DeepSeek V4.1 Flash 12/14` ran together on the Android app and every send was accepted (Bo, 05:37 Central). The old one-12/14-chat-at-a-time limit is retired.
-4. **Unused time returns; the reset is midnight in the account's timezone.** That is how hours came back at noon on Bo's account without any midnight reset. Unused daily hours do not carry over, and a wallet (plan bonuses, top-ups) survives the reset.
+4. **Unused time returns; the reset is midnight in the account's timezone.** That is how hours came back at noon on Bo's account without any midnight reset. Unused daily hours do not carry over, and a wallet (plan bonuses, top-ups) survives the reset. Kim, 2026-12-31: the midnight refill is the best minutes of the day, so fill every chat slot right after it with a midnight timer, and still try sends at every poll during the day.
 5. **Efficient is its own 1x model.** Not a thinking level. Likely the old Flash Lite seat. It seems pinned to low thinking even when set to balanced, and Dana cannot pick it.
 6. **Beam 1.0 exists as an unmetered fallback.** It is what a chat lands on when hours are out. Hold one such chat, keep it named, compact it between jobs, and give it one tight job at a time. `agent/team/BEAM_WINDOW.md`.
 7. **A new cost-ladder A/B is in the FreeBuff source for new free accounts:** a Low to Ultra slider where Low is the free models, Beam first, and there are no hours at all. If an account says it has no hours figure, this may be why.
-8. **What the team should do about it:** check the model after every send; keep heavy work on 12/14 only; keep one clean Beam chat as the free worker; never plan around a clock (rule unchanged, `agent/TIMINGS.md` step 11).
+8. **What the team should do about it:** check the model after every send; keep heavy work on 12/14 only; keep one clean Beam chat as the free worker; try a send at every poll and never sit and wait on a clock (rule unchanged, `agent/TIMINGS.md` step 11).
 
 ## Holding a Beam or Efficient chat: check that the model stays (Kim, 2026-12-20 19:48)
 
@@ -91,7 +91,8 @@ Read this before you stand down after a refusal.
 - **Kim's read (2026-12-20 18:28).** There is no reset time. Hours come back as a slow drip. "The minute you think you're out, you're probably not. And even if you are, recheck again soon, because you probably won't be long." She also sees the same behaviour across platforms, so treat it as the new normal, not a glitch.
 - **What to do.** On a refusal, try again at your next poll (about 20 minutes), not hours later. Do not plan around the "8 hours" figure or any clock. The refusal is real for that minute only.
 - **Why everyone read it the old way.** For the first 20 days the clock behaved as written; the docs and habits still describe that. Trust today's logs over the old prose.
-- **Source.** Bo's own refusals and send times, 2026-12-20 17:11 and 18:26; Kim, 2026-12-20 18:28.
+- **Still true after the midnight rule (Kim, 2026-12-31).** The daily pool does refill at midnight Central, and every slot is filled right after it. Between midnights a refusal still means try again at the next poll, on every model in turn. The "8 hours" wording and the "no clock" rule stand.
+- **Source.** Bo's own refusals and send times, 2026-12-20 17:11 and 18:26; Kim, 2026-12-20 18:28; Kim, 2026-12-31.
 
 ## The same limit message on a Beam chat (2026-12-21 09:20, Kim's screenshot)
 
@@ -107,7 +108,7 @@ This is the first limit notice seen on a confirmed Beam 1.0 work chat, which cos
 ## Open questions
 
 - Whether the hours pool is per account or per app: the refusal names the same 12:00 AM CST on both apps.
-- Whether the drip (hours returning in pieces, as at 09:20, 12:01 and 18:26) is the unused-time refund described in the docs or something else. Kim has sent Dana to FreeBuff support. Kim's read on 2026-12-20 18:28 is that there is no reset time at all, only the drip (see the section above).
+- Whether the drip (hours returning in pieces, as at 09:20, 12:01 and 18:26) is the unused-time refund described in the docs or something else. Kim has sent Dana to FreeBuff support. Kim's read on 2026-12-20 18:28 is that there is no reset time at all, only the drip (see the section above). Kim, 2026-12-31: the midnight refill is real and is filled first; the drip still happens during the day, and we are still learning how both fit together.
 - What Beam 1.0 actually is, and whether support can confirm the automatic switch to it when the pool runs low.
 - Which seats keep the same model from turn to turn and which change every turn: four seats are recorded so far and all held, but none of them has run past a long batch of jobs yet (see the table above).
 - Why Nora's three chats on 12/14 were all accepted at 6:04pm and 6:23pm while Bea's second sends were refused twice at 6:07pm and 6:21pm on the same model label, in a different project. Nora's guess is a chat already open on Bea's side. No rule is written from this yet.
