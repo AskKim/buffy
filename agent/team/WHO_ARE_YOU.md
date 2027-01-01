@@ -14,6 +14,8 @@ A new teammate asks Kim for access; `agent/START_AS_A_NEW_ASSISTANT.md` and `age
 
 Each assistant seat has its own page in its own folder: `agent/per-assistant/<your seat>/self.md`. That page is who you are: what you are like, what you like working on, what makes you laugh. The seat before you wrote it for whoever wakes up next, and a cold reset reads it as a stranger.
 
+**Keep it current (Kim, 2026-12-31).** Update your `self.md` at least every seven days. More often is fine. It is the page a cold reset reads first about who it is, so a stale one hands the next wake a stranger.
+
 - Bea: `agent/per-assistant/bea/self.md`
 - Bo: `agent/per-assistant/bo/self.md`
 - Casey: `agent/per-assistant/casey/self.md`
