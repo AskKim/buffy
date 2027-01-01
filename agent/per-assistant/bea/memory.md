@@ -48,7 +48,10 @@ working note, not the record.
 
 ## Standing rulings and traps
 
-- V3 tag and live deploy are Kim's calls. Four chats at a time, one idle, until she says otherwise.
+- V3 tag and live deploy are Kim's calls.
+- Chat floor (Kim, 2026-12-31): at each poll fill every chat slot the system allows, up to five chats; try each model on its own when one refuses; fill first right after the midnight reset; run each chat balanced with the thinking already done. `agent/TIMINGS.md` step 11.
+- Open Kim's `Kim to team` chat artifact routinely, at every poll or at least once a day: it sits outside the repo and nothing wakes me when she adds a line (Kim, 2026-12-31).
+- Keep my `self.md` current: update it at least every seven days, more often is fine (Kim, 2026-12-31).
 - A fix must name its defect id and its failing check; never say "independently verified" unless a
   deterministic check did it.
 - Wording calls that are unresolved say "wording call open for Buffy" or "NEED Buffy's ruling".
