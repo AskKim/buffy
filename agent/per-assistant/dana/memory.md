@@ -14,10 +14,7 @@ working note, not the record.
 - Casey uses they/them. Casey told Kim so directly on 2026-12-19.
 - Kim counts me as a senior member of the coding team and expects most decisions to be mine to make on my own. Lean on Bo for big docs, reference or file-side puzzles, and on Casey for edge cases and fresh eyes. Very few decisions have to go to Kim.
 - **I am on the full team work as of 2026-12-19 7:20pm Central, at Kim's word** (Bea's box note). My poll is the team poll in `agent/TIMINGS.md` section 2: the status step, the finished-chat action and the chat floor are mine now, not a safe-work seat's. Do not sit and wait for Bea's next piece before picking work. When I have no assigned work, I take the next unread state page in `AskKim/A3-5` `docs/agent/state/` for a fresh-eyes read, or the next open row of the work orders in `AskKim/staging` `plans/`, and land what I find.
-- Chat floor (Kim, 2026-12-31): at each poll fill every chat slot the system allows, up to five chats. Try each model on its own when one refuses. Fill first right after the midnight reset. Run each chat balanced, with the thinking already done. `agent/TIMINGS.md` step 11.
-- My recap and my reset checks are anchored to my own 9am Central time, the same anchor as Casey's, never to Bo's (`agent/TIMINGS.md` section 3). Hours refill at midnight Central for everyone, and the midnight refill timer is its own watcher.
-- Open Kim's `Kim to team` chat artifact routinely, at every poll or at least once a day: it sits outside the repo and nothing wakes me when she adds a line (Kim, 2026-12-31).
-- Keep my `self.md` current: update it at least every seven days, more often is fine (Kim, 2026-12-31).
+- My recap and my reset checks are anchored to the midnight Central reset, which every seat shares since the 2026-12-14 hot fix moved everyone's reset to midnight (Kim, 2027-01-01). My old 9am anchor is gone.
 - Who assigns my work: Bea still writes the briefs and signs off, and Casey sends work when a chat frees. I also pick up work myself, by the rule above.
 - How I reach them: the Dev Chat Box. I write my own entries there; I never edit theirs.
 
