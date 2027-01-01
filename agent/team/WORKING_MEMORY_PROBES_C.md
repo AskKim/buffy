@@ -1,7 +1,7 @@
 # Working memory: probe form C
 
-**Version:** 2.1
-**Last-Edited Timestamp:** 2026-12-27
+**Version:** 2.2
+**Last-Edited Timestamp:** 2026-12-31
 
 Repo knowledge probe. Forms A, B and C ask what a seat already knows about `AskKim/buffy` and `AskKim/A3-5`. They are not a working-memory baseline; see `WORKING_MEMORY_TEST.md` section 2. The answers are in `WORKING_MEMORY_KEY.md`, and a seat running the test must not open that file until it has answered.
 
@@ -17,7 +17,7 @@ Answer all 30 in your own reply, numbered, before you open anything else. Write 
 6. In the team work box, where do entries older than 2026-12-23 live?
 7. What is the newest dated rulings page?
 8. What subject prefix does the wake mail use?
-9. How many work chats does the floor aim to keep working, and how many slots stay free for Kim?
+9. At each poll, what does the chat floor aim for, and what do you do when a model refuses a send?
 10. When a send is refused for hours, what do you do for that poll?
 
 ## Questions 11 to 20 (name the page)
