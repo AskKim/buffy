@@ -1,6 +1,6 @@
 # Warm pointers — one line per warm page
 
-**Last-Edited Timestamp:** 2026-12-22
+**Last-Edited Timestamp:** 2026-12-31
 
 **Why this page exists (Kim, 2026-12-20):** the harness may hold less in memory, so full warm reads do not stick. Warm reading is a pointer pass: one line per page, what it governs. Open the full page only when a job touches it or the line is not enough (Kim, 2026-12-21).
 
@@ -26,7 +26,7 @@
 | `AskKim/buffy` `agent/team/WHO_ARE_YOU.md` | The index for a teammate: who we are, and where to read it |
 | `AskKim/buffy` `agent/team/WHO_IS_WHO.md` | Who each teammate is, in one line each |
 | `AskKim/buffy` `agent/team/CHAT.md` | The team's work chat box, in the repo. Read from your marker, every poll |
-| `Kim to team` (chat artifact) | Kim's one-off word to everyone. Read it whole, it is short |
+| `Kim to team` (chat artifact) | Kim's one-off word to everyone. Read it whole; it is short. **Check it routinely, every poll or at least once a day (Kim, 2026-12-31):** it is a chat artifact outside the repo, so no repo read and no watcher tells you a new line is there. A seat that never opens it misses what she said to the whole team |
 
 ## Day 1 afternoon — briefs, replies and landing
 
