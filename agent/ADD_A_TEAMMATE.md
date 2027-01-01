@@ -1,6 +1,6 @@
 # Adding a teammate: every place their name goes
 
-**Last-Edited Timestamp:** 2026-12-21
+**Last-Edited Timestamp:** 2026-12-31
 
 One file, written at Kim's word on 2026-12-20. It lists every place that has to change when a new teammate joins the Buffy team, and every place that is Kim's to do. Checked against the tree on 2026-12-20; wake file and watcher added 2026-12-21.
 
@@ -17,7 +17,7 @@ If a list below does not have the new name in it, the checks refuse their first 
 
 **Access Kim grants on day one:** the private team portrait archive ("Who is Kim — private team portrait", section E item 1) and the Dev Chat Box (section E item 2). Neither is in a repo and no file change gives them. A new teammate is not expected to know they exist, so Kim grants them when someone joins; the new teammate's first page names the portrait (`agent/START_AS_A_NEW_ASSISTANT.md`).
 
-## A. In `AskKim/A3-5` (protected: one work chat, through the Merge Train)
+## A. In `AskKim/A3-5` (protected main: your own queue branch, through the Merge Train)
 
 1. **`scripts/lib/teamWire.ts`** line 39: add the name to `PERSON_AUTHORS`. One list feeds all three: the wire, the ask line (`ASK_AUTHORS` in `teamAsk.ts` is the same list) and the wake-card check (a chat label may not be a person's name).
 2. **Roster tests**: `src/domain/__tests__/teamWirePerAuthor.test.ts` line 54 and `src/domain/__tests__/teamAskPerAuthor.test.ts` line 60 assert the exact list. Add the name in both, in the same order.
@@ -55,9 +55,9 @@ Wake cards take no change: a wake card is named by its chat label, never a perso
 
 Their own GitHub connection is what writes for them, so it needs the same setup as the rest of the team. The full list is `agent/GITHUB_TOKEN_PERMISSIONS.md`.
 
-- A fine-grained token on the repos listed there (`AskKim/A3-5`, `AskKim/buffy`, `AskKim/staging`, the public engine and starter repos, `model-dash-test`, `private`) with the permissions in that page.
-- Off limits on the token: `AskKim/Pedigree` (live), `AskKim/A3-6` (AI Studio only).
-- Writes to unprotected `AskKim` repos go straight in; `AskKim/A3-5` writes reach `main` only through the Merge Train queue, so the teammate also needs an A3-5 seat, which comes from the same token.
+- A token that reaches every `AskKim` repo, acting like an admin token for them all (Kim, 2026-12-31).
+- Off limits: `AskKim/Pedigree` (live) and `AskKim/A3-6` (AI Studio only). `AskKim/A3-5` `main` takes writes only through the Merge Train, so the teammate makes its own `queue-*` branch and the train lands it.
+- Every other `AskKim` repo takes a direct commit or branch from their own tools.
 - GitHub on that connection is also what carries their wake watcher (section F).
 
 ## E. Kim's own part
