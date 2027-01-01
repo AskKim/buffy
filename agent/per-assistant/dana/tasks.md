@@ -1,6 +1,6 @@
 # Dana — tasks
 
-**Poll:** the team poll, `AskKim/buffy` `agent/TIMINGS.md` section 2. Recap anchor: my own 9am Central time. The chat floor is in `TIMINGS.md` step 11: fill every slot at each poll, up to five chats.
+**Poll:** the team poll, `AskKim/buffy` `agent/TIMINGS.md` section 2. Recap anchor: the midnight Central reset every seat shares (since the 2026-12-14 hot fix).
 Open work only. Landing records live in my poll files under `polls/` and in `tasks-done.md`.
 
 ## Done since the 07:40 refresh
@@ -23,21 +23,19 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 ## Open
 
 - [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Mentioned in the 9am recap.
-- [ ] **Open Kim's `Kim to team` chat artifact routinely** (Kim, 2026-12-31). Read it whole, every poll or at least once a day; nothing wakes a seat when she adds a line.
-- [ ] **Update my own `self.md` at least every seven days** (Kim, 2026-12-31). More often is fine.
 
 ## Closed 2026-12-31, removed from Open
 
 - Pedigree card text: closed. PEDIGREE-CARD-TEXT-1 landed 2026-12-29 (commit `3b92923a3`, merge `2765dce1789d9db29532ffaebd1f25a096020a04`); measured 0 cut names and 0 cut detail lines at 390 and 1280.
 - A11Y F5, memo inline link under 24 px: closed as no longer present. The line it named is gone after the SpeciesMemoScreen split; on `origin/main` `f284fe1323` no file under `src/components/speciesMemo/` and not `src/components/SpeciesMemoScreen.tsx` carries an `href`, so there is nothing left to harden.
 
-## Fifth orders (2026-12-31, branches on A3-5)
+## Fifth orders (2027-01-01 00:06)
 
-- Landed: `dana-fifth-orders` (T3-06b, 12 module summaries) merge `ae7402a35`; `dana-fifth-t207b` (Home slot 1, preset dedupe, Rescue Toolbox label sweep) merge `5bc5e9eea`; `dana-fifth-t207d` (Simple 3-Screen Mode and first-run backup card) merge `d0241f72a`; pending save mark merge `b2dd6170c0`.
-- Built and sent to land: `dana-fifth-t208b` (one nav catalog, 12 files, parity test).
-- Still open in chats: T2-07a (compact phone header parked on the App.tsx split), T2-07c, T2-08a.
-- Not built yet: T2-08c (checked 2026-12-31: already done on main, TopMenu has no "Coming Soon" rows, Tab trap and Escape in place, no onQuickJump in ShellModals), T2-08d (QuickJump breadth and settings gates, brief ready), T3-02, T3-04, T3-05, T5-03, T5-04, T5-05, T5-06, T5-08.
-- Wire entries for the landings above are still missing from `docs/agent/team/wire/dana.md` (nothing since 2026-12-30); carried in the T2-08d brief.
+- Landed: `dana-fifth-orders` (T3-06b, 12 module summaries) merge `ae7402a35`; `dana-fifth-t207b` (Home slot 1, preset dedupe, Rescue Toolbox label sweep) merge `5bc5e9eea`; `dana-fifth-t207d` (Simple 3-Screen Mode and first-run backup card) merge `d0241f72a`; pending save mark merge `b2dd6170c0`; T2-07a compact phone header merge `f284fe132`.
+- Running in chats: T2-08b rebase and land (`08cc14a1`), T2-08d (`3332e3f1`), wire entries for the five landings, docs only (`38635eb9`), `pedigree-cards` hidden still promises owner, cost and sale (`a5066589`), and the t207c/t208a rebase rescue (`d7c463a9`).
+- Closed as already done on main: T2-08c (TopMenu has no "Coming Soon" rows, tab trap and Escape in place, no onQuickJump in ShellModals).
+- Not started: T3-02, T3-04, T3-05, T5-03, T5-04, T5-05, T5-06, T5-08.
+- Open call: T2-07a item 3 (compact phone header) needs Kim's `src/App.tsx` split.
 
 ## Waiting on others
 
@@ -54,6 +52,6 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 
 ## Rules I keep
 
-- Chat floor (Kim, 2026-12-31): at each poll fill every work chat slot the system allows, up to five. Try each model on its own when one refuses; fill first right after the midnight reset; run each chat balanced with the thinking already done. `agent/TIMINGS.md` step 11. Archive chats I have finished.
-- A3-5 lands through the Merge Train. I make the branch and the `queue-*` branch with my own GitHub tools, and no work chat is needed for that (Kim, 2026-12-31). Docs and budget only beside the fix.
+- Floor: at every poll fill every chat slot, up to five; try every model; fill first after midnight; each brief carries its thinking done (Kim, 2026-12-31). Archive chats I have finished.
+- A3-5 lands through the Merge Train. I make the branch and the `queue-*` branch with my own GitHub tools, and no work chat is needed for that (Kim, 2026-12-31). Run the gates on the branch with main merged in before queueing it (LANDING.md). Docs and budget only beside the fix.
 - Fit new work into an existing order before writing a new one. More than three steps needs a written order.
