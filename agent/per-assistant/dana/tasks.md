@@ -29,12 +29,15 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 - Pedigree card text: closed. PEDIGREE-CARD-TEXT-1 landed 2026-12-29 (commit `3b92923a3`, merge `2765dce1789d9db29532ffaebd1f25a096020a04`); measured 0 cut names and 0 cut detail lines at 390 and 1280.
 - A11Y F5, memo inline link under 24 px: closed as no longer present. The line it named is gone after the SpeciesMemoScreen split; on `origin/main` `f284fe1323` no file under `src/components/speciesMemo/` and not `src/components/SpeciesMemoScreen.tsx` carries an `href`, so there is nothing left to harden.
 
-## Fifth orders (2027-01-01 00:06)
+## Fifth orders (2027-01-01 02:40)
 
-- Landed: `dana-fifth-orders` (T3-06b, 12 module summaries) merge `ae7402a35`; `dana-fifth-t207b` (Home slot 1, preset dedupe, Rescue Toolbox label sweep) merge `5bc5e9eea`; `dana-fifth-t207d` (Simple 3-Screen Mode and first-run backup card) merge `d0241f72a`; pending save mark merge `b2dd6170c0`; T2-07a compact phone header merge `f284fe132`.
-- Running in chats: T2-08b rebase and land (`08cc14a1`), T2-08d (`3332e3f1`), wire entries for the five landings, docs only (`38635eb9`), `pedigree-cards` hidden still promises owner, cost and sale (`a5066589`), and the t207c/t208a rebase rescue (`d7c463a9`).
+- Landed: `dana-fifth-orders` (T3-06b, 12 module summaries) merge `ae7402a35`; `dana-fifth-t207b` (Home slot 1, preset dedupe, Rescue Toolbox label sweep) merge `5bc5e9eea`; `dana-fifth-t207d` (Simple 3-Screen Mode and first-run backup card) merge `d0241f72a`; pending save mark merge `b2dd6170c0`; T2-07a compact phone header merge `f284fe132` plus fix `d7f61dc51`; T2-08b merge `e5c1a8f00f`; T2-08a merge `b8284aa8a7`.
+- Daily free-model cap since 2027-01-01 01:03: every chat turn fails in about 2 s with the daily free-model limit. One send try per poll, no reset time taken as fact, token-free work meanwhile. Last try 02:40 (turn `cc814a87`).
+- Held in chat workspaces, not on main: T2-08d (`3332e3f1`, all pre-queue gates green, branch never pushed); T3-02d drill (`38635eb9`, `src/components/hub/HubBackupSafeDrill.tsx` plus its render test); T2-07c branch `dana-fifth-t207c` at `0ce99522d`, two commits off main (`d7c463a9`); `pedigree-cards` hidden-fold fix (`a5066589`, main merged as `3cde4d72b`, gates were rerunning).
+- T3-02c (3-2-1 backup guide) never started; its order sits in `08cc14a1`.
+- BenchQuickAddModal split (R10(b)): written, gates pass, about 1 KiB dev and 3 KiB keeper over budget, uncommitted in `d7c463a9`; waits on Kim's cache call.
 - Closed as already done on main: T2-08c (TopMenu has no "Coming Soon" rows, tab trap and Escape in place, no onQuickJump in ShellModals).
-- Not started: T3-02, T3-04, T3-05, T5-03, T5-04, T5-05, T5-06, T5-08.
+- Not started: T3-04, T3-05 (a-e), T5-03, T5-04, T5-05, T5-06, T5-08.
 - Open call: T2-07a item 3 (compact phone header) needs Kim's `src/App.tsx` split.
 
 ## Waiting on others
