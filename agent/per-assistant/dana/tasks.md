@@ -22,9 +22,20 @@ Open work only. Landing records live in my poll files under `polls/` and in `tas
 
 ## Open
 
-- [ ] **Pedigree card text, waiting on Kim's choice** (asked 08:26). At 390 px, 21 lines on 14 cards cut; at 1280, 20 lines on 15 cards. Options with measured cost, recovered from `AskKim/A3-5` `92679981b^` `docs/agent/state/PEDIGREE-CARD-TEXT-2026-12-21.md` (that state page was cut on 2026-12-25; a copy is in my folder `notes/recovered-2026-12-25/`): taller cards +340 px, one card per row +630 px, names whole with detail line cut +56 px (my pick). Build it as soon as she names one.
-- [ ] **A11Y F5, memo inline link under 24 px.** INFO only, an allowed exception under WCAG 2.5.8. Optional hardening: `inline-flex items-center min-h-[24px] px-1 -mx-1` on `src/components/SpeciesMemoScreen.tsx:653-665`. Do it only when it rides another branch.
 - [ ] **Train red-main deadlock follow-up.** Page in `AskKim/staging` `plans/train-red-main-deadlock-2026-12-23.md` (commit `65dc4248e`). Two candidate fixes named; no code change. Mentioned in the 9am recap.
+
+## Closed 2026-12-31, removed from Open
+
+- Pedigree card text: closed. PEDIGREE-CARD-TEXT-1 landed 2026-12-29 (commit `3b92923a3`, merge `2765dce1789d9db29532ffaebd1f25a096020a04`); measured 0 cut names and 0 cut detail lines at 390 and 1280.
+- A11Y F5, memo inline link under 24 px: closed as no longer present. The line it named is gone after the SpeciesMemoScreen split; on `origin/main` `f284fe1323` no file under `src/components/speciesMemo/` and not `src/components/SpeciesMemoScreen.tsx` carries an `href`, so there is nothing left to harden.
+
+## Fifth orders (2026-12-31, branches on A3-5)
+
+- Landed: `dana-fifth-orders` (T3-06b, 12 module summaries) merge `ae7402a35`; `dana-fifth-t207b` (Home slot 1, preset dedupe, Rescue Toolbox label sweep) merge `5bc5e9eea`; `dana-fifth-t207d` (Simple 3-Screen Mode and first-run backup card) merge `d0241f72a`; pending save mark merge `b2dd6170c0`.
+- Built and sent to land: `dana-fifth-t208b` (one nav catalog, 12 files, parity test).
+- Still open in chats: T2-07a (compact phone header parked on the App.tsx split), T2-07c, T2-08a.
+- Not built yet: T2-08c (checked 2026-12-31: already done on main, TopMenu has no "Coming Soon" rows, Tab trap and Escape in place, no onQuickJump in ShellModals), T2-08d (QuickJump breadth and settings gates, brief ready), T3-02, T3-04, T3-05, T5-03, T5-04, T5-05, T5-06, T5-08.
+- Wire entries for the landings above are still missing from `docs/agent/team/wire/dana.md` (nothing since 2026-12-30); carried in the T2-08d brief.
 
 ## Waiting on others
 
