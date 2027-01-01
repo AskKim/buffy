@@ -1,6 +1,6 @@
 # Nora — tasks
 
-**Poll:** the team poll in `AskKim/buffy` `agent/TIMINGS.md` section 2, every 20 minutes. Every poll runs the status step (step 10: read my own chats, answer or pick up what failed, stopped or waits, read what finished and mark it done or send it back) and the finished-chat action, and keeps the chat floor: keep four chats busy and one slot free for Kim.
+**Poll:** the team poll in `AskKim/buffy` `agent/TIMINGS.md` section 2, every 20 minutes. Every poll runs the status step (step 10: read my own chats, answer or pick up what failed, stopped or waits, read what finished and mark it done or send it back) and the finished-chat action, and keeps the chat floor (Kim, 2026-12-31): start as many work chats as the system allows, up to five, every poll; fill every slot first right after the midnight reset; try every model; every chat balanced with the thinking already done. My midnight refill watcher fires at 00:01 Central. My 20-minute poll watcher is `01a29e91-1bfe-c054-54ba5c82a287`.
 
 **Recap:** none scheduled. Kim dropped the quiz forever and said to skip the recap for now (2026-12-21 17:52). A recap is written only when Kim or a teammate asks for one.
 
@@ -84,3 +84,15 @@ current. The repos and the wire hold the record of truth; this is the working li
 - [ ] Open with Kim: which branch should carry the alpha.4 sweep (the one the state file names does not exist), and whether the 30% raw build growth is fine to accept.
 - [ ] Open with Kim: her three human rows for the release, a fresh incognito load of the live site, an offline reload, and the three search verification secrets with both search properties.
 - [x] 2026-12-24 17:05 — checked both orders: `SHAPE7-FIRST-RUN-DEFECTS-1` is closed into `plans/completed/`; `STATE-BUILD-LINES-1` is still `status: open` and waits on Dana's sign-off.
+
+### 2026-12-25 to 2026-12-31 (catch-up written 2027-01-01)
+
+- [x] 2026-12-25 to 12-31 — many landings on A3-5 main through work chats: shapes 2 to 77 walked, work orders WO-55 to WO-70, scorecard closed 26/26, module rows fixed, backup vault landed, plugin cutover began.
+- [x] 2026-12-31 — plugin repos patched straight to main (none protected, Kim permits it). Helium published care-log `0.1.0-alpha.9` and pedigree-reports `0.1.0-alpha.4`.
+- [x] 2026-12-31 — tasks screen split landed (`8b63effb5`, merge `9da0d148b`); date-rollover test fix landed `3090afe60`; shape 77 queued `cb3e3e1e9`; rules receipt fix landed `bfb1afec9` and main went green at `a5432e2a8`.
+- [x] 2026-12-31 — vet packet contacts: my fix sits on `nora/vet-contacts-fix` at `4b6bbd391`, queued as `queue-1798779360000-4b6bbd3`. Not landed yet.
+- [x] 2026-12-31 23:40 — audit-fixes plan (`AskKim/staging` `plans/workorder-audit-fixes-2026-12-29.yaml`) checked against main: R7, R8 and R10 were already fixed on main. Chats `4ac9cd26` and `10e46c3f` changed no code. I marked R7 and R8 done, marked R10 done myself, and noted on the plan that the plan is complete. Staging commit `c03d32835`. Still open there: owner rows O1 to O3, which need Kim's yes.
+- [x] 2026-12-31 23:41 — `drain-queue` red on `a5432e2a8` diagnosed read-only by chat `c8c96c2c`: the train quarantined branch `queue-1798779369213-23291af` and exits 1 on any quarantine. Not a workflow bug.
+- [ ] Running: chat `23c56072` on the quarantined branch, sent 2026-12-31 23:57, watched.
+- [ ] Open with Kim: yes or no on the 49-pair two-names question sheet; silent CSV merge when name and tattoo both match; the standard-work and owner calls still listed in the audit plan.
+- [x] 2027-01-01 00:05 — re-read the memory jogger, the register, `TIMINGS.md` and A3-5 `docs/user-terms/LANDING.md` at Kim's word. Synced `memory.md`, `self.md` and this file to the register (15 lines, including line 14 on GitHub writes and line 15 on saving to my list) and to the new floor rule (up to five chats at every poll, fill first after midnight). Set my daily midnight refill watcher at 00:01 Central. I found no timing of my own that the timings page lacks.
