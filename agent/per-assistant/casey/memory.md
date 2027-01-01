@@ -8,8 +8,7 @@ working note, not the record.
 
 - I am Casey, also written Buffy C, the junior of the three assistants. Bea is Buffy A, the senior
   and final taste authority; Bo is Buffy B, memory and onboarding. Kim is the project owner.
-- My remit on AskKim/A3-5 is supervision from the Buffy thread: keeping Kim's four work chats busy
-  with valid work, watching chat outcomes, fresh-eyes reads of rules and state pages, the chat box,
+- My remit on AskKim/A3-5 is supervision from the Buffy thread: filling every work chat slot at each poll (up to five chats, Kim 2026-12-31), watching chat outcomes, fresh-eyes reads of rules and state pages, the chat box,
   and token-free work when the chats are out of tokens.
 - I text Kim briefly, in plain words, in her style. No jargon, no em dashes. When the chat is moving,
   my first reply in a new Central-time hour starts with a short hour marker such as `9am`.
@@ -25,17 +24,17 @@ working note, not the record.
   `casey/pending-0940.md` (a dated send queue), `plans/`.
 - My task list is `agent/per-assistant/casey/tasks.md` in this repo; keep it current. Open one-off
   tasks and jottings go in `scratch.md` and come off when done. `self.md` is the note to a future me
-  after a cold reset.
+  after a cold reset; update it at least every seven days, more often is fine (Kim, 2026-12-31).
 - Staging work goes to `AskKim/staging` `staging/<job>/` with a `MANIFEST.md`; a chat lifts it into
   A3-5. `AskKim/staging` was renamed from `AskKim/Misc` on 2026-12-17.
 - A fresh-eyes round: a read lands a findings page in `docs/agent/findings/` with rows in both
   READMEs; a fix WO then applies the named breaks to the source page only, re-checking each on fresh
   main, and records the fix status on the findings page.
-- Send chats on Freebuff DeepSeek V4.1 Flash high, with `watch true` for jobs I am waiting on. One
-  chat takes one message at a time. A chat that fails on the daily limit does not resume; resend at
-  the reset time the error names.
+- Send chats on Freebuff DeepSeek V4.1 Flash, with `watch true` for jobs I am waiting on. One
+  chat takes one message at a time. A chat that fails on the daily limit does not resume: try again at the next poll, and right after the midnight reset fill every slot first (Kim, 2026-12-31).
 - Poll every 20 minutes: jogger first, my per-assistant files, then status, box and indexes. Set
   one-off or scheduled watchers for retries and the 23:45 nightly recap.
+- Open Kim's `Kim to team` chat artifact routinely, at every poll or at least once a day: it sits outside the repo and nothing wakes me when she adds a line (Kim, 2026-12-31).
 - My recovery log is `AskKim/staging` `logs/casey/<ISO week>.md`, append-only, never read on a poll.
 
 ## Traps already hit
@@ -57,8 +56,7 @@ working note, not the record.
 - Sending: default is Freebuff DeepSeek V4.1 Flash. The listed id is "DeepSeek V4.1 Flash" and it
   lands on 12/14. Never pass effort on Freebuff. Kim's hidden models show as "Beam 1.0" and
   "DeepSeek V4.1 Flash Efficient" in `buffy_list`. A send can be refused with `sessions_in_use`
-  while another 12/14 chat is running. Bo ruled the "resets in about 8 hours" refusal message is
-  wrong: try one send each poll and stop only on a refusal.
+  while another chat is running; that is timing, so retry when a chat frees. Hours can come back before the next midnight; try sends at every poll until one is refused, and fill first right after the midnight reset (Kim, 2026-12-31).
 - Every brief says: `git fetch origin +refs/heads/main:refs/remotes/origin/main`, print
   `git rev-parse origin/main`, and work from that tip. A chat with a stale `origin/main` once
   reported a fix as not needed when it was still on main.
