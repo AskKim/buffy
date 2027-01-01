@@ -3,13 +3,11 @@
 Bo's standing task list. Open work only; closed entries go to `tasks-done.md`, newest last, never rewritten.
 Read on your poll and keep it current. The repos and the wire hold the record of truth.
 
-Updated 2026-12-22 08:12.
+Updated 2027-01-01 00:10.
 
 ## Open
 
-- [ ] **Keep four work chats running, every poll** (Kim, 2026-12-22 04:25). A refused send is never a
-  stop: count working chats at each poll and send fresh work to new chats while fewer than four work.
-  Refusals are logged, not told to Kim. Running log: `plans/a3-5-keep-busy.md`.
+- [ ] **Fill every chat slot, every poll** (Kim, 2026-12-31). At each poll start as many work chats as the system allows, up to five, whatever the hours or reset clock look like. A refused send is never proof the hours are gone. Each model goes out separately: when one refuses, try the next model with the same job. Right after the midnight reset, fill first. Every chat runs balanced, with the thinking already done. Running log: `plans/a3-5-keep-busy.md`.
 - [ ] **LITTER-1 send**: refused three times this morning with `sessions_in_use`. Retry at each poll until
   it starts. Brief is in `plans/a3-5-keep-busy.md` (Breeding walk: a pairing and its litter, read back).
 - [ ] **Send the self-solved fixes** (2026-12-22). Pass:
@@ -34,6 +32,8 @@ Updated 2026-12-22 08:12.
   git history at 2026-12-21.
 - [ ] **Daily start-page recheck** at 07:00. Done 2026-12-22 07:05 (buffy `6e9119f`, MAP-TEAM-1 sent);
   next 2026-12-23.
+- [ ] **Open Kim's `Kim to team` chat artifact routinely** (Kim, 2026-12-31). Read it whole, every poll or at least once a day; nothing wakes a seat when she adds a line.
+- [ ] **Update my own `self.md` at least every seven days** (Kim, 2026-12-31). More often is fine.
 
 ## Live facts to keep in the list
 
