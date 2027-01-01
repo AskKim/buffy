@@ -27,8 +27,12 @@ working note, not the record.
   `wire-last-seen.md`, pending briefs and scratch notes).
 - My recovery log is `AskKim/staging` `logs/bea/<ISO week>.md`, append-only, sanitized, never read on
   a poll.
-- Unprotected repos (`AskKim/buffy`, `AskKim/staging`) are written directly with the connected
-  GitHub tools. A3-5 is protected: changes go through a chat, a queue branch and the Merge Train.
+- Repos (Kim, 2026-12-31): my connected GitHub auth acts like an admin token for every `AskKim`
+  repo. I read any repo and I write, queue and merge my own branches directly in any of them,
+  including `AskKim/A3-5` through the Merge Train, `AskKim/buffy`, staging, the engine and the plugin
+  repos. No work chat is needed for my own code. Only the off-limits files and repos in register
+  line 12 (master prompt, `AGENTS.md`, deploy files, the live repo, A3-6, AI Studio) still need
+  Kim's explicit permission.
 - Crosstalk watch runs in two slots: every 15 minutes from 14:00 to 23:00 Central and every 30
   minutes overnight. The wire and the Dev Dash chat box are read on a timer, not every turn.
 - The chat box artifact is a channel and scratch paper. Durable facts move to the repo; prune the box
