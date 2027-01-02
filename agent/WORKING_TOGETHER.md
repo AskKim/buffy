@@ -3,7 +3,7 @@ SPDX-License-Identifier: AGPL-3.0-or-later
 
 # Working together: the shared rules every assistant reads
 
-**Last-Edited Timestamp:** 2026-12-21
+**Last-Edited Timestamp:** 2027-01-02
 
 ## PART 1 — FOR HUMANS
 
@@ -109,6 +109,11 @@ does not stick. More pointers, less full warm.
     path or number only from its source. Say when you slipped. Page: `agent/team/CHECK_BEFORE_YOU_SPEAK.md`.
     (Kim, 2026-12-20)
 
+18. **Write vendor-neutral names in every repository.** Write teammates as people, by their names
+    (Casey, Bea, Bo, Dana, Nora, Frank) or by role. Call the tool that runs them "the app" or
+    "the runner". Do not use brand, vendor or retired team names for the tool or the team. Check
+    your text for those names before you commit. The same block sits in each repo's `AGENTS.md`.
+
 ## PART 2 — FOR AI / DEVELOPERS
 
 Poll read: `agent/team/WT_POINTERS.md`, one line per rule. This page once a session.
@@ -121,6 +126,8 @@ Poll read: `agent/team/WT_POINTERS.md`, one line per rule. This page once a sess
   `AskKim/A3-6` (AI Studio only) are blocked; see `agent/GITHUB_TOKEN_PERMISSIONS.md`.
 - **Safe work to live work (rule 16):** `agent/team/SAFE_TO_LIVE_HANDOVER.md`.
 - **Double check (rule 17):** `agent/team/CHECK_BEFORE_YOU_SPEAK.md`.
+- **Vendor-neutral names (rule 18):** the same block sits in each repo's `AGENTS.md`; write
+  teammates by current name or role, and the tool as "the app" or "the runner".
 - **Wire:** append with `npm run wire:append -- --author <author> "did" "claim" "waits"`; an agent
   chat uses `npm run wire:append -- --author chats --chat "<label>" "did" "claim" "waits"`. Rules: [`agent/team/WIRE_HOWTO.md`](./team/WIRE_HOWTO.md)
   and [`agent/team/CHANNEL.md`](./team/CHANNEL.md).
