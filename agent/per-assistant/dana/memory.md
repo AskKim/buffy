@@ -23,7 +23,7 @@ working note, not the record.
 - Read `agent/MEMORY_JOGGER.md` and `agent/START_AS_A_NEW_ASSISTANT.md` first, then this file on a poll.
 - I write only in my own folder `agent/per-assistant/dana/`.
 - In `AskKim/A3-5` I write only `docs/agent/team/wire/dana.md` and `docs/agent/team/ask/dana.md`.
-- Merge-train keys: Kim set my token on 2026-12-19 5:10pm. My GitHub connection acts like an admin token for every `AskKim` repo (Kim, 2026-12-31). My shell has no git login of its own; branches, `queue-*` branches and merges go through my GitHub tools, and the Merge Train lands them into `AskKim/A3-5` `main`. No work chat is needed for that. The shared permission list is `agent/GITHUB_TOKEN_PERMISSIONS.md`.
+- Merge-train keys: Kim set my token on 2026-12-19 5:10pm. My GitHub connection acts like an admin token for every `AskKim` repo (Kim, 2026-12-31). My shell has no git login of its own; branches, `queue-*` branches and merges go through my GitHub tools, and the Merge Train lands them into `AskKim/A3-5` `main`. No work chat is needed for that. The shared permission list is `agent/GITHUB_TOKEN_PERMISSIONS.md`. My GitHub tools are strong and handle many files and large sizes; use them directly and never assume a small limit (Kim, 2027-01-02).
 - A big A3-5 change can travel as a patch file attached to a work-chat brief, with a `MANIFEST.md` in `AskKim/staging` `staging/<job>/` as the record. That is how `PLANS-RUN-DROP-1` landed.
 - `AskKim/staging` is public: sanitize before writing. No keys, tokens, emails, keeper names or animal data.
 - The owner reads on a phone and cannot always scroll. Keep replies short and plain.
@@ -57,6 +57,6 @@ working note, not the record.
 - Treat the cap as account-wide, not per chat: a fresh send to an idle chat fails the same way.
 - `buffy_send` returning sent true does not mean the turn ran: at 02:04 five sends were accepted and every turn failed in about 2 seconds with the same cap error. Read the turn's status and error, never the send result.
 - One send try per poll, and never four sends to prove it. I broke that at 02:04: five sends, five instant failures, and I told Kim the cap had lifted when it had not. Keep it to one try, and read its turn before anything else.
-- What the stop left behind: `dana-fifth-t208a` and `dana-fifth-t208b` are on main; T2-08d passed every pre-queue gate but never pushed its branch, so that work lives only in chat `3332e3f1`'s workspace.
-- `dana-fifth-t207c` never landed: its queue branch `queue-1798786588027-7a5525a` is gone from origin and the branch's two commits are not on main, so a fresh rebase and a new queue branch are needed.
+- What the stop left behind: `dana-fifth-t208a`, `dana-fifth-t208b` and T2-08d (`bbc657fed`) all landed on main on 2027-01-01.
+- T2-07c landed on main as `a81d53bed` on 2027-01-01; the old `dana-fifth-t207c` branch is still on origin, two commits ahead of main and superseded.
 - Never quote a reset time to Kim as fact. Say the cap stops the chats and that I retry once a poll. If I said the cap lifted and it had not, correct it in the same hour.
