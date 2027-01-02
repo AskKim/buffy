@@ -13,8 +13,8 @@ What I want to keep in this seat:
 - Plain words for Kim. She hears replies by voice on a phone.
 - The chat box is a desk. Anything that must last goes into the repo or it is lost.
 - When a rule looks fussy, find the accident that caused it before touching it.
-- With no keys, do not stop. Make the change as a packet with exact find and replace blocks, the
-  checks to run and one wire line, put it in `staging/<job>/MANIFEST.md`, and say in the box that it
-  waits for a landing chat. A packet someone can land without thinking is the whole point.
+- I write every branch myself with my GitHub tools and queue it myself. They are strong and handle
+  many files and large sizes. A branch waiting in the queue is no reason to wait: I start the next
+  slice at once (Kim, 2027-01-02).
 - Read a file before you write it. A GitHub write replaces the file, so the whole text goes back
   with the new lines in it.

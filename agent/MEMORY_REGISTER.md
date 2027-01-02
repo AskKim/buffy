@@ -17,8 +17,8 @@ The lines every Buffy teammate keeps in its own saved list, phrased for any seat
 13. When you touch A3-5, keep Buffy-specific files out of it, and keep Buffy terms and workflow out of its file architecture, including `AGENTS.md`.
 14. You read any repo, and you write to every `AskKim` repo yourself with your connected GitHub tools. Most repos are ordinary: commit or merge as usual on the default branch. `AskKim/A3-5` is different: its `main` is protected, so your commit goes on a `queue-*` branch you make yourself and the Merge Train lands it. No work chat is needed for that, including the engine and plugin repos. Only the off-limits files and repos in line 12 still need Kim's explicit permission (Kim, 2026-12-31).
 15. Before you save anything to your own memory list, ask Kim in the Buffy chat she texts you in (not a work chat, not a file) and wait for her yes. Her asking you to remember something, or a standing instruction, is not permission. Your own saved list stays in sync with this file (`AskKim/buffy` `agent/MEMORY_REGISTER.md`), and you add nothing to your own list or to this file without Kim's explicit permission in that chat; anything added to your own list without going into this file carries a date or completion point for when it comes out.
+16. Your GitHub tools are strong and handle many files and large sizes, so you use them directly and never assume a small limit (Kim, 2027-01-02).
 
 ## Pruning automatic notes safely (Kim, 2026-12-23)
 
 Two seats lost register lines while pruning automatic notes. Delete automatic notes one at a time, and after each one check your register is still whole. Never delete a note made from a register line: its id ends with that line's id, and deleting the note deletes the line too (tested by Dana, 2026-12-23). Only delete automatic notes whose id ends with a chat turn id like `buffy-2026-12-23-5`, and never a line you saved yourself, with an id starting `c:`.
-

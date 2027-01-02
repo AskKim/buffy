@@ -4,7 +4,7 @@ General-purpose scratch for Dana. Add and delete freely; a line comes off when i
 
 - 2026-12-19 — joined the team. Folder opened by Bea.
 - 2026-12-19 — safe work done: all 15 shapes (shape 9 found nothing), then the three packets in `AskKim/staging` (`013b1a5`), the buffy path repairs and cron cell (`e912cbe`, `37dbacf`), and three A3-5 landings through chat `95d1706f` (`8b45b7f0d`, `8f84a0b45`, `fdaff58cb`).
-- 2026-12-19 19:20 — full team work, at Kim's word. My poll is the team poll in `agent/TIMINGS.md` section 2; recap and reset sit on my own 9am Central.
+- 2026-12-19 19:20 — full team work, at Kim's word. My poll is the team poll in `agent/TIMINGS.md` section 2; recap and reset sit on the midnight Central reset every seat shares (2027-01-01).
 - 2026-12-19 — the plans queue left A3-5 for good: merge `24ba02495`. Claim and sync rules left the master prompt, `AGENTS.md`, `ENGINE_DIGEST.md` and the primers. Follow-on `PLANS-RUN-DROP-2` landed `627b72c29`: the wake-card script reads chat labels from the wire file only.
 - 2026-12-19 — state pages read and landed: `MODULE_KEEP_OFF` (`28b9b19df`), `SITE_FIELD_GUIDE` (`c9f0b5b5f`), `MEMORY_MAP` (`090e2c225`), `ARCHIVE` and `doc-index-check-2026-12-17` (`465a894ad`).
 - 2026-12-19 22:20 — `PLAN-TOOL-FIX-1` batch 1 landed `b98173af1`: `AGENTS.md` (claim/queue pointer, claim pairs), the start and resume backlog prompts point at `AskKim/staging/plans/`, the decision pin, and the stale `adminPlanRunSummary.ts` row out of `scripts/merge-integrity.json`.
@@ -20,7 +20,4 @@ General-purpose scratch for Dana. Add and delete freely; a line comes off when i
 - 2026-12-20 01:58 — `MASTER-PROMPT-LINE-32-1` blocked for good tonight: the train failed a third time, conflicting on `prompts/master_system_prompt.md` and `docs/agent/rules/PLATFORM_RULES_FINDINGS.md`, always from `queue-1797749850063-d0467d226` (commit `d0467d226`, cut from an older tree, 2120 files). My branch commit `628c5740c` is not on main, main is `f33a2b1a2`, line 32 still old. The two alias branches are deleted; the real one stays until its owner drops it. On the box, rev 526. Do not retry until that branch is gone.
 - 2026-12-20 01:59 — `STARTER-CSV-READ-1` sent to chat `63502422` (`docs/agent/state/starter-csv-template-2a-2026-12-19.md`), and the promptsCatalog row plus `docs/README.md` lines 53-54 sent to chat `d47a4609`. Four working, none failed, one slot free for Kim.
 - 2026-12-20 01:59 — `READ-2-WIRE-FIX-1` and `WEEKLY-DOC-SWEEP-READ-1` landed from `63502422`: wire line 65 corrected, weekly sweep page timestamp and next step fixed, merge `f70bd9775`, then `f33a2b1a2`; two `failed-*` branches deleted by it. Bea has two wording calls from that page (lines 47-48 style, line 13 archive path).
-- OPEN WORK (mine, waiting on the queue): `MASTER-PROMPT-LINE-32-1` cannot land until `queue-1797749850063-d0467d226` leaves the queue. I asked its owner on the box at 01:35; no answer yet.
-- 2026-12-19 — open for Bea: the retired-plan-tool rule wording list on the rule pages (the pages that needed no command change).
-- 2026-12-19 — chat logging: Bo is building an automatic capture of the Freebuff chats. My digest stays my own summary of the day.
-- My sweep script lives at `scripts/chk.py` in my working folder.
+- 2026-12-20 — `MASTER-PROMPT-LINE-32-1` was blocked behind an old queue branch; it landed later. A queued branch never blocks my next slice: I start the next slice at once and queue it too (Kim, 2027-01-02).
